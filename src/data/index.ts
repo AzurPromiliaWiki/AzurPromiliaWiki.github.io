@@ -1,0 +1,110 @@
+import type {
+  AnyWikiEntry,
+  ArticleEntry,
+  CharacterEntry,
+  EquipmentEntry,
+  ItemEntry,
+  KiboEntry,
+  WikiModuleKey,
+  WikiNavGroup,
+} from '@/types/wiki'
+
+/**
+ * Empty data registries — framework-only scaffolding.
+ * Populate these arrays (or load from JSON/Markdown) when adding actual game content.
+ */
+export const CHARACTERS: CharacterEntry[] = []
+export const KIBO_LIST: KiboEntry[] = []
+export const EQUIPMENT_LIST: EquipmentEntry[] = []
+export const ITEMS_LIST: ItemEntry[] = []
+export const WORLD_ARTICLES: ArticleEntry[] = []
+export const MECHANICS_ARTICLES: ArticleEntry[] = []
+export const UPDATE_ARTICLES: ArticleEntry[] = []
+
+export interface WikiModuleDefinition {
+  key: WikiModuleKey
+  group: Exclude<WikiNavGroup, 'overview'>
+  path: string
+  dataFile: string
+  supportsDetail: boolean
+  supportsViewToggle: boolean
+  entries: AnyWikiEntry[]
+}
+
+export const WIKI_MODULES: WikiModuleDefinition[] = [
+  {
+    key: 'characters',
+    group: 'database',
+    path: 'characters',
+    dataFile: 'src/data/index.ts → CHARACTERS',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: CHARACTERS,
+  },
+  {
+    key: 'kibo',
+    group: 'database',
+    path: 'kibo',
+    dataFile: 'src/data/index.ts → KIBO_LIST',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: KIBO_LIST,
+  },
+  {
+    key: 'equipment',
+    group: 'database',
+    path: 'equipment',
+    dataFile: 'src/data/index.ts → EQUIPMENT_LIST',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: EQUIPMENT_LIST,
+  },
+  {
+    key: 'items',
+    group: 'database',
+    path: 'items',
+    dataFile: 'src/data/index.ts → ITEMS_LIST',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: ITEMS_LIST,
+  },
+  {
+    key: 'world',
+    group: 'world',
+    path: 'world',
+    dataFile: 'src/data/index.ts → WORLD_ARTICLES',
+    supportsDetail: true,
+    supportsViewToggle: false,
+    entries: WORLD_ARTICLES,
+  },
+  {
+    key: 'mechanics',
+    group: 'world',
+    path: 'mechanics',
+    dataFile: 'src/data/index.ts → MECHANICS_ARTICLES',
+    supportsDetail: true,
+    supportsViewToggle: false,
+    entries: MECHANICS_ARTICLES,
+  },
+  {
+    key: 'updates',
+    group: 'world',
+    path: 'updates',
+    dataFile: 'src/data/index.ts → UPDATE_ARTICLES',
+    supportsDetail: true,
+    supportsViewToggle: false,
+    entries: UPDATE_ARTICLES,
+  },
+]
+
+export function getModuleDefinition(key: WikiModuleKey): WikiModuleDefinition {
+  const found = WIKI_MODULES.find((item) => item.key === key)
+  if (!found) {
+    throw new Error(`Unknown wiki module: ${key}`)
+  }
+  return found
+}
+
+export function getAllEntries(): AnyWikiEntry[] {
+  return WIKI_MODULES.flatMap((mod) => mod.entries)
+}

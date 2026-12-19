@@ -1,0 +1,90 @@
+import { LayoutGrid, List, Search, SlidersHorizontal } from 'lucide-react'
+import { useI18n } from '@/contexts/I18nContext'
+import { formatMessage } from '@/i18n'
+
+export type ViewMode = 'grid' | 'list'
+
+interface FilterBarProps {
+  query: string
+  onQueryChange: (value: string) => void
+  totalCount: number
+  supportsViewToggle?: boolean
+  viewMode?: ViewMode
+  onViewModeChange?: (mode: ViewMode) => void
+}
+
+export function FilterBar({
+  query,
+  onQueryChange,
+  totalCount,
+  supportsViewToggle = false,
+  viewMode = 'grid',
+  onViewModeChange,
+}: FilterBarProps) {
+  const { t } = useI18n()
+
+  return (
+    <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white/75 p-3.5 shadow-2xs backdrop-blur-sm sm:flex-row sm:items-center sm:justify-between dark:border-slate-800/80 dark:bg-slate-900/60">
+      <div className="flex flex-1 flex-wrap items-center gap-2.5">
+        {/* Local search input */}
+        <div className="relative min-w-[200px] flex-1 sm:max-w-xs">
+          <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <input
+            type="text"
+            value={query}
+            onChange={(e) => onQueryChange(e.target.value)}
+            placeholder={t.filters.searchInSection}
+            className="h-9 w-full rounded-xl border border-slate-200/90 bg-slate-50/80 pr-3 pl-9 text-sm text-slate-800 outline-none transition focus:border-celestial-400 focus:bg-white dark:border-slate-700/80 dark:bg-slate-950/60 dark:text-slate-100 dark:focus:border-celestial-500"
+          />
+        </div>
+
+        {/* Filter slot placeholder */}
+        <button
+          type="button"
+          disabled
+          className="inline-flex h-9 cursor-not-allowed items-center gap-1.5 rounded-xl border border-dashed border-slate-300/90 bg-slate-50/60 px-3 text-xs font-medium text-slate-400 dark:border-slate-700 dark:bg-slate-900/50 dark:text-slate-500"
+        >
+          <SlidersHorizontal className="h-3.5 w-3.5" />
+          <span>{t.filters.filterPlaceholder}</span>
+        </button>
+      </div>
+
+      <div className="flex items-center justify-between gap-3 sm:justify-end">
+        <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+          {formatMessage(t.filters.totalItems, { count: totalCount })}
+        </span>
+
+        {supportsViewToggle && onViewModeChange && (
+          <div className="inline-flex rounded-xl border border-slate-200/80 bg-slate-100/70 p-0.5 dark:border-slate-700/80 dark:bg-slate-950/70">
+            <button
+              type="button"
+              onClick={() => onViewModeChange('grid')}
+              aria-label={t.filters.viewGrid}
+              title={t.filters.viewGrid}
+              className={`inline-flex h-7 w-8 items-center justify-center rounded-lg transition ${
+                viewMode === 'grid'
+                  ? 'bg-white text-celestial-600 shadow-2xs dark:bg-slate-800 dark:text-celestial-300'
+                  : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200'
+              }`}
+            >
+              <LayoutGrid className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => onViewModeChange('list')}
+              aria-label={t.filters.viewList}
+              title={t.filters.viewList}
+              className={`inline-flex h-7 w-8 items-center justify-center rounded-lg transition ${
+                viewMode === 'list'
+                  ? 'bg-white text-celestial-600 shadow-2xs dark:bg-slate-800 dark:text-celestial-300'
+                  : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200'
+              }`}
+            >
+              <List className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Azur Promilia Wiki — 蓝色星原：旅谣 多语言资料维基（中文 / 日本語 / English）"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>蓝色星原 Wiki · Azur Promilia Wiki</title>
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('ap-wiki-theme')
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark')
+          } else {
+            document.documentElement.classList.remove('dark')
+          }
+        } catch (_) {}
+      })()
+    </script>
+  </head>
+  <body class="antialiased selection:bg-sky-200/70 selection:text-slate-900 dark:selection:bg-sky-500/30 dark:selection:text-sky-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

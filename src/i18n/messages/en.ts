@@ -1,0 +1,140 @@
+import type { TranslationSchema } from './zh'
+
+export const en: TranslationSchema = {
+  site: {
+    name: 'Azur Promilia Wiki',
+    subtitle: 'Starlight Archive',
+    badge: 'Read-Only Framework',
+    footerNotice: 'An unofficial fan-made read-only Wiki framework for browsing game information.',
+    footerRights: 'All game assets and trademarks belong to their respective owners.',
+  },
+  nav: {
+    groups: {
+      overview: 'Overview',
+      database: 'Database',
+      world: 'World & Systems',
+    },
+    home: 'Home',
+    characters: 'Characters',
+    kibo: 'Kibo',
+    equipment: 'Equipment',
+    items: 'Items & Materials',
+    world: 'World & Regions',
+    mechanics: 'Mechanics & Guides',
+    updates: 'Updates',
+    collapseSidebar: 'Collapse sidebar',
+    expandSidebar: 'Expand sidebar',
+    openMenu: 'Open navigation menu',
+    closeMenu: 'Close navigation menu',
+  },
+  header: {
+    searchPlaceholder: 'Search characters, Kibo, systems...',
+    searchShortcut: 'Ctrl K',
+    languageLabel: 'Switch language',
+    themeToDark: 'Switch to dark mode',
+    themeToLight: 'Switch to light mode',
+  },
+  home: {
+    eyebrow: 'AZUR PROMILIA · MULTILINGUAL WIKI',
+    title: 'Azur Promilia Wiki',
+    description:
+      'A read-only multilingual game reference framework supporting Chinese, Japanese, and English. Currently in structural scaffolding phase with ready-to-populate modules and typed data schemas.',
+    searchCta: 'Search Archive',
+    browseCta: 'Browse Database',
+    sectionsTitle: 'Wiki Modules',
+    sectionsSubtitle: 'Read-only directory organized across all aspects of the game',
+    architectureTitle: 'Framework Highlights',
+    features: {
+      multilingual: {
+        title: 'Trilingual Architecture',
+        description: 'Dedicated zh / ja / en routes, localized UI chrome, and typed multilingual fallback fields.',
+      },
+      readOnly: {
+        title: 'Pure Read-Only Experience',
+        description: 'Focused on fast browsing and clean information hierarchy with no account or editing clutter.',
+      },
+      modular: {
+        title: 'Modular & Extensible',
+        description: 'Pre-built filter bars, view toggles, detail page shells, and empty-state templates ready for data.',
+      },
+    },
+    entryCountLabel: 'Entries',
+    statusReady: 'Ready',
+  },
+  modules: {
+    characters: {
+      title: 'Characters',
+      description: 'Playable character profiles, elemental affinities, combat kits, and progression data.',
+      category: 'Database / Characters',
+    },
+    kibo: {
+      title: 'Kibo',
+      description: 'Companion Kibo traits, habitats, abilities, and homestead assistance roles.',
+      category: 'Database / Kibo',
+    },
+    equipment: {
+      title: 'Equipment',
+      description: 'Weapons, armor, and accessories with stat scaling, passives, and acquisition sources.',
+      category: 'Database / Equipment',
+    },
+    items: {
+      title: 'Items & Materials',
+      description: 'Consumables, upgrade materials, gatherables, and key items with usage references.',
+      category: 'Database / Items',
+    },
+    world: {
+      title: 'World & Regions',
+      description: 'Lore archives, factions, geographical regions, and notable landmarks.',
+      category: 'Encyclopedia / World',
+    },
+    mechanics: {
+      title: 'Mechanics & Guides',
+      description: 'Combat systems, elemental interactions, homestead mechanics, and gameplay references.',
+      category: 'Encyclopedia / Systems',
+    },
+    updates: {
+      title: 'Updates',
+      description: 'Version changelogs, test notes, and major milestone timelines.',
+      category: 'Archive / Updates',
+    },
+  },
+  filters: {
+    searchInSection: 'Filter within this section...',
+    filterAll: 'All',
+    filterPlaceholder: 'Filter (awaiting data)',
+    sortPlaceholder: 'Sort by',
+    viewGrid: 'Grid view',
+    viewList: 'List view',
+    totalItems: '{count} entries',
+  },
+  empty: {
+    title: 'No Content Added Yet',
+    description: 'This module framework and its typed schema are ready. Entries will appear here once game data is added.',
+    schemaHint: 'Data registry',
+    backHome: 'Back to Home',
+  },
+  detail: {
+    overviewTab: 'Overview',
+    statsTab: 'Stats & Scaling',
+    loreTab: 'Archive & Lore',
+    infoboxTitle: 'Infobox',
+    infoboxEmpty: 'Portrait, rarity, tags, and core attributes will render here.',
+    notFoundTitle: 'Entry Not Found',
+    notFoundDescription: 'This entry has not been added to the database yet, or the URL is invalid.',
+    backToList: 'Back to List',
+  },
+  search: {
+    title: 'Global Search',
+    placeholder: 'Search characters, Kibo, equipment, or mechanics...',
+    allCategories: 'All Modules',
+    emptyPrompt: 'No game content has been loaded yet. The global search modal is ready to index entries.',
+    noResults: 'No matching results found',
+    escHint: 'ESC to close',
+  },
+  notFound: {
+    code: '404',
+    title: 'Page Not Found',
+    description: 'The Wiki page you requested does not exist or has been moved.',
+    backHome: 'Back to Home',
+  },
+}

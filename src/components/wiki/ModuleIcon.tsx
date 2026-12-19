@@ -1,0 +1,37 @@
+import {
+  Backpack,
+  BookOpen,
+  Compass,
+  History,
+  Home,
+  Sparkles,
+  Swords,
+  Users,
+  type LucideProps,
+} from 'lucide-react'
+import type { WikiModuleKey } from '@/types/wiki'
+
+interface ModuleIconProps extends LucideProps {
+  module: WikiModuleKey | 'home'
+}
+
+export function ModuleIcon({ module, ...props }: ModuleIconProps) {
+  switch (module) {
+    case 'home':
+      return <Home {...props} />
+    case 'characters':
+      return <Users {...props} />
+    case 'kibo':
+      return <Sparkles {...props} />
+    case 'equipment':
+      return <Swords {...props} />
+    case 'items':
+      return <Backpack {...props} />
+    case 'world':
+      return <Compass {...props} />
+    case 'mechanics':
+      return <BookOpen {...props} />
+    case 'updates':
+      return <History {...props} />
+  }
+}

@@ -1,0 +1,140 @@
+import type { TranslationSchema } from './zh'
+
+export const ja: TranslationSchema = {
+  site: {
+    name: 'アズールプロミリア Wiki',
+    subtitle: '星原アーカイブ',
+    badge: '閲覧専用フレームワーク',
+    footerNotice: '本サイトは非公式ファン向け Wiki のフレームワークであり、閲覧専用です。',
+    footerRights: 'ゲームに関する著作権および商標は権利所有者に帰属します。',
+  },
+  nav: {
+    groups: {
+      overview: '概要',
+      database: 'データベース',
+      world: '世界・システム',
+    },
+    home: 'ホーム',
+    characters: 'キャラクター',
+    kibo: 'キボ図鑑',
+    equipment: '武器・装備',
+    items: 'アイテム・素材',
+    world: '世界観・エリア',
+    mechanics: 'システム・攻略',
+    updates: 'アップデート',
+    collapseSidebar: 'サイドバーを折りたたむ',
+    expandSidebar: 'サイドバーを展開する',
+    openMenu: 'メニューを開く',
+    closeMenu: 'メニューを閉じる',
+  },
+  header: {
+    searchPlaceholder: 'キャラクター・キボ・システムを検索...',
+    searchShortcut: 'Ctrl K',
+    languageLabel: '言語を切り替え',
+    themeToDark: 'ダークモードへ切り替え',
+    themeToLight: 'ライトモードへ切り替え',
+  },
+  home: {
+    eyebrow: 'AZUR PROMILIA · MULTILINGUAL WIKI',
+    title: 'アズールプロミリア Wiki',
+    description:
+      '日本語・中国語・英語に対応した閲覧専用のゲーム資料 Wiki フレームワークです。現在は骨格構築段階のため、各モジュールとデータ構造のみを整備しています。',
+    searchCta: 'アーカイブ検索',
+    browseCta: 'データベースを見る',
+    sectionsTitle: 'コンテンツカテゴリ',
+    sectionsSubtitle: 'ゲームの各要素ごとに整理された閲覧専用セクション',
+    architectureTitle: 'フレームワーク構成',
+    features: {
+      multilingual: {
+        title: '3言語ルーティング対応',
+        description: '中・日・英の独立ルートと UI 多言語化を実装し、データ側も多言語フォールバックに対応。',
+      },
+      readOnly: {
+        title: '閲覧特化の設計',
+        description: 'アカウント機能や編集フォームを排し、読みやすさと素早い情報探索に集中した設計。',
+      },
+      modular: {
+        title: '拡張しやすいモジュール構造',
+        description: 'フィルターバー、表示切替、詳細ページ骨格、空状態コンポーネントを標準装備。',
+      },
+    },
+    entryCountLabel: '登録数',
+    statusReady: '準備完了',
+  },
+  modules: {
+    characters: {
+      title: 'キャラクター',
+      description: 'プレイアブルキャラクターの基本プロフィール、属性、スキルや育成情報を掲載予定。',
+      category: 'データベース / キャラクター',
+    },
+    kibo: {
+      title: 'キボ図鑑',
+      description: '各地に生息するキボの特徴、属性、スキル、拠点での役割をまとめる図鑑セクション。',
+      category: 'データベース / キボ',
+    },
+    equipment: {
+      title: '武器・装備',
+      description: '武器・防具・アクセサリーのステータス推移、効果、入手方法の一覧。',
+      category: 'データベース / 装備',
+    },
+    items: {
+      title: 'アイテム・素材',
+      description: '消費アイテム、強化素材、採取物、重要アイテムの用途と入手先を整理。',
+      category: 'データベース / アイテム',
+    },
+    world: {
+      title: '世界観・エリア',
+      description: '世界の歴史、勢力、地域マップやランドマークなどの設定資料を収録。',
+      category: '百科 / 世界観',
+    },
+    mechanics: {
+      title: 'システム・攻略',
+      description: 'バトル仕様、属性相性、拠点ビルドなどのゲームシステム解説。',
+      category: '百科 / システム',
+    },
+    updates: {
+      title: 'アップデート',
+      description: 'バージョン履歴、テスト情報、イベントスケジュールなどの更新アーカイブ。',
+      category: '更新 / バージョン',
+    },
+  },
+  filters: {
+    searchInSection: 'このカテゴリ内を絞り込み...',
+    filterAll: 'すべて',
+    filterPlaceholder: 'フィルター（データ未接続）',
+    sortPlaceholder: '並び替え',
+    viewGrid: 'カード表示',
+    viewList: 'リスト表示',
+    totalItems: '全 {count} 件',
+  },
+  empty: {
+    title: 'コンテンツ未登録',
+    description: '現在はページ骨格とデータスキーマのみ構築済みです。データ追加後にここへ表示されます。',
+    schemaHint: 'データ定義ファイル',
+    backHome: 'ホームに戻る',
+  },
+  detail: {
+    overviewTab: '概要',
+    statsTab: 'ステータス',
+    loreTab: '背景・設定',
+    infoboxTitle: '基本情報',
+    infoboxEmpty: 'ここにイラスト、レアリティ、タグ、主要パラメータが表示されます。',
+    notFoundTitle: '対象データが見つかりません',
+    notFoundDescription: '指定された項目はまだ登録されていないか、URL が無効です。',
+    backToList: '一覧に戻る',
+  },
+  search: {
+    title: 'グローバル検索',
+    placeholder: 'キーワードでキャラクター・キボ・装備を検索...',
+    allCategories: 'すべて',
+    emptyPrompt: '現在実データは未登録ですが、検索 UI とインデックス接続枠は準備完了しています。',
+    noResults: '一致する結果が見つかりません',
+    escHint: 'ESC で閉じる',
+  },
+  notFound: {
+    code: '404',
+    title: 'ページが見つかりません',
+    description: 'アクセスされた Wiki ページは存在しないか移動しました。',
+    backHome: 'ホームに戻る',
+  },
+}

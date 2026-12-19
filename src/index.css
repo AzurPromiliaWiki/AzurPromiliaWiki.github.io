@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans:
+    'Inter', 'Noto Sans SC', 'Noto Sans JP', 'PingFang SC', 'Hiragino Sans',
+    'Microsoft YaHei', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Starlight Azure palette */
+  --color-celestial-50: #f4f8ff;
+  --color-celestial-100: #e7f0ff;
+  --color-celestial-200: #cfe0ff;
+  --color-celestial-300: #a6c6ff;
+  --color-celestial-400: #6ea1ff;
+  --color-celestial-500: #3b7bff;
+  --color-celestial-600: #235ce8;
+  --color-celestial-700: #1b46c4;
+
+  /* Astral Gold accent */
+  --color-astral-400: #fbbf24;
+  --color-astral-500: #e59a1a;
+  --color-astral-600: #c47d0e;
+}
+
+:root {
+  --bg-canvas: #f5f8fd;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #edf3fc;
+  --border-subtle: rgba(148, 175, 214, 0.28);
+  --border-strong: rgba(100, 140, 200, 0.42);
+  --text-primary: #142038;
+  --text-secondary: #495a78;
+  --text-muted: #7688a6;
+}
+
+.dark {
+  --bg-canvas: #09101f;
+  --bg-surface: #101a30;
+  --bg-surface-muted: #16233f;
+  --border-subtle: rgba(125, 165, 230, 0.16);
+  --border-strong: rgba(125, 165, 230, 0.3);
+  --text-primary: #eef4ff;
+  --text-secondary: #a9bad8;
+  --text-muted: #7388ad;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  min-height: 100%;
+}
+
+/* Subtle celestial backdrop */
+.celestial-backdrop {
+  background-image:
+    radial-gradient(60rem 30rem at 10% -8%, rgba(56, 152, 255, 0.14), transparent 60%),
+    radial-gradient(46rem 24rem at 92% 0%, rgba(245, 180, 65, 0.11), transparent 55%);
+}
+
+.dark .celestial-backdrop {
+  background-image:
+    radial-gradient(60rem 30rem at 10% -8%, rgba(59, 130, 246, 0.2), transparent 60%),
+    radial-gradient(46rem 24rem at 92% 0%, rgba(251, 191, 36, 0.1), transparent 55%);
+}
+
+/* Subtle starfield dot grid for hero & banners */
+.starlight-grid {
+  background-image: radial-gradient(rgba(59, 123, 255, 0.16) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .starlight-grid {
+  background-image: radial-gradient(rgba(147, 197, 253, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 145, 185, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 145, 185, 0.45);
+}

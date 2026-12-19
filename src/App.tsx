@@ -1,0 +1,59 @@
+import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom'
+import { WikiLayout } from '@/components/layout/WikiLayout'
+import { I18nProvider } from '@/contexts/I18nContext'
+import { ThemeProvider } from '@/contexts/ThemeContext'
+import { WIKI_MODULES } from '@/data'
+import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
+import { HomePage } from '@/pages/HomePage'
+import { ModuleDetailPage } from '@/pages/ModuleDetailPage'
+import { ModuleListPage } from '@/pages/ModuleListPage'
+import { NotFoundPage } from '@/pages/NotFoundPage'
+
+function LocaleGate() {
+  const { locale } = useParams<{ locale: string }>()
+
+  if (!isSupportedLocale(locale)) {
+    return <Navigate to={`/${detectPreferredLocale()}`} replace />
+  }
+
+  return (
+    <I18nProvider locale={locale}>
+      <WikiLayout />
+    </I18nProvider>
+  )
+}
+
+function RootRedirect() {
+  return <Navigate to={`/${detectPreferredLocale()}`} replace />
+}
+
+export function App() {
+  return (
+    <ThemeProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<RootRedirect />} />
+
+          <Route path="/:locale" element={<LocaleGate />}>
+            <Route index element={<HomePage />} />
+
+            {WIKI_MODULES.map((mod) => (
+              <Route key={mod.key} path={mod.path}>
+                <Route index element={<ModuleListPage module={mod.key} />} />
+                {mod.supportsDetail && (
+                  <Route path=":slug" element={<ModuleDetailPage module={mod.key} />} />
+                )}
+              </Route>
+            ))}
+
+            <Route path="*" element={<NotFoundPage />} />
+          </Route>
+
+          <Route path="*" element={<RootRedirect />} />
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
+  )
+}
+
+export default App
