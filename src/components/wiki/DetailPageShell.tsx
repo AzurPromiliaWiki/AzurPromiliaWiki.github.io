@@ -51,7 +51,15 @@ function ItemStackList({ items }: { items: ItemStack[] }) {
         const linked = ITEM_BY_ID.get(stack.itemId)
         const label = linked ? resolveLocalizedText(linked.name, locale) : stack.itemId
         const badge = (
-          <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200/90 bg-slate-50/90 px-2 py-0.5 text-xs text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300">
+          <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-slate-50/90 px-2 py-0.5 text-xs text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300">
+            {linked?.iconUrl && (
+              <img
+                src={linked.iconUrl}
+                alt={label}
+                loading="lazy"
+                className="h-4 w-4 shrink-0 object-contain"
+              />
+            )}
             <span>{label}</span>
             <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
               ×{stack.amount.toLocaleString()}
@@ -93,7 +101,17 @@ function CharacterDetailSections({ entry }: { entry: CharacterEntry }) {
             className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
           >
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2.5">
+                {skill.iconUrl && (
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-700/60 bg-slate-900/90 p-1 shadow-2xs dark:border-slate-700 dark:bg-slate-800">
+                    <img
+                      src={skill.iconUrl}
+                      alt={resolveLocalizedText(skill.name, locale)}
+                      loading="lazy"
+                      className="h-full w-full object-contain"
+                    />
+                  </div>
+                )}
                 <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {resolveLocalizedText(skill.name, locale)}
                 </h3>
@@ -729,7 +747,12 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
   }
 
   const [activeTab, setActiveTab] = useState<string>(tabs[0]?.key ?? 'overview')
+  const [portraitIdx, setPortraitIdx] = useState(0)
   const currentTab = tabs.find((tab) => tab.key === activeTab) ?? tabs[0]
+  const characterPortraits = entry.module === 'characters' ? (entry.portraits ?? []) : []
+  const activePortraitUrl =
+    characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
+  const isCharacter = entry.module === 'characters'
 
   return (
     <div className="space-y-6">
@@ -759,10 +782,26 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
         <div className="space-y-6 lg:col-span-2">
           <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-            <div className="flex items-start gap-3.5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
-                <ModuleIcon module={module} className="h-6 w-6" />
-              </div>
+            <div className="flex items-start gap-4">
+              {entry.iconUrl ? (
+                <div
+                  className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
+                    isCharacter
+                      ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
+                      : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
+                  }`}
+                >
+                  <img
+                    src={entry.iconUrl}
+                    alt={title}
+                    className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+                  />
+                </div>
+              ) : (
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
+                  <ModuleIcon module={module} className="h-6 w-6" />
+                </div>
+              )}
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs font-semibold text-celestial-600 dark:text-celestial-400">
@@ -812,6 +851,41 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
 
         {/* Infobox Sidebar */}
         <aside className="h-fit rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+          {activePortraitUrl && (
+            <div className="mb-5">
+              <div
+                className={`mx-auto flex items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
+                  isCharacter
+                    ? 'aspect-square max-w-[220px] bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
+                    : 'h-28 w-28 bg-slate-100/80 p-3 dark:bg-slate-800/80'
+                }`}
+              >
+                <img
+                  src={activePortraitUrl}
+                  alt={title}
+                  className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+                />
+              </div>
+              {characterPortraits.length > 1 && (
+                <div className="mt-2.5 flex justify-center gap-1.5">
+                  {characterPortraits.map((portrait, idx) => (
+                    <button
+                      key={portrait.clothingId}
+                      type="button"
+                      onClick={() => setPortraitIdx(idx)}
+                      className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition ${
+                        idx === portraitIdx
+                          ? 'bg-celestial-600 text-white'
+                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
+                      }`}
+                    >
+                      #{idx + 1}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
           <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase dark:text-slate-100">
             {t.detail.infoboxTitle}
           </h2>
