@@ -78,6 +78,37 @@
       },
       "required": ["clothingId", "iconUrl"],
       "additionalProperties": false
+    },
+    "CharacterRecommendedEquipmentBuild": {
+      "type": "object",
+      "description": "A tiered equipment preset recommended for a character from accessory_recommend.",
+      "properties": {
+        "caseId": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Preset tier identifier (1 = starter, 2 = mid-game, 3 = endgame)."
+        },
+        "name": {
+          "$ref": "./common.schema.json#/$defs/LocalizedText",
+          "description": "Localized preset label."
+        },
+        "recommendedLevel": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Recommended Star-Sense level for this preset."
+        },
+        "equipmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "description": "Ordered equipment entry IDs (weapon, top, bottom, headwear, handwear)."
+        }
+      },
+      "required": ["caseId", "name", "recommendedLevel", "equipmentIds"],
+      "additionalProperties": false
     }
   },
   "properties": {
@@ -152,6 +183,13 @@
       },
       "uniqueItems": true,
       "description": "Recommended soulessence IDs from hero.recommend_soulessence1/2."
+    },
+    "recommendedEquipment": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CharacterRecommendedEquipmentBuild"
+      },
+      "description": "Recommended equipment presets by progression tier from accessory_recommend."
     }
   },
   "unevaluatedProperties": false

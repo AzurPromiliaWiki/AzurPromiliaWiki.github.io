@@ -212,6 +212,13 @@ export interface CharacterPortrait {
   iconUrl: string
 }
 
+export interface CharacterRecommendedEquipmentBuild {
+  caseId: number
+  name: LocalizedText
+  recommendedLevel: number
+  equipmentIds: string[]
+}
+
 export interface CharacterEntry extends BaseWikiEntry {
   module: 'characters'
   rarity?: number
@@ -227,6 +234,7 @@ export interface CharacterEntry extends BaseWikiEntry {
   skills?: CharacterSkill[]
   portraits?: CharacterPortrait[]
   recommendedSoulessenceIds?: string[]
+  recommendedEquipment?: CharacterRecommendedEquipmentBuild[]
 }
 
 export interface KiboLaborDetail {

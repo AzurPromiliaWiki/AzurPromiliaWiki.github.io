@@ -189,6 +189,91 @@ function CharacterDetailSections({ entry }: { entry: CharacterEntry }) {
   )
 }
 
+function CharacterRecommendedEquipmentSection({ entry }: { entry: CharacterEntry }) {
+  const { locale, localePath, t } = useI18n()
+  const builds = entry.recommendedEquipment ?? []
+  if (builds.length === 0) {
+    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+  }
+
+  return (
+    <div className="space-y-4">
+      {builds.map((build) => (
+        <div
+          key={build.caseId}
+          className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
+        >
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+              {resolveLocalizedText(build.name, locale)}
+            </h3>
+            <TagPill
+              label={formatMessage(t.detail.recommendedStarSenseLevel, {
+                level: build.recommendedLevel,
+              })}
+              tone="accent"
+            />
+          </div>
+          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            {build.equipmentIds.map((eqId) => {
+              const eq = EQUIPMENT_BY_ID.get(eqId)
+              if (!eq) {
+                return (
+                  <div
+                    key={eqId}
+                    className="rounded-xl border border-slate-200/80 bg-white/75 px-3 py-2.5 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-400"
+                  >
+                    {eqId}
+                  </div>
+                )
+              }
+
+              const eqName = resolveLocalizedText(eq.name, locale)
+              return (
+                <Link
+                  key={eqId}
+                  to={localePath(`equipment/${eq.slug}`)}
+                  className="group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 transition hover:border-celestial-300 hover:bg-celestial-50/40 dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-celestial-500/40 dark:hover:bg-celestial-950/30"
+                >
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200/80 bg-slate-100/80 p-1 dark:border-slate-700/80 dark:bg-slate-800/80">
+                    {eq.iconUrl ? (
+                      <img
+                        src={eq.iconUrl}
+                        alt={eqName}
+                        loading="lazy"
+                        className="h-full w-full object-contain"
+                      />
+                    ) : (
+                      <ModuleIcon
+                        module="equipment"
+                        className="h-5 w-5 text-slate-400 dark:text-slate-500"
+                      />
+                    )}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="truncate text-xs font-semibold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
+                      {eqName}
+                    </div>
+                    <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                      {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
+                      {eq.rarity !== undefined && <RarityBadge rarity={eq.rarity} />}
+                    </div>
+                    {eq.setName && (
+                      <div className="mt-1 truncate text-[11px] text-slate-500 dark:text-slate-400">
+                        {resolveLocalizedText(eq.setName, locale)}
+                      </div>
+                    )}
+                  </div>
+                </Link>
+              )
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
 function KiboEvolutionSection({ entry }: { entry: KiboEntry }) {
   const { locale, t, localePath } = useI18n()
   const evo = entry.evolution
@@ -772,6 +857,13 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
       label: t.detail.skillsTab,
       content: <CharacterDetailSections entry={entry} />,
     })
+    if (entry.recommendedEquipment && entry.recommendedEquipment.length > 0) {
+      tabs.push({
+        key: 'recommended-equipment',
+        label: t.detail.recommendedEquipmentTab,
+        content: <CharacterRecommendedEquipmentSection entry={entry} />,
+      })
+    }
   } else if (entry.module === 'kibo') {
     if (entry.codexNumber !== undefined) {
       infoboxRows.push({

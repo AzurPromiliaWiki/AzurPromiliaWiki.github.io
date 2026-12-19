@@ -129,6 +129,8 @@ export const ja: TranslationSchema = {
   detail: {
     overviewTab: '概要',
     skillsTab: '戦闘スキル',
+    recommendedEquipmentTab: 'おすすめ装備',
+    recommendedStarSenseLevel: '推奨星識 Lv.{level}',
     evolutionTab: '進化・入手',
     homesteadTab: '拠点作業',
     progressionTab: '強化素材',
