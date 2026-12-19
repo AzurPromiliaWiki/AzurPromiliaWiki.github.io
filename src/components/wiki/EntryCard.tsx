@@ -14,6 +14,27 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
   const title = resolveLocalizedText(entry.name, locale)
   const summary = resolveLocalizedText(entry.summary, locale)
   const to = localePath(`${entry.module}/${entry.slug}`)
+  const isCharacter = entry.module === 'characters'
+
+  const renderThumbnail = (sizeClass: string) => {
+    if (!entry.iconUrl) return null
+    return (
+      <div
+        className={`shrink-0 overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
+          isCharacter
+            ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
+            : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
+        } ${sizeClass}`}
+      >
+        <img
+          src={entry.iconUrl}
+          alt={title}
+          loading="lazy"
+          className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+        />
+      </div>
+    )
+  }
 
   const renderBadges = () => {
     if (entry.module === 'characters') {
@@ -77,8 +98,9 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
     return (
       <Link
         to={to}
-        className="flex flex-col gap-2 px-5 py-3.5 transition hover:bg-celestial-50/50 sm:flex-row sm:items-center sm:justify-between dark:hover:bg-slate-800/60"
+        className="flex items-center gap-3.5 px-5 py-3.5 transition hover:bg-celestial-50/50 dark:hover:bg-slate-800/60"
       >
+        {renderThumbnail('h-11 w-11')}
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-sm font-semibold text-slate-900 dark:text-slate-100">
@@ -102,12 +124,17 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
       className="group flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white/80 p-5 shadow-2xs transition duration-200 hover:-translate-y-0.5 hover:border-celestial-300 hover:shadow-md hover:shadow-celestial-500/5 dark:border-slate-800/80 dark:bg-slate-900/65 dark:hover:border-celestial-500/50"
     >
       <div>
-        <div className="mb-2.5">{renderBadges()}</div>
-        <h3 className="text-base font-bold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
-          {title}
-        </h3>
+        <div className="flex items-start gap-3.5">
+          {renderThumbnail(isCharacter ? 'h-16 w-16' : 'h-12 w-12')}
+          <div className="min-w-0 flex-1">
+            <div className="mb-2">{renderBadges()}</div>
+            <h3 className="text-base font-bold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
+              {title}
+            </h3>
+          </div>
+        </div>
         {summary && (
-          <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+          <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
             {summary}
           </p>
         )}
