@@ -126,6 +126,44 @@ export type ItemCategoryKey =
 
 export type ItemSourceTable = 'common_item' | 'currency'
 
+export type DungeonCategoryKey =
+  | 'basicMaterial'
+  | 'bossChallenge'
+  | 'equipmentDomain'
+  | 'weeklyBoss'
+  | 'mainCommission'
+  | 'crisisCrusade'
+
+export type DungeonSourceTable =
+  | 'dungeon_material'
+  | 'dungeon_weekly'
+  | 'dungeon_entrust'
+  | 'dungeon_crisiscrusade'
+
+export interface DungeonDrop {
+  kind: 'item' | 'equipment'
+  refId: string
+  amount?: number
+  minAmount?: number
+  maxAmount?: number
+  isMain?: boolean
+}
+
+export interface DungeonStage {
+  id: string
+  gameId?: number
+  dungeonId?: number
+  code?: string
+  name?: LocalizedText
+  difficulty?: number
+  isSurprise?: boolean
+  recommendedLevel?: number
+  staminaCost?: ItemStack
+  target?: LocalizedText
+  drops: DungeonDrop[]
+  starRewards?: DungeonDrop[][]
+}
+
 export interface ItemStack {
   itemId: string
   amount: number
@@ -136,6 +174,7 @@ export type WikiModuleKey =
   | 'kibo'
   | 'equipment'
   | 'items'
+  | 'dungeons'
   | 'world'
   | 'mechanics'
   | 'updates'
@@ -272,6 +311,17 @@ export interface ItemEntry extends BaseWikiEntry {
   obtainWay?: LocalizedText
 }
 
+export interface DungeonEntry extends BaseWikiEntry {
+  module: 'dungeons'
+  category: DungeonCategoryKey
+  sourceTable: DungeonSourceTable
+  staminaCost?: ItemStack
+  minLevel?: number
+  maxLevel?: number
+  featuredDrops?: DungeonDrop[]
+  stages: DungeonStage[]
+}
+
 export interface ArticleEntry extends BaseWikiEntry {
   module: 'world' | 'mechanics' | 'updates'
   sections?: Array<{
@@ -286,4 +336,5 @@ export type AnyWikiEntry =
   | KiboEntry
   | EquipmentEntry
   | ItemEntry
+  | DungeonEntry
   | ArticleEntry

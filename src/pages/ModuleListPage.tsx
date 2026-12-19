@@ -4,9 +4,10 @@ import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl, type ViewMode } from '@/components/wiki/FilterBar'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
-import { getModuleDefinition } from '@/data'
+import { EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type {
+  DungeonCategoryKey,
   ElementKey,
   EquipmentSlotKey,
   HomesteadRoleKey,
@@ -17,6 +18,8 @@ import type {
 } from '@/types/wiki'
 
 const PAGE_SIZE = 60
+const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
+const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
 
 interface ModuleListPageProps {
   module: WikiModuleKey
@@ -215,6 +218,33 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           setVisibleCount(PAGE_SIZE)
         },
       })
+    } else if (module === 'dungeons') {
+      const categoryOrder: DungeonCategoryKey[] = [
+        'basicMaterial',
+        'bossChallenge',
+        'equipmentDomain',
+        'weeklyBoss',
+        'mainCommission',
+        'crisisCrusade',
+      ]
+      const categories = new Set<DungeonCategoryKey>()
+      for (const e of entries) {
+        if (e.module !== 'dungeons') continue
+        categories.add(e.category)
+      }
+
+      controls.push({
+        id: 'category',
+        label: t.filters.category,
+        value: categoryFilter,
+        options: categoryOrder
+          .filter((c) => categories.has(c))
+          .map((c) => ({ value: c, label: t.dungeonCategories[c] })),
+        onChange: (v) => {
+          setCategoryFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
     }
 
     return controls
@@ -238,7 +268,25 @@ function ModuleListContent({ module }: ModuleListPageProps) {
       if (trimmed) {
         const name = resolveLocalizedText(entry.name, locale).toLowerCase()
         const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
-        if (!name.includes(trimmed) && !summary.includes(trimmed)) {
+        let matched = name.includes(trimmed) || summary.includes(trimmed)
+        if (!matched && entry.module === 'dungeons') {
+          matched = entry.stages.some((stage) => {
+            if (stage.name && resolveLocalizedText(stage.name, locale).toLowerCase().includes(trimmed)) {
+              return true
+            }
+            return stage.drops.some((drop) => {
+              if (drop.kind === 'item') {
+                const item = ITEM_BY_ID.get(drop.refId)
+                return item ? resolveLocalizedText(item.name, locale).toLowerCase().includes(trimmed) : false
+              }
+              const eq = EQUIPMENT_BY_ID.get(drop.refId)
+              if (!eq) return false
+              if (resolveLocalizedText(eq.name, locale).toLowerCase().includes(trimmed)) return true
+              return eq.setName ? resolveLocalizedText(eq.setName, locale).toLowerCase().includes(trimmed) : false
+            })
+          })
+        }
+        if (!matched) {
           return false
         }
       }
@@ -259,6 +307,8 @@ function ModuleListContent({ module }: ModuleListPageProps) {
       } else if (entry.module === 'items') {
         if (categoryFilter && entry.category !== categoryFilter) return false
         if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
+      } else if (entry.module === 'dungeons') {
+        if (categoryFilter && entry.category !== categoryFilter) return false
       }
 
       return true
