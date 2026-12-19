@@ -2,13 +2,84 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://azurpromiliawiki.local/schemas/character.schema.json",
   "title": "CharacterEntry",
-  "description": "Schema for a playable or featured character Wiki entry.",
+  "description": "Schema for a playable or featured character Wiki entry aligned with hero, hero_battle_info, and combat_skills tables.",
   "type": "object",
   "allOf": [
     {
       "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
     }
   ],
+  "$defs": {
+    "CharacterSkill": {
+      "type": "object",
+      "description": "A combat or passive skill belonging to a character.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Client skill ID (e.g. 10100301)."
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Skill slot role (e.g. attack, heavy_attack, skill, ultimate, entry, exit, passive)."
+        },
+        "slot": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional hero_battle_info slot number."
+        },
+        "name": {
+          "$ref": "./common.schema.json#/$defs/LocalizedText",
+          "description": "Localized skill name."
+        },
+        "element": {
+          "$ref": "./common.schema.json#/$defs/ElementKey",
+          "description": "Element associated with this skill."
+        },
+        "iconUrl": {
+          "$ref": "./common.schema.json#/$defs/AssetUrl",
+          "description": "Skill icon path or URL."
+        },
+        "description": {
+          "$ref": "./common.schema.json#/$defs/LocalizedText",
+          "description": "Localized skill description (base or formatted template)."
+        },
+        "cooldownMs": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Base cooldown in milliseconds."
+        },
+        "spCost": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Energy / SP cost."
+        },
+        "maxLevel": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum upgradeable level."
+        }
+      },
+      "required": ["id", "role", "name"],
+      "additionalProperties": false
+    },
+    "CharacterPortrait": {
+      "type": "object",
+      "description": "Costume / clothing HUD portrait entry.",
+      "properties": {
+        "clothingId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "iconUrl": {
+          "$ref": "./common.schema.json#/$defs/AssetUrl"
+        }
+      },
+      "required": ["clothingId", "iconUrl"],
+      "additionalProperties": false
+    }
+  },
   "properties": {
     "module": {
       "const": "characters"
@@ -16,19 +87,71 @@
     "rarity": {
       "$ref": "./common.schema.json#/$defs/Rarity"
     },
-    "element": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Character elemental affinity identifier."
+    "elements": {
+      "type": "array",
+      "items": {
+        "$ref": "./common.schema.json#/$defs/ElementKey"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Character primary and optional secondary elemental affinities."
+    },
+    "profession": {
+      "$ref": "./common.schema.json#/$defs/ProfessionKey",
+      "description": "Combat role / profession from client profession table."
     },
     "weaponType": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Character weapon type identifier."
+      "$ref": "./common.schema.json#/$defs/WeaponTypeKey",
+      "description": "Character weapon class from client weapon_type table."
+    },
+    "factionId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client groups table ID for the character's affiliation."
     },
     "faction": {
       "$ref": "./common.schema.json#/$defs/LocalizedText",
       "description": "Localized affiliation or faction name."
+    },
+    "swapType": {
+      "$ref": "./common.schema.json#/$defs/CombatSwapType",
+      "description": "Whether the character's swap skill triggers on entry or exit."
+    },
+    "gender": {
+      "$ref": "./common.schema.json#/$defs/CharacterGender",
+      "description": "Protagonist gender variant when applicable."
+    },
+    "companionKiboId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Linked companion Kibo entry ID (e.g. kibo-500748) from hero.kiboId."
+    },
+    "isCollectible": {
+      "type": "boolean",
+      "description": "Whether this character appears in the collectible roster (hero.isCollect)."
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CharacterSkill"
+      },
+      "description": "Ordered list of character combat skills."
+    },
+    "portraits": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CharacterPortrait"
+      },
+      "description": "Available combat HUD portraits by costume."
+    },
+    "recommendedSoulessenceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "description": "Recommended soulessence IDs from hero.recommend_soulessence1/2."
     }
   },
   "unevaluatedProperties": false

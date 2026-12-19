@@ -2,13 +2,42 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://azurpromiliawiki.local/schemas/equipment.schema.json",
   "title": "EquipmentEntry",
-  "description": "Schema for a weapon or gear Equipment Wiki entry.",
+  "description": "Schema for a weapon or gear Equipment Wiki entry aligned with accessory, accessory_set, and gear tables.",
   "type": "object",
   "allOf": [
     {
       "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
     }
   ],
+  "$defs": {
+    "EquipmentUpgradeLevel": {
+      "type": "object",
+      "description": "Upgrade progression step for an equipment piece.",
+      "properties": {
+        "level": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "entries": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of unlocked substat entries at this level."
+        },
+        "smeltPoint": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cost": {
+          "type": "array",
+          "items": {
+            "$ref": "./common.schema.json#/$defs/ItemStack"
+          }
+        }
+      },
+      "required": ["level", "entries", "smeltPoint"],
+      "additionalProperties": false
+    }
+  },
   "properties": {
     "module": {
       "const": "equipment"
@@ -16,10 +45,52 @@
     "rarity": {
       "$ref": "./common.schema.json#/$defs/Rarity"
     },
+    "quality": {
+      "$ref": "./common.schema.json#/$defs/EquipmentQualityKey",
+      "description": "Equipment quality tier mapped from accessory_quality."
+    },
     "slot": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Equipment slot or weapon category identifier."
+      "$ref": "./common.schema.json#/$defs/EquipmentSlotKey",
+      "description": "Equipment slot mapped from accessory.type."
+    },
+    "element": {
+      "$ref": "./common.schema.json#/$defs/ElementKey",
+      "description": "Optional elemental affinity associated with this equipment."
+    },
+    "setId": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Equipment set ID from accessory_set."
+    },
+    "setName": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized equipment set name from accessory_set."
+    },
+    "maxLevel": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Maximum enhancement level."
+    },
+    "headRank": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Client accessory.headRank value."
+    },
+    "smeltPoint": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Base smelt value from accessory.smelt_point."
+    },
+    "obtainWay": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized acquisition source description (accessory.wayDesc)."
+    },
+    "upgradeLevels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/EquipmentUpgradeLevel"
+      },
+      "description": "Optional per-level enhancement requirements."
     }
   },
   "unevaluatedProperties": false

@@ -2,34 +2,227 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://azurpromiliawiki.local/schemas/kibo.schema.json",
   "title": "KiboEntry",
-  "description": "Schema for a Kibo (奇波) creature Wiki entry.",
+  "description": "Schema for a Kibo (奇波) creature Wiki entry aligned with pet, kibo_species, kibo_sources, and pet_home_talent tables.",
   "type": "object",
   "allOf": [
     {
       "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
     }
   ],
+  "$defs": {
+    "KiboLaborDetail": {
+      "type": "object",
+      "description": "Per-role homestead efficiency parameters from pet_home_talent.",
+      "properties": {
+        "role": {
+          "$ref": "./common.schema.json#/$defs/HomesteadRoleKey"
+        },
+        "scoreRange": {
+          "type": "array",
+          "prefixItems": [{ "type": "number" }, { "type": "number" }],
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Base [min, max] labor efficiency score."
+        },
+        "upperRange": {
+          "type": "array",
+          "prefixItems": [{ "type": "number" }, { "type": "number" }],
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Upper [min, max] labor efficiency bonus."
+        }
+      },
+      "required": ["role", "scoreRange"],
+      "additionalProperties": false
+    },
+    "KiboHomesteadInfo": {
+      "type": "object",
+      "description": "Structured homestead work metadata from pet_home_talent.",
+      "properties": {
+        "size": {
+          "$ref": "./common.schema.json#/$defs/HomesteadSizeKey"
+        },
+        "satiety": {
+          "type": "number",
+          "minimum": 0
+        },
+        "moveSpeed": {
+          "type": "number",
+          "minimum": 0
+        },
+        "farmExp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "recommended": {
+          "type": "boolean"
+        },
+        "laborDetails": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/KiboLaborDetail"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "KiboEvolutionInfo": {
+      "type": "object",
+      "description": "Evolution lineage metadata from kibo_species.",
+      "properties": {
+        "groupId": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Evolution family ID (pet_group)."
+        },
+        "groupName": {
+          "$ref": "./common.schema.json#/$defs/LocalizedText",
+          "description": "Localized evolution family name (pet_group_name)."
+        },
+        "fromId": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Pre-evolution Kibo entry ID (e.g. kibo-500092)."
+        },
+        "nextIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "description": "Next-stage Kibo entry IDs."
+        },
+        "levelNeed": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Required level to evolve."
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "./common.schema.json#/$defs/ItemStack"
+          },
+          "description": "Evolution material costs."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
   "properties": {
     "module": {
       "const": "kibo"
     },
-    "element": {
+    "codexNumber": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Kibo codex index (pet.iconographyNum)."
+    },
+    "codexSuffix": {
       "type": "string",
-      "minLength": 1,
-      "description": "Kibo elemental attribute identifier."
+      "description": "Optional codex suffix for regional or special variants."
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "$ref": "./common.schema.json#/$defs/ElementKey"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Elemental attributes of this Kibo (supports single- and dual-element species)."
+    },
+    "tier": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9,
+      "description": "Kibo tier / grade from client pet.petrare (1-9)."
+    },
+    "stage": {
+      "$ref": "./common.schema.json#/$defs/KiboStageKey",
+      "description": "Growth stage from client pet.petStage."
+    },
+    "races": {
+      "type": "array",
+      "items": {
+        "$ref": "./common.schema.json#/$defs/KiboRaceKey"
+      },
+      "uniqueItems": true,
+      "description": "Biological races mapped from pet.race and pet_race."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "$ref": "./common.schema.json#/$defs/KiboTagKey"
+      },
+      "uniqueItems": true,
+      "description": "Kibo stage and trait tags."
+    },
+    "catchable": {
+      "type": "boolean",
+      "description": "Whether this Kibo can be captured in the wild."
+    },
+    "isMutation": {
+      "type": "boolean",
+      "description": "Whether this Kibo supports DNA mutation (pet.isMutation)."
     },
     "habitat": {
       "$ref": "./common.schema.json#/$defs/LocalizedText",
       "description": "Localized primary habitat or region."
     },
+    "howToGet": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized codex acquisition hint (kibo_species.how_to_get)."
+    },
     "homesteadRoles": {
       "type": "array",
       "items": {
-        "type": "string",
-        "minLength": 1
+        "$ref": "./common.schema.json#/$defs/HomesteadRoleKey"
       },
       "uniqueItems": true,
       "description": "Homestead work or utility roles this Kibo can perform."
+    },
+    "homestead": {
+      "$ref": "#/$defs/KiboHomesteadInfo"
+    },
+    "evolution": {
+      "$ref": "#/$defs/KiboEvolutionInfo"
+    },
+    "starsoulId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Starsoul (源脉) template ID from pet.starsoulId."
+    },
+    "starsoulItemId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Linked echo item ID (e.g. item-2200020) from pet.starsoulItem."
+    },
+    "innateDnaIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "uniqueItems": true,
+      "description": "Innate DNA (先天因子) IDs from pet_dna."
+    },
+    "specialDnaIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "uniqueItems": true,
+      "description": "Shiny / special DNA (闪光因子) IDs from pet_dna."
+    },
+    "recommendedDnaIds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "uniqueItems": true,
+      "description": "Recommended DNA IDs from pet.dnaRecommend."
     }
   },
   "unevaluatedProperties": false

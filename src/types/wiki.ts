@@ -1,6 +1,7 @@
 import type { LocalizedText } from '@/i18n'
 
 export type ElementKey =
+  | 'none'
   | 'fire'
   | 'water'
   | 'wood'
@@ -10,6 +11,30 @@ export type ElementKey =
   | 'ice'
   | 'light'
   | 'dark'
+
+export type ProfessionKey = 'burst' | 'break' | 'onslaught' | 'amplify' | 'support'
+
+export type WeaponTypeKey =
+  | 'oneHanded'
+  | 'gauntlet'
+  | 'katana'
+  | 'dualBlades'
+  | 'twoHanded'
+  | 'polearm'
+  | 'bow'
+  | 'firearm'
+  | 'catalyst'
+  | 'staff'
+  | 'scythe'
+  | 'greataxe'
+  | 'greathammer'
+  | 'crossbow'
+  | 'cannon'
+  | 'whip'
+
+export type CombatSwapType = 'entry' | 'exit'
+
+export type CharacterGender = 'female' | 'male'
 
 export type HomesteadRoleKey =
   | 'elemental'
@@ -22,18 +47,37 @@ export type HomesteadRoleKey =
   | 'caretaking'
   | 'logging'
 
+export type KiboStageKey = 'juvenile' | 'growing' | 'mature' | 'overlimit'
+
 export type KiboTagKey =
-  | 'juvenile'
-  | 'growing'
-  | 'mature'
-  | 'overlimit'
-  | 'sturdy'
+  | KiboStageKey
+  | 'strong'
+  | 'solitary'
   | 'energetic'
-  | 'flying'
+  | 'sturdy'
   | 'hunter'
+  | 'flying'
   | 'swift'
 
+export type KiboRaceKey =
+  | 'ordinary'
+  | 'heteromorph'
+  | 'beast'
+  | 'avian'
+  | 'scaled'
+  | 'metamorphic'
+  | 'phantasm'
+  | 'elemental'
+  | 'spirit'
+  | 'automaton'
+  | 'flora'
+  | 'special'
+
+export type HomesteadSizeKey = 'small' | 'medium' | 'large'
+
 export type EquipmentSlotKey = 'weapon' | 'top' | 'bottom' | 'headwear' | 'handwear'
+
+export type EquipmentQualityKey = 'starter' | 'advanced' | 'fine' | 'epic' | 'legendary'
 
 export type ItemCategoryKey =
   | 'food'
@@ -80,6 +124,13 @@ export type ItemCategoryKey =
   | 'soulMaterial'
   | 'mysteryStarSealCard'
 
+export type ItemSourceTable = 'common_item' | 'currency'
+
+export interface ItemStack {
+  itemId: string
+  amount: number
+}
+
 export type WikiModuleKey =
   | 'characters'
   | 'kibo'
@@ -93,6 +144,7 @@ export type WikiNavGroup = 'overview' | 'database' | 'world'
 
 export interface BaseWikiEntry {
   id: string
+  gameId?: number
   slug: string
   module: WikiModuleKey
   name: LocalizedText
@@ -103,32 +155,121 @@ export interface BaseWikiEntry {
   updatedAt?: string
 }
 
+export interface CharacterSkill {
+  id: string
+  role: string
+  slot?: number
+  name: LocalizedText
+  element?: ElementKey
+  iconUrl?: string
+  description?: LocalizedText
+  cooldownMs?: number
+  spCost?: number
+  maxLevel?: number
+}
+
+export interface CharacterPortrait {
+  clothingId: string
+  iconUrl: string
+}
+
 export interface CharacterEntry extends BaseWikiEntry {
   module: 'characters'
   rarity?: number
   elements?: ElementKey[]
-  weaponType?: string
+  profession?: ProfessionKey
+  weaponType?: WeaponTypeKey
+  factionId?: number
   faction?: LocalizedText
+  swapType?: CombatSwapType
+  gender?: CharacterGender
+  companionKiboId?: string
+  isCollectible?: boolean
+  skills?: CharacterSkill[]
+  portraits?: CharacterPortrait[]
+  recommendedSoulessenceIds?: string[]
+}
+
+export interface KiboLaborDetail {
+  role: HomesteadRoleKey
+  scoreRange: [number, number]
+  upperRange?: [number, number]
+}
+
+export interface KiboHomesteadInfo {
+  size?: HomesteadSizeKey
+  satiety?: number
+  moveSpeed?: number
+  farmExp?: number
+  recommended?: boolean
+  laborDetails?: KiboLaborDetail[]
+}
+
+export interface KiboEvolutionInfo {
+  groupId?: number
+  groupName?: LocalizedText
+  fromId?: string
+  nextIds?: string[]
+  levelNeed?: number
+  items?: ItemStack[]
 }
 
 export interface KiboEntry extends BaseWikiEntry {
   module: 'kibo'
-  element?: ElementKey
-  habitat?: LocalizedText
-  homesteadRoles?: HomesteadRoleKey[]
+  codexNumber?: number
+  codexSuffix?: string
+  elements?: ElementKey[]
+  tier?: number
+  stage?: KiboStageKey
+  races?: KiboRaceKey[]
   tags?: KiboTagKey[]
+  catchable?: boolean
+  isMutation?: boolean
+  habitat?: LocalizedText
+  howToGet?: LocalizedText
+  homesteadRoles?: HomesteadRoleKey[]
+  homestead?: KiboHomesteadInfo
+  evolution?: KiboEvolutionInfo
+  starsoulId?: number
+  starsoulItemId?: string
+  innateDnaIds?: number[]
+  specialDnaIds?: number[]
+  recommendedDnaIds?: number[]
+}
+
+export interface EquipmentUpgradeLevel {
+  level: number
+  entries: number
+  smeltPoint: number
+  cost?: ItemStack[]
 }
 
 export interface EquipmentEntry extends BaseWikiEntry {
   module: 'equipment'
   rarity?: number
+  quality?: EquipmentQualityKey
   slot?: EquipmentSlotKey
+  element?: ElementKey
+  setId?: number
+  setName?: LocalizedText
+  maxLevel?: number
+  headRank?: number
+  smeltPoint?: number
+  obtainWay?: LocalizedText
+  upgradeLevels?: EquipmentUpgradeLevel[]
 }
 
 export interface ItemEntry extends BaseWikiEntry {
   module: 'items'
+  sourceTable?: ItemSourceTable
   rarity?: number
   category?: ItemCategoryKey
+  rawTypeId?: number
+  grade?: number
+  maxNum?: number
+  stackNum?: number
+  specialDesc?: LocalizedText
+  obtainWay?: LocalizedText
 }
 
 export interface ArticleEntry extends BaseWikiEntry {

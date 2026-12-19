@@ -10,6 +10,7 @@ description: Core project overview, tech stack, local Node environment, and read
 - **Read-Only by Design**: Users only browse and search game information. Do **not** add authentication, user accounts, editing forms, CMS panels, or write APIs unless explicitly requested.
 - **Languages**: Simplified Chinese (`zh`), Japanese (`ja`), and English (`en`) are first-class citizens with dedicated URL prefixes (`/:locale/...`).
 - **Visual Direction**: Fantasy Starlight (奇幻星穹风) — **light mode by default** with a persisted **dark mode** toggle (`class="dark"` on `<html>`).
+- **No Backward-Compatibility Shims**: Do not retain legacy fields, duplicate properties, or compatibility wrappers when evolving schemas, types, data formats, or UI. Always refactor cleanly for the best fit with the game data and update all consumers together.
 
 ## Tech Stack
 - **Build & Runtime**: Vite 8 + React 19 + TypeScript 7 (`tsc -b`)

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://azurpromiliawiki.local/schemas/item.schema.json",
   "title": "ItemEntry",
-  "description": "Schema for a material, consumable, or key Item Wiki entry.",
+  "description": "Schema for a material, consumable, currency, or key Item Wiki entry aligned with common_item and currency tables.",
   "type": "object",
   "allOf": [
     {
@@ -13,13 +13,44 @@
     "module": {
       "const": "items"
     },
+    "sourceTable": {
+      "$ref": "./common.schema.json#/$defs/ItemSourceTable",
+      "description": "Source client table (common_item or currency)."
+    },
     "rarity": {
       "$ref": "./common.schema.json#/$defs/Rarity"
     },
     "category": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Item category identifier."
+      "$ref": "./common.schema.json#/$defs/ItemCategoryKey",
+      "description": "Normalized item category mapped from common_item.tag."
+    },
+    "rawTypeId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Original numeric type ID from common_item_type."
+    },
+    "grade": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Item grade / quality rank (common_item.itemGrade)."
+    },
+    "maxNum": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Maximum carry limit (common_item.maxNum)."
+    },
+    "stackNum": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Maximum stack size per inventory slot (common_item.stackNum)."
+    },
+    "specialDesc": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Additional flavor or lore description (common_item.specialDesc)."
+    },
+    "obtainWay": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized acquisition source description (common_item.wayDesc)."
     }
   },
   "unevaluatedProperties": false
