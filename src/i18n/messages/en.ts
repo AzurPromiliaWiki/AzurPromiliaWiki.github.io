@@ -129,6 +129,8 @@ export const en: TranslationSchema = {
   detail: {
     overviewTab: 'Overview',
     skillsTab: 'Combat Skills',
+    recommendedEquipmentTab: 'Recommended Gear',
+    recommendedStarSenseLevel: 'Rec. Star-Sense Lv.{level}',
     evolutionTab: 'Evolution & Acquisition',
     homesteadTab: 'Homestead Labor',
     progressionTab: 'Upgrade Progression',

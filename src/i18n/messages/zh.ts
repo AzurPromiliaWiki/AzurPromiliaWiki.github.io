@@ -127,6 +127,8 @@ export const zh = {
   detail: {
     overviewTab: '概览',
     skillsTab: '战斗技能',
+    recommendedEquipmentTab: '推荐配装',
+    recommendedStarSenseLevel: '推荐星识 Lv.{level}',
     evolutionTab: '进化与获取',
     homesteadTab: '家园劳作',
     progressionTab: '强化消耗',
