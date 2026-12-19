@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/wiki-entry.schema.json",
+  "title": "AnyWikiEntry",
+  "description": "Union schema matching any valid AzurPromiliaWiki content entry.",
+  "oneOf": [
+    {
+      "$ref": "./character.schema.json"
+    },
+    {
+      "$ref": "./kibo.schema.json"
+    },
+    {
+      "$ref": "./equipment.schema.json"
+    },
+    {
+      "$ref": "./item.schema.json"
+    },
+    {
+      "$ref": "./article.schema.json"
+    }
+  ]
+}

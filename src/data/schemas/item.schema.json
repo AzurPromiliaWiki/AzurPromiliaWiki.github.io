@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/item.schema.json",
+  "title": "ItemEntry",
+  "description": "Schema for a material, consumable, or key Item Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "properties": {
+    "module": {
+      "const": "items"
+    },
+    "rarity": {
+      "$ref": "./common.schema.json#/$defs/Rarity"
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Item category identifier."
+    }
+  },
+  "unevaluatedProperties": false
+}

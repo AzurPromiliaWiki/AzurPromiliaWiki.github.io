@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/article.schema.json",
+  "title": "ArticleEntry",
+  "description": "Schema for a World, Mechanics, or Updates article Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "properties": {
+    "module": {
+      "$ref": "./common.schema.json#/$defs/ArticleModuleKey"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "$ref": "./common.schema.json#/$defs/ArticleSection"
+      },
+      "description": "Ordered list of localized article sections."
+    }
+  },
+  "unevaluatedProperties": false
+}

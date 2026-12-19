@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/equipment.schema.json",
+  "title": "EquipmentEntry",
+  "description": "Schema for a weapon or gear Equipment Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "properties": {
+    "module": {
+      "const": "equipment"
+    },
+    "rarity": {
+      "$ref": "./common.schema.json#/$defs/Rarity"
+    },
+    "slot": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Equipment slot or weapon category identifier."
+    }
+  },
+  "unevaluatedProperties": false
+}
