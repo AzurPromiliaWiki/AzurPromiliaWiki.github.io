@@ -2,11 +2,13 @@ import { ArrowLeft, ChevronRight, Layers } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { ITEMS_LIST, KIBO_LIST } from '@/data'
+import { DUNGEONS_LIST, EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type {
   AnyWikiEntry,
   CharacterEntry,
+  DungeonDrop,
+  DungeonEntry,
   EquipmentEntry,
   ItemEntry,
   ItemStack,
@@ -25,6 +27,42 @@ function stripUnityRichText(text: string): string {
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
+const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
+
+interface ReverseDropSource {
+  dungeon: DungeonEntry
+  stageCodes: string[]
+}
+
+const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
+  const map = new Map<string, Map<string, ReverseDropSource>>()
+  for (const dungeon of DUNGEONS_LIST) {
+    for (const stage of dungeon.stages) {
+      const stageLabel = stage.code ?? (stage.difficulty ? `Lv.${stage.recommendedLevel ?? stage.difficulty}` : '')
+      for (const drop of stage.drops) {
+        if (drop.refId === 'currency-10') continue
+        let byDungeon = map.get(drop.refId)
+        if (!byDungeon) {
+          byDungeon = new Map()
+          map.set(drop.refId, byDungeon)
+        }
+        let rec = byDungeon.get(dungeon.id)
+        if (!rec) {
+          rec = { dungeon, stageCodes: [] }
+          byDungeon.set(dungeon.id, rec)
+        }
+        if (stageLabel && !rec.stageCodes.includes(stageLabel)) {
+          rec.stageCodes.push(stageLabel)
+        }
+      }
+    }
+  }
+  const result = new Map<string, ReverseDropSource[]>()
+  for (const [refId, byDungeon] of map.entries()) {
+    result.set(refId, [...byDungeon.values()])
+  }
+  return result
+})()
 
 interface DetailPageShellProps {
   module: WikiModuleKey
@@ -431,13 +469,196 @@ function EquipmentProgressionSection({ entry }: { entry: EquipmentEntry }) {
       ) : (
         <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
       )}
+      <DropSourcesBlock refId={entry.id} />
+    </div>
+  )
+}
+
+function DungeonDropList({ drops }: { drops: DungeonDrop[] }) {
+  const { locale, localePath } = useI18n()
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {drops.map((drop) => {
+        const linked =
+          drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
+        const label = linked ? resolveLocalizedText(linked.name, locale) : drop.refId
+        const countLabel =
+          drop.minAmount !== undefined && drop.maxAmount !== undefined
+            ? `×${drop.minAmount}–${drop.maxAmount}`
+            : drop.amount !== undefined
+              ? `×${drop.amount.toLocaleString()}`
+              : undefined
+
+        const badge = (
+          <span
+            className={`inline-flex items-center gap-1.5 rounded-lg border px-2 py-0.5 text-xs transition ${
+              drop.isMain
+                ? 'border-celestial-300/90 bg-celestial-50/90 font-medium text-celestial-800 hover:border-celestial-400 dark:border-celestial-500/40 dark:bg-celestial-500/15 dark:text-celestial-200'
+                : 'border-slate-200/90 bg-slate-50/90 text-slate-700 hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300'
+            }`}
+          >
+            {linked?.iconUrl && (
+              <img
+                src={linked.iconUrl}
+                alt={label}
+                loading="lazy"
+                className="h-4 w-4 shrink-0 object-contain"
+              />
+            )}
+            <span>{label}</span>
+            {countLabel && (
+              <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                {countLabel}
+              </span>
+            )}
+          </span>
+        )
+
+        if (!linked) {
+          return <span key={`${drop.kind}:${drop.refId}`}>{badge}</span>
+        }
+        const target =
+          drop.kind === 'item'
+            ? localePath(`items/${linked.slug}`)
+            : localePath(`equipment/${linked.slug}`)
+        return (
+          <Link key={`${drop.kind}:${drop.refId}`} to={target}>
+            {badge}
+          </Link>
+        )
+      })}
+    </div>
+  )
+}
+
+function DropSourcesBlock({ refId }: { refId: string }) {
+  const { locale, t, localePath } = useI18n()
+  const sources = DROP_SOURCES_BY_REF.get(refId)
+  if (!sources || sources.length === 0) return null
+
+  return (
+    <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+      <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        {t.detail.dropSources}
+      </div>
+      <p className="mt-0.5 text-xs text-slate-400 dark:text-slate-500">
+        {t.detail.dropSourcesHint}
+      </p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {sources.map(({ dungeon, stageCodes }) => (
+          <Link
+            key={dungeon.id}
+            to={localePath(`dungeons/${dungeon.slug}`)}
+            className="inline-flex items-center gap-2 rounded-xl border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300"
+          >
+            {dungeon.iconUrl && (
+              <img
+                src={dungeon.iconUrl}
+                alt={resolveLocalizedText(dungeon.name, locale)}
+                loading="lazy"
+                className="h-5 w-5 shrink-0 rounded-md object-contain"
+              />
+            )}
+            <span className="font-semibold">{resolveLocalizedText(dungeon.name, locale)}</span>
+            <TagPill label={t.dungeonCategories[dungeon.category]} tone="accent" />
+            {stageCodes.length > 0 && (
+              <span className="font-mono text-[11px] text-slate-400 dark:text-slate-500">
+                {stageCodes.slice(0, 4).join(' / ')}
+                {stageCodes.length > 4 ? ` +${stageCodes.length - 4}` : ''}
+              </span>
+            )}
+          </Link>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function DungeonStagesSection({ entry }: { entry: DungeonEntry }) {
+  const { locale, t } = useI18n()
+  if (entry.stages.length === 0) {
+    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+  }
+
+  return (
+    <div className="space-y-3.5">
+      {entry.stages.map((stage) => {
+        const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
+        const targetText = stage.target ? resolveLocalizedText(stage.target, locale) : undefined
+        const headerLabel = stage.code
+          ? stageName
+            ? `${stage.code} · ${stageName}`
+            : `${resolveLocalizedText(entry.name, locale)} ${stage.code}`
+          : stageName ?? stage.id
+
+        return (
+          <div
+            key={stage.id}
+            className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                  {headerLabel}
+                </h3>
+                {stage.isSurprise && <TagPill label={t.detail.surpriseStage} tone="accent" />}
+              </div>
+              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                {stage.recommendedLevel !== undefined && (
+                  <span className="font-mono font-semibold text-slate-700 dark:text-slate-200">
+                    Lv.{stage.recommendedLevel}
+                  </span>
+                )}
+                {stage.staminaCost && <ItemStackList items={[stage.staminaCost]} />}
+              </div>
+            </div>
+
+            {targetText && (
+              <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+                {t.detail.objective}: {targetText}
+              </p>
+            )}
+
+            {stage.drops.length > 0 && (
+              <div className="mt-3">
+                <div className="mb-1.5 text-[11px] font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+                  {t.detail.clearDrops}
+                </div>
+                <DungeonDropList drops={stage.drops} />
+              </div>
+            )}
+
+            {stage.starRewards && stage.starRewards.length > 0 && (
+              <div className="mt-3 border-t border-slate-200/70 pt-2.5 dark:border-slate-800/80">
+                <div className="mb-1.5 text-[11px] font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+                  {t.detail.firstClearStars}
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {stage.starRewards.map((rewards, idx) => (
+                    <div
+                      key={`${stage.id}-star-${idx + 1}`}
+                      className="flex flex-wrap items-center gap-1.5 rounded-xl bg-white/70 px-2.5 py-1 dark:bg-slate-900/60"
+                    >
+                      <span className="font-mono text-[11px] font-semibold text-amber-600 dark:text-amber-400">
+                        {idx + 1}★
+                      </span>
+                      <DungeonDropList drops={rewards} />
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )
+      })}
     </div>
   )
 }
 
 function ItemLoreSection({ entry }: { entry: ItemEntry }) {
   const { locale, t } = useI18n()
-  if (!entry.specialDesc && !entry.obtainWay) {
+  const hasDropSources = (DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0
+  if (!entry.specialDesc && !entry.obtainWay && !hasDropSources) {
     return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
   }
 
@@ -463,6 +684,7 @@ function ItemLoreSection({ entry }: { entry: ItemEntry }) {
           </p>
         </div>
       )}
+      <DropSourcesBlock refId={entry.id} />
     </div>
   )
 }
@@ -724,6 +946,40 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
       key: 'lore',
       label: t.detail.loreTab,
       content: <ItemLoreSection entry={entry} />,
+    })
+  } else if (entry.module === 'dungeons') {
+    infoboxRows.push({
+      label: t.detail.dungeonCategory,
+      value: <TagPill label={t.dungeonCategories[entry.category]} tone="accent" />,
+    })
+    if (entry.minLevel !== undefined) {
+      const levelText =
+        entry.maxLevel !== undefined && entry.maxLevel !== entry.minLevel
+          ? `Lv.${entry.minLevel}–${entry.maxLevel}`
+          : `Lv.${entry.minLevel}`
+      infoboxRows.push({
+        label: t.detail.levelRange,
+        value: <span className="font-mono">{levelText}</span>,
+      })
+    }
+    if (entry.staminaCost) {
+      infoboxRows.push({
+        label: t.detail.staminaCost,
+        value: (
+          <div className="flex justify-end">
+            <ItemStackList items={[entry.staminaCost]} />
+          </div>
+        ),
+      })
+    }
+    infoboxRows.push({
+      label: t.detail.stageCount,
+      value: formatMessage(t.detail.stageCountUnit, { count: entry.stages.length }),
+    })
+    tabs.push({
+      key: 'stages',
+      label: t.detail.stagesTab,
+      content: <DungeonStagesSection entry={entry} />,
     })
   } else if (entry.sections && entry.sections.length > 0) {
     tabs.push({

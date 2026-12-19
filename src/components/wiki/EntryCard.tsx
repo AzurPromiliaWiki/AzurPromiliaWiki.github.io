@@ -1,8 +1,12 @@
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { resolveLocalizedText } from '@/i18n'
+import { EQUIPMENT_LIST, ITEMS_LIST } from '@/data'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
 import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
+
+const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
+const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
 
 interface EntryCardProps {
   entry: AnyWikiEntry
@@ -91,7 +95,64 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
       )
     }
 
+    if (entry.module === 'dungeons') {
+      const levelText =
+        entry.minLevel !== undefined
+          ? entry.maxLevel !== undefined && entry.maxLevel !== entry.minLevel
+            ? `Lv.${entry.minLevel}–${entry.maxLevel}`
+            : `Lv.${entry.minLevel}`
+          : undefined
+      return (
+        <div className="flex flex-wrap items-center gap-1.5">
+          <TagPill label={t.dungeonCategories[entry.category]} tone="accent" />
+          {levelText && <TagPill label={levelText} />}
+          <TagPill
+            label={formatMessage(t.detail.stageCountUnit, { count: entry.stages.length })}
+          />
+        </div>
+      )
+    }
+
     return null
+  }
+
+  const renderDungeonDropPreview = () => {
+    if (entry.module !== 'dungeons' || !entry.featuredDrops || entry.featuredDrops.length === 0) {
+      return null
+    }
+    const maxShown = viewMode === 'list' ? 4 : 3
+    const shown = entry.featuredDrops.slice(0, maxShown)
+    const extra = entry.featuredDrops.length - shown.length
+    return (
+      <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
+        {shown.map((drop) => {
+          const linked =
+            drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
+          const label = linked ? resolveLocalizedText(linked.name, locale) : drop.refId
+          return (
+            <span
+              key={`${drop.kind}:${drop.refId}`}
+              className="inline-flex max-w-[160px] items-center gap-1 rounded-lg border border-slate-200/80 bg-slate-50/90 px-2 py-0.5 text-[11px] text-slate-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-300"
+            >
+              {linked?.iconUrl && (
+                <img
+                  src={linked.iconUrl}
+                  alt={label}
+                  loading="lazy"
+                  className="h-3.5 w-3.5 shrink-0 object-contain"
+                />
+              )}
+              <span className="truncate">{label}</span>
+            </span>
+          )
+        })}
+        {extra > 0 && (
+          <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
+            +{extra}
+          </span>
+        )}
+      </div>
+    )
   }
 
   if (viewMode === 'list') {
@@ -113,6 +174,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
               {summary}
             </p>
           )}
+          {renderDungeonDropPreview()}
         </div>
       </Link>
     )
@@ -138,6 +200,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
             {summary}
           </p>
         )}
+        {renderDungeonDropPreview()}
       </div>
     </Link>
   )

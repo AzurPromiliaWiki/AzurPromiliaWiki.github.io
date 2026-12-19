@@ -1,6 +1,7 @@
 import {
   Backpack,
   BookOpen,
+  Castle,
   Compass,
   History,
   Home,
@@ -27,6 +28,8 @@ export function ModuleIcon({ module, ...props }: ModuleIconProps) {
       return <Swords {...props} />
     case 'items':
       return <Backpack {...props} />
+    case 'dungeons':
+      return <Castle {...props} />
     case 'world':
       return <Compass {...props} />
     case 'mechanics':

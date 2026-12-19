@@ -1,4 +1,5 @@
 import charactersData from './generated/characters.json'
+import dungeonsData from './generated/dungeons.json'
 import equipmentData from './generated/equipment.json'
 import itemsData from './generated/items.json'
 import kiboData from './generated/kibo.json'
@@ -6,6 +7,7 @@ import type {
   AnyWikiEntry,
   ArticleEntry,
   CharacterEntry,
+  DungeonEntry,
   EquipmentEntry,
   ItemEntry,
   KiboEntry,
@@ -21,6 +23,7 @@ export const CHARACTERS: CharacterEntry[] = charactersData as CharacterEntry[]
 export const KIBO_LIST: KiboEntry[] = kiboData as KiboEntry[]
 export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
 export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
+export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
 export const WORLD_ARTICLES: ArticleEntry[] = []
 export const MECHANICS_ARTICLES: ArticleEntry[] = []
 export const UPDATE_ARTICLES: ArticleEntry[] = []
@@ -71,6 +74,15 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     supportsDetail: true,
     supportsViewToggle: true,
     entries: ITEMS_LIST,
+  },
+  {
+    key: 'dungeons',
+    group: 'database',
+    path: 'dungeons',
+    dataFile: 'src/data/index.ts → DUNGEONS_LIST',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: DUNGEONS_LIST,
   },
   {
     key: 'world',
