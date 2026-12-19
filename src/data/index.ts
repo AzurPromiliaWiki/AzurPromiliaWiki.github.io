@@ -1,3 +1,7 @@
+import charactersData from './generated/characters.json'
+import equipmentData from './generated/equipment.json'
+import itemsData from './generated/items.json'
+import kiboData from './generated/kibo.json'
 import type {
   AnyWikiEntry,
   ArticleEntry,
@@ -10,13 +14,13 @@ import type {
 } from '@/types/wiki'
 
 /**
- * Empty data registries — framework-only scaffolding.
- * Populate these arrays (or load from JSON/Markdown) when adding actual game content.
+ * Generated game data registries.
+ * Article modules remain manually authored.
  */
-export const CHARACTERS: CharacterEntry[] = []
-export const KIBO_LIST: KiboEntry[] = []
-export const EQUIPMENT_LIST: EquipmentEntry[] = []
-export const ITEMS_LIST: ItemEntry[] = []
+export const CHARACTERS: CharacterEntry[] = charactersData as CharacterEntry[]
+export const KIBO_LIST: KiboEntry[] = kiboData as KiboEntry[]
+export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
+export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
 export const WORLD_ARTICLES: ArticleEntry[] = []
 export const MECHANICS_ARTICLES: ArticleEntry[] = []
 export const UPDATE_ARTICLES: ArticleEntry[] = []

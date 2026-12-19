@@ -1,5 +1,85 @@
 import type { LocalizedText } from '@/i18n'
 
+export type ElementKey =
+  | 'fire'
+  | 'water'
+  | 'wood'
+  | 'wind'
+  | 'thunder'
+  | 'earth'
+  | 'ice'
+  | 'light'
+  | 'dark'
+
+export type HomesteadRoleKey =
+  | 'elemental'
+  | 'farming'
+  | 'crafting'
+  | 'kindling'
+  | 'watering'
+  | 'mining'
+  | 'forging'
+  | 'caretaking'
+  | 'logging'
+
+export type KiboTagKey =
+  | 'juvenile'
+  | 'growing'
+  | 'mature'
+  | 'overlimit'
+  | 'sturdy'
+  | 'energetic'
+  | 'flying'
+  | 'hunter'
+  | 'swift'
+
+export type EquipmentSlotKey = 'weapon' | 'top' | 'bottom' | 'headwear' | 'handwear'
+
+export type ItemCategoryKey =
+  | 'food'
+  | 'kiboFactorFruit'
+  | 'kiboEchoMaterial'
+  | 'material'
+  | 'starGift'
+  | 'seed'
+  | 'edibleCrop'
+  | 'bundle'
+  | 'resonance'
+  | 'souvenir'
+  | 'craftwork'
+  | 'herb'
+  | 'quest'
+  | 'bondGift'
+  | 'kiboGrowthItem'
+  | 'starSealCard'
+  | 'wildFruit'
+  | 'cookingIngredient'
+  | 'collectible'
+  | 'kiboPotentialFruit'
+  | 'explorationTool'
+  | 'junk'
+  | 'primordialFlow'
+  | 'flower'
+  | 'characterExp'
+  | 'kiboExpFruit'
+  | 'kiboVeinFruit'
+  | 'buildingTool'
+  | 'sleepwear'
+  | 'summonTicket'
+  | 'currency'
+  | 'exchangeItem'
+  | 'ascensionMaterial'
+  | 'randomSoulItem'
+  | 'starRhythm'
+  | 'textileCrop'
+  | 'equipmentMaterial'
+  | 'potion'
+  | 'ticket'
+  | 'potentialTrainingMaterial'
+  | 'kiboFruit'
+  | 'soulMaterial'
+  | 'mysteryStarSealCard'
+
 export type WikiModuleKey =
   | 'characters'
   | 'kibo'
@@ -26,28 +106,29 @@ export interface BaseWikiEntry {
 export interface CharacterEntry extends BaseWikiEntry {
   module: 'characters'
   rarity?: number
-  element?: string
+  elements?: ElementKey[]
   weaponType?: string
   faction?: LocalizedText
 }
 
 export interface KiboEntry extends BaseWikiEntry {
   module: 'kibo'
-  element?: string
+  element?: ElementKey
   habitat?: LocalizedText
-  homesteadRoles?: string[]
+  homesteadRoles?: HomesteadRoleKey[]
+  tags?: KiboTagKey[]
 }
 
 export interface EquipmentEntry extends BaseWikiEntry {
   module: 'equipment'
   rarity?: number
-  slot?: string
+  slot?: EquipmentSlotKey
 }
 
 export interface ItemEntry extends BaseWikiEntry {
   module: 'items'
   rarity?: number
-  category?: string
+  category?: ItemCategoryKey
 }
 
 export interface ArticleEntry extends BaseWikiEntry {

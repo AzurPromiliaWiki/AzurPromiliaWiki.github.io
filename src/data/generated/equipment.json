@@ -1,0 +1,2060 @@
+[
+  {
+    "id": "equipment-1010211",
+    "slug": "equipment-1010211",
+    "module": "equipment",
+    "name": {
+      "zh": "见习猎人短刀"
+    },
+    "summary": {
+      "zh": "一把以木材削制的短刀，虽然基本没有什么杀伤能力，但形貌已全，对于见习猎人来说是很好的练习工具。"
+    },
+    "rarity": 1,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1020111",
+    "slug": "equipment-1020111",
+    "module": "equipment",
+    "name": {
+      "zh": "见习猎人轻甲"
+    },
+    "summary": {
+      "zh": "一件以树皮缝制的轻甲，虽然防御力聊胜于无，但至少非常轻便。"
+    },
+    "rarity": 1,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1030111",
+    "slug": "equipment-1030111",
+    "module": "equipment",
+    "name": {
+      "zh": "见习猎人下装"
+    },
+    "summary": {
+      "zh": "一件以树皮缝制的下装，虽然防御力聊胜于无，但至少非常轻便。"
+    },
+    "rarity": 1,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1040111",
+    "slug": "equipment-1040111",
+    "module": "equipment",
+    "name": {
+      "zh": "见习猎人耳饰"
+    },
+    "summary": {
+      "zh": "一对以干草编织的耳饰，虽然原材料随处可见，但也能直观地看到编织者倾注的心血。"
+    },
+    "rarity": 1,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1050111",
+    "slug": "equipment-1050111",
+    "module": "equipment",
+    "name": {
+      "zh": "见习猎人之戒"
+    },
+    "summary": {
+      "zh": "一枚以干草编织的戒指，虽然原材料随处可见，但也能直观地看到编织者倾注的心血。"
+    },
+    "rarity": 1,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1110111",
+    "slug": "equipment-1110111",
+    "module": "equipment",
+    "name": {
+      "zh": "游历者之剑"
+    },
+    "summary": {
+      "zh": "一把长剑，除了防身，在旅途中也能派上其他用场。"
+    },
+    "rarity": 2,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1110211",
+    "slug": "equipment-1110211",
+    "module": "equipment",
+    "name": {
+      "zh": "巡林者之刃"
+    },
+    "summary": {
+      "zh": "一把非常趁手的短刀，不管是长度还是重量，都很便于在复杂地形中迅速出手。"
+    },
+    "rarity": 2,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1120111",
+    "slug": "equipment-1120111",
+    "module": "equipment",
+    "name": {
+      "zh": "游历者之铠"
+    },
+    "summary": {
+      "zh": "一件做工不错的上装，可以抵御部分威力不强的攻击。"
+    },
+    "rarity": 2,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1120211",
+    "slug": "equipment-1120211",
+    "module": "equipment",
+    "name": {
+      "zh": "巡林者之披"
+    },
+    "summary": {
+      "zh": "一件便于行动的披风，能在遮挡风雨的同时不妨碍林间穿行。"
+    },
+    "rarity": 2,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1130111",
+    "slug": "equipment-1130111",
+    "module": "equipment",
+    "name": {
+      "zh": "游历者之裳"
+    },
+    "summary": {
+      "zh": "一件做工不错的下装，可以抵御部分威力不强的攻击。"
+    },
+    "rarity": 2,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1130211",
+    "slug": "equipment-1130211",
+    "module": "equipment",
+    "name": {
+      "zh": "巡林者之裤"
+    },
+    "summary": {
+      "zh": "一条便于行动的裤子，能在遮挡风雨的同时不妨碍林间穿行。"
+    },
+    "rarity": 2,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1140111",
+    "slug": "equipment-1140111",
+    "module": "equipment",
+    "name": {
+      "zh": "游历者耳饰"
+    },
+    "summary": {
+      "zh": "一对简约的耳饰，轻便的同时也不失美观，适合绝大时间出行佩戴。"
+    },
+    "rarity": 2,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1140211",
+    "slug": "equipment-1140211",
+    "module": "equipment",
+    "name": {
+      "zh": "巡林者耳饰"
+    },
+    "summary": {
+      "zh": "一对以树叶为灵感的轻便耳饰。对巡林者而言，没有什么比林中的枝叶更亲切熟悉。"
+    },
+    "rarity": 2,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1150111",
+    "slug": "equipment-1150111",
+    "module": "equipment",
+    "name": {
+      "zh": "游历者之戒"
+    },
+    "summary": {
+      "zh": "一只略有装饰的戒指，轻便的同时也不失美观，适合绝大时间出行佩戴。"
+    },
+    "rarity": 2,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1150211",
+    "slug": "equipment-1150211",
+    "module": "equipment",
+    "name": {
+      "zh": "巡林者之戒"
+    },
+    "summary": {
+      "zh": "一枚以树叶为灵感的小巧戒指。对巡林者而言，没有什么比林中的枝叶更亲切熟悉。"
+    },
+    "rarity": 2,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1210111",
+    "slug": "equipment-1210111",
+    "module": "equipment",
+    "name": {
+      "zh": "历战勇士之剑"
+    },
+    "summary": {
+      "zh": "一把久经使用的长剑，剑身沉稳厚实，适合在正面交锋中发挥威力。"
+    },
+    "rarity": 3,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1210211",
+    "slug": "equipment-1210211",
+    "module": "equipment",
+    "name": {
+      "zh": "卓行先锋之匕"
+    },
+    "summary": {
+      "zh": "一把利落轻捷的匕首，锋刃短而精悍，适合在贴身交锋中迅速制敌。"
+    },
+    "rarity": 3,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1220111",
+    "slug": "equipment-1220111",
+    "module": "equipment",
+    "name": {
+      "zh": "历战勇士之铠"
+    },
+    "summary": {
+      "zh": "一件历经了多场战斗的铠甲，依然被养护如新。"
+    },
+    "rarity": 3,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1220211",
+    "slug": "equipment-1220211",
+    "module": "equipment",
+    "name": {
+      "zh": "卓行先锋之披"
+    },
+    "summary": {
+      "zh": "一件为先锋行动准备的披风，剪裁利落，便于疾行与突进，也便于在此过程中为主人提供掩护。"
+    },
+    "rarity": 3,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1230111",
+    "slug": "equipment-1230111",
+    "module": "equipment",
+    "name": {
+      "zh": "历战勇士之裳"
+    },
+    "summary": {
+      "zh": "一件历经了多场战斗的下装，依然被养护如新。"
+    },
+    "rarity": 3,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1230211",
+    "slug": "equipment-1230211",
+    "module": "equipment",
+    "name": {
+      "zh": "卓行先锋之裳"
+    },
+    "summary": {
+      "zh": "一件为先锋行动准备的下装，剪裁利落，便于疾行与突进，也便于在此过程中为主人提供掩护。"
+    },
+    "rarity": 3,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1240111",
+    "slug": "equipment-1240111",
+    "module": "equipment",
+    "name": {
+      "zh": "历战勇士耳饰"
+    },
+    "summary": {
+      "zh": "一对耳饰，细节简洁利落，正如勇士本身。"
+    },
+    "rarity": 3,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1240211",
+    "slug": "equipment-1240211",
+    "module": "equipment",
+    "name": {
+      "zh": "卓行先锋耳饰"
+    },
+    "summary": {
+      "zh": "一对模仿藤蔓形状制作的耳挂，造型优美却不张扬。"
+    },
+    "rarity": 3,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1250111",
+    "slug": "equipment-1250111",
+    "module": "equipment",
+    "name": {
+      "zh": "历战勇士之戒"
+    },
+    "summary": {
+      "zh": "一枚戒指，细节简洁利落，正如勇士本身。"
+    },
+    "rarity": 3,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1250211",
+    "slug": "equipment-1250211",
+    "module": "equipment",
+    "name": {
+      "zh": "卓行先锋之戒"
+    },
+    "summary": {
+      "zh": "一只模仿藤蔓形状制作的戒指，造型优美却不张扬。"
+    },
+    "rarity": 3,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370111",
+    "slug": "equipment-1370111",
+    "module": "equipment",
+    "name": {
+      "zh": "流光之音"
+    },
+    "summary": {
+      "zh": "一件旧式披风，裁线利落，布面浮着若隐若现的辉纹，像流光被风轻轻牵引后留下的细长轨迹。"
+    },
+    "rarity": 4,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370211",
+    "slug": "equipment-1370211",
+    "module": "equipment",
+    "name": {
+      "zh": "流光和鸣"
+    },
+    "summary": {
+      "zh": "一双线条流畅的轻履，鞋面暗藏交错纹路，宛如追逐中的流光彼此应和。"
+    },
+    "rarity": 4,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370311",
+    "slug": "equipment-1370311",
+    "module": "equipment",
+    "name": {
+      "zh": "望月之芳"
+    },
+    "summary": {
+      "zh": "某人痴，闻有花逐日，便猜世间亦当有花逐月。为证此念，其遍植异卉，穷搜奇种，直至散尽家财，终不可得。后隐于山林，依旧种花不辍。\n一夜雨急风骤，其恐花木受损，出门察看，失足坠入山涧。却在涧中见一株莲花花盘缓移，望月而转。至此，半生痴想，真得印证。"
+    },
+    "rarity": 4,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370411",
+    "slug": "equipment-1370411",
+    "module": "equipment",
+    "name": {
+      "zh": "青流华"
+    },
+    "summary": {
+      "zh": "一串月色多层手串，大珠七、小珠四十二，珠色剔透，拨弄时，如星月真坠。"
+    },
+    "rarity": 4,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370511",
+    "slug": "equipment-1370511",
+    "module": "equipment",
+    "name": {
+      "zh": "出征者的决意"
+    },
+    "summary": {
+      "zh": "一件为远行与征战裁制的轻便披风，边缘利落，翻卷时如扬起的号旗。"
+    },
+    "rarity": 4,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370611",
+    "slug": "equipment-1370611",
+    "module": "equipment",
+    "name": {
+      "zh": "出征者的战歌"
+    },
+    "summary": {
+      "zh": "一双适于长途奔行的战靴，鞋底厚实，鞋面留有反复修补和再磨损的细痕。\n出征者常穿着这样的鞋走向未知，泥尘与磨损反倒令它更像一段旅途的记录。那些未曾停下的步伐，本身就是最响亮的战歌。"
+    },
+    "rarity": 4,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370711",
+    "slug": "equipment-1370711",
+    "module": "equipment",
+    "name": {
+      "zh": "截岳力"
+    },
+    "summary": {
+      "zh": "一条以古朴矿石与深色金属铸成的项链，沉实厚重，正面十分粗粝，不似正常饰品。\n听说必要时，有人会将此物取下，缠于手外，实做指虎之用。"
+    },
+    "rarity": 4,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370811",
+    "slug": "equipment-1370811",
+    "module": "equipment",
+    "name": {
+      "zh": "断河劲"
+    },
+    "summary": {
+      "zh": "一只外观奇特的手镯，内圈还算平整，外圈起伏却如削出的峻峰断面，不似寻常饰品。\n听说必要时，有人会将此物取下，捏握一半，实做指虎之用。"
+    },
+    "rarity": 4,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1370911",
+    "slug": "equipment-1370911",
+    "module": "equipment",
+    "name": {
+      "zh": "破晓序曲"
+    },
+    "summary": {
+      "zh": "为远行与冲阵而裁的披风，迎风展开时自有一股向前的锐气。正如破晓之于长夜，真正的摧锋总始于第一道裂开的光。"
+    },
+    "rarity": 4,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371011",
+    "slug": "equipment-1371011",
+    "module": "equipment",
+    "name": {
+      "zh": "夜幕终曲"
+    },
+    "summary": {
+      "zh": "为远行与冲阵而制的长靴，兼具实用与美观。\n破晓既至，夜幕亦终将降临；凡有序章，便亦有终曲。无需畏惧，只管前行。"
+    },
+    "rarity": 4,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371111",
+    "slug": "equipment-1371111",
+    "module": "equipment",
+    "name": {
+      "zh": "断空印记"
+    },
+    "summary": {
+      "zh": "一件头饰，以深色金属铸成，边缘有向外张扬的尖锐棱刺。垂落其下的晶坠微微摇晃时，会映出近似电芒的冷色光泽。"
+    },
+    "rarity": 4,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371211",
+    "slug": "equipment-1371211",
+    "module": "equipment",
+    "name": {
+      "zh": "鸣霆余烬"
+    },
+    "summary": {
+      "zh": "一枚戒指，以暗银链环与焦黑色铁片相缀，仿制出镣铐的形状，表面残留如雷火灼过后的细碎裂纹。"
+    },
+    "rarity": 4,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371311",
+    "slug": "equipment-1371311",
+    "module": "equipment",
+    "name": {
+      "zh": "先驱之旗"
+    },
+    "summary": {
+      "zh": "一件簇新且华丽的披风。\n「这不可能是当年被当成旗帜用过的那一件。」\n「当然不是，可也没办法，明明大家都知道那件真的不在这里，我们展出的只是仿品，还是不断有人请求我们出售…」"
+    },
+    "rarity": 4,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371411",
+    "slug": "equipment-1371411",
+    "module": "equipment",
+    "name": {
+      "zh": "决战之心"
+    },
+    "summary": {
+      "zh": "一双新造的长靴，并无人使用过它。\n「那么这双靴子也是…」\n「没错。」"
+    },
+    "rarity": 4,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371511",
+    "slug": "equipment-1371511",
+    "module": "equipment",
+    "name": {
+      "zh": "朝雾蒸"
+    },
+    "summary": {
+      "zh": "一支步摇，簪首与串坠均繁复非常，奢用乳白玉珠与浅辉细晶，戴此饰者步于日光之下时，光芒错落，炫目如忽见日蒸朝雾，片刻后方能再看清前路。"
+    },
+    "rarity": 4,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371611",
+    "slug": "equipment-1371611",
+    "module": "equipment",
+    "name": {
+      "zh": "云霞涌"
+    },
+    "summary": {
+      "zh": "一只手镯，以赤金铸成回旋流纹，嵌饰暖红晶石，流光交映之间，恰似霞彩翻腾，灿然欲燃。\n据说昔年有工匠行经江岸，恰逢暮色四合，天边残阳未尽，万顷云霞忽被余辉点透，层层翻涌，浓艳非常，如沸如燃。工匠驻足久望，心神都为之所摄，后铸此冠，意图将那片将沉未沉的晚霞留于腕间。"
+    },
+    "rarity": 4,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371711",
+    "slug": "equipment-1371711",
+    "module": "equipment",
+    "name": {
+      "zh": "未竟的征途"
+    },
+    "summary": {
+      "zh": "一件看起来不像是善于征战者之衣的衣服。\n对已经踏上征途之人来说，重要的从来都不会是身后的出处，而是眼前未竟的一切。"
+    },
+    "rarity": 4,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371811",
+    "slug": "equipment-1371811",
+    "module": "equipment",
+    "name": {
+      "zh": "未尽的荒路"
+    },
+    "summary": {
+      "zh": "一双看起来不像是善于征战者之物的靴子。\n对已经踏上征途之人来说，重要的从来都不会是身后的出处，而是眼前未竟的一切。"
+    },
+    "rarity": 4,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1371911",
+    "slug": "equipment-1371911",
+    "module": "equipment",
+    "name": {
+      "zh": "激流"
+    },
+    "summary": {
+      "zh": "一对耳坠，以细链垂下流线状晶饰，色泽清冷，如急水穿隙而过，虽然小巧，却自带凌厉不止的锋势。"
+    },
+    "rarity": 4,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372011",
+    "slug": "equipment-1372011",
+    "module": "equipment",
+    "name": {
+      "zh": "汹潮"
+    },
+    "summary": {
+      "zh": "一枚戒指，环身盘绕层层水纹，中央嵌一枚深色晶石，微光流转时如潮心暗涌，平静之下，自藏席卷之力。"
+    },
+    "rarity": 4,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372111",
+    "slug": "equipment-1372111",
+    "module": "equipment",
+    "name": {
+      "zh": "承启黎明"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖体以淡金长枝为骨，纹路层叠上扬，杖首环托明净晶石，形若将升未升的曙色。庄严、炽亮、是可承接旧夜终结、启示新日初临的光辉之器。"
+    },
+    "rarity": 4,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372211",
+    "slug": "equipment-1372211",
+    "module": "equipment",
+    "name": {
+      "zh": "燃铁之响"
+    },
+    "summary": {
+      "zh": "一把匕首，以铁与赤金锻成，刃身短，表面隐见如火痕流过后的暗红纹路。握于掌中，似仍带锻炉余温，翻转之时，锋芒薄而凶狠，正如烈火与铁砧相击时迸出的那一声炽响。"
+    },
+    "rarity": 4,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372311",
+    "slug": "equipment-1372311",
+    "module": "equipment",
+    "name": {
+      "zh": "裂空之击"
+    },
+    "summary": {
+      "zh": "一对双刀，刀身狭长轻锐，刃线弧、急，表面似隐似现地流动着近似电痕的冷色光纹，挥动之间迅疾非常，肖似雷光划过长空，将天空都撕裂一瞬。"
+    },
+    "rarity": 4,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372411",
+    "slug": "equipment-1372411",
+    "module": "equipment",
+    "name": {
+      "zh": "逐风惊岚"
+    },
+    "summary": {
+      "zh": "一把横刀，静置于月光之下时，可见刀身隐隐浮现烟青流纹，似有山岚藏于其中。持之劈砍，流纹则沿刃退散，故名逐风惊岚。"
+    },
+    "rarity": 4,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372511",
+    "slug": "equipment-1372511",
+    "module": "equipment",
+    "name": {
+      "zh": "深庭箴言"
+    },
+    "summary": {
+      "zh": "一枚似乎是某种植物的果实、又似乎是更奇妙晶体的珠核。沉于水中与对光照看时，表面会变化不同的纹样，暂时无人可解读。"
+    },
+    "rarity": 4,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1372611",
+    "slug": "equipment-1372611",
+    "module": "equipment",
+    "name": {
+      "zh": "洪流之怒"
+    },
+    "summary": {
+      "zh": "一柄巨大的锤子，铸造者不详，听说只有巨人可以自如地挥动它。据说曾有多人尝试合力尝试挥舞过它，不但只成功过一次，且此锤落地后，该片原本正常的地面被无名之水润湿，故将此锤命名为「洪流之怒」。"
+    },
+    "rarity": 4,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460111",
+    "slug": "equipment-1460111",
+    "module": "equipment",
+    "name": {
+      "zh": "星云同声"
+    },
+    "summary": {
+      "zh": "一条精美的连衣裙，裙身多用涟漪状纹样装饰。\n听说真正强烈的共鸣，总会先以回响的方式降临。可声音本是无形之物，又该如何捕捉呢？若说风吹过草地时，草叶被拂向同一方向的姿态便是风的形状，那么贴近耳畔低声言语时，那种闷闷漾开、仿佛涟漪层层扩散的想象，大概就是声音的形状吧。于是，等待着能与自己心意共鸣之人的少女，描下了如涟漪般舒展的纹路，送请工匠将其制成有形之物。\n裁成之裙即为此裙。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460211",
+    "slug": "equipment-1460211",
+    "module": "equipment",
+    "name": {
+      "zh": "心之回响"
+    },
+    "summary": {
+      "zh": "一双精致的短靴，鞋底的纹路为涟漪状。\n听说真正强烈的共鸣，总会先以回响的方式降临。可声音本是无形之物，又该如何捕捉呢？若说风吹过草地时，草叶被拂向同一方向的姿态便是风的形状，那么贴近耳畔低声言语时，那种闷闷漾开、仿佛涟漪层层扩散的想象，大概就是声音的形状吧。于是，等待着能与自己心意共鸣之人的少女，描下了如涟漪般舒展的纹路，送请工匠将其制成有形之物。\n制成之履即为此履。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460311",
+    "slug": "equipment-1460311",
+    "module": "equipment",
+    "name": {
+      "zh": "裂隙"
+    },
+    "summary": {
+      "zh": "一枚耳饰，银白金属弯折出近似裂痕的细长轮廓，其间嵌有幽暗透光的晶石，整体轻巧而锋利。若佩戴者于夜下疾行，此饰之光可如一线刀气，划开夜幕。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460411",
+    "slug": "equipment-1460411",
+    "module": "equipment",
+    "name": {
+      "zh": "赤焰融星"
+    },
+    "summary": {
+      "zh": "一对耳饰，以赤红朱砂为托，嵌一金珠。\n相传有匠人偶得朱砂一块，久未想好如何用它；后其女于作坊中嬉戏，不慎遗失金锁坠饰，寻回时，正见那枚小坠落在朱砂之上，双色相映，恰似烈焰焚金。匠人见之有感，遂取朱砂嵌金，制成此饰。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460511",
+    "slug": "equipment-1460511",
+    "module": "equipment",
+    "name": {
+      "zh": "翠华响"
+    },
+    "summary": {
+      "zh": "有工匠偶得一翠鸟，爱其羽色，遂细心豢养，所食所用，常胜于己。 \n旁人笑问，是否欲取其翠羽为饰，以售高价。其初闻只觉茫然，继而反自生疑；本无此念，却因一问心生别扭，神思纷扰，某日忘关笼门，翠鸟自去，不复返还。 \n翠鸟去后，他心中空落，亦似稍得解脱。 \n又过数日，洒扫室中，于案下拾得两片翠羽，明媚如昔，遂制成此对耳坠，以作无声之响。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460611",
+    "slug": "equipment-1460611",
+    "module": "equipment",
+    "name": {
+      "zh": "碎星"
+    },
+    "summary": {
+      "zh": "一只手镯，以秘银细枝托起数颗细碎晶石，散缀如坠落后尚未熄灭的星屑，稍加晃动，便可在腕间漾开如星碎满地之光。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460711",
+    "slug": "equipment-1460711",
+    "module": "equipment",
+    "name": {
+      "zh": "火华之绽"
+    },
+    "summary": {
+      "zh": "一枚戒指，环身以赤金铸成舒卷焰纹，中央托起一点明红晶石。相传其式样取意于铁匠铸剑之景——烧红的铁料经反复锻打，火星迸溅如花绽之间，利刃成型。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460811",
+    "slug": "equipment-1460811",
+    "module": "equipment",
+    "name": {
+      "zh": "琉璃卷云"
+    },
+    "summary": {
+      "zh": "一枚琉璃玉色戒指，色近温玉，内含数道流白纹理。迎光视之，纹痕舒卷游移，恰似天上卷云。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1460911",
+    "slug": "equipment-1460911",
+    "module": "equipment",
+    "name": {
+      "zh": "巡星之风"
+    },
+    "summary": {
+      "zh": "一件以极轻的薄纱与细密织布制成的披风，边缘有精致的星空晕染，平铺似隔薄云望夜空，穿着走动则似风吹星动，步履匆匆，巡星而去。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461011",
+    "slug": "equipment-1461011",
+    "module": "equipment",
+    "name": {
+      "zh": "齐律之履"
+    },
+    "summary": {
+      "zh": "一双鞋面缀有象征和声的环形纹样的鞋，行走时几乎不会发出多余杂音。相传它最初为一支巡游乐团为所属于团内的全部演出者所制，只为让每一人的每一步都能与同伴落在同一拍上。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461111",
+    "slug": "equipment-1461111",
+    "module": "equipment",
+    "name": {
+      "zh": "逐霆猎响"
+    },
+    "summary": {
+      "zh": "一只造型奇特的耳坠，像一簇闪电贴在耳上。此物据说是为追猎者所制的耳饰，细长坠片在急速动作中会切开气流，带起如裂空般的轻鸣。旧日的猎人相信，真正的先机并不来自目光，而来自那一瞬先于风声而至的震响。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461211",
+    "slug": "equipment-1461211",
+    "module": "equipment",
+    "name": {
+      "zh": "寒月坠枝"
+    },
+    "summary": {
+      "zh": "一支别致的发簪，以细银枝作枯木之形，枝上不缀繁饰，唯悬一轮冷白圆。如冬夜之时，林叶皆尽，独留寒月一轮，坠于枝头。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461311",
+    "slug": "equipment-1461311",
+    "module": "equipment",
+    "name": {
+      "zh": "静聆森音"
+    },
+    "summary": {
+      "zh": "一对以深浅不一的青绿珠石串成的耳坠，垂于耳畔时，可听到它轻轻摇曳，带来如林叶摩挲回响的温柔声音。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461411",
+    "slug": "equipment-1461411",
+    "module": "equipment",
+    "name": {
+      "zh": "雷羽疾歌"
+    },
+    "summary": {
+      "zh": "一只造型奇特的手镯，以流线状银饰与羽片般的薄金属层叠而成，边缘锐利，纹样轻盈凌厉，仿佛将振翅掠空时撕开的风声与雷光一并束在手腕之上。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461511",
+    "slug": "equipment-1461511",
+    "module": "equipment",
+    "name": {
+      "zh": "冰河骤断"
+    },
+    "summary": {
+      "zh": "一只拼装的镯子。原是一位将军出征在外所得之物，与诸多珍玩一并遣人送归其妻。不料信使归途渡河时，适逢河面冰层骤裂，所携之物多有遗失，此镯亦碎，只寻回一半。 \n其妻得之后，另寻玉料，补作另一半。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461611",
+    "slug": "equipment-1461611",
+    "module": "equipment",
+    "name": {
+      "zh": "绿野风吟"
+    },
+    "summary": {
+      "zh": "一串以深浅不一的青绿珠石串成的手链，间缀细羽与小石子，行止之间珠石彼此相触，细响幽微，如林叶摩挲、远枝回音，仿佛将整片森林的低语系在腕间。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461711",
+    "slug": "equipment-1461711",
+    "module": "equipment",
+    "name": {
+      "zh": "勇者的锐意"
+    },
+    "summary": {
+      "zh": "一袭为远行者裁制的轻便披风，边缘以利落的折线收束，既不妨碍挥击，也不会拖慢前行。\n真正的勇者并非时时锋芒毕露，而是在沉静之中磨亮决意；待到出手之刻，那份锐意便足以劈开阻于身前的一切。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461811",
+    "slug": "equipment-1461811",
+    "module": "equipment",
+    "name": {
+      "zh": "勇者的篇章"
+    },
+    "summary": {
+      "zh": "一双陪伴旅人踏过山径与长阶的结实短靴，鞋面留下了不少细密且难以磨灭的划痕。\n勇者的故事从不只刻在凯歌里，更藏在每一次未曾停下的迈步之间。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1461911",
+    "slug": "equipment-1461911",
+    "module": "equipment",
+    "name": {
+      "zh": "曙光坠临"
+    },
+    "summary": {
+      "zh": "一条项链，坠着一枚浅金近白的晶石。看似平平无奇，却据说曾为旧日勇者所佩。\n长夜将尽，浴血奋战了一夜的勇士们几近力竭，污血与疲意沉沉覆目，竟连破晓将临都未曾察觉。唯独此坠的主人先被坠上映出的曙光晃了眼；待众人齐声高颂天光之时，胜利也便如曙光一般倾落而下。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462011",
+    "slug": "equipment-1462011",
+    "module": "equipment",
+    "name": {
+      "zh": "彼岸之影"
+    },
+    "summary": {
+      "zh": "一件头饰，以绯红、暗赤与金色层层叠出舒展花瓣，若佩，则细长花丝垂落发间，行步间恍见墨河浮花，浓夜见火。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462111",
+    "slug": "equipment-1462111",
+    "module": "equipment",
+    "name": {
+      "zh": "耀阳的征途"
+    },
+    "summary": {
+      "zh": "一枚嵌于额前的赤金额饰，中央镶有仿若烈日缩影的明辉晶片。\n旧日旅者常将象征日轮的饰片系于额前，以做「耀阳在天，亦在我身」之意，驱散长路上的疲惫与迟疑。人心未曾退却，耀阳便不会西沉，而征途也终将被炽热的意志一路照亮。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462211",
+    "slug": "equipment-1462211",
+    "module": "equipment",
+    "name": {
+      "zh": "晨星将升"
+    },
+    "summary": {
+      "zh": "一枚以银白金属环托起微亮晶核的戒指，朴素简约。可曾在长夜中跋涉的人都知道，真正能振奋人心的并非盛昼万丈之辉，而是天色未明时那一点最先升起的星光。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462311",
+    "slug": "equipment-1462311",
+    "module": "equipment",
+    "name": {
+      "zh": "散月之华"
+    },
+    "summary": {
+      "zh": "一只由代表不同月相的薄片连接而成的手镯，造型奇特，不管何时置于月下，都能映出层层错落、如散月铺开的清冷之光。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462411",
+    "slug": "equipment-1462411",
+    "module": "equipment",
+    "name": {
+      "zh": "灼热的长路"
+    },
+    "summary": {
+      "zh": "一只色泽近赤的厚实手镯，表面布满被反复炙烤后留下的细密纹痕，像长路尽头仍未冷却的余烬。\n它并不象征转瞬即逝的烈焰，而更像一段被高温与意志共同淬炼出的旅程，越是漫长，越显炽热。那些踏过尘土、越过险地、在烈光下也不肯停步的人，最终都能在它的身上感受自己前行至今的温度。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462511",
+    "slug": "equipment-1462511",
+    "module": "equipment",
+    "name": {
+      "zh": "扬戈之意"
+    },
+    "summary": {
+      "zh": "一件轻捷而利落的披风，布面上的斜纹是它的特点，也是它的疤痕。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462611",
+    "slug": "equipment-1462611",
+    "module": "equipment",
+    "name": {
+      "zh": "凯行之声"
+    },
+    "summary": {
+      "zh": "一双经久耐穿的行战之靴，踩过石阶与原野时总能敲出清越而坚定的声响，像是替主人先一步向前路宣告来意。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462711",
+    "slug": "equipment-1462711",
+    "module": "equipment",
+    "name": {
+      "zh": "石心"
+    },
+    "summary": {
+      "zh": "有古玩大家平生珍藏无数，如数家珍。某日照常独入库中，执灯巡视，忽觉满室琳琅，均不过暂寄己手。 \n自后常怀怅然，欲亲手制某物，后世亦愿郑重珍藏、代代相传。冥思许久，选最坚硬耐磨之石，琢一套饰品。但天不假年，物未成而先辞世。其子、孙均承其遗志，继续打磨，终将其制成。此物虽不甚华美，却自此成为家中代代相传之物。\n此为其中的耳饰，形制简净，色泽沉静如寒石，入手温润，内敛中自有分量，取心志之定、岁久不移之意，名「石心」。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462811",
+    "slug": "equipment-1462811",
+    "module": "equipment",
+    "name": {
+      "zh": "宵时见花"
+    },
+    "summary": {
+      "zh": "一件由暗紫之花簇成的发饰，辅以漆黑细链点缀，不似别物明媚，但点缀于鬓边时，恰如宵时见花，未料之喜。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1462911",
+    "slug": "equipment-1462911",
+    "module": "equipment",
+    "name": {
+      "zh": "雷唳九霄"
+    },
+    "summary": {
+      "zh": "一枚以冷色金属制成的耳饰，边缘收束成近似羽锋的锐角，疾行时会震动发出极轻声响，像滚雷响起的前音。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463011",
+    "slug": "equipment-1463011",
+    "module": "equipment",
+    "name": {
+      "zh": "山骨"
+    },
+    "summary": {
+      "zh": "有古玩大家平生珍藏无数，如数家珍。某日照常独入库中，执灯巡视，忽觉满室琳琅，均不过暂寄己手。 \n自后常怀怅然，欲亲手制某物，后世亦愿郑重珍藏、代代相传。冥思许久，选最坚硬耐磨之石，琢一套饰品。但天不假年，物未成而先辞世。其子、孙均承其遗志，继续打磨，终将其制成。此物虽不甚华美，却自此成为家中代代相传之物。\n此为其中的扳指，通体沉色，如山岩削就，边缘微起棱脊，古拙而凝重，取山石之坚、风霜难摧之意，名「山骨」。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463111",
+    "slug": "equipment-1463111",
+    "module": "equipment",
+    "name": {
+      "zh": "宵时见月"
+    },
+    "summary": {
+      "zh": "一条由细链与浅银色月状饰片串成的手链，贴腕时几乎没有重量，仿佛只是一片宵时月色的留存。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463211",
+    "slug": "equipment-1463211",
+    "module": "equipment",
+    "name": {
+      "zh": "震霆击日"
+    },
+    "summary": {
+      "zh": "一枚轮廓刚硬的戒指，戒面嵌有一枚晶核，晶核内含放射状纹痕。工匠将核中的纹痕精巧延展至戒指外圈，使此戒呈现出如震霆乍裂、锋芒外迸的凌厉之姿。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463311",
+    "slug": "equipment-1463311",
+    "module": "equipment",
+    "name": {
+      "zh": "破阻长歌"
+    },
+    "summary": {
+      "zh": "一件展示意味远大于实用性的披风，布面压着层层推进般的纹路，像一首不断向前的长歌。\n据说制作者将「破阻」视作比胜利更可贵的才能，因为许多道路并非从一开始就为人敞开。他希望以物表意，那种将闭塞一寸寸推开的意志落实与展示。\n此为其披。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463411",
+    "slug": "equipment-1463411",
+    "module": "equipment",
+    "name": {
+      "zh": "破风之锋"
+    },
+    "summary": {
+      "zh": "一双展示意味远大于实用性的靴子，周身装饰着层层推进般的纹路，像一首不断向前的长歌。\n据说制作者将「破阻」视作比胜利更可贵的才能，因为许多道路并非从一开始就为人敞开。他希望以物表意，那种将闭塞一寸寸推开的意志落实与展示。\n此为其履。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463511",
+    "slug": "equipment-1463511",
+    "module": "equipment",
+    "name": {
+      "zh": "乘风巡空"
+    },
+    "summary": {
+      "zh": "一件比起作为饰物，更像是为了寄寓轻捷与远行之意而制的发饰。\n愿祝福和祈愿一直随风，跟随着你。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463611",
+    "slug": "equipment-1463611",
+    "module": "equipment",
+    "name": {
+      "zh": "冥夜碎魂"
+    },
+    "summary": {
+      "zh": "一支乌金流苏簪，簪尾圆钝，簪花朴素，可隐于发间。实则簪心活动，可抽之为长针。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463711",
+    "slug": "equipment-1463711",
+    "module": "equipment",
+    "name": {
+      "zh": "落雷的裁决"
+    },
+    "summary": {
+      "zh": "一对耳坠，以银与铁共锻而成，坠链为镣铐状，铐面刻有近似雷痕的细密纹路，扣合处棱线分明，据传锁合之时，可闻细微落雷之声。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463811",
+    "slug": "equipment-1463811",
+    "module": "equipment",
+    "name": {
+      "zh": "乘风长行"
+    },
+    "summary": {
+      "zh": "一只手镯，轮廓舒展，用翠色之物制做形似鸟翼之饰，取轻而不停、远而不竭之意。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1463911",
+    "slug": "equipment-1463911",
+    "module": "equipment",
+    "name": {
+      "zh": "惊霆的判罚"
+    },
+    "summary": {
+      "zh": "一只造型奇特的手镯，以银与黑铁共锻而成，仿镣铐形状，铐面刻有近似雷痕的细密纹路，扣合处棱线分明，据传锁合之时，可闻细微落雷之声。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464011",
+    "slug": "equipment-1464011",
+    "module": "equipment",
+    "name": {
+      "zh": "冥夜摧心"
+    },
+    "summary": {
+      "zh": "一枚乌金指环，色泽沉冥，看似平平无奇，实则可转之出薄刃，无察无觉间，夜锋隐现。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464111",
+    "slug": "equipment-1464111",
+    "module": "equipment",
+    "name": {
+      "zh": "青霄决意"
+    },
+    "summary": {
+      "zh": "一副铠甲，形状奇特，气质尖锐，但不知何人可以穿上它。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464211",
+    "slug": "equipment-1464211",
+    "module": "equipment",
+    "name": {
+      "zh": "青霄奏鸣"
+    },
+    "summary": {
+      "zh": "一双战靴，形状奇特，气质尖锐，但不知何人可以穿上它。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464311",
+    "slug": "equipment-1464311",
+    "module": "equipment",
+    "name": {
+      "zh": "深葬之渊"
+    },
+    "summary": {
+      "zh": "一枚带吊坠的项链，链身平平无奇，吊坠边缘色深如墨，中央饰有一枚暗蓝宝石，周围水纹收束下旋，望之如静海无波，实则深不可测，暗藏吞没万物之势。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464411",
+    "slug": "equipment-1464411",
+    "module": "equipment",
+    "name": {
+      "zh": "幽月印"
+    },
+    "summary": {
+      "zh": "一对耳钉，质地为白玉，却混有墨色，恰似被阴云遮盖的寒月。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464511",
+    "slug": "equipment-1464511",
+    "module": "equipment",
+    "name": {
+      "zh": "日灼荒路"
+    },
+    "summary": {
+      "zh": "一条发带，原本的色泽浓郁鲜亮，但在长时间的使用下已有了褪灰的痕迹。\n常年行走于荒原的旅人们最是熟悉它，在真正使用时，它的用途比你想象的多得多。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464611",
+    "slug": "equipment-1464611",
+    "module": "equipment",
+    "name": {
+      "zh": "沉溺之崖"
+    },
+    "summary": {
+      "zh": "一只锁链手镯，以沉重冷金铸成，链节短促，表面覆有如湿岩与退潮痕迹般的暗纹，扣合时自带压迫之感，仿佛将人拖入临渊失足、再难挣脱的深潮之中。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464711",
+    "slug": "equipment-1464711",
+    "module": "equipment",
+    "name": {
+      "zh": "寒日照"
+    },
+    "summary": {
+      "zh": "一只手镯，玉质清寒，光色淡白，映肤如霜。转腕之间，似冬日之照，无温实至。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464811",
+    "slug": "equipment-1464811",
+    "module": "equipment",
+    "name": {
+      "zh": "赤痕余烬"
+    },
+    "summary": {
+      "zh": "一只仿火焰烧灼形状的手镯。在荒原行走时，火焰是最温暖和亲切的伙伴。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1464911",
+    "slug": "equipment-1464911",
+    "module": "equipment",
+    "name": {
+      "zh": "归律之诗"
+    },
+    "summary": {
+      "zh": "一件据传曾用于战前祈祷的披风，层叠羽片与流垂饰带繁复至极。\n众人之心汇聚于一处，则战无不胜。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465011",
+    "slug": "equipment-1465011",
+    "module": "equipment",
+    "name": {
+      "zh": "归律之音"
+    },
+    "summary": {
+      "zh": "一件据传曾用于战前祈祷的鞋履，层叠羽片与流垂饰带繁复至极。\n众人之心汇聚于一处，则战无不胜。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465111",
+    "slug": "equipment-1465111",
+    "module": "equipment",
+    "name": {
+      "zh": "陨霜之花"
+    },
+    "summary": {
+      "zh": "一对耳饰。时冬，霜花结于细枝。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465211",
+    "slug": "equipment-1465211",
+    "module": "equipment",
+    "name": {
+      "zh": "灼长空"
+    },
+    "summary": {
+      "zh": "一枚以干花制成的发饰。即便已经风干，依然保留着远胜寻常花朵的硕大轮廓，枯萎也无法削减它的张扬。\n此种花花期正盛时，连绵开花之景可如火焰灼长空。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465311",
+    "slug": "equipment-1465311",
+    "module": "equipment",
+    "name": {
+      "zh": "光之颂歌"
+    },
+    "summary": {
+      "zh": "一串多层珍珠项链，以数道长短错落的细链与圆润珍珠叠缀而成，珠面光泽莹润。阳光与圣光垂照时，光芒便是如此层层下落。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465411",
+    "slug": "equipment-1465411",
+    "module": "equipment",
+    "name": {
+      "zh": "森与风的盟约"
+    },
+    "summary": {
+      "zh": "一条骨木头饰，以兽骨薄片、树枝小环与染羽串结而成，纹样古朴，常为部族结盟、立誓或成年之礼时所佩戴，象征林下诸族共守风与森林的旧约。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465511",
+    "slug": "equipment-1465511",
+    "module": "equipment",
+    "name": {
+      "zh": "碎雪之晶"
+    },
+    "summary": {
+      "zh": "一枚戒指，以浅银为骨，其上点缀细碎晶石，恰似雪落指间，不融而为饰。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465611",
+    "slug": "equipment-1465611",
+    "module": "equipment",
+    "name": {
+      "zh": "炽天穹"
+    },
+    "summary": {
+      "zh": "一只封存着如火焰般炽烈之花花瓣的手镯。\n据传此花性烈，花农甚至需人为摘去部分花苞，以免其盛放过度，伤及根本。纵使将谢，亦要开到最盛，堪称花中勇士。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465711",
+    "slug": "equipment-1465711",
+    "module": "equipment",
+    "name": {
+      "zh": "光之祷告"
+    },
+    "summary": {
+      "zh": "一枚戒指，以浅金为托，戒面镶有一颗澄净明亮的浅色宝石，周围辅以细小碎钻，是祈祷时凝聚于指间的一点微辉。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465811",
+    "slug": "equipment-1465811",
+    "module": "equipment",
+    "name": {
+      "zh": "林间祈语"
+    },
+    "summary": {
+      "zh": "一串祈愿配饰，以细藤、羽毛与小铃编缀而成，悬于枝头或穿在腕间，风过时会发出极轻的响声，如林中低语，被视作向森林与长风传递心愿的信物。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1465911",
+    "slug": "equipment-1465911",
+    "module": "equipment",
+    "name": {
+      "zh": "树海之荫"
+    },
+    "summary": {
+      "zh": "一件柔软的连帽斗篷，以柔软织料制成，点缀细枝纹样，色如浅草，边缘微垂，如林冠投下的浅浅荫影。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466011",
+    "slug": "equipment-1466011",
+    "module": "equipment",
+    "name": {
+      "zh": "朝露之嬉"
+    },
+    "summary": {
+      "zh": "一条长纱裙，以轻薄纱料层层叠裁，裙摆间点缀淡色叶饰与细小珠片，行走时随步摇曳，诸般装饰碎影如晨间沿草叶滚落的露珠，林间嬉戏的鲜活生气扑面而来。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466111",
+    "slug": "equipment-1466111",
+    "module": "equipment",
+    "name": {
+      "zh": "涌泉之礼"
+    },
+    "summary": {
+      "zh": "一件头饰，以银白细链与浅蓝晶石编缀而成，额间垂饰状如水滴。此物温润而洁净，仿佛泉水祝福若有形质，便会凝作此般模样；凝目细看，似有安抚与庇佑之意自其间静静流淌。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466211",
+    "slug": "equipment-1466211",
+    "module": "equipment",
+    "name": {
+      "zh": "树海同契"
+    },
+    "summary": {
+      "zh": "一件额饰，银枝纹自额前舒展，两侧如幼枝轻绕，中央垂下一枚澄澈绿石制成的眉心坠，古树冠影凝林辉，不外如是。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466311",
+    "slug": "equipment-1466311",
+    "module": "equipment",
+    "name": {
+      "zh": "圣辉回响"
+    },
+    "summary": {
+      "zh": "一条会被贵族少女在茶话会于舞会上佩戴的头饰，精致而美丽，但又不会过于醒目。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466411",
+    "slug": "equipment-1466411",
+    "module": "equipment",
+    "name": {
+      "zh": "涟漪不息"
+    },
+    "summary": {
+      "zh": "一条手链，以柔白织带或银链贴颈而成，间缀数枚水滴状晶饰与细小珠石，光泽清透，如静水微动，涟光一圈圈缓缓漫开。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466511",
+    "slug": "equipment-1466511",
+    "module": "equipment",
+    "name": {
+      "zh": "青藤礼赞"
+    },
+    "summary": {
+      "zh": "一枚戒指，以颜色深浅不一的各种小石连接而成，点缀一青绿宝石，是来自森林的精巧礼物。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466611",
+    "slug": "equipment-1466611",
+    "module": "equipment",
+    "name": {
+      "zh": "圣辉恩祝"
+    },
+    "summary": {
+      "zh": "一只精美的手镯，精巧的珠玉之花盛开在金器之上，恍然如真。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466711",
+    "slug": "equipment-1466711",
+    "module": "equipment",
+    "name": {
+      "zh": "星息流转"
+    },
+    "summary": {
+      "zh": "一件配色明快轻盈的披风，饰以星、云与风。\n或许，当站得足够高，看得足够远时，会发现很多看似短促存在的事物，其实从未真正消散过，而是会沿着看不见也不停歇的轨迹循环地流转。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466811",
+    "slug": "equipment-1466811",
+    "module": "equipment",
+    "name": {
+      "zh": "星息之光"
+    },
+    "summary": {
+      "zh": "一双配色明快的长靴，也会给穿着者带来明快的体验。"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1466911",
+    "slug": "equipment-1466911",
+    "module": "equipment",
+    "name": {
+      "zh": "翠之息"
+    },
+    "summary": {
+      "zh": "一对耳环，由柔韧枝条与层叠叶饰交缠而成，间缀几枚翠色小石，并无其他华饰，但却清新自芳，自含蓬勃生气。不少人会特意前往森林捡拾材料，编成类似之物送给孩童，以祈健康、茁壮。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467011",
+    "slug": "equipment-1467011",
+    "module": "equipment",
+    "name": {
+      "zh": "日月轮转"
+    },
+    "summary": {
+      "zh": "一枚发饰，以金银双色、仿日月之形环饰交叠而成，内外轮转即如昼夜相续。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467111",
+    "slug": "equipment-1467111",
+    "module": "equipment",
+    "name": {
+      "zh": "青之生"
+    },
+    "summary": {
+      "zh": "一串手链，以各种叶片、细枝与天然小石缠绕点缀而成，虽然形貌朴素，不少人会特意前往森林捡拾材料，编成类似之物送给孩童，以祈健康、茁壮。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467211",
+    "slug": "equipment-1467211",
+    "module": "equipment",
+    "name": {
+      "zh": "星河回澜"
+    },
+    "summary": {
+      "zh": "一条手链，以深蓝与银白织线交缀而成，其上点落细碎星纹，从少女的袖中露出一点，恰似一点星澜藏匿于此，俏皮偷望。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467311",
+    "slug": "equipment-1467311",
+    "module": "equipment",
+    "name": {
+      "zh": "战风盈身"
+    },
+    "summary": {
+      "zh": "一件颜色鲜明的披风，像是把行旅途中始终不散的热烈风意直接系在了肩头。\n穿着者似乎并不在意它是否适合久战，只想让人一眼看见那种未曾熄灭的昂扬。"
+    },
+    "rarity": 5,
+    "slot": "top",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467411",
+    "slug": "equipment-1467411",
+    "module": "equipment",
+    "name": {
+      "zh": "战意征痕"
+    },
+    "summary": {
+      "zh": "一双用作展示的靴子，被制作得略显夸张。\n据说制作者想留下的并不是胜利本身，而是一路冲撞、磨砺、并最终凯旋的心情…"
+    },
+    "rarity": 5,
+    "slot": "bottom",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467511",
+    "slug": "equipment-1467511",
+    "module": "equipment",
+    "name": {
+      "zh": "惊涛拍壁"
+    },
+    "summary": {
+      "zh": "以轮廓张扬的浪花为主题的项链，层层外展的造型像浪头撞上峭壁时被击碎又重新翻起的瞬间。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467611",
+    "slug": "equipment-1467611",
+    "module": "equipment",
+    "name": {
+      "zh": "负岳之印"
+    },
+    "summary": {
+      "zh": "一条项链，链条朴素，坠饰却沉稳厚重，仿山岳之形，似将峰峦的一处坠与身前。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467711",
+    "slug": "equipment-1467711",
+    "module": "equipment",
+    "name": {
+      "zh": "巨浪击天"
+    },
+    "summary": {
+      "zh": "一条宽边手镯，以冷白金属与深蓝纹饰制成，边缘起伏如怒涛撞岸，线条利落，配于腕间时似有汹涌难遏之势，仿佛下一瞬便可见惊涛拍壁，携浪击石。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467811",
+    "slug": "equipment-1467811",
+    "module": "equipment",
+    "name": {
+      "zh": "磐途遗痕"
+    },
+    "summary": {
+      "zh": "一枚戒面宽厚的戒指，表面留有细密裂纹，似大地深处缓慢延展的岩脉。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1467911",
+    "slug": "equipment-1467911",
+    "module": "equipment",
+    "name": {
+      "zh": "破晓之光"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖身修长，以浅金与银白材质铸成，顶端托起一枚明耀晶核，周围光纹舒展如晨曦破云。其形华贵而肃正，据说此杖因将长夜尽头骤然迸发的第一缕天光收束于杖顶而得名。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468011",
+    "slug": "equipment-1468011",
+    "module": "equipment",
+    "name": {
+      "zh": "暗华缭乱"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖身细长，通体以乌木与暗金制成，表面缠覆如夜藤般舒卷的纹路，杖首则绽开层层叠叠的暗色华饰，极似漆夜深处无声盛放的妖花。其形秾丽而诡寂，隐约带着和风异谭般的幽艳气息，似乎可以将晦夜、执念与一瞬迸裂的妖异华光尽数收束其中。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468111",
+    "slug": "equipment-1468111",
+    "module": "equipment",
+    "name": {
+      "zh": "旷野烈阳"
+    },
+    "summary": {
+      "zh": "一柄大太刀，刃长七尺二寸，锋刃雪亮，刀镡与鞘饰均为赤铜，据传出鞘时其刃光如荒野正午烈日灼目，自有一股坦荡炽烈的豪气，可惜真实的出鞘记录寥寥。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468211",
+    "slug": "equipment-1468211",
+    "module": "equipment",
+    "name": {
+      "zh": "峰折川断"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖身厚重，以岩色长木与沉金铸件拼成，表面纹路纵横，如山脉断裂、也如河床改道留下的龟裂之纹。杖首嵌有一枚黄土色晶石。\n握持之时，仿佛可引山岳折脊、令江川断流，爆发之威沉猛不可当。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468311",
+    "slug": "equipment-1468311",
+    "module": "equipment",
+    "name": {
+      "zh": "潮鸣之声"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖身奇特崎岖，通体为岩石，零星嵌有海色晶石，据传取自海浪朝夕澎湃之地。倾耳听之，可闻清晰潮鸣之声。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468411",
+    "slug": "equipment-1468411",
+    "module": "equipment",
+    "name": {
+      "zh": "迅霆断岳"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖身以暗金与青银铸成，线条凌厉，纹饰如雷痕劈裂，杖首高举一暗紫尖锐晶簇，仿佛电光凝于其间而未发。整体气势迅疾而暴烈，似乎一经催动，便可引惊霆自九天直贯山岳，刹那间教石裂峰崩。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468511",
+    "slug": "equipment-1468511",
+    "module": "equipment",
+    "name": {
+      "zh": "雷殛"
+    },
+    "summary": {
+      "zh": "一柄修长细直之剑，剑尖极锐，出鞘时光色骤闪，可如霆威一瞬贯空。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468611",
+    "slug": "equipment-1468611",
+    "module": "equipment",
+    "name": {
+      "zh": "云啸风吟"
+    },
+    "summary": {
+      "zh": "一柄大刀，刀身阔长，刀脊钝厚，然舞时无滞重，反有风过长云之声。其音高低相续，若啸若吟，因此得名。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468711",
+    "slug": "equipment-1468711",
+    "module": "equipment",
+    "name": {
+      "zh": "不熄的炎光"
+    },
+    "summary": {
+      "zh": "一对双刀，刃身以赤铁与暗金锻成，锋口处隐泛灼亮火色，善使刀者连续交替挥舞此刀时，此刀首尾之光相连，正如炎光不灭，火焰长燃。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468811",
+    "slug": "equipment-1468811",
+    "module": "equipment",
+    "name": {
+      "zh": "霜雪万年"
+    },
+    "summary": {
+      "zh": "一柄法杖，杖高六尺六寸，以银白与霜蓝之铁材质同铸而成，表面覆有如冰枝蔓延般的细密纹路，杖首托起一枚雪色晶核，远望即能被其寒意侵蚀。据传此物可招封山之雪，冻河之冰。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1468911",
+    "slug": "equipment-1468911",
+    "module": "equipment",
+    "name": {
+      "zh": "无光低语"
+    },
+    "summary": {
+      "zh": "一把匕首，通体乌沉，刃面薄而冷，唯边缘偶有黯光滑过，如夜色中一线无声的寒意。其形低调至极，不见张扬锋芒，却自有逼命于近前的阴沉杀机。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469011",
+    "slug": "equipment-1469011",
+    "module": "equipment",
+    "name": {
+      "zh": "古木之谕"
+    },
+    "summary": {
+      "zh": "一本年代久远的书，封皮深褐，装帧古朴，书页也不似寻常，夹杂着许多记有未知文字的树叶与小片石刻，据说其间藏有可唤醒万木之力的旧时咒语。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469111",
+    "slug": "equipment-1469111",
+    "module": "equipment",
+    "name": {
+      "zh": "辉光裂痕"
+    },
+    "summary": {
+      "zh": "一柄大剑，剑身宽阔，以银白色钢铁铸成，表间有如光痕开裂般的金色纹路，即便是交口称赞的勇武之人也需要双手同用才能使用。挥舞时，剑身的纹路仿佛晨曦自长夜裂隙中骤然倾落，能以堂皇之光辉斩开一切阴霾与罪障。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469211",
+    "slug": "equipment-1469211",
+    "module": "equipment",
+    "name": {
+      "zh": "潮汐圣典"
+    },
+    "summary": {
+      "zh": "一本神奇的旧书，封皮深蓝，书绳银白，立于桌案时，书脊可浮现出层层回卷的水纹。翻阅时，纸张之声不似寻常，而是如潮汐交替，海浪层层。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469311",
+    "slug": "equipment-1469311",
+    "module": "equipment",
+    "name": {
+      "zh": "无瑕重刃"
+    },
+    "summary": {
+      "zh": "一柄宽阔重剑，剑身冷硬如铁。无名的英雄曾在凶兽潮中挥舞此剑，孤身一人。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469411",
+    "slug": "equipment-1469411",
+    "module": "equipment",
+    "name": {
+      "zh": "锐利之心"
+    },
+    "summary": {
+      "zh": "一对长形耳坠。夜色将临未临之际，镶嵌其中的宝石映出如火的余晖。"
+    },
+    "rarity": 5,
+    "slot": "headwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469511",
+    "slug": "equipment-1469511",
+    "module": "equipment",
+    "name": {
+      "zh": "英勇守望"
+    },
+    "summary": {
+      "zh": "一枚宽面宝戒，佩戒之人曾立誓效忠至最后一刻。而后来者皆知，其终于践行此誓。"
+    },
+    "rarity": 5,
+    "slot": "handwear",
+    "updatedAt": "trovebbs-v3217420"
+  },
+  {
+    "id": "equipment-1469611",
+    "slug": "equipment-1469611",
+    "module": "equipment",
+    "name": {
+      "zh": "凌空"
+    },
+    "summary": {
+      "zh": "一柄长剑，握柄较剑身更显光滑，皆因持剑之人十年如一日地挥舞。"
+    },
+    "rarity": 5,
+    "slot": "weapon",
+    "updatedAt": "trovebbs-v3217420"
+  }
+]
