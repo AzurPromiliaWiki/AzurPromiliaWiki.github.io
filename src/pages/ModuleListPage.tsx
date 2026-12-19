@@ -1,34 +1,283 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
-import { FilterBar, type ViewMode } from '@/components/wiki/FilterBar'
+import { EntryCard } from '@/components/wiki/EntryCard'
+import { FilterBar, type FilterControl, type ViewMode } from '@/components/wiki/FilterBar'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
 import { getModuleDefinition } from '@/data'
-import { resolveLocalizedText } from '@/i18n'
-import type { WikiModuleKey } from '@/types/wiki'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
+import type {
+  ElementKey,
+  EquipmentSlotKey,
+  HomesteadRoleKey,
+  ItemCategoryKey,
+  KiboStageKey,
+  ProfessionKey,
+  WikiModuleKey,
+} from '@/types/wiki'
+
+const PAGE_SIZE = 60
 
 interface ModuleListPageProps {
   module: WikiModuleKey
 }
 
-export function ModuleListPage({ module }: ModuleListPageProps) {
-  const { locale, t, localePath } = useI18n()
+function ModuleListContent({ module }: ModuleListPageProps) {
+  const { locale, t } = useI18n()
   const [query, setQuery] = useState('')
   const [viewMode, setViewMode] = useState<ViewMode>('grid')
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
+
+  // Module-specific filter states
+  const [elementFilter, setElementFilter] = useState('')
+  const [professionFilter, setProfessionFilter] = useState('')
+  const [rarityFilter, setRarityFilter] = useState('')
+  const [stageFilter, setStageFilter] = useState('')
+  const [homesteadFilter, setHomesteadFilter] = useState('')
+  const [slotFilter, setSlotFilter] = useState('')
+  const [categoryFilter, setCategoryFilter] = useState('')
 
   const definition = getModuleDefinition(module)
   const copy = t.modules[module]
 
+  const resetFilters = () => {
+    setQuery('')
+    setElementFilter('')
+    setProfessionFilter('')
+    setRarityFilter('')
+    setStageFilter('')
+    setHomesteadFilter('')
+    setSlotFilter('')
+    setCategoryFilter('')
+    setVisibleCount(PAGE_SIZE)
+  }
+
+  const hasActiveFilters = Boolean(
+    query.trim() ||
+      elementFilter ||
+      professionFilter ||
+      rarityFilter ||
+      stageFilter ||
+      homesteadFilter ||
+      slotFilter ||
+      categoryFilter,
+  )
+
+  const filters = useMemo<FilterControl[]>(() => {
+    const entries = definition.entries
+    const controls: FilterControl[] = []
+
+    if (module === 'characters') {
+      const elements = new Set<ElementKey>()
+      const professions = new Set<ProfessionKey>()
+      const rarities = new Set<number>()
+      for (const e of entries) {
+        if (e.module !== 'characters') continue
+        e.elements?.forEach((el) => elements.add(el))
+        if (e.profession) professions.add(e.profession)
+        if (e.rarity !== undefined) rarities.add(e.rarity)
+      }
+
+      controls.push({
+        id: 'element',
+        label: t.filters.element,
+        value: elementFilter,
+        options: [...elements].map((el) => ({ value: el, label: t.elements[el] })),
+        onChange: (v) => {
+          setElementFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'profession',
+        label: t.filters.profession,
+        value: professionFilter,
+        options: [...professions].map((p) => ({ value: p, label: t.professions[p] })),
+        onChange: (v) => {
+          setProfessionFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'rarity',
+        label: t.filters.rarity,
+        value: rarityFilter,
+        options: [...rarities]
+          .sort((a, b) => b - a)
+          .map((r) => ({ value: String(r), label: `★${r}` })),
+        onChange: (v) => {
+          setRarityFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+    } else if (module === 'kibo') {
+      const elements = new Set<ElementKey>()
+      const stages = new Set<KiboStageKey>()
+      const roles = new Set<HomesteadRoleKey>()
+      for (const e of entries) {
+        if (e.module !== 'kibo') continue
+        e.elements?.forEach((el) => elements.add(el))
+        if (e.stage) stages.add(e.stage)
+        e.homesteadRoles?.forEach((r) => roles.add(r))
+      }
+
+      controls.push({
+        id: 'element',
+        label: t.filters.element,
+        value: elementFilter,
+        options: [...elements].map((el) => ({ value: el, label: t.elements[el] })),
+        onChange: (v) => {
+          setElementFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'stage',
+        label: t.filters.stage,
+        value: stageFilter,
+        options: [...stages].map((s) => ({ value: s, label: t.kiboStages[s] })),
+        onChange: (v) => {
+          setStageFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'homesteadRole',
+        label: t.filters.homesteadRole,
+        value: homesteadFilter,
+        options: [...roles].map((r) => ({ value: r, label: t.homesteadRoles[r] })),
+        onChange: (v) => {
+          setHomesteadFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+    } else if (module === 'equipment') {
+      const slots = new Set<EquipmentSlotKey>()
+      const rarities = new Set<number>()
+      for (const e of entries) {
+        if (e.module !== 'equipment') continue
+        if (e.slot) slots.add(e.slot)
+        if (e.rarity !== undefined) rarities.add(e.rarity)
+      }
+
+      controls.push({
+        id: 'slot',
+        label: t.filters.slot,
+        value: slotFilter,
+        options: [...slots].map((s) => ({ value: s, label: t.equipmentSlots[s] })),
+        onChange: (v) => {
+          setSlotFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'rarity',
+        label: t.filters.rarity,
+        value: rarityFilter,
+        options: [...rarities]
+          .sort((a, b) => b - a)
+          .map((r) => ({ value: String(r), label: `★${r}` })),
+        onChange: (v) => {
+          setRarityFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+    } else if (module === 'items') {
+      const categories = new Set<ItemCategoryKey>()
+      const rarities = new Set<number>()
+      for (const e of entries) {
+        if (e.module !== 'items') continue
+        if (e.category) categories.add(e.category)
+        if (e.rarity !== undefined) rarities.add(e.rarity)
+      }
+
+      controls.push({
+        id: 'category',
+        label: t.filters.category,
+        value: categoryFilter,
+        options: [...categories]
+          .map((c) => ({ value: c, label: t.itemCategories[c] }))
+          .sort((a, b) => a.label.localeCompare(b.label, locale)),
+        onChange: (v) => {
+          setCategoryFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'rarity',
+        label: t.filters.rarity,
+        value: rarityFilter,
+        options: [...rarities]
+          .sort((a, b) => b - a)
+          .map((r) => ({ value: String(r), label: `★${r}` })),
+        onChange: (v) => {
+          setRarityFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+    }
+
+    return controls
+  }, [
+    categoryFilter,
+    definition.entries,
+    elementFilter,
+    homesteadFilter,
+    locale,
+    module,
+    professionFilter,
+    rarityFilter,
+    slotFilter,
+    stageFilter,
+    t,
+  ])
+
   const filteredEntries = useMemo(() => {
     const trimmed = query.trim().toLowerCase()
-    if (!trimmed) return definition.entries
     return definition.entries.filter((entry) => {
-      const name = resolveLocalizedText(entry.name, locale).toLowerCase()
-      const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
-      return name.includes(trimmed) || summary.includes(trimmed)
+      if (trimmed) {
+        const name = resolveLocalizedText(entry.name, locale).toLowerCase()
+        const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
+        if (!name.includes(trimmed) && !summary.includes(trimmed)) {
+          return false
+        }
+      }
+
+      if (entry.module === 'characters') {
+        if (elementFilter && !entry.elements?.includes(elementFilter as ElementKey)) return false
+        if (professionFilter && entry.profession !== professionFilter) return false
+        if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
+      } else if (entry.module === 'kibo') {
+        if (elementFilter && !entry.elements?.includes(elementFilter as ElementKey)) return false
+        if (stageFilter && entry.stage !== stageFilter) return false
+        if (homesteadFilter && !entry.homesteadRoles?.includes(homesteadFilter as HomesteadRoleKey)) {
+          return false
+        }
+      } else if (entry.module === 'equipment') {
+        if (slotFilter && entry.slot !== slotFilter) return false
+        if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
+      } else if (entry.module === 'items') {
+        if (categoryFilter && entry.category !== categoryFilter) return false
+        if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
+      }
+
+      return true
     })
-  }, [definition.entries, locale, query])
+  }, [
+    categoryFilter,
+    definition.entries,
+    elementFilter,
+    homesteadFilter,
+    locale,
+    professionFilter,
+    query,
+    rarityFilter,
+    slotFilter,
+    stageFilter,
+  ])
+
+  const displayedEntries = filteredEntries.slice(0, visibleCount)
+  const remaining = filteredEntries.length - displayedEntries.length
 
   return (
     <div>
@@ -41,8 +290,14 @@ export function ModuleListPage({ module }: ModuleListPageProps) {
 
       <FilterBar
         query={query}
-        onQueryChange={setQuery}
+        onQueryChange={(val) => {
+          setQuery(val)
+          setVisibleCount(PAGE_SIZE)
+        }}
         totalCount={filteredEntries.length}
+        filters={filters}
+        hasActiveFilters={hasActiveFilters}
+        onResetFilters={resetFilters}
         supportsViewToggle={definition.supportsViewToggle}
         viewMode={viewMode}
         onViewModeChange={setViewMode}
@@ -50,43 +305,39 @@ export function ModuleListPage({ module }: ModuleListPageProps) {
 
       {filteredEntries.length === 0 ? (
         <EmptyContentState dataFile={definition.dataFile} />
-      ) : viewMode === 'grid' ? (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredEntries.map((entry) => (
-            <Link
-              key={entry.id}
-              to={localePath(`${module}/${entry.slug}`)}
-              className="rounded-2xl border border-slate-200/80 bg-white/80 p-5 shadow-2xs transition hover:border-celestial-300 dark:border-slate-800/80 dark:bg-slate-900/65 dark:hover:border-celestial-500/50"
-            >
-              <h3 className="text-base font-semibold text-slate-900 dark:text-slate-100">
-                {resolveLocalizedText(entry.name, locale)}
-              </h3>
-              <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
-                {resolveLocalizedText(entry.summary, locale)}
-              </p>
-            </Link>
-          ))}
-        </div>
       ) : (
-        <div className="divide-y divide-slate-200/80 overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 dark:divide-slate-800 dark:border-slate-800/80 dark:bg-slate-900/65">
-          {filteredEntries.map((entry) => (
-            <Link
-              key={entry.id}
-              to={localePath(`${module}/${entry.slug}`)}
-              className="flex items-center justify-between gap-4 px-5 py-3.5 transition hover:bg-celestial-50/50 dark:hover:bg-slate-800/60"
-            >
-              <div>
-                <div className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                  {resolveLocalizedText(entry.name, locale)}
-                </div>
-                <div className="text-xs text-slate-500 dark:text-slate-400">
-                  {resolveLocalizedText(entry.summary, locale)}
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <>
+          {viewMode === 'grid' ? (
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {displayedEntries.map((entry) => (
+                <EntryCard key={entry.id} entry={entry} viewMode="grid" />
+              ))}
+            </div>
+          ) : (
+            <div className="divide-y divide-slate-200/80 overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 dark:divide-slate-800 dark:border-slate-800/80 dark:bg-slate-900/65">
+              {displayedEntries.map((entry) => (
+                <EntryCard key={entry.id} entry={entry} viewMode="list" />
+              ))}
+            </div>
+          )}
+
+          {remaining > 0 && (
+            <div className="mt-6 text-center">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+                className="inline-flex items-center justify-center rounded-2xl border border-slate-200/90 bg-white/85 px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-2xs transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-celestial-500/60 dark:hover:text-celestial-300"
+              >
+                {formatMessage(t.filters.loadMore, { remaining })}
+              </button>
+            </div>
+          )}
+        </>
       )}
     </div>
   )
+}
+
+export function ModuleListPage({ module }: ModuleListPageProps) {
+  return <ModuleListContent key={module} module={module} />
 }

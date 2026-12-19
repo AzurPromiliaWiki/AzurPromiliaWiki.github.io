@@ -1,10 +1,30 @@
 import { ArrowLeft, ChevronRight, Layers } from 'lucide-react'
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { resolveLocalizedText } from '@/i18n'
-import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
+import { ITEMS_LIST, KIBO_LIST } from '@/data'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
+import type {
+  AnyWikiEntry,
+  CharacterEntry,
+  EquipmentEntry,
+  ItemEntry,
+  ItemStack,
+  KiboEntry,
+  WikiModuleKey,
+} from '@/types/wiki'
 import { ModuleIcon } from './ModuleIcon'
+import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
+
+function stripUnityRichText(text: string): string {
+  return text
+    .replace(/<img\b[^>]*\/?>/gi, '')
+    .replace(/<\/?(?:color|link|size|b|i)(?:=[^>]*)?>/gi, '')
+    .trim()
+}
+
+const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
+const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 
 interface DetailPageShellProps {
   module: WikiModuleKey
@@ -12,12 +32,815 @@ interface DetailPageShellProps {
   slug?: string
 }
 
-type DetailTab = 'overview' | 'stats' | 'lore'
+interface InfoboxRow {
+  label: string
+  value: ReactNode
+}
+
+interface DetailTabSection {
+  key: string
+  label: string
+  content: ReactNode
+}
+
+function ItemStackList({ items }: { items: ItemStack[] }) {
+  const { locale, localePath } = useI18n()
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {items.map((stack) => {
+        const linked = ITEM_BY_ID.get(stack.itemId)
+        const label = linked ? resolveLocalizedText(linked.name, locale) : stack.itemId
+        const badge = (
+          <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200/90 bg-slate-50/90 px-2 py-0.5 text-xs text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300">
+            <span>{label}</span>
+            <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+              ×{stack.amount.toLocaleString()}
+            </span>
+          </span>
+        )
+        return linked ? (
+          <Link key={`${stack.itemId}-${stack.amount}`} to={localePath(`items/${linked.slug}`)}>
+            {badge}
+          </Link>
+        ) : (
+          <span key={`${stack.itemId}-${stack.amount}`}>{badge}</span>
+        )
+      })}
+    </div>
+  )
+}
+
+function CharacterDetailSections({ entry }: { entry: CharacterEntry }) {
+  const { locale, t } = useI18n()
+  const skills = entry.skills ?? []
+  if (skills.length === 0) {
+    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+  }
+
+  const skillRoleMap = t.skillRoles as Record<string, string>
+
+  return (
+    <div className="space-y-3.5">
+      {skills.map((skill) => {
+        const roleLabel = skillRoleMap[skill.role] ?? skill.role
+        const description = skill.description
+          ? stripUnityRichText(resolveLocalizedText(skill.description, locale))
+          : ''
+
+        return (
+          <div
+            key={skill.id}
+            className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                  {resolveLocalizedText(skill.name, locale)}
+                </h3>
+                <TagPill label={roleLabel} tone="accent" />
+                {skill.element && <ElementBadge element={skill.element} />}
+              </div>
+              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                {skill.cooldownMs !== undefined && skill.cooldownMs > 0 && (
+                  <span>
+                    {t.detail.cooldown}:{' '}
+                    {formatMessage(t.detail.secondsUnit, {
+                      value: Number((skill.cooldownMs / 1000).toFixed(1)),
+                    })}
+                  </span>
+                )}
+                {skill.spCost !== undefined && skill.spCost > 0 && (
+                  <span>
+                    {t.detail.spCost}: {skill.spCost}
+                  </span>
+                )}
+                {skill.maxLevel !== undefined && (
+                  <span>
+                    {t.detail.maxSkillLevel}: Lv.{skill.maxLevel}
+                  </span>
+                )}
+              </div>
+            </div>
+            {description && (
+              <p className="mt-2.5 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+                {description}
+              </p>
+            )}
+          </div>
+        )
+      })}
+    </div>
+  )
+}
+
+function KiboEvolutionSection({ entry }: { entry: KiboEntry }) {
+  const { locale, t, localePath } = useI18n()
+  const evo = entry.evolution
+  const fromKibo = evo?.fromId ? KIBO_BY_ID.get(evo.fromId) : undefined
+  const nextKibos = (evo?.nextIds ?? [])
+    .map((id) => ({ id, kibo: KIBO_BY_ID.get(id) }))
+    .filter((item) => item.id)
+  const starsoulItem = entry.starsoulItemId ? ITEM_BY_ID.get(entry.starsoulItemId) : undefined
+
+  return (
+    <div className="space-y-4">
+      {entry.howToGet && (
+        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            {t.detail.howToGet}
+          </div>
+          <p className="mt-1.5 text-sm text-slate-700 dark:text-slate-200">
+            {resolveLocalizedText(entry.howToGet, locale)}
+          </p>
+        </div>
+      )}
+
+      {evo && (
+        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+          <dl className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
+            {evo.groupName && (
+              <div>
+                <dt className="text-xs text-slate-500 dark:text-slate-400">
+                  {t.detail.evolutionFamily}
+                </dt>
+                <dd className="mt-0.5 font-medium text-slate-800 dark:text-slate-100">
+                  {resolveLocalizedText(evo.groupName, locale)}
+                </dd>
+              </div>
+            )}
+            {evo.levelNeed !== undefined && (
+              <div>
+                <dt className="text-xs text-slate-500 dark:text-slate-400">
+                  {t.detail.evolutionLevel}
+                </dt>
+                <dd className="mt-0.5 font-mono font-medium text-slate-800 dark:text-slate-100">
+                  Lv.{evo.levelNeed}
+                </dd>
+              </div>
+            )}
+            {evo.fromId && (
+              <div>
+                <dt className="text-xs text-slate-500 dark:text-slate-400">
+                  {t.detail.evolvesFrom}
+                </dt>
+                <dd className="mt-1">
+                  {fromKibo ? (
+                    <Link
+                      to={localePath(`kibo/${fromKibo.slug}`)}
+                      className="inline-flex items-center rounded-lg border border-celestial-200/80 bg-celestial-50/70 px-2.5 py-1 text-xs font-semibold text-celestial-700 transition hover:bg-celestial-100 dark:border-celestial-500/30 dark:bg-celestial-500/15 dark:text-celestial-300"
+                    >
+                      {resolveLocalizedText(fromKibo.name, locale)}
+                    </Link>
+                  ) : (
+                    <span className="text-xs text-slate-600 dark:text-slate-300">{evo.fromId}</span>
+                  )}
+                </dd>
+              </div>
+            )}
+            {nextKibos.length > 0 && (
+              <div>
+                <dt className="text-xs text-slate-500 dark:text-slate-400">
+                  {t.detail.evolvesTo}
+                </dt>
+                <dd className="mt-1 flex flex-wrap gap-1.5">
+                  {nextKibos.map(({ id, kibo }) =>
+                    kibo ? (
+                      <Link
+                        key={id}
+                        to={localePath(`kibo/${kibo.slug}`)}
+                        className="inline-flex items-center rounded-lg border border-celestial-200/80 bg-celestial-50/70 px-2.5 py-1 text-xs font-semibold text-celestial-700 transition hover:bg-celestial-100 dark:border-celestial-500/30 dark:bg-celestial-500/15 dark:text-celestial-300"
+                      >
+                        {resolveLocalizedText(kibo.name, locale)}
+                      </Link>
+                    ) : (
+                      <span key={id} className="text-xs text-slate-600 dark:text-slate-300">
+                        {id}
+                      </span>
+                    ),
+                  )}
+                </dd>
+              </div>
+            )}
+          </dl>
+          {evo.items && evo.items.length > 0 && (
+            <div className="mt-3 border-t border-slate-200/70 pt-3 dark:border-slate-800">
+              <div className="mb-1.5 text-xs text-slate-500 dark:text-slate-400">
+                {t.detail.evolutionItems}
+              </div>
+              <ItemStackList items={evo.items} />
+            </div>
+          )}
+        </div>
+      )}
+
+      {(starsoulItem ||
+        entry.innateDnaIds?.length ||
+        entry.specialDnaIds?.length ||
+        entry.recommendedDnaIds?.length) && (
+        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+          <div className="mb-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            {t.detail.dnaSummary}
+          </div>
+          <dl className="grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">
+            {starsoulItem && (
+              <div>
+                <dt className="text-slate-500 dark:text-slate-400">{t.detail.starsoulItem}</dt>
+                <dd className="mt-1">
+                  <Link
+                    to={localePath(`items/${starsoulItem.slug}`)}
+                    className="font-semibold text-celestial-600 hover:underline dark:text-celestial-300"
+                  >
+                    {resolveLocalizedText(starsoulItem.name, locale)}
+                  </Link>
+                </dd>
+              </div>
+            )}
+            {entry.innateDnaIds && entry.innateDnaIds.length > 0 && (
+              <div>
+                <dt className="text-slate-500 dark:text-slate-400">{t.detail.innateDna}</dt>
+                <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+                  {formatMessage(t.detail.dnaCount, { count: entry.innateDnaIds.length })}
+                </dd>
+              </div>
+            )}
+            {entry.specialDnaIds && entry.specialDnaIds.length > 0 && (
+              <div>
+                <dt className="text-slate-500 dark:text-slate-400">{t.detail.specialDna}</dt>
+                <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+                  {formatMessage(t.detail.dnaCount, { count: entry.specialDnaIds.length })}
+                </dd>
+              </div>
+            )}
+            {entry.recommendedDnaIds && entry.recommendedDnaIds.length > 0 && (
+              <div>
+                <dt className="text-slate-500 dark:text-slate-400">{t.detail.recommendedDna}</dt>
+                <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+                  {formatMessage(t.detail.dnaCount, { count: entry.recommendedDnaIds.length })}
+                </dd>
+              </div>
+            )}
+          </dl>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function KiboHomesteadSection({ entry }: { entry: KiboEntry }) {
+  const { t } = useI18n()
+  const hs = entry.homestead
+  if (!hs) {
+    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+  }
+
+  return (
+    <div className="space-y-4">
+      <dl className="grid grid-cols-2 gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 text-xs sm:grid-cols-4 dark:border-slate-800 dark:bg-slate-950/40">
+        {hs.size && (
+          <div>
+            <dt className="text-slate-500 dark:text-slate-400">{t.detail.homesteadSize}</dt>
+            <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+              {t.homesteadSizes[hs.size]}
+            </dd>
+          </div>
+        )}
+        {hs.satiety !== undefined && (
+          <div>
+            <dt className="text-slate-500 dark:text-slate-400">{t.detail.satiety}</dt>
+            <dd className="mt-1 font-mono font-semibold text-slate-800 dark:text-slate-100">
+              {hs.satiety}
+            </dd>
+          </div>
+        )}
+        {hs.moveSpeed !== undefined && (
+          <div>
+            <dt className="text-slate-500 dark:text-slate-400">{t.detail.moveSpeed}</dt>
+            <dd className="mt-1 font-mono font-semibold text-slate-800 dark:text-slate-100">
+              {hs.moveSpeed}
+            </dd>
+          </div>
+        )}
+        {hs.farmExp !== undefined && (
+          <div>
+            <dt className="text-slate-500 dark:text-slate-400">{t.detail.farmExp}</dt>
+            <dd className="mt-1 font-mono font-semibold text-slate-800 dark:text-slate-100">
+              {hs.farmExp}
+            </dd>
+          </div>
+        )}
+      </dl>
+
+      {hs.laborDetails && hs.laborDetails.length > 0 && (
+        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 dark:border-slate-800">
+          <table className="w-full text-left text-xs">
+            <thead className="bg-slate-50/90 text-slate-500 dark:bg-slate-900/80 dark:text-slate-400">
+              <tr>
+                <th className="px-4 py-2.5 font-semibold">{t.detail.homesteadRoles}</th>
+                <th className="px-4 py-2.5 font-semibold">{t.detail.laborScore}</th>
+                <th className="px-4 py-2.5 font-semibold">{t.detail.laborUpper}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200/70 dark:divide-slate-800">
+              {hs.laborDetails.map((detail) => (
+                <tr key={detail.role} className="bg-white/60 dark:bg-slate-950/30">
+                  <td className="px-4 py-2.5 font-medium text-slate-800 dark:text-slate-100">
+                    <TagPill label={t.homesteadRoles[detail.role]} tone="accent" />
+                  </td>
+                  <td className="px-4 py-2.5 font-mono text-slate-700 dark:text-slate-200">
+                    {detail.scoreRange[0]} – {detail.scoreRange[1]}
+                  </td>
+                  <td className="px-4 py-2.5 font-mono text-slate-700 dark:text-slate-200">
+                    {detail.upperRange ? `${detail.upperRange[0]} – ${detail.upperRange[1]}` : '—'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function EquipmentProgressionSection({ entry }: { entry: EquipmentEntry }) {
+  const { locale, t } = useI18n()
+  const levels = entry.upgradeLevels ?? []
+
+  return (
+    <div className="space-y-4">
+      {entry.obtainWay && (
+        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            {t.detail.obtainWay}
+          </div>
+          <p className="mt-1.5 text-sm text-slate-700 dark:text-slate-200">
+            {resolveLocalizedText(entry.obtainWay, locale)}
+          </p>
+        </div>
+      )}
+
+      {levels.length > 0 ? (
+        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 dark:border-slate-800">
+          <table className="w-full text-left text-xs">
+            <thead className="bg-slate-50/90 text-slate-500 dark:bg-slate-900/80 dark:text-slate-400">
+              <tr>
+                <th className="px-3.5 py-2.5 font-semibold">{t.detail.level}</th>
+                <th className="px-3.5 py-2.5 font-semibold">{t.detail.substats}</th>
+                <th className="px-3.5 py-2.5 font-semibold">{t.detail.smeltPoint}</th>
+                <th className="px-3.5 py-2.5 font-semibold">{t.detail.cost}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200/70 dark:divide-slate-800">
+              {levels.map((lvl) => (
+                <tr key={lvl.level} className="bg-white/60 dark:bg-slate-950/30">
+                  <td className="px-3.5 py-2.5 font-mono font-semibold text-slate-800 dark:text-slate-100">
+                    +{lvl.level}
+                  </td>
+                  <td className="px-3.5 py-2.5 font-mono text-slate-700 dark:text-slate-200">
+                    {lvl.entries}
+                  </td>
+                  <td className="px-3.5 py-2.5 font-mono text-slate-700 dark:text-slate-200">
+                    {lvl.smeltPoint}
+                  </td>
+                  <td className="px-3.5 py-2.5">
+                    {lvl.cost && lvl.cost.length > 0 ? <ItemStackList items={lvl.cost} /> : '—'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+      )}
+    </div>
+  )
+}
+
+function ItemLoreSection({ entry }: { entry: ItemEntry }) {
+  const { locale, t } = useI18n()
+  if (!entry.specialDesc && !entry.obtainWay) {
+    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+  }
+
+  return (
+    <div className="space-y-4">
+      {entry.specialDesc && (
+        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            {t.detail.specialDesc}
+          </div>
+          <p className="mt-1.5 text-sm leading-relaxed whitespace-pre-line text-slate-700 dark:text-slate-200">
+            {resolveLocalizedText(entry.specialDesc, locale)}
+          </p>
+        </div>
+      )}
+      {entry.obtainWay && (
+        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            {t.detail.obtainWay}
+          </div>
+          <p className="mt-1.5 text-sm leading-relaxed whitespace-pre-line text-slate-700 dark:text-slate-200">
+            {resolveLocalizedText(entry.obtainWay, locale)}
+          </p>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: AnyWikiEntry }) {
+  const { locale, t, localePath } = useI18n()
+  const moduleText = t.modules[module]
+  const title = resolveLocalizedText(entry.name, locale)
+  const summary = resolveLocalizedText(entry.summary, locale)
+
+  const tabs: DetailTabSection[] = []
+  const infoboxRows: InfoboxRow[] = []
+
+  if (entry.gameId !== undefined) {
+    infoboxRows.push({
+      label: t.detail.gameId,
+      value: <span className="font-mono text-xs">{entry.gameId}</span>,
+    })
+  }
+
+  if (entry.module === 'characters') {
+    if (entry.rarity !== undefined) {
+      infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    }
+    if (entry.elements && entry.elements.length > 0) {
+      infoboxRows.push({
+        label: t.detail.elements,
+        value: (
+          <div className="flex flex-wrap gap-1">
+            {entry.elements.map((el) => (
+              <ElementBadge key={el} element={el} />
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.profession) {
+      infoboxRows.push({
+        label: t.detail.profession,
+        value: <TagPill label={t.professions[entry.profession]} tone="accent" />,
+      })
+    }
+    if (entry.weaponType) {
+      infoboxRows.push({
+        label: t.detail.weaponType,
+        value: t.weaponTypes[entry.weaponType],
+      })
+    }
+    if (entry.faction) {
+      infoboxRows.push({
+        label: t.detail.faction,
+        value: resolveLocalizedText(entry.faction, locale),
+      })
+    }
+    if (entry.swapType) {
+      infoboxRows.push({
+        label: t.detail.swapType,
+        value: t.swapTypes[entry.swapType],
+      })
+    }
+    if (entry.gender) {
+      infoboxRows.push({
+        label: t.detail.gender,
+        value: t.genders[entry.gender],
+      })
+    }
+    if (entry.companionKiboId) {
+      const kibo = KIBO_BY_ID.get(entry.companionKiboId)
+      infoboxRows.push({
+        label: t.detail.companionKibo,
+        value: kibo ? (
+          <Link
+            to={localePath(`kibo/${kibo.slug}`)}
+            className="font-semibold text-celestial-600 hover:underline dark:text-celestial-300"
+          >
+            {resolveLocalizedText(kibo.name, locale)}
+          </Link>
+        ) : (
+          entry.companionKiboId
+        ),
+      })
+    }
+    tabs.push({
+      key: 'skills',
+      label: t.detail.skillsTab,
+      content: <CharacterDetailSections entry={entry} />,
+    })
+  } else if (entry.module === 'kibo') {
+    if (entry.codexNumber !== undefined) {
+      infoboxRows.push({
+        label: t.detail.codexNumber,
+        value: (
+          <span className="font-mono font-semibold">
+            #{String(entry.codexNumber).padStart(3, '0')}
+            {entry.codexSuffix ?? ''}
+          </span>
+        ),
+      })
+    }
+    if (entry.elements && entry.elements.length > 0) {
+      infoboxRows.push({
+        label: t.detail.elements,
+        value: (
+          <div className="flex flex-wrap gap-1">
+            {entry.elements.map((el) => (
+              <ElementBadge key={el} element={el} />
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.stage) {
+      infoboxRows.push({
+        label: t.detail.stage,
+        value: <TagPill label={t.kiboStages[entry.stage]} tone="accent" />,
+      })
+    }
+    if (entry.tier !== undefined) {
+      infoboxRows.push({ label: t.detail.tier, value: `T${entry.tier}` })
+    }
+    if (entry.races && entry.races.length > 0) {
+      infoboxRows.push({
+        label: t.detail.races,
+        value: (
+          <div className="flex flex-wrap gap-1">
+            {entry.races.map((race) => (
+              <TagPill key={race} label={t.kiboRaces[race]} />
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.tags && entry.tags.length > 0) {
+      infoboxRows.push({
+        label: t.detail.tags,
+        value: (
+          <div className="flex flex-wrap gap-1">
+            {entry.tags.map((tag) => (
+              <TagPill key={tag} label={t.kiboTags[tag]} />
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.homesteadRoles && entry.homesteadRoles.length > 0) {
+      infoboxRows.push({
+        label: t.detail.homesteadRoles,
+        value: (
+          <div className="flex flex-wrap gap-1">
+            {entry.homesteadRoles.map((role) => (
+              <TagPill key={role} label={t.homesteadRoles[role]} tone="accent" />
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.catchable !== undefined) {
+      infoboxRows.push({
+        label: t.detail.catchable,
+        value: entry.catchable ? t.detail.yes : t.detail.no,
+      })
+    }
+    if (entry.isMutation !== undefined) {
+      infoboxRows.push({
+        label: t.detail.mutation,
+        value: entry.isMutation ? t.detail.yes : t.detail.no,
+      })
+    }
+
+    tabs.push({
+      key: 'evolution',
+      label: t.detail.evolutionTab,
+      content: <KiboEvolutionSection entry={entry} />,
+    })
+    if (entry.homestead) {
+      tabs.push({
+        key: 'homestead',
+        label: t.detail.homesteadTab,
+        content: <KiboHomesteadSection entry={entry} />,
+      })
+    }
+  } else if (entry.module === 'equipment') {
+    if (entry.rarity !== undefined) {
+      infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    }
+    if (entry.quality) {
+      infoboxRows.push({
+        label: t.detail.quality,
+        value: t.equipmentQualities[entry.quality],
+      })
+    }
+    if (entry.slot) {
+      infoboxRows.push({
+        label: t.detail.slot,
+        value: <TagPill label={t.equipmentSlots[entry.slot]} tone="accent" />,
+      })
+    }
+    if (entry.element) {
+      infoboxRows.push({
+        label: t.detail.elements,
+        value: <ElementBadge element={entry.element} />,
+      })
+    }
+    if (entry.setName) {
+      infoboxRows.push({
+        label: t.detail.set,
+        value: resolveLocalizedText(entry.setName, locale),
+      })
+    }
+    if (entry.maxLevel !== undefined) {
+      infoboxRows.push({
+        label: t.detail.maxLevel,
+        value: <span className="font-mono">+{entry.maxLevel}</span>,
+      })
+    }
+    if (entry.smeltPoint !== undefined) {
+      infoboxRows.push({
+        label: t.detail.smeltPoint,
+        value: <span className="font-mono">{entry.smeltPoint}</span>,
+      })
+    }
+    tabs.push({
+      key: 'progression',
+      label: t.detail.progressionTab,
+      content: <EquipmentProgressionSection entry={entry} />,
+    })
+  } else if (entry.module === 'items') {
+    if (entry.rarity !== undefined) {
+      infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    }
+    if (entry.category) {
+      infoboxRows.push({
+        label: t.detail.category,
+        value: <TagPill label={t.itemCategories[entry.category]} tone="accent" />,
+      })
+    }
+    if (entry.sourceTable) {
+      infoboxRows.push({
+        label: t.detail.sourceTable,
+        value: t.itemSourceTables[entry.sourceTable],
+      })
+    }
+    if (entry.grade !== undefined) {
+      infoboxRows.push({ label: t.detail.grade, value: entry.grade })
+    }
+    if (entry.stackNum !== undefined) {
+      infoboxRows.push({
+        label: t.detail.stackNum,
+        value: <span className="font-mono">{entry.stackNum.toLocaleString()}</span>,
+      })
+    }
+    if (entry.maxNum !== undefined) {
+      infoboxRows.push({
+        label: t.detail.maxNum,
+        value: <span className="font-mono">{entry.maxNum.toLocaleString()}</span>,
+      })
+    }
+    tabs.push({
+      key: 'lore',
+      label: t.detail.loreTab,
+      content: <ItemLoreSection entry={entry} />,
+    })
+  } else if (entry.sections && entry.sections.length > 0) {
+    tabs.push({
+      key: 'overview',
+      label: t.detail.overviewTab,
+      content: (
+        <div className="space-y-5">
+          {entry.sections.map((section) => (
+            <section key={section.id}>
+              <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
+                {resolveLocalizedText(section.heading, locale)}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+                {resolveLocalizedText(section.body, locale)}
+              </p>
+            </section>
+          ))}
+        </div>
+      ),
+    })
+  }
+
+  const [activeTab, setActiveTab] = useState<string>(tabs[0]?.key ?? 'overview')
+  const currentTab = tabs.find((tab) => tab.key === activeTab) ?? tabs[0]
+
+  return (
+    <div className="space-y-6">
+      {/* Breadcrumb */}
+      <nav
+        aria-label="Breadcrumb"
+        className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400"
+      >
+        <Link
+          to={localePath()}
+          className="transition hover:text-celestial-600 dark:hover:text-celestial-300"
+        >
+          {t.nav.home}
+        </Link>
+        <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
+        <Link
+          to={localePath(module)}
+          className="transition hover:text-celestial-600 dark:hover:text-celestial-300"
+        >
+          {moduleText.title}
+        </Link>
+        <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
+        <span className="text-slate-800 dark:text-slate-200">{title}</span>
+      </nav>
+
+      {/* Main Grid: Content + Infobox */}
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="space-y-6 lg:col-span-2">
+          <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+            <div className="flex items-start gap-3.5">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
+                <ModuleIcon module={module} className="h-6 w-6" />
+              </div>
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-xs font-semibold text-celestial-600 dark:text-celestial-400">
+                    {moduleText.category}
+                  </span>
+                  {'rarity' in entry && entry.rarity !== undefined && (
+                    <RarityBadge rarity={entry.rarity} />
+                  )}
+                  {'elements' in entry &&
+                    entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
+                </div>
+                <h1 className="mt-1 text-2xl font-bold text-slate-900 dark:text-slate-50">
+                  {title}
+                </h1>
+              </div>
+            </div>
+            {summary && (
+              <p className="mt-4 text-sm leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+                {summary}
+              </p>
+            )}
+          </div>
+
+          {/* Tabbed Content Slot */}
+          {currentTab && (
+            <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+              <div className="mb-5 flex flex-wrap gap-2 border-b border-slate-200/80 pb-3 dark:border-slate-800">
+                {tabs.map((tab) => (
+                  <button
+                    key={tab.key}
+                    type="button"
+                    onClick={() => setActiveTab(tab.key)}
+                    className={`rounded-xl px-3.5 py-1.5 text-sm font-medium transition ${
+                      currentTab.key === tab.key
+                        ? 'bg-celestial-600 text-white shadow-xs'
+                        : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+              {currentTab.content}
+            </div>
+          )}
+        </div>
+
+        {/* Infobox Sidebar */}
+        <aside className="h-fit rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+          <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase dark:text-slate-100">
+            {t.detail.infoboxTitle}
+          </h2>
+          {infoboxRows.length > 0 ? (
+            <dl className="mt-4 divide-y divide-slate-100 text-sm dark:divide-slate-800/80">
+              {infoboxRows.map((row) => (
+                <div key={row.label} className="flex items-start justify-between gap-3 py-2.5">
+                  <dt className="shrink-0 text-xs font-medium text-slate-500 dark:text-slate-400">
+                    {row.label}
+                  </dt>
+                  <dd className="text-right text-xs font-medium text-slate-800 dark:text-slate-100">
+                    {row.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          ) : (
+            <p className="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
+              {t.detail.noExtraData}
+            </p>
+          )}
+        </aside>
+      </div>
+    </div>
+  )
+}
 
 export function DetailPageShell({ module, entry, slug }: DetailPageShellProps) {
-  const { locale, t, localePath } = useI18n()
-  const [activeTab, setActiveTab] = useState<DetailTab>('overview')
-  const moduleText = t.modules[module]
+  const { t, localePath } = useI18n()
 
   if (!entry) {
     return (
@@ -45,93 +868,5 @@ export function DetailPageShell({ module, entry, slug }: DetailPageShellProps) {
     )
   }
 
-  const title = resolveLocalizedText(entry.name, locale)
-  const summary = resolveLocalizedText(entry.summary, locale)
-
-  const tabs: Array<{ key: DetailTab; label: string }> = [
-    { key: 'overview', label: t.detail.overviewTab },
-    { key: 'stats', label: t.detail.statsTab },
-    { key: 'lore', label: t.detail.loreTab },
-  ]
-
-  return (
-    <div className="space-y-6">
-      {/* Breadcrumb */}
-      <nav
-        aria-label="Breadcrumb"
-        className="flex items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400"
-      >
-        <Link
-          to={localePath()}
-          className="transition hover:text-celestial-600 dark:hover:text-celestial-300"
-        >
-          {t.nav.home}
-        </Link>
-        <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
-        <Link
-          to={localePath(module)}
-          className="transition hover:text-celestial-600 dark:hover:text-celestial-300"
-        >
-          {moduleText.title}
-        </Link>
-        <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
-        <span className="text-slate-800 dark:text-slate-200">{title}</span>
-      </nav>
-
-      {/* Main Grid: Content + Infobox */}
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-        <div className="space-y-6 lg:col-span-2">
-          <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
-                <ModuleIcon module={module} className="h-5 w-5" />
-              </div>
-              <div>
-                <span className="text-xs font-semibold text-celestial-600 dark:text-celestial-400">
-                  {moduleText.category}
-                </span>
-                <h1 className="text-2xl font-bold text-slate-900 dark:text-slate-50">{title}</h1>
-              </div>
-            </div>
-            {summary && (
-              <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                {summary}
-              </p>
-            )}
-          </div>
-
-          {/* Tabbed Content Slot */}
-          <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-            <div className="mb-5 flex gap-2 border-b border-slate-200/80 pb-3 dark:border-slate-800">
-              {tabs.map((tab) => (
-                <button
-                  key={tab.key}
-                  type="button"
-                  onClick={() => setActiveTab(tab.key)}
-                  className={`rounded-xl px-3.5 py-1.5 text-sm font-medium transition ${
-                    activeTab === tab.key
-                      ? 'bg-celestial-600 text-white shadow-xs'
-                      : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-            <p className="text-sm text-slate-500 dark:text-slate-400">{t.empty.description}</p>
-          </div>
-        </div>
-
-        {/* Infobox Sidebar */}
-        <aside className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-          <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase dark:text-slate-100">
-            {t.detail.infoboxTitle}
-          </h2>
-          <p className="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
-            {t.detail.infoboxEmpty}
-          </p>
-        </aside>
-      </div>
-    </div>
-  )
+  return <DetailPageContent key={entry.id} module={module} entry={entry} />
 }
