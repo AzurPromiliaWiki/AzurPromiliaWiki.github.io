@@ -97,7 +97,7 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
                     </div>
                   </div>
 
-                  {desc && <p className="muted pre-line" style={{ fontSize: 13 }}>{desc}</p>}
+                  {desc && <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{desc}</p>}
 
                   {showLevels && (
                     <details className="md-accordion">
@@ -231,7 +231,7 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
                       <TagPill label={roleLabels[skill.role] ?? skill.role} tone="accent" />
                       {skill.element && <ElementBadge element={skill.element} />}
                     </div>
-                    {desc && <p className="muted pre-line" style={{ fontSize: 13 }}>{desc}</p>}
+                    {desc && <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{desc}</p>}
                     {skill.values && skill.values.length > 0 && (
                       <div className="mono muted" style={{ fontSize: 12 }}>
                         {skill.values.join(' / ')}
@@ -263,7 +263,7 @@ function DnaGroupSection({
   return (
     <section className="stack-sm">
       <div className="row-between">
-        <h3 style={{ fontSize: 15 }}>{title}</h3>
+        <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{title}</h3>
         <span className="muted mono" style={{ fontSize: 12 }}>
           {formatMessage(t.detail.dnaCount, { count: items.length })}
         </span>
@@ -287,7 +287,7 @@ function DnaGroupSection({
                       style={{ width: 20, height: 20, objectFit: 'contain', flexShrink: 0 }}
                     />
                   )}
-                  <strong style={{ fontSize: 13 }}>{resolveLocalizedText(dna.name, locale)}</strong>
+                  <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(dna.name, locale)}</strong>
                   {dna.element && <ElementBadge element={dna.element} />}
                 </div>
                 <div className="row" style={{ gap: 4, flexShrink: 0 }}>
@@ -306,7 +306,7 @@ function DnaGroupSection({
                   <span className="muted mono" style={{ fontSize: 11 }}>#{dna.talentDnaType}</span>
                 )}
                 {dna.evoDnaId !== undefined && (
-                  <span className="muted" style={{ fontSize: 11 }}>
+                  <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
                     {t.detail.kiboDnaEvolvesTo}:{' '}
                     <strong>{evoTarget ? resolveLocalizedText(evoTarget.name, locale) : `#${dna.evoDnaId}`}</strong>
                   </span>
@@ -315,7 +315,7 @@ function DnaGroupSection({
               {desc && <p className="muted pre-line" style={{ fontSize: 12, lineHeight: 1.55 }}>{desc}</p>}
               {fruitItem && (
                 <div className="row" style={{ gap: 6 }}>
-                  <span className="muted" style={{ fontSize: 11 }}>{t.detail.kiboDnaFruit}:</span>
+                  <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.kiboDnaFruit}:</span>
                   <ItemPill item={fruitItem} />
                 </div>
               )}
@@ -489,7 +489,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
               >
                 <strong>{resolveLocalizedText(link.characterName, locale)}</strong>
                 {link.unlockDesc && (
-                  <span className="muted" style={{ fontSize: 11 }}>
+                  <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
                     · {resolveLocalizedText(link.unlockDesc, locale)}
                   </span>
                 )}
@@ -502,7 +502,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
       {entry.sourceSummary && (
         <div className="surface-sub stack-sm" style={{ gap: 6 }}>
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboSourceCounts}</div>
-          <div className="grid-4" style={{ fontSize: 13 }}>
+          <div className="grid-4" style={{ fontSize: 14, lineHeight: '20px' }}>
             <div>
               <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboWildSpawns}</div>
               <strong className="mono">{entry.sourceSummary.wildCount}</strong>
@@ -577,15 +577,15 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
                   />
                 )}
                 <div className="stack-sm" style={{ gap: 2 }}>
-                  <strong style={{ fontSize: 13 }}>{resolveLocalizedText(egg.name, locale)}</strong>
-                  <div className="row muted" style={{ gap: 6, fontSize: 11 }}>
+                  <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(egg.name, locale)}</strong>
+                  <div className="row muted" style={{ gap: 6, fontSize: 12, lineHeight: '16px' }}>
                     {egg.rarity !== undefined && <RarityPill rarity={egg.rarity} />}
                     {egg.hatchSeconds !== undefined && (
                       <span>{t.detail.kiboHatchTime}: {formatDuration(egg.hatchSeconds, t)}</span>
                     )}
                   </div>
                   {egg.specialDesc && (
-                    <span className="muted" style={{ fontSize: 11 }}>
+                    <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
                       {resolveLocalizedText(egg.specialDesc, locale)}
                     </span>
                   )}
@@ -597,7 +597,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
                         {egg.probWeights.map((pw) => {
                           const qLabel = qLabels[String(pw.tier)] ?? formatMessage(t.detail.kiboTierLabel, { tier: pw.tier })
                           return (
-                            <span key={pw.tier} className="md-pill" style={{ fontSize: 10 }}>
+                            <span key={pw.tier} className="md-pill" style={{ fontSize: 11, lineHeight: '16px' }}>
                               <span>{qLabel}</span>
                               <span className="mono">{Number(((pw.weight / totalWeight) * 100).toFixed(3))}%</span>
                             </span>
@@ -615,7 +615,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
 
       {evo && (
         <div className="surface-sub stack">
-          <div className="grid-2" style={{ fontSize: 13 }}>
+          <div className="grid-2" style={{ fontSize: 14, lineHeight: '20px' }}>
             {evo.groupName && (
               <div>
                 <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionFamily}</div>
@@ -672,7 +672,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
       {entry.catchInfo && (
         <div className="surface-sub stack-sm">
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboCatchParams}</div>
-          <div className="grid-4" style={{ fontSize: 13 }}>
+          <div className="grid-4" style={{ fontSize: 14, lineHeight: '20px' }}>
             {entry.catchInfo.hp !== undefined && (
               <div>
                 <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboCatchHp}</div>
@@ -727,7 +727,7 @@ export function KiboHomesteadTab({ entry }: KiboSectionProps) {
 
   return (
     <div className="stack">
-      <div className="surface-sub grid-4" style={{ fontSize: 13 }}>
+      <div className="surface-sub grid-4" style={{ fontSize: 14, lineHeight: '20px' }}>
         {hs.size && (
           <div>
             <div className="muted" style={{ fontSize: 12 }}>{t.detail.homesteadSize}</div>
@@ -813,7 +813,7 @@ export function KiboHomesteadTab({ entry }: KiboSectionProps) {
                                     style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
                                   />
                                 )}
-                                <strong style={{ fontSize: 13 }}>
+                                <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>
                                   {resolveLocalizedText(talent.name, locale)}
                                 </strong>
                               </div>
@@ -845,7 +845,7 @@ export function KiboHomesteadTab({ entry }: KiboSectionProps) {
 
       {hs.farmProducts && hs.farmProducts.length > 0 && (
         <div className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.kiboFarmProducts}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboFarmProducts}</h3>
           <div className="table-wrap">
             <table className="md-table">
               <thead>
@@ -1064,7 +1064,7 @@ export function KiboCodexTab({ entry }: KiboSectionProps) {
             {cr.taskChains.map((chain, idx) => (
               <div key={chain[0]?.id ?? idx} className="surface-sub stack-sm" style={{ gap: 6 }}>
                 {chain.map((task) => (
-                  <div key={task.id} className="row-between" style={{ fontSize: 13 }}>
+                  <div key={task.id} className="row-between" style={{ fontSize: 14, lineHeight: '20px' }}>
                     <span>{resolveLocalizedText(task.name, locale)}</span>
                     <span className="md-pill mono" style={{ fontSize: 11 }}>+{task.award} EXP</span>
                   </div>
@@ -1078,7 +1078,7 @@ export function KiboCodexTab({ entry }: KiboSectionProps) {
       {cr.reportRewards && cr.reportRewards.length > 0 && (
         <section className="surface-sub stack-sm" style={{ gap: 6 }}>
           <div className="row-between">
-            <h3 style={{ fontSize: 14 }}>{t.detail.kiboCodexReportRewards}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboCodexReportRewards}</h3>
             {cr.reportTimes !== undefined && (
               <TagPill label={formatMessage(t.detail.kiboCodexReportTimes, { count: cr.reportTimes })} />
             )}

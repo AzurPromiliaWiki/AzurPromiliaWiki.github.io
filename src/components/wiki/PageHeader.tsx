@@ -39,8 +39,8 @@ export function PageHeader({
             <div>
               <span className="md-pill accent">{category}</span>
             </div>
-            <h1 style={{ fontSize: 28, lineHeight: 1.2 }}>{title}</h1>
-            <p className="muted" style={{ fontSize: 14, maxWidth: 680 }}>
+            <h1 style={{ fontSize: 28, lineHeight: '36px', fontWeight: 400 }}>{title}</h1>
+            <p className="muted" style={{ fontSize: 14, lineHeight: '20px', letterSpacing: '0.25px', maxWidth: 680 }}>
               {description}
             </p>
           </div>

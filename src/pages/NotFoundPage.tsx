@@ -12,11 +12,11 @@ export function NotFoundPage() {
       <span className="icon-box" style={{ width: 64, height: 64 }}>
         <Compass size={32} />
       </span>
-      <span className="mono primary-text" style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.1em' }}>
+      <span className="mono primary-text" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500, letterSpacing: '0.1em' }}>
         {t.notFound.code}
       </span>
-      <h1 style={{ fontSize: 28 }}>{t.notFound.title}</h1>
-      <p className="muted" style={{ fontSize: 14, maxWidth: 440 }}>
+      <h1 style={{ fontSize: 28, lineHeight: '36px', fontWeight: 400 }}>{t.notFound.title}</h1>
+      <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 440 }}>
         {t.notFound.description}
       </p>
       <Button variant="filled" onClick={() => navigate(localePath())}>

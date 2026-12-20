@@ -183,8 +183,8 @@ function GachaSourcesBlock({ targetId }: { targetId: string }) {
   return (
     <div className="surface-sub stack-sm">
       <div>
-        <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.gachaSources}</div>
-        <div className="muted" style={{ fontSize: 11 }}>{t.detail.gachaSourcesHint}</div>
+        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>{t.detail.gachaSources}</div>
+        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.gachaSourcesHint}</div>
       </div>
       <div className="row">
         {sources.map((gacha) => {
@@ -213,8 +213,8 @@ function DropSourcesBlock({ refId }: { refId: string }) {
   return (
     <div className="surface-sub stack-sm">
       <div>
-        <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.dropSources}</div>
-        <div className="muted" style={{ fontSize: 11 }}>{t.detail.dropSourcesHint}</div>
+        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>{t.detail.dropSources}</div>
+        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.dropSourcesHint}</div>
       </div>
       <div className="row">
         {sources.map(({ dungeon, stageCodes }) => {
@@ -420,7 +420,7 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
         value: (
           <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>
             {entry.growthStats.map((gs) => (
-              <span key={gs.attrId} className="md-pill" style={{ fontSize: 11 }}>
+              <span key={gs.attrId} className="md-pill" style={{ fontSize: 12, lineHeight: '16px' }}>
                 <StatIcon attrId={gs.attrId} size={13} />
                 <span>{resolveLocalizedText(gs.name, locale)}</span>
                 <span className="mono">{gs.value.toLocaleString()}</span>
@@ -576,7 +576,6 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
             {characterPortraits.length > 1 && (
               <ButtonGroup
                 variant="outlined"
-                size="xs"
                 selection="single"
                 required
                 value={String(portraitIdx)}
@@ -592,7 +591,6 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
             {kiboPortraits.length > 1 && (
               <ButtonGroup
                 variant="outlined"
-                size="xs"
                 selection="single"
                 required
                 value={String(portraitIdx)}
@@ -664,10 +662,10 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
           )}
           <div style={{ minWidth: 0, flex: 1 }}>
             <div className="row" style={{ gap: 8 }}>
-              <span className="primary-text" style={{ fontSize: 12, fontWeight: 600 }}>{moduleText.category}</span>
+              <span className="primary-text" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500, letterSpacing: '0.5px' }}>{moduleText.category}</span>
               {'elements' in entry && entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
             </div>
-            <h1 style={{ fontSize: 26, marginTop: 4 }}>{title}</h1>
+            <h1 style={{ fontSize: 28, lineHeight: '36px', fontWeight: 400, marginTop: 4 }}>{title}</h1>
           </div>
         </div>
 
@@ -705,8 +703,8 @@ export function DetailPageShell({ module, entry, slug, tab }: DetailPageShellPro
         <span className="icon-box" style={{ width: 56, height: 56 }}>
           <Layers size={28} />
         </span>
-        <h1 style={{ fontSize: 22 }}>{t.detail.notFoundTitle}</h1>
-        <p className="muted" style={{ fontSize: 14, maxWidth: 440 }}>
+        <h1 style={{ fontSize: 22, lineHeight: '28px', fontWeight: 400 }}>{t.detail.notFoundTitle}</h1>
+        <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 440 }}>
           {t.detail.notFoundDescription}{slug ? ` (${slug})` : ''}
         </p>
         <Button variant="filled" onClick={() => navigate(localePath(module))}>

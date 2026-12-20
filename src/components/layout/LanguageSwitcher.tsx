@@ -13,7 +13,6 @@ export function LanguageSwitcher() {
     <>
       <Button
         variant="text"
-        size="xs"
         aria-label={t.header.languageLabel}
         onClick={(e) => {
           setAnchorEl(e.currentTarget)
@@ -21,7 +20,7 @@ export function LanguageSwitcher() {
         }}
       >
         <span className="row-nowrap" style={{ gap: 6 }}>
-          <Globe size={16} />
+          <Globe size={18} />
           <span className="hide-xs">{LOCALE_META[locale].nativeLabel}</span>
           <span className="show-xs">{LOCALE_META[locale].shortLabel}</span>
         </span>

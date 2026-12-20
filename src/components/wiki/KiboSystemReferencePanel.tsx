@@ -30,7 +30,7 @@ export function KiboSystemReferencePanel() {
       <div className="md-accordion-body stack-lg">
         {/* 1. Favorability */}
         <section className="stack-sm">
-          <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysFavorability}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysFavorability}</h3>
           <div className="table-wrap">
             <table className="md-table">
               <thead>
@@ -50,7 +50,7 @@ export function KiboSystemReferencePanel() {
                     <td>
                       <div className="row" style={{ gap: 4 }}>
                         {row.heroBonuses?.map((b) => (
-                          <span key={b.attrId} className="md-pill" style={{ fontSize: 11 }}>
+                          <span key={b.attrId} className="md-pill" style={{ fontSize: 12, lineHeight: '16px' }}>
                             <StatIcon attrId={b.attrId} size={12} />
                             <span>{resolveLocalizedText(b.name, locale)}</span>
                             <span className="mono">+{b.value.toLocaleString()}</span>
@@ -67,7 +67,7 @@ export function KiboSystemReferencePanel() {
 
         {/* 2. DNA Chains */}
         <section className="stack-sm">
-          <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysDnaLinks}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysDnaLinks}</h3>
           <div className="row" style={{ gap: 8 }}>
             {sys.dnaLinks.map((link) => (
               <span key={link.id} className="md-pill accent">
@@ -80,7 +80,7 @@ export function KiboSystemReferencePanel() {
 
         {/* 3. Grades */}
         <section className="stack-sm">
-          <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysGrades}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysGrades}</h3>
           <div className="row" style={{ gap: 8 }}>
             {sys.grades.map((g) => (
               <div key={g.grade} className="surface-sub row" style={{ padding: '6px 10px', gap: 6 }}>
@@ -99,7 +99,7 @@ export function KiboSystemReferencePanel() {
         {/* 4. Egg Sizes & Catch Cards */}
         <div className="grid-2" style={{ gap: 16 }}>
           <section className="stack-sm">
-            <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysEggSizes}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysEggSizes}</h3>
             <div className="table-wrap">
               <table className="md-table">
                 <tbody>
@@ -117,7 +117,7 @@ export function KiboSystemReferencePanel() {
           </section>
 
           <section className="stack-sm">
-            <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysCatchCards}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysCatchCards}</h3>
             <div className="table-wrap">
               <table className="md-table">
                 <tbody>
@@ -135,7 +135,7 @@ export function KiboSystemReferencePanel() {
 
         {/* 5. Training Costs */}
         <section className="stack-sm">
-          <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysTrainCosts}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysTrainCosts}</h3>
           <div className="table-wrap">
             <table className="md-table">
               <thead>
@@ -160,7 +160,7 @@ export function KiboSystemReferencePanel() {
 
         {/* 6. Star Colors */}
         <section className="stack-sm">
-          <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysStarColors}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysStarColors}</h3>
           <div className="row" style={{ gap: 8 }}>
             {sys.starColors.map((sc) => {
               const c1 = parseRgb(sc.colorRgb1)
@@ -188,7 +188,7 @@ export function KiboSystemReferencePanel() {
 
         {/* 7. Character Bond Rewards */}
         <section className="stack-sm">
-          <h3 style={{ fontSize: 14 }}>{t.detail.kiboSysCharRewards}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysCharRewards}</h3>
           <div className="table-wrap">
             <table className="md-table">
               <tbody>

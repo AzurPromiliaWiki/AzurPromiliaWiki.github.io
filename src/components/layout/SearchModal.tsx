@@ -45,10 +45,9 @@ function SearchModalContent({ onClose }: { onClose: () => void }) {
   }, [activeCategory, allEntries, locale, query])
 
   return (
-    <div className="stack" style={{ minWidth: 'min(540px, 80vw)' }}>
+    <div className="stack" style={{ width: '100%', minWidth: 0 }}>
       <TextField
         variant="outlined"
-        density="compact"
         placeholder={t.search.placeholder}
         value={query}
         onInput={(e) => setQuery(e.detail.value)}
@@ -77,10 +76,10 @@ function SearchModalContent({ onClose }: { onClose: () => void }) {
         {allEntries.length === 0 ? (
           <div className="stack-sm" style={{ alignItems: 'center', padding: '32px 0', textAlign: 'center' }}>
             <Sparkles size={24} />
-            <p className="muted" style={{ fontSize: 13 }}>{t.search.emptyPrompt}</p>
+            <p className="muted" style={{ fontSize: 14, lineHeight: '20px' }}>{t.search.emptyPrompt}</p>
           </div>
         ) : results.length === 0 ? (
-          <p className="muted" style={{ padding: '32px 0', textAlign: 'center', fontSize: 13 }}>
+          <p className="muted" style={{ padding: '32px 0', textAlign: 'center', fontSize: 14, lineHeight: '20px' }}>
             {t.search.noResults}
           </p>
         ) : (
@@ -102,10 +101,10 @@ function SearchModalContent({ onClose }: { onClose: () => void }) {
                   <ModuleIcon module={entry.module} size={18} style={{ flexShrink: 0 }} />
                 )}
                 <div style={{ minWidth: 0, flex: 1 }}>
-                  <div className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>
+                  <div className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500, letterSpacing: '0.1px' }}>
                     {resolveLocalizedText(entry.name, locale)}
                   </div>
-                  <div className="muted truncate" style={{ fontSize: 12 }}>
+                  <div className="muted truncate" style={{ fontSize: 12, lineHeight: '16px', letterSpacing: '0.4px' }}>
                     {resolveLocalizedText(entry.summary, locale)}
                   </div>
                 </div>

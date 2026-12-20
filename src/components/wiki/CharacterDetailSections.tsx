@@ -73,7 +73,7 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
                     <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale)} loading="lazy" style={{ objectFit: 'contain' }} />
                   </div>
                 )}
-                <h3 style={{ fontSize: 14 }}>{resolveLocalizedText(skill.name, locale)}</h3>
+                <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{resolveLocalizedText(skill.name, locale)}</h3>
                 <TagPill label={roleLabel} tone="accent" />
                 {skill.element && <ElementBadge element={skill.element} />}
               </div>
@@ -94,7 +94,7 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
             </div>
 
             {description && (
-              <p className="muted pre-line" style={{ fontSize: 13 }}>{description}</p>
+              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{description}</p>
             )}
 
             {levelsWithData.length > 0 && (
@@ -187,7 +187,7 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
     <div className="stack-lg">
       {talentRanks.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.talentRankTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.talentRankTitle}</h3>
           {talentRanks.map((tr) => (
             <div key={tr.rank} className="surface-sub stack">
               <div className="stack-sm">
@@ -249,14 +249,14 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
 
       {grades.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.resonanceTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.resonanceTitle}</h3>
           {grades.map((grade) => (
             <div key={grade.grade} className="surface-sub stack-sm">
               <div className="row">
                 <TagPill label={formatMessage(t.detail.resonanceTier, { tier: grade.grade })} tone="accent" />
                 <h4 style={{ fontSize: 14 }}>{resolveLocalizedText(grade.title, locale)}</h4>
               </div>
-              <p className="muted pre-line" style={{ fontSize: 13 }}>
+              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>
                 {stripUnityRichText(resolveLocalizedText(grade.description, locale))}
               </p>
               {grade.statBonuses && grade.statBonuses.length > 0 && <StatBonusPills bonuses={grade.statBonuses} />}
@@ -270,7 +270,7 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
 
       {ascensions.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.ascensionTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.ascensionTitle}</h3>
           <div className="table-wrap">
             <table className="md-table">
               <thead>
@@ -330,7 +330,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
     <div className="stack-lg">
       {builds.length > 0 && (
         <section className="stack">
-          <h3 style={{ fontSize: 15 }}>{t.detail.recommendedEquipmentTab}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedEquipmentTab}</h3>
           {builds.map((build) => (
             <div key={build.caseId} className="surface-sub stack-sm">
               <div className="row-between">
@@ -354,12 +354,12 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                         fallback={<ModuleIcon module="equipment" size={20} />}
                       />
                       <div style={{ minWidth: 0, flex: 1 }}>
-                        <div className="truncate" style={{ fontSize: 13, fontWeight: 600 }}>{eqName}</div>
+                        <div className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{eqName}</div>
                         <div className="row" style={{ gap: 6, marginTop: 4 }}>
                           {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
                         </div>
                         {eq.setName && (
-                          <div className="muted truncate" style={{ fontSize: 11, marginTop: 4 }}>
+                          <div className="muted truncate" style={{ fontSize: 12, lineHeight: '16px', marginTop: 4 }}>
                             {resolveLocalizedText(eq.setName, locale)}
                           </div>
                         )}
@@ -375,7 +375,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
 
       {soulessences.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.recommendedSoulessences}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedSoulessences}</h3>
           <div className="grid-2">
             {soulessences.map((se) => {
               const linked = SOULESSENCE_BY_ID.get(se.id)
@@ -388,7 +388,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                     ) : (
                       <Sparkles size={16} />
                     )}
-                    <span className="truncate" style={{ fontSize: 13, fontWeight: 600 }}>{label}</span>
+                    <span className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{label}</span>
                   </div>
                   {se.isPrimary && (
                     <div className="row" style={{ gap: 6 }}>
@@ -411,7 +411,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
 
       {kiboIds.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.recommendedKibo}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedKibo}</h3>
           <div className="grid-2">
             {kiboIds.map((kiboId) => {
               const kibo = KIBO_BY_ID.get(kiboId)
@@ -433,7 +433,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                   <div style={{ minWidth: 0, flex: 1 }}>
                     <div className="row" style={{ gap: 6 }}>
                       {codexLabel && <span className="mono muted" style={{ fontSize: 11 }}>{codexLabel}</span>}
-                      <strong className="truncate" style={{ fontSize: 13 }}>{kiboName}</strong>
+                      <strong className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{kiboName}</strong>
                     </div>
                     {kibo.elements && kibo.elements.length > 0 && (
                       <div className="row" style={{ gap: 4, marginTop: 4 }}>
@@ -468,7 +468,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
     <div className="stack-lg">
       {profile && (
         <section className="surface-sub stack">
-          <div className="grid-2" style={{ fontSize: 13 }}>
+          <div className="grid-2" style={{ fontSize: 14, lineHeight: '20px' }}>
             {profile.birthday && (
               <div>
                 <div className="muted" style={{ fontSize: 12 }}>{t.detail.birthday}</div>
@@ -498,7 +498,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
               <Divider />
               <div className="stack-sm" style={{ gap: 4 }}>
                 <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.characterIntro}</div>
-                <p className="muted pre-line" style={{ fontSize: 13 }}>
+                <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>
                   {resolveLocalizedText(profile.introduction, locale)}
                 </p>
               </div>
@@ -509,7 +509,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
 
       {favoriteGiftIds.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.favoriteGifts}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.favoriteGifts}</h3>
           <div className="row">
             {favoriteGiftIds.map((giftId) => {
               const gift = ITEM_BY_ID.get(giftId)
@@ -522,7 +522,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
 
       {favorability.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.favorabilityTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.favorabilityTitle}</h3>
           <div className="table-wrap">
             <table className="md-table">
               <thead>
@@ -557,14 +557,14 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
 
       {plots.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.plotsTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.plotsTitle}</h3>
           {plots.map((plot) => (
             <div key={plot.id} className="surface-sub stack-sm">
               <div className="row">
                 {plot.code && <TagPill label={plot.code} tone="accent" />}
-                <strong style={{ fontSize: 13 }}>{resolveLocalizedText(plot.title, locale)}</strong>
+                <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(plot.title, locale)}</strong>
               </div>
-              <p className="muted pre-line" style={{ fontSize: 13 }}>{resolveLocalizedText(plot.text, locale)}</p>
+              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(plot.text, locale)}</p>
             </div>
           ))}
         </section>
@@ -572,7 +572,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
 
       {stories.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.storiesTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.storiesTitle}</h3>
           {stories.map((story) => (
             <details key={story.id} className="md-accordion">
               <summary>
@@ -582,7 +582,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
                 </div>
                 <ChevronDown size={16} />
               </summary>
-              <div className="md-accordion-body muted pre-line" style={{ fontSize: 13 }}>
+              <div className="md-accordion-body muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>
                 {resolveLocalizedText(story.text, locale)}
               </div>
             </details>
@@ -592,14 +592,14 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
 
       {voiceLines.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.voiceLinesTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.voiceLinesTitle}</h3>
           {voiceLines.map((voice) => (
             <div key={voice.id} className="surface-sub stack-sm" style={{ gap: 6 }}>
               <div className="row">
-                <strong style={{ fontSize: 13 }}>{resolveLocalizedText(voice.title, locale)}</strong>
+                <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(voice.title, locale)}</strong>
                 {voice.unlockCondition && <TagPill label={resolveLocalizedText(voice.unlockCondition, locale)} />}
               </div>
-              <p className="muted pre-line" style={{ fontSize: 13 }}>{resolveLocalizedText(voice.text, locale)}</p>
+              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(voice.text, locale)}</p>
             </div>
           ))}
         </section>
@@ -624,7 +624,6 @@ export function CharacterOutfitsTab({ entry }: CharacterSectionProps) {
       {outfits.length > 1 && (
         <ButtonGroup
           variant="outlined"
-          size="xs"
           selection="single"
           required
           value={String(selectedIdx)}
@@ -650,11 +649,11 @@ export function CharacterOutfitsTab({ entry }: CharacterSectionProps) {
         )}
         <div className="stack-sm" style={{ padding: 16 }}>
           <div className="row">
-            <h3 style={{ fontSize: 15 }}>{activeName}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{activeName}</h3>
             {active.rarity !== undefined && <RarityPill rarity={active.rarity} />}
           </div>
           {active.description && (
-            <p className="muted pre-line" style={{ fontSize: 13 }}>{resolveLocalizedText(active.description, locale)}</p>
+            <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(active.description, locale)}</p>
           )}
           {active.gachaQuote && (
             <blockquote className="quote-block">
