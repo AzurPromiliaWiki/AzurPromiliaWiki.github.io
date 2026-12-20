@@ -169,6 +169,19 @@ export interface ItemStack {
   amount: number
 }
 
+/** Exact item quantity or [min, max] drop range. */
+export type ItemCount = number | readonly [min: number, max: number]
+
+/** Any Wiki entry with a rarity tier (item, equipment, soulessence, or character). */
+export type RarityEntry = ItemEntry | EquipmentEntry | SoulessenceEntry | CharacterEntry
+
+/** Item (or equipment / soulessence / character) paired with an optional quantity. */
+export interface ItemWithCount {
+  item?: RarityEntry
+  fallbackLabel?: string
+  count?: ItemCount
+}
+
 export type WikiModuleKey =
   | 'characters'
   | 'kibo'

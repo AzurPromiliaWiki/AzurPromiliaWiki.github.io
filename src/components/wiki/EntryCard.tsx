@@ -3,7 +3,7 @@ import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, EQUIPMENT_LIST, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
-import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
+import { ElementBadge, ItemPill, RarityThumb, TagPill } from './WikiBadges'
 
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
@@ -19,9 +19,6 @@ export function EntryCard({ entry }: EntryCardProps) {
   const title = resolveLocalizedText(entry.name, locale)
   const summary = resolveLocalizedText(entry.summary, locale)
   const to = localePath(`${entry.module}/${entry.slug}`)
-  const isCharacter = entry.module === 'characters'
-  const isSoulessence = entry.module === 'soulessences'
-  const isGacha = entry.module === 'gacha'
 
   const previewText = (() => {
     if (entry.module === 'soulessences' && entry.skill) {
@@ -34,29 +31,10 @@ export function EntryCard({ entry }: EntryCardProps) {
     return summary
   })()
 
-  const renderThumbnail = (size: number) => {
-    if (!entry.iconUrl) return null
-    const cover = isCharacter || isSoulessence || isGacha
-    return (
-      <div className="thumb" style={{ width: size, height: size, padding: cover ? 0 : 6 }}>
-        <img
-          src={entry.iconUrl}
-          alt={title}
-          loading="lazy"
-          style={{
-            objectFit: cover ? 'cover' : 'contain',
-            objectPosition: isCharacter ? 'top' : 'center',
-          }}
-        />
-      </div>
-    )
-  }
-
   const renderBadges = () => {
     if (entry.module === 'characters') {
       return (
         <div className="row" style={{ gap: 6 }}>
-          {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           {entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
           {entry.profession && <TagPill label={t.professions[entry.profession]} tone="accent" />}
           {entry.weaponType && <TagPill label={t.weaponTypes[entry.weaponType]} />}
@@ -89,7 +67,6 @@ export function EntryCard({ entry }: EntryCardProps) {
       )
       return (
         <div className="row" style={{ gap: 6 }}>
-          {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           <TagPill
             label={entry.profession ? t.professions[entry.profession] : t.detail.soulessenceProfessionAll}
             tone={entry.profession ? 'accent' : 'neutral'}
@@ -110,7 +87,6 @@ export function EntryCard({ entry }: EntryCardProps) {
     if (entry.module === 'equipment') {
       return (
         <div className="row" style={{ gap: 6 }}>
-          {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           {entry.slot && <TagPill label={t.equipmentSlots[entry.slot]} tone="accent" />}
           {entry.quality && <TagPill label={t.equipmentQualities[entry.quality]} />}
           {entry.setName && <TagPill label={resolveLocalizedText(entry.setName, locale)} />}
@@ -121,7 +97,6 @@ export function EntryCard({ entry }: EntryCardProps) {
     if (entry.module === 'items') {
       return (
         <div className="row" style={{ gap: 6 }}>
-          {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           {entry.category && <TagPill label={t.itemCategories[entry.category]} tone="accent" />}
           {entry.sourceTable === 'currency' && <TagPill label={t.itemSourceTables.currency} />}
         </div>
@@ -169,16 +144,15 @@ export function EntryCard({ entry }: EntryCardProps) {
       const extra = entry.featuredDrops.length - shown.length
       return (
         <div className="row" style={{ gap: 6, marginTop: 8 }}>
-          {shown.map((drop) => {
-            const linked = drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
-            const label = linked ? resolveLocalizedText(linked.name, locale) : drop.refId
-            return (
-              <span key={`${drop.kind}:${drop.refId}`} className="md-pill" style={{ maxWidth: 160 }}>
-                {linked?.iconUrl && <img src={linked.iconUrl} alt={label} loading="lazy" style={{ width: 14, height: 14, objectFit: 'contain' }} />}
-                <span className="truncate">{label}</span>
-              </span>
-            )
-          })}
+          {shown.map((drop) => (
+            <ItemPill
+              key={`${drop.kind}:${drop.refId}`}
+              item={drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)}
+              fallbackLabel={drop.refId}
+              link={false}
+              compact
+            />
+          ))}
           {extra > 0 && <span className="muted" style={{ fontSize: 11 }}>+{extra}</span>}
         </div>
       )
@@ -188,16 +162,15 @@ export function EntryCard({ entry }: EntryCardProps) {
       const extra = entry.featuredTargets.length - shown.length
       return (
         <div className="row" style={{ gap: 6, marginTop: 8 }}>
-          {shown.map((target) => {
-            const linked = target.kind === 'character' ? CHARACTER_BY_ID.get(target.id) : SOULESSENCE_BY_ID.get(target.id)
-            const label = linked ? resolveLocalizedText(linked.name, locale) : target.id
-            return (
-              <span key={target.id} className="md-pill" style={{ maxWidth: 160 }}>
-                {linked?.iconUrl && <img src={linked.iconUrl} alt={label} loading="lazy" style={{ width: 14, height: 14, objectFit: 'cover', borderRadius: 3 }} />}
-                <span className="truncate">★{target.rarity} {label}</span>
-              </span>
-            )
-          })}
+          {shown.map((target) => (
+            <ItemPill
+              key={target.id}
+              item={target.kind === 'character' ? CHARACTER_BY_ID.get(target.id) : SOULESSENCE_BY_ID.get(target.id)}
+              fallbackLabel={target.id}
+              link={false}
+              compact
+            />
+          ))}
           {extra > 0 && <span className="muted" style={{ fontSize: 11 }}>+{extra}</span>}
         </div>
       )
@@ -207,7 +180,7 @@ export function EntryCard({ entry }: EntryCardProps) {
 
   return (
     <Link to={to} className="list-row">
-      {renderThumbnail(44)}
+      {entry.iconUrl && <RarityThumb entry={entry} size={44} />}
       <div style={{ minWidth: 0, flex: 1 }}>
         <div className="row" style={{ gap: 8 }}>
           <strong style={{ fontSize: 14 }}>{title}</strong>

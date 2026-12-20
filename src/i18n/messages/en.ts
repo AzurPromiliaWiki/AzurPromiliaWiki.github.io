@@ -497,6 +497,13 @@ export const en: TranslationSchema = {
     soulMaterial: 'Soul Material',
     mysteryStarSealCard: 'Mystery Star Seal Card',
   },
+  itemRarities: {
+    '1': 'White',
+    '2': 'Green',
+    '3': 'Blue',
+    '4': 'Purple',
+    '5': 'Gold',
+  },
   gachaCategories: {
     limitedCharacter: 'Featured Character',
     limitedSoulessence: 'Featured Soul Essence',

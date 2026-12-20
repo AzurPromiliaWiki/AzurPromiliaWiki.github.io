@@ -497,6 +497,13 @@ export const ja: TranslationSchema = {
     soulMaterial: '霊子素材',
     mysteryStarSealCard: '神秘のステラカード',
   },
+  itemRarities: {
+    '1': '白色',
+    '2': '緑色',
+    '3': '青色',
+    '4': '紫色',
+    '5': '金色',
+  },
   gachaCategories: {
     limitedCharacter: '星弦の観測',
     limitedSoulessence: '絆心の観測',
