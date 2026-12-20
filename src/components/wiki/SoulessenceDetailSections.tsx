@@ -1,5 +1,5 @@
 import { BookOpen, Sparkles } from 'lucide-react'
-import { ButtonGroup, ButtonGroupItem, Divider } from 'material/react'
+import { Chip, Chips, Divider } from 'material/react'
 import { Fragment, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
@@ -72,7 +72,7 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
         <section className="stack">
           <div className="surface-sub stack">
             <div className="row-between">
-              <div className="row-nowrap">
+              <div className="row-nowrap" style={{ minWidth: 0 }}>
                 {skill.iconUrl ? (
                   <div className="thumb" style={{ width: 44, height: 44, padding: 6 }}>
                     <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale)} style={{ objectFit: 'contain' }} />
@@ -82,7 +82,7 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
                     <Sparkles size={20} />
                   </span>
                 )}
-                <div className="stack-sm" style={{ gap: 4 }}>
+                <div className="stack-sm" style={{ gap: 4, minWidth: 0 }}>
                   <h3 style={{ fontSize: 16 }}>{resolveLocalizedText(skill.name, locale)}</h3>
                   <div>
                     <TagPill
@@ -94,24 +94,24 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
               </div>
 
               {ranks.length > 1 && (
-                <ButtonGroup
-                  variant="outlined"
-                  size="xs"
+                <Chips
                   selection="single"
-                  required
+                  selectionRequired
+                  aria-label={t.detail.soulessenceAllRanks}
                   value={String(selectedIdx)}
                   onChange={(e) => {
                     if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
                   }}
+                  style={{ maxWidth: '100%' }}
                 >
                   {ranks.map((rk, idx) => (
-                    <ButtonGroupItem
+                    <Chip
                       key={rk.grade}
                       value={String(idx)}
                       label={formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
                     />
                   ))}
-                </ButtonGroup>
+                </Chips>
               )}
             </div>
 
@@ -212,20 +212,20 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
         <section className="stack">
           <div className="row-between">
             <h3 style={{ fontSize: 15 }}>{t.detail.soulessenceStatLevel}</h3>
-            <ButtonGroup
-              variant="outlined"
-              size="xs"
+            <Chips
               selection="single"
-              required
+              selectionRequired
+              aria-label={t.detail.soulessenceStatLevel}
               value={String(selectedIdx)}
               onChange={(e) => {
                 if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
               }}
+              style={{ maxWidth: '100%' }}
             >
               {stats.map((pt, idx) => (
-                <ButtonGroupItem key={pt.level} value={String(idx)} label={`Lv.${pt.level}`} />
+                <Chip key={pt.level} value={String(idx)} label={`Lv.${pt.level}`} />
               ))}
-            </ButtonGroup>
+            </Chips>
           </div>
 
           <div className="grid-4">
