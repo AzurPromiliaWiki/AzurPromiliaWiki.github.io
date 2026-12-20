@@ -1,11 +1,10 @@
 import { ChevronDown } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { KIBO_LIST, KIBO_SYSTEM } from '@/data'
+import { KIBO_SYSTEM } from '@/data'
+import { KIBO_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
 import { ItemStackList, StatIcon, TagPill } from './WikiBadges'
-
-const KIBO_BY_ID = new Map(KIBO_LIST.map((k) => [k.id, k]))
 
 function parseRgb(raw?: string): string | undefined {
   if (!raw) return undefined

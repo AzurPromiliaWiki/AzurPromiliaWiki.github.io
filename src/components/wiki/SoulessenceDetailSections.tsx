@@ -5,7 +5,8 @@ import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import type { CharacterEntry, CharacterStatBonus, SoulessenceEntry } from '@/types/wiki'
+import type { CharacterEntry, SoulessenceEntry } from '@/types/wiki'
+import { formatStatValue } from './detailTextUtils'
 import { ElementBadge, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 interface SoulessenceSectionProps {
@@ -31,12 +32,6 @@ const RECOMMENDED_CHARS_BY_SE: Map<string, RecommendedCharacterMatch[]> = (() =>
   }
   return map
 })()
-
-function formatSoulessenceStatValue(bonus: CharacterStatBonus): string {
-  return bonus.isRatio
-    ? `${Number((bonus.value / 100).toFixed(2))}%`
-    : bonus.value.toLocaleString()
-}
 
 function renderInterpolatedDescription(template: string, params: string[]) {
   return template.split(/(\{\d+\})/g).map((token, idx) => {
@@ -236,7 +231,7 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
                   <span>{resolveLocalizedText(bonus.name, locale)}{bonus.isRatio ? ' %' : ''}</span>
                 </div>
                 <div className="mono" style={{ fontSize: 22, lineHeight: '28px', fontWeight: 500, marginTop: 4 }}>
-                  {formatSoulessenceStatValue(bonus)}
+                  {formatStatValue(bonus)}
                 </div>
               </div>
             ))}
@@ -263,7 +258,7 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
                     <td className="mono" style={{ fontWeight: 600 }}>Lv.{pt.level}</td>
                     {pt.bonuses.map((bonus) => (
                       <td key={bonus.attrId} className="mono">
-                        {formatSoulessenceStatValue(bonus)}
+                        {formatStatValue(bonus)}
                       </td>
                     ))}
                   </tr>

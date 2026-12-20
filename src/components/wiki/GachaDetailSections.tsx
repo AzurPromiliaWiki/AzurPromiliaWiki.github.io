@@ -1,12 +1,9 @@
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { CHARACTERS, SOULESSENCES_LIST } from '@/data'
+import { CHARACTER_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { GachaEntry, GachaMilestoneReward, GachaPoolTarget } from '@/types/wiki'
 import { ElementBadge, ItemStackList, RarityThumb, TagPill } from './WikiBadges'
-
-const CHARACTER_BY_ID = new Map(CHARACTERS.map((c) => [c.id, c]))
-const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((s) => [s.id, s]))
 
 interface GachaTargetCardProps {
   target: GachaPoolTarget
