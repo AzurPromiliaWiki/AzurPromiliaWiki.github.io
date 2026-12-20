@@ -20,6 +20,7 @@ import {
   type ItemSubPageKey,
 } from '@/data/itemSections'
 import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type {
   DungeonCategoryKey,
@@ -81,6 +82,31 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
     : activeItemSection
       ? t.itemSubPages[activeItemSection.key].description
       : copy.description
+  const seoPath = activeDungeonSection
+    ? `${definition.path}/${activeDungeonSection.path}`
+    : activeItemSection
+      ? `${definition.path}/${activeItemSection.path}`
+      : definition.path
+  const seoTitle = activeDungeonSection || activeItemSection
+    ? `${headerTitle} · ${copy.title}`
+    : copy.title
+  const breadcrumbs = useMemo(() => {
+    const items = [
+      { name: t.site.name, path: '' },
+      { name: copy.title, path: definition.path },
+    ]
+    if (activeDungeonSection || activeItemSection) {
+      items.push({ name: headerTitle, path: seoPath })
+    }
+    return items
+  }, [activeDungeonSection, activeItemSection, copy.title, definition.path, headerTitle, seoPath, t.site.name])
+
+  usePageSeo({
+    title: seoTitle,
+    description: headerDescription,
+    path: seoPath,
+    breadcrumbs,
+  })
 
   const resetFilters = () => {
     setQuery('')

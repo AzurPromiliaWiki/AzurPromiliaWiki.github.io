@@ -2,10 +2,17 @@ import { ArrowLeft, Compass } from 'lucide-react'
 import { Button } from 'material/react'
 import { useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
+import { usePageSeo } from '@/hooks/usePageSeo'
 
 export function NotFoundPage() {
   const { t, localePath } = useI18n()
   const navigate = useNavigate()
+
+  usePageSeo({
+    title: t.notFound.title,
+    description: t.notFound.description,
+    noindex: true,
+  })
 
   return (
     <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '72px 16px' }}>

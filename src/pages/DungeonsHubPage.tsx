@@ -1,14 +1,30 @@
 import { ChevronRight } from 'lucide-react'
+import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
 import { DUNGEONS_LIST } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { usePageSeo } from '@/hooks/usePageSeo'
 import { formatMessage } from '@/i18n'
 
 export function DungeonsHubPage() {
   const { t, localePath } = useI18n()
   const copy = t.modules.dungeons
+  const breadcrumbs = useMemo(
+    () => [
+      { name: t.site.name, path: '' },
+      { name: copy.title, path: 'dungeons' },
+    ],
+    [copy.title, t.site.name],
+  )
+
+  usePageSeo({
+    title: copy.title,
+    description: copy.description,
+    path: 'dungeons',
+    breadcrumbs,
+  })
 
   return (
     <div>
