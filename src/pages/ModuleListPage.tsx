@@ -154,6 +154,50 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           setVisibleCount(PAGE_SIZE)
         },
       })
+    } else if (module === 'soulessences') {
+      const professions = new Set<ProfessionKey>()
+      const rarities = new Set<number>()
+      let hasUniversal = false
+      for (const e of entries) {
+        if (e.module !== 'soulessences') continue
+        if (e.profession) {
+          professions.add(e.profession)
+        } else {
+          hasUniversal = true
+        }
+        if (e.rarity !== undefined) rarities.add(e.rarity)
+      }
+
+      const profOptions: Array<{ value: string; label: string }> = []
+      if (hasUniversal) {
+        profOptions.push({ value: '__universal__', label: t.filters.universalProfession })
+      }
+      for (const p of professions) {
+        profOptions.push({ value: p, label: t.professions[p] })
+      }
+
+      controls.push({
+        id: 'rarity',
+        label: t.filters.rarity,
+        value: rarityFilter,
+        options: [...rarities]
+          .sort((a, b) => b - a)
+          .map((r) => ({ value: String(r), label: `★${r}` })),
+        onChange: (v) => {
+          setRarityFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
+      controls.push({
+        id: 'profession',
+        label: t.filters.profession,
+        value: professionFilter,
+        options: profOptions,
+        onChange: (v) => {
+          setProfessionFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
     } else if (module === 'equipment') {
       const slots = new Set<EquipmentSlotKey>()
       const rarities = new Set<number>()
@@ -269,6 +313,11 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         const name = resolveLocalizedText(entry.name, locale).toLowerCase()
         const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
         let matched = name.includes(trimmed) || summary.includes(trimmed)
+        if (!matched && entry.module === 'soulessences' && entry.skill) {
+          const skillName = resolveLocalizedText(entry.skill.name, locale).toLowerCase()
+          const skillDesc = resolveLocalizedText(entry.skill.description, locale).toLowerCase()
+          matched = skillName.includes(trimmed) || skillDesc.includes(trimmed)
+        }
         if (!matched && entry.module === 'dungeons') {
           matched = entry.stages.some((stage) => {
             if (stage.name && resolveLocalizedText(stage.name, locale).toLowerCase().includes(trimmed)) {
@@ -299,6 +348,13 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         if (elementFilter && !entry.elements?.includes(elementFilter as ElementKey)) return false
         if (stageFilter && entry.stage !== stageFilter) return false
         if (homesteadFilter && !entry.homesteadRoles?.includes(homesteadFilter as HomesteadRoleKey)) {
+          return false
+        }
+      } else if (entry.module === 'soulessences') {
+        if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
+        if (professionFilter === '__universal__') {
+          if (entry.profession !== undefined) return false
+        } else if (professionFilter && entry.profession !== professionFilter) {
           return false
         }
       } else if (entry.module === 'equipment') {

@@ -3,6 +3,7 @@ import {
   BookOpen,
   Castle,
   Compass,
+  Gem,
   History,
   Home,
   Sparkles,
@@ -24,6 +25,8 @@ export function ModuleIcon({ module, ...props }: ModuleIconProps) {
       return <Users {...props} />
     case 'kibo':
       return <Sparkles {...props} />
+    case 'soulessences':
+      return <Gem {...props} />
     case 'equipment':
       return <Swords {...props} />
     case 'items':
