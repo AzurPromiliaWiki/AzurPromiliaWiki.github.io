@@ -194,6 +194,23 @@ export interface BaseWikiEntry {
   updatedAt?: string
 }
 
+export interface CharacterStatBonus {
+  attrId: number
+  attrKey: string
+  name: LocalizedText
+  value: number
+  isRatio?: boolean
+}
+
+export interface CharacterSkillLevel {
+  level: number
+  values?: string[]
+  goldCost?: number
+  items?: ItemStack[]
+  heroLevel?: number
+  heroRank?: number
+}
+
 export interface CharacterSkill {
   id: string
   role: string
@@ -205,6 +222,7 @@ export interface CharacterSkill {
   cooldownMs?: number
   spCost?: number
   maxLevel?: number
+  levels?: CharacterSkillLevel[]
 }
 
 export interface CharacterPortrait {
@@ -219,6 +237,104 @@ export interface CharacterRecommendedEquipmentBuild {
   equipmentIds: string[]
 }
 
+export interface CharacterSoulessenceRecommendation {
+  id: string
+  name: LocalizedText
+  rarity?: number
+  isPrimary?: boolean
+  iconUrl?: string
+}
+
+export interface CharacterGrade {
+  grade: number
+  title: LocalizedText
+  description: LocalizedText
+  quoteTitle?: LocalizedText
+  quoteBody?: LocalizedText
+  quoteTag?: LocalizedText
+  statBonuses?: CharacterStatBonus[]
+}
+
+export interface CharacterAscension {
+  rank: number
+  levelLimit: number
+  coinCost?: number
+  items?: ItemStack[]
+  statBonuses?: CharacterStatBonus[]
+  unlockedSkillId?: string
+}
+
+export interface CharacterTalentNode {
+  runeId: number
+  runeItemId: string
+  coinCost?: number
+  particleCosts?: ItemStack[]
+  statBonuses?: CharacterStatBonus[]
+  skillSlot?: number
+  skillLevelBonus?: number
+}
+
+export interface CharacterTalentRank {
+  rank: number
+  levelLimit: number
+  nodes: CharacterTalentNode[]
+  breakthroughCosts?: ItemStack[]
+  statBonuses?: CharacterStatBonus[]
+}
+
+export interface CharacterProfile {
+  birthday?: LocalizedText
+  race?: LocalizedText
+  introduction?: LocalizedText
+  cv?: {
+    zh?: string
+    ja?: string
+    en?: string
+    kr?: string
+  }
+}
+
+export interface CharacterStory {
+  id: string
+  title: LocalizedText
+  text: LocalizedText
+  unlockCondition?: LocalizedText
+}
+
+export interface CharacterPlotChapter {
+  id: string
+  order: number
+  code?: string
+  title: LocalizedText
+  text: LocalizedText
+  unlockCondition?: LocalizedText
+}
+
+export interface CharacterVoiceLine {
+  id: string
+  title: LocalizedText
+  text: LocalizedText
+  unlockCondition?: LocalizedText
+}
+
+export interface CharacterFavorabilityLevel {
+  level: number
+  info?: LocalizedText
+  statBonuses?: CharacterStatBonus[]
+  rewards?: ItemStack[]
+}
+
+export interface CharacterOutfit {
+  clothingId: string
+  order: number
+  name?: LocalizedText
+  description?: LocalizedText
+  rarity?: number
+  iconUrl?: string
+  splashUrl?: string
+  gachaQuote?: LocalizedText
+}
+
 export interface CharacterEntry extends BaseWikiEntry {
   module: 'characters'
   rarity?: number
@@ -230,10 +346,22 @@ export interface CharacterEntry extends BaseWikiEntry {
   swapType?: CombatSwapType
   gender?: CharacterGender
   companionKiboId?: string
+  recommendedKiboIds?: string[]
   isCollectible?: boolean
+  splashUrl?: string
   skills?: CharacterSkill[]
   portraits?: CharacterPortrait[]
-  recommendedSoulessenceIds?: string[]
+  outfits?: CharacterOutfit[]
+  grades?: CharacterGrade[]
+  ascensions?: CharacterAscension[]
+  talentRanks?: CharacterTalentRank[]
+  profile?: CharacterProfile
+  stories?: CharacterStory[]
+  plots?: CharacterPlotChapter[]
+  voiceLines?: CharacterVoiceLine[]
+  favorability?: CharacterFavorabilityLevel[]
+  favoriteGiftIds?: string[]
+  recommendedSoulessences?: CharacterSoulessenceRecommendation[]
   recommendedEquipment?: CharacterRecommendedEquipmentBuild[]
 }
 

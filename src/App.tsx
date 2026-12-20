@@ -41,7 +41,10 @@ export function App() {
               <Route key={mod.key} path={mod.path}>
                 <Route index element={<ModuleListPage module={mod.key} />} />
                 {mod.supportsDetail && (
-                  <Route path=":slug" element={<ModuleDetailPage module={mod.key} />} />
+                  <>
+                    <Route path=":slug" element={<ModuleDetailPage module={mod.key} />} />
+                    <Route path=":slug/:tab" element={<ModuleDetailPage module={mod.key} />} />
+                  </>
                 )}
               </Route>
             ))}

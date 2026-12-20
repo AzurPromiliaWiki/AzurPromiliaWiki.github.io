@@ -6,7 +6,6 @@ import { DUNGEONS_LIST, EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type {
   AnyWikiEntry,
-  CharacterEntry,
   DungeonDrop,
   DungeonEntry,
   EquipmentEntry,
@@ -15,15 +14,15 @@ import type {
   KiboEntry,
   WikiModuleKey,
 } from '@/types/wiki'
+import {
+  CharacterBuildsTab,
+  CharacterOutfitsTab,
+  CharacterProfileBondTab,
+  CharacterProgressionTab,
+  CharacterSkillsTab,
+} from './CharacterDetailSections'
 import { ModuleIcon } from './ModuleIcon'
 import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
-
-function stripUnityRichText(text: string): string {
-  return text
-    .replace(/<img\b[^>]*\/?>/gi, '')
-    .replace(/<\/?(?:color|link|size|b|i)(?:=[^>]*)?>/gi, '')
-    .trim()
-}
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
@@ -68,6 +67,7 @@ interface DetailPageShellProps {
   module: WikiModuleKey
   entry?: AnyWikiEntry
   slug?: string
+  tab?: string
 }
 
 interface InfoboxRow {
@@ -112,164 +112,6 @@ function ItemStackList({ items }: { items: ItemStack[] }) {
           <span key={`${stack.itemId}-${stack.amount}`}>{badge}</span>
         )
       })}
-    </div>
-  )
-}
-
-function CharacterDetailSections({ entry }: { entry: CharacterEntry }) {
-  const { locale, t } = useI18n()
-  const skills = entry.skills ?? []
-  if (skills.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
-  }
-
-  const skillRoleMap = t.skillRoles as Record<string, string>
-
-  return (
-    <div className="space-y-3.5">
-      {skills.map((skill) => {
-        const roleLabel = skillRoleMap[skill.role] ?? skill.role
-        const description = skill.description
-          ? stripUnityRichText(resolveLocalizedText(skill.description, locale))
-          : ''
-
-        return (
-          <div
-            key={skill.id}
-            className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-          >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2.5">
-                {skill.iconUrl && (
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-700/60 bg-slate-900/90 p-1 shadow-2xs dark:border-slate-700 dark:bg-slate-800">
-                    <img
-                      src={skill.iconUrl}
-                      alt={resolveLocalizedText(skill.name, locale)}
-                      loading="lazy"
-                      className="h-full w-full object-contain"
-                    />
-                  </div>
-                )}
-                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
-                  {resolveLocalizedText(skill.name, locale)}
-                </h3>
-                <TagPill label={roleLabel} tone="accent" />
-                {skill.element && <ElementBadge element={skill.element} />}
-              </div>
-              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-                {skill.cooldownMs !== undefined && skill.cooldownMs > 0 && (
-                  <span>
-                    {t.detail.cooldown}:{' '}
-                    {formatMessage(t.detail.secondsUnit, {
-                      value: Number((skill.cooldownMs / 1000).toFixed(1)),
-                    })}
-                  </span>
-                )}
-                {skill.spCost !== undefined && skill.spCost > 0 && (
-                  <span>
-                    {t.detail.spCost}: {skill.spCost}
-                  </span>
-                )}
-                {skill.maxLevel !== undefined && (
-                  <span>
-                    {t.detail.maxSkillLevel}: Lv.{skill.maxLevel}
-                  </span>
-                )}
-              </div>
-            </div>
-            {description && (
-              <p className="mt-2.5 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
-                {description}
-              </p>
-            )}
-          </div>
-        )
-      })}
-    </div>
-  )
-}
-
-function CharacterRecommendedEquipmentSection({ entry }: { entry: CharacterEntry }) {
-  const { locale, localePath, t } = useI18n()
-  const builds = entry.recommendedEquipment ?? []
-  if (builds.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
-  }
-
-  return (
-    <div className="space-y-4">
-      {builds.map((build) => (
-        <div
-          key={build.caseId}
-          className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-        >
-          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
-              {resolveLocalizedText(build.name, locale)}
-            </h3>
-            <TagPill
-              label={formatMessage(t.detail.recommendedStarSenseLevel, {
-                level: build.recommendedLevel,
-              })}
-              tone="accent"
-            />
-          </div>
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-            {build.equipmentIds.map((eqId) => {
-              const eq = EQUIPMENT_BY_ID.get(eqId)
-              if (!eq) {
-                return (
-                  <div
-                    key={eqId}
-                    className="rounded-xl border border-slate-200/80 bg-white/75 px-3 py-2.5 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-400"
-                  >
-                    {eqId}
-                  </div>
-                )
-              }
-
-              const eqName = resolveLocalizedText(eq.name, locale)
-              return (
-                <Link
-                  key={eqId}
-                  to={localePath(`equipment/${eq.slug}`)}
-                  className="group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 transition hover:border-celestial-300 hover:bg-celestial-50/40 dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-celestial-500/40 dark:hover:bg-celestial-950/30"
-                >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200/80 bg-slate-100/80 p-1 dark:border-slate-700/80 dark:bg-slate-800/80">
-                    {eq.iconUrl ? (
-                      <img
-                        src={eq.iconUrl}
-                        alt={eqName}
-                        loading="lazy"
-                        className="h-full w-full object-contain"
-                      />
-                    ) : (
-                      <ModuleIcon
-                        module="equipment"
-                        className="h-5 w-5 text-slate-400 dark:text-slate-500"
-                      />
-                    )}
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="truncate text-xs font-semibold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
-                      {eqName}
-                    </div>
-                    <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                      {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
-                      {eq.rarity !== undefined && <RarityBadge rarity={eq.rarity} />}
-                    </div>
-                    {eq.setName && (
-                      <div className="mt-1 truncate text-[11px] text-slate-500 dark:text-slate-400">
-                        {resolveLocalizedText(eq.setName, locale)}
-                      </div>
-                    )}
-                  </div>
-                </Link>
-              )
-            })}
-          </div>
-        </div>
-      ))}
     </div>
   )
 }
@@ -774,7 +616,13 @@ function ItemLoreSection({ entry }: { entry: ItemEntry }) {
   )
 }
 
-function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: AnyWikiEntry }) {
+interface DetailPageContentProps {
+  module: WikiModuleKey
+  entry: AnyWikiEntry
+  tab?: string
+}
+
+function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const { locale, t, localePath } = useI18n()
   const moduleText = t.modules[module]
   const title = resolveLocalizedText(entry.name, locale)
@@ -836,6 +684,18 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
         value: t.genders[entry.gender],
       })
     }
+    if (entry.profile?.race) {
+      infoboxRows.push({
+        label: t.detail.race,
+        value: resolveLocalizedText(entry.profile.race, locale),
+      })
+    }
+    if (entry.profile?.birthday) {
+      infoboxRows.push({
+        label: t.detail.birthday,
+        value: resolveLocalizedText(entry.profile.birthday, locale),
+      })
+    }
     if (entry.companionKiboId) {
       const kibo = KIBO_BY_ID.get(entry.companionKiboId)
       infoboxRows.push({
@@ -855,13 +715,48 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
     tabs.push({
       key: 'skills',
       label: t.detail.skillsTab,
-      content: <CharacterDetailSections entry={entry} />,
+      content: <CharacterSkillsTab entry={entry} />,
     })
-    if (entry.recommendedEquipment && entry.recommendedEquipment.length > 0) {
+    if (
+      (entry.grades && entry.grades.length > 0) ||
+      (entry.ascensions && entry.ascensions.length > 0) ||
+      (entry.talentRanks && entry.talentRanks.length > 0)
+    ) {
       tabs.push({
-        key: 'recommended-equipment',
-        label: t.detail.recommendedEquipmentTab,
-        content: <CharacterRecommendedEquipmentSection entry={entry} />,
+        key: 'progression',
+        label: t.detail.resonanceAscensionTab,
+        content: <CharacterProgressionTab entry={entry} />,
+      })
+    }
+    if (
+      (entry.recommendedEquipment && entry.recommendedEquipment.length > 0) ||
+      (entry.recommendedSoulessences && entry.recommendedSoulessences.length > 0) ||
+      (entry.recommendedKiboIds && entry.recommendedKiboIds.length > 0)
+    ) {
+      tabs.push({
+        key: 'builds',
+        label: t.detail.buildsTab,
+        content: <CharacterBuildsTab entry={entry} />,
+      })
+    }
+    if (
+      entry.profile ||
+      (entry.stories && entry.stories.length > 0) ||
+      (entry.plots && entry.plots.length > 0) ||
+      (entry.voiceLines && entry.voiceLines.length > 0) ||
+      (entry.favorability && entry.favorability.length > 0)
+    ) {
+      tabs.push({
+        key: 'profile-bond',
+        label: t.detail.profileBondTab,
+        content: <CharacterProfileBondTab entry={entry} />,
+      })
+    }
+    if (entry.outfits && entry.outfits.length > 0) {
+      tabs.push({
+        key: 'outfits',
+        label: t.detail.outfitsTab,
+        content: <CharacterOutfitsTab entry={entry} />,
       })
     }
   } else if (entry.module === 'kibo') {
@@ -1073,12 +968,85 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
       label: t.detail.stagesTab,
       content: <DungeonStagesSection entry={entry} />,
     })
-  } else if (entry.sections && entry.sections.length > 0) {
-    tabs.push({
-      key: 'overview',
-      label: t.detail.overviewTab,
-      content: (
-        <div className="space-y-5">
+  }
+
+  const [portraitIdx, setPortraitIdx] = useState(0)
+  const characterPortraits = entry.module === 'characters' ? (entry.portraits ?? []) : []
+  const activePortraitUrl =
+    characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
+  const isCharacter = entry.module === 'characters'
+
+  const overviewContent = (
+    <div className="space-y-6">
+      <div className="flex flex-col gap-6 md:flex-row md:items-start">
+        {activePortraitUrl && (
+          <div className="shrink-0">
+            <div
+              className={`mx-auto flex items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
+                isCharacter
+                  ? 'aspect-square w-44 bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
+                  : 'h-32 w-32 bg-slate-100/80 p-3 dark:bg-slate-800/80'
+              }`}
+            >
+              <img
+                src={activePortraitUrl}
+                alt={title}
+                className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+              />
+            </div>
+            {characterPortraits.length > 1 && (
+              <div className="mt-2.5 flex justify-center gap-1.5">
+                {characterPortraits.map((portrait, idx) => (
+                  <button
+                    key={portrait.clothingId}
+                    type="button"
+                    onClick={() => setPortraitIdx(idx)}
+                    className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition ${
+                      idx === portraitIdx
+                        ? 'bg-celestial-600 text-white'
+                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
+                    }`}
+                  >
+                    #{idx + 1}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+        <div className="min-w-0 flex-1 space-y-5">
+          {summary && (
+            <p className="text-sm leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+              {summary}
+            </p>
+          )}
+          {infoboxRows.length > 0 && (
+            <div>
+              <h2 className="text-xs font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+                {t.detail.infoboxTitle}
+              </h2>
+              <dl className="mt-2.5 grid grid-cols-1 gap-x-8 sm:grid-cols-2">
+                {infoboxRows.map((row) => (
+                  <div
+                    key={row.label}
+                    className="flex items-start justify-between gap-3 border-b border-slate-100 py-2.5 dark:border-slate-800/80"
+                  >
+                    <dt className="shrink-0 text-xs font-medium text-slate-500 dark:text-slate-400">
+                      {row.label}
+                    </dt>
+                    <dd className="text-right text-xs font-medium text-slate-800 dark:text-slate-100">
+                      {row.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {'sections' in entry && entry.sections && entry.sections.length > 0 && (
+        <div className="space-y-5 border-t border-slate-200/80 pt-5 dark:border-slate-800">
           {entry.sections.map((section) => (
             <section key={section.id}>
               <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
@@ -1090,17 +1058,20 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
             </section>
           ))}
         </div>
-      ),
-    })
-  }
+      )}
+    </div>
+  )
 
-  const [activeTab, setActiveTab] = useState<string>(tabs[0]?.key ?? 'overview')
-  const [portraitIdx, setPortraitIdx] = useState(0)
-  const currentTab = tabs.find((tab) => tab.key === activeTab) ?? tabs[0]
-  const characterPortraits = entry.module === 'characters' ? (entry.portraits ?? []) : []
-  const activePortraitUrl =
-    characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
-  const isCharacter = entry.module === 'characters'
+  const allTabs: DetailTabSection[] = [
+    {
+      key: 'overview',
+      label: t.detail.overviewTab,
+      content: overviewContent,
+    },
+    ...tabs,
+  ]
+
+  const currentTab = (tab ? allTabs.find((item) => item.key === tab) : undefined) ?? allTabs[0]
 
   return (
     <div className="space-y-6">
@@ -1126,142 +1097,81 @@ function DetailPageContent({ module, entry }: { module: WikiModuleKey; entry: An
         <span className="text-slate-800 dark:text-slate-200">{title}</span>
       </nav>
 
-      {/* Main Grid: Content + Infobox */}
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-        <div className="space-y-6 lg:col-span-2">
-          <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-            <div className="flex items-start gap-4">
-              {entry.iconUrl ? (
-                <div
-                  className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-                    isCharacter
-                      ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
-                      : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
-                  }`}
-                >
-                  <img
-                    src={entry.iconUrl}
-                    alt={title}
-                    className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
-                  />
-                </div>
-              ) : (
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
-                  <ModuleIcon module={module} className="h-6 w-6" />
-                </div>
-              )}
-              <div className="min-w-0 flex-1">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs font-semibold text-celestial-600 dark:text-celestial-400">
-                    {moduleText.category}
-                  </span>
-                  {'rarity' in entry && entry.rarity !== undefined && (
-                    <RarityBadge rarity={entry.rarity} />
-                  )}
-                  {'elements' in entry &&
-                    entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
-                </div>
-                <h1 className="mt-1 text-2xl font-bold text-slate-900 dark:text-slate-50">
-                  {title}
-                </h1>
-              </div>
+      {/* Header + Tabs Card */}
+      <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+        <div className="flex items-start gap-4">
+          {entry.iconUrl ? (
+            <div
+              className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
+                isCharacter
+                  ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
+                  : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
+              }`}
+            >
+              <img
+                src={entry.iconUrl}
+                alt={title}
+                className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+              />
             </div>
-            {summary && (
-              <p className="mt-4 text-sm leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
-                {summary}
-              </p>
-            )}
-          </div>
-
-          {/* Tabbed Content Slot */}
-          {currentTab && (
-            <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-              <div className="mb-5 flex flex-wrap gap-2 border-b border-slate-200/80 pb-3 dark:border-slate-800">
-                {tabs.map((tab) => (
-                  <button
-                    key={tab.key}
-                    type="button"
-                    onClick={() => setActiveTab(tab.key)}
-                    className={`rounded-xl px-3.5 py-1.5 text-sm font-medium transition ${
-                      currentTab.key === tab.key
-                        ? 'bg-celestial-600 text-white shadow-xs'
-                        : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
-                    }`}
-                  >
-                    {tab.label}
-                  </button>
-                ))}
-              </div>
-              {currentTab.content}
+          ) : (
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
+              <ModuleIcon module={module} className="h-6 w-6" />
             </div>
           )}
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-semibold text-celestial-600 dark:text-celestial-400">
+                {moduleText.category}
+              </span>
+              {'rarity' in entry && entry.rarity !== undefined && (
+                <RarityBadge rarity={entry.rarity} />
+              )}
+              {'elements' in entry &&
+                entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
+            </div>
+            <h1 className="mt-1 text-2xl font-bold text-slate-900 dark:text-slate-50">{title}</h1>
+          </div>
         </div>
 
-        {/* Infobox Sidebar */}
-        <aside className="h-fit rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-          {activePortraitUrl && (
-            <div className="mb-5">
-              <div
-                className={`mx-auto flex items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-                  isCharacter
-                    ? 'aspect-square max-w-[220px] bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
-                    : 'h-28 w-28 bg-slate-100/80 p-3 dark:bg-slate-800/80'
+        {/* Tab Bar with URL Slugs */}
+        <nav
+          aria-label="Entry sections"
+          className="mt-5 flex flex-wrap gap-2 border-t border-slate-200/80 pt-4 dark:border-slate-800"
+        >
+          {allTabs.map((tabItem) => {
+            const to =
+              tabItem.key === 'overview'
+                ? localePath(`${module}/${entry.slug}`)
+                : localePath(`${module}/${entry.slug}/${tabItem.key}`)
+            const isActive = currentTab.key === tabItem.key
+            return (
+              <Link
+                key={tabItem.key}
+                to={to}
+                aria-current={isActive ? 'page' : undefined}
+                className={`rounded-xl px-3.5 py-1.5 text-sm font-medium transition ${
+                  isActive
+                    ? 'bg-celestial-600 text-white shadow-xs'
+                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
                 }`}
               >
-                <img
-                  src={activePortraitUrl}
-                  alt={title}
-                  className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
-                />
-              </div>
-              {characterPortraits.length > 1 && (
-                <div className="mt-2.5 flex justify-center gap-1.5">
-                  {characterPortraits.map((portrait, idx) => (
-                    <button
-                      key={portrait.clothingId}
-                      type="button"
-                      onClick={() => setPortraitIdx(idx)}
-                      className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition ${
-                        idx === portraitIdx
-                          ? 'bg-celestial-600 text-white'
-                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
-                      }`}
-                    >
-                      #{idx + 1}
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-          )}
-          <h2 className="text-sm font-semibold tracking-wide text-slate-900 uppercase dark:text-slate-100">
-            {t.detail.infoboxTitle}
-          </h2>
-          {infoboxRows.length > 0 ? (
-            <dl className="mt-4 divide-y divide-slate-100 text-sm dark:divide-slate-800/80">
-              {infoboxRows.map((row) => (
-                <div key={row.label} className="flex items-start justify-between gap-3 py-2.5">
-                  <dt className="shrink-0 text-xs font-medium text-slate-500 dark:text-slate-400">
-                    {row.label}
-                  </dt>
-                  <dd className="text-right text-xs font-medium text-slate-800 dark:text-slate-100">
-                    {row.value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          ) : (
-            <p className="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
-              {t.detail.noExtraData}
-            </p>
-          )}
-        </aside>
+                {tabItem.label}
+              </Link>
+            )
+          })}
+        </nav>
+      </div>
+
+      {/* Active Tab Content */}
+      <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+        {currentTab.content}
       </div>
     </div>
   )
 }
 
-export function DetailPageShell({ module, entry, slug }: DetailPageShellProps) {
+export function DetailPageShell({ module, entry, slug, tab }: DetailPageShellProps) {
   const { t, localePath } = useI18n()
 
   if (!entry) {
@@ -1290,5 +1200,5 @@ export function DetailPageShell({ module, entry, slug }: DetailPageShellProps) {
     )
   }
 
-  return <DetailPageContent key={entry.id} module={module} entry={entry} />
+  return <DetailPageContent key={entry.id} module={module} entry={entry} tab={tab} />
 }

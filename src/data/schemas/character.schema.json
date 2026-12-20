@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://azurpromiliawiki.local/schemas/character.schema.json",
   "title": "CharacterEntry",
-  "description": "Schema for a playable or featured character Wiki entry aligned with hero, hero_battle_info, and combat_skills tables.",
+  "description": "Schema for a playable or featured character Wiki entry aligned with hero, hero_grade, hero_rank, hero_clothing, char_data, char_story, char_plot, char_voice, hero_favorability_info, and accessory_recommend tables.",
   "type": "object",
   "allOf": [
     {
@@ -10,55 +10,51 @@
     }
   ],
   "$defs": {
+    "CharacterStatBonus": {
+      "type": "object",
+      "properties": {
+        "attrId": { "type": "integer", "minimum": 1 },
+        "attrKey": { "type": "string", "minLength": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "value": { "type": "number" },
+        "isRatio": { "type": "boolean" }
+      },
+      "required": ["attrId", "attrKey", "name", "value"],
+      "additionalProperties": false
+    },
+    "CharacterSkillLevel": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "values": { "type": "array", "items": { "type": "string" } },
+        "goldCost": { "type": "integer", "minimum": 0 },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "heroLevel": { "type": "integer", "minimum": 0 },
+        "heroRank": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["level"],
+      "additionalProperties": false
+    },
     "CharacterSkill": {
       "type": "object",
       "description": "A combat or passive skill belonging to a character.",
       "properties": {
-        "id": {
-          "type": "string",
-          "minLength": 1,
-          "description": "Client skill ID (e.g. 10100301)."
-        },
-        "role": {
-          "type": "string",
-          "minLength": 1,
-          "description": "Skill slot role (e.g. attack, heavy_attack, skill, ultimate, entry, exit, passive)."
-        },
-        "slot": {
-          "type": "integer",
-          "minimum": 0,
-          "description": "Optional hero_battle_info slot number."
-        },
-        "name": {
-          "$ref": "./common.schema.json#/$defs/LocalizedText",
-          "description": "Localized skill name."
-        },
-        "element": {
-          "$ref": "./common.schema.json#/$defs/ElementKey",
-          "description": "Element associated with this skill."
-        },
-        "iconUrl": {
-          "$ref": "./common.schema.json#/$defs/AssetUrl",
-          "description": "Skill icon path or URL."
-        },
-        "description": {
-          "$ref": "./common.schema.json#/$defs/LocalizedText",
-          "description": "Localized skill description (base or formatted template)."
-        },
-        "cooldownMs": {
-          "type": "integer",
-          "minimum": 0,
-          "description": "Base cooldown in milliseconds."
-        },
-        "spCost": {
-          "type": "number",
-          "minimum": 0,
-          "description": "Energy / SP cost."
-        },
-        "maxLevel": {
-          "type": "integer",
-          "minimum": 1,
-          "description": "Maximum upgradeable level."
+        "id": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "minLength": 1 },
+        "slot": { "type": "integer", "minimum": 0 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "cooldownMs": { "type": "integer", "minimum": 0 },
+        "spCost": { "type": "number", "minimum": 0 },
+        "maxLevel": { "type": "integer", "minimum": 1 },
+        "levels": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterSkillLevel" }
         }
       },
       "required": ["id", "role", "name"],
@@ -66,130 +62,281 @@
     },
     "CharacterPortrait": {
       "type": "object",
-      "description": "Costume / clothing HUD portrait entry.",
       "properties": {
-        "clothingId": {
-          "type": "string",
-          "minLength": 1
-        },
-        "iconUrl": {
-          "$ref": "./common.schema.json#/$defs/AssetUrl"
-        }
+        "clothingId": { "type": "string", "minLength": 1 },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" }
       },
       "required": ["clothingId", "iconUrl"],
       "additionalProperties": false
     },
     "CharacterRecommendedEquipmentBuild": {
       "type": "object",
-      "description": "A tiered equipment preset recommended for a character from accessory_recommend.",
       "properties": {
-        "caseId": {
-          "type": "integer",
-          "minimum": 1,
-          "description": "Preset tier identifier (1 = starter, 2 = mid-game, 3 = endgame)."
-        },
-        "name": {
-          "$ref": "./common.schema.json#/$defs/LocalizedText",
-          "description": "Localized preset label."
-        },
-        "recommendedLevel": {
-          "type": "integer",
-          "minimum": 1,
-          "description": "Recommended Star-Sense level for this preset."
-        },
+        "caseId": { "type": "integer", "minimum": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "recommendedLevel": { "type": "integer", "minimum": 1 },
         "equipmentIds": {
           "type": "array",
-          "items": {
-            "type": "string",
-            "minLength": 1
-          },
-          "minItems": 1,
-          "description": "Ordered equipment entry IDs (weapon, top, bottom, headwear, handwear)."
+          "items": { "type": "string", "minLength": 1 },
+          "minItems": 1
         }
       },
       "required": ["caseId", "name", "recommendedLevel", "equipmentIds"],
       "additionalProperties": false
+    },
+    "CharacterSoulessenceRecommendation": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rarity": { "$ref": "./common.schema.json#/$defs/Rarity" },
+        "isPrimary": { "type": "boolean" },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    },
+    "CharacterGrade": {
+      "type": "object",
+      "properties": {
+        "grade": { "type": "integer", "minimum": 1 },
+        "title": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "quoteTitle": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "quoteBody": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "quoteTag": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterStatBonus" }
+        }
+      },
+      "required": ["grade", "title", "description"],
+      "additionalProperties": false
+    },
+    "CharacterAscension": {
+      "type": "object",
+      "properties": {
+        "rank": { "type": "integer", "minimum": 0 },
+        "levelLimit": { "type": "integer", "minimum": 1 },
+        "coinCost": { "type": "integer", "minimum": 0 },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterStatBonus" }
+        },
+        "unlockedSkillId": { "type": "string", "minLength": 1 }
+      },
+      "required": ["rank", "levelLimit"],
+      "additionalProperties": false
+    },
+    "CharacterTalentNode": {
+      "type": "object",
+      "properties": {
+        "runeId": { "type": "integer", "minimum": 1 },
+        "runeItemId": { "type": "string", "minLength": 1 },
+        "coinCost": { "type": "integer", "minimum": 0 },
+        "particleCosts": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterStatBonus" }
+        },
+        "skillSlot": { "type": "integer", "minimum": 0 },
+        "skillLevelBonus": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["runeId", "runeItemId"],
+      "additionalProperties": false
+    },
+    "CharacterTalentRank": {
+      "type": "object",
+      "properties": {
+        "rank": { "type": "integer", "minimum": 1 },
+        "levelLimit": { "type": "integer", "minimum": 1 },
+        "nodes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterTalentNode" },
+          "minItems": 1
+        },
+        "breakthroughCosts": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterStatBonus" }
+        }
+      },
+      "required": ["rank", "levelLimit", "nodes"],
+      "additionalProperties": false
+    },
+    "CharacterProfile": {
+      "type": "object",
+      "properties": {
+        "birthday": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "race": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "introduction": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "cv": {
+          "type": "object",
+          "properties": {
+            "zh": { "type": "string", "minLength": 1 },
+            "ja": { "type": "string", "minLength": 1 },
+            "en": { "type": "string", "minLength": 1 },
+            "kr": { "type": "string", "minLength": 1 }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "CharacterStory": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "text": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "unlockCondition": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["id", "title", "text"],
+      "additionalProperties": false
+    },
+    "CharacterPlotChapter": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "order": { "type": "integer", "minimum": 1 },
+        "code": { "type": "string", "minLength": 1 },
+        "title": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "text": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "unlockCondition": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["id", "order", "title", "text"],
+      "additionalProperties": false
+    },
+    "CharacterVoiceLine": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "text": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "unlockCondition": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["id", "title", "text"],
+      "additionalProperties": false
+    },
+    "CharacterFavorabilityLevel": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "info": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CharacterStatBonus" }
+        },
+        "rewards": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        }
+      },
+      "required": ["level"],
+      "additionalProperties": false
+    },
+    "CharacterOutfit": {
+      "type": "object",
+      "properties": {
+        "clothingId": { "type": "string", "minLength": 1 },
+        "order": { "type": "integer", "minimum": 0 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rarity": { "$ref": "./common.schema.json#/$defs/Rarity" },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+        "splashUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+        "gachaQuote": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["clothingId", "order"],
+      "additionalProperties": false
     }
   },
   "properties": {
-    "module": {
-      "const": "characters"
-    },
-    "rarity": {
-      "$ref": "./common.schema.json#/$defs/Rarity"
-    },
+    "module": { "const": "characters" },
+    "rarity": { "$ref": "./common.schema.json#/$defs/Rarity" },
     "elements": {
       "type": "array",
-      "items": {
-        "$ref": "./common.schema.json#/$defs/ElementKey"
-      },
+      "items": { "$ref": "./common.schema.json#/$defs/ElementKey" },
       "minItems": 1,
-      "uniqueItems": true,
-      "description": "Character primary and optional secondary elemental affinities."
+      "uniqueItems": true
     },
-    "profession": {
-      "$ref": "./common.schema.json#/$defs/ProfessionKey",
-      "description": "Combat role / profession from client profession table."
+    "profession": { "$ref": "./common.schema.json#/$defs/ProfessionKey" },
+    "weaponType": { "$ref": "./common.schema.json#/$defs/WeaponTypeKey" },
+    "factionId": { "type": "integer", "minimum": 0 },
+    "faction": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "swapType": { "$ref": "./common.schema.json#/$defs/CombatSwapType" },
+    "gender": { "$ref": "./common.schema.json#/$defs/CharacterGender" },
+    "companionKiboId": { "type": "string", "minLength": 1 },
+    "recommendedKiboIds": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
     },
-    "weaponType": {
-      "$ref": "./common.schema.json#/$defs/WeaponTypeKey",
-      "description": "Character weapon class from client weapon_type table."
-    },
-    "factionId": {
-      "type": "integer",
-      "minimum": 0,
-      "description": "Client groups table ID for the character's affiliation."
-    },
-    "faction": {
-      "$ref": "./common.schema.json#/$defs/LocalizedText",
-      "description": "Localized affiliation or faction name."
-    },
-    "swapType": {
-      "$ref": "./common.schema.json#/$defs/CombatSwapType",
-      "description": "Whether the character's swap skill triggers on entry or exit."
-    },
-    "gender": {
-      "$ref": "./common.schema.json#/$defs/CharacterGender",
-      "description": "Protagonist gender variant when applicable."
-    },
-    "companionKiboId": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Linked companion Kibo entry ID (e.g. kibo-500748) from hero.kiboId."
-    },
-    "isCollectible": {
-      "type": "boolean",
-      "description": "Whether this character appears in the collectible roster (hero.isCollect)."
-    },
+    "isCollectible": { "type": "boolean" },
+    "splashUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
     "skills": {
       "type": "array",
-      "items": {
-        "$ref": "#/$defs/CharacterSkill"
-      },
-      "description": "Ordered list of character combat skills."
+      "items": { "$ref": "#/$defs/CharacterSkill" }
     },
     "portraits": {
       "type": "array",
-      "items": {
-        "$ref": "#/$defs/CharacterPortrait"
-      },
-      "description": "Available combat HUD portraits by costume."
+      "items": { "$ref": "#/$defs/CharacterPortrait" }
     },
-    "recommendedSoulessenceIds": {
+    "outfits": {
       "type": "array",
-      "items": {
-        "type": "string",
-        "minLength": 1
-      },
-      "uniqueItems": true,
-      "description": "Recommended soulessence IDs from hero.recommend_soulessence1/2."
+      "items": { "$ref": "#/$defs/CharacterOutfit" }
+    },
+    "grades": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterGrade" }
+    },
+    "ascensions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterAscension" }
+    },
+    "talentRanks": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterTalentRank" }
+    },
+    "profile": { "$ref": "#/$defs/CharacterProfile" },
+    "stories": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterStory" }
+    },
+    "plots": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterPlotChapter" }
+    },
+    "voiceLines": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterVoiceLine" }
+    },
+    "favorability": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterFavorabilityLevel" }
+    },
+    "favoriteGiftIds": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "recommendedSoulessences": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CharacterSoulessenceRecommendation" }
     },
     "recommendedEquipment": {
       "type": "array",
-      "items": {
-        "$ref": "#/$defs/CharacterRecommendedEquipmentBuild"
-      },
-      "description": "Recommended equipment presets by progression tier from accessory_recommend."
+      "items": { "$ref": "#/$defs/CharacterRecommendedEquipmentBuild" }
     }
   },
   "unevaluatedProperties": false
