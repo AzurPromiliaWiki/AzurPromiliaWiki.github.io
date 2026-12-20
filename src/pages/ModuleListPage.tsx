@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
+import { KiboSystemReferencePanel } from '@/components/wiki/KiboSystemReferencePanel'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
 import { useI18n } from '@/contexts/I18nContext'
@@ -444,6 +445,8 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           )}
         </>
       )}
+
+      {module === 'kibo' && <KiboSystemReferencePanel />}
     </div>
   )
 }
