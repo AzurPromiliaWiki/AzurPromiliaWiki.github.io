@@ -107,11 +107,19 @@ export function EntryCard({ entry }: EntryCardProps) {
             ? `Lv.${entry.minLevel}–${entry.maxLevel}`
             : `Lv.${entry.minLevel}`
           : undefined
+      const singleStage = entry.stages.length === 1 ? entry.stages[0] : undefined
+      const isSurpriseEntry = entry.stages.length > 0 && entry.stages.every((s) => s.isSurprise)
       return (
         <div className="row" style={{ gap: 6 }}>
           <TagPill label={t.dungeonCategories[entry.category]} tone="accent" />
+          {entry.groupName && <TagPill label={resolveLocalizedText(entry.groupName, locale)} />}
+          {singleStage?.code && <TagPill label={singleStage.code} />}
+          {isSurpriseEntry && <TagPill label={t.detail.surpriseStage} tone="accent" />}
+          {entry.recommendedElements?.slice(0, 3).map((el) => <ElementBadge key={el} element={el} />)}
           {levelText && <TagPill label={levelText} />}
-          <TagPill label={formatMessage(t.detail.stageCountUnit, { count: entry.stages.length })} />
+          {entry.stages.length > 1 && (
+            <TagPill label={formatMessage(t.detail.stageCountUnit, { count: entry.stages.length })} />
+          )}
         </div>
       )
     }

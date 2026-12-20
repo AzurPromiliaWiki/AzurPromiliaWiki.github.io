@@ -3,6 +3,7 @@ import { Button, ButtonGroup, ButtonGroupItem, Divider, Tab, Tabs } from 'materi
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
+import { getDungeonSubPageForCategory } from '@/data/dungeonSections'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
@@ -135,12 +136,22 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   ]
   const currentTab = (tab ? allTabs.find((item) => item.key === tab) : undefined) ?? allTabs[0]
 
+  const dungeonSubPage = entry.module === 'dungeons' ? getDungeonSubPageForCategory(entry.category) : undefined
+
   return (
     <div className="stack-lg">
       <nav aria-label="Breadcrumb" className="breadcrumbs">
         <Link to={localePath()}>{t.nav.home}</Link>
         <ChevronRight size={14} />
         <Link to={localePath(module)}>{moduleText.title}</Link>
+        {dungeonSubPage && (
+          <>
+            <ChevronRight size={14} />
+            <Link to={localePath(`dungeons/${dungeonSubPage.path}`)}>
+              {t.dungeonSubPages[dungeonSubPage.key].title}
+            </Link>
+          </>
+        )}
         <ChevronRight size={14} />
         <span>{title}</span>
       </nav>
