@@ -2,7 +2,7 @@ import { ChevronDown, Sparkles, Swords } from 'lucide-react'
 import { Divider } from 'material/react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { ITEMS_LIST, KIBO_LIST } from '@/data'
+import { CHARACTERS, ITEMS_LIST, KIBO_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type {
   CharacterStatBonus,
@@ -19,6 +19,7 @@ import {
   TagPill,
 } from './WikiBadges'
 
+const CHARACTER_BY_ID = new Map(CHARACTERS.map((item) => [item.id, item]))
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 
@@ -481,20 +482,32 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
         <div className="surface-sub stack-sm" style={{ gap: 6 }}>
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboBondGiftFrom}</div>
           <div className="row" style={{ gap: 8 }}>
-            {entry.obtainedFromCharacters.map((link) => (
-              <Link
-                key={link.characterId}
-                to={localePath(`characters/${link.characterId}`)}
-                className="md-pill accent"
-              >
-                <strong>{resolveLocalizedText(link.characterName, locale)}</strong>
-                {link.unlockDesc && (
-                  <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
-                    · {resolveLocalizedText(link.unlockDesc, locale)}
-                  </span>
-                )}
-              </Link>
-            ))}
+            {entry.obtainedFromCharacters.map((link) => {
+              const character = CHARACTER_BY_ID.get(link.characterId)
+              const content = (
+                <>
+                  <strong>{resolveLocalizedText(link.characterName, locale)}</strong>
+                  {link.unlockDesc && (
+                    <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
+                      · {resolveLocalizedText(link.unlockDesc, locale)}
+                    </span>
+                  )}
+                </>
+              )
+              return character ? (
+                <Link
+                  key={link.characterId}
+                  to={localePath(`characters/${character.slug}`)}
+                  className="md-pill accent"
+                >
+                  {content}
+                </Link>
+              ) : (
+                <span key={link.characterId} className="md-pill">
+                  {content}
+                </span>
+              )
+            })}
           </div>
         </div>
       )}
