@@ -13,6 +13,12 @@ import {
   getDungeonSubPage,
   type DungeonSubPageKey,
 } from '@/data/dungeonSections'
+import {
+  ITEM_SUB_PAGES,
+  getItemSubPage,
+  matchesItemSubPage,
+  type ItemSubPageKey,
+} from '@/data/itemSections'
 import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
 import type {
@@ -30,9 +36,10 @@ import type {
 interface ModuleListPageProps {
   module: WikiModuleKey
   dungeonSubPage?: DungeonSubPageKey
+  itemSubPage?: ItemSubPageKey
 }
 
-function ModuleListContent({ module, dungeonSubPage }: ModuleListPageProps) {
+function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPageProps) {
   const { locale, t, localePath } = useI18n()
   const [query, setQuery] = useState('')
 
@@ -49,16 +56,31 @@ function ModuleListContent({ module, dungeonSubPage }: ModuleListPageProps) {
   const copy = t.modules[module]
   const activeDungeonSection =
     module === 'dungeons' && dungeonSubPage ? getDungeonSubPage(dungeonSubPage) : undefined
+  const activeItemSection =
+    module === 'items' && itemSubPage ? getItemSubPage(itemSubPage) : undefined
   const scopedEntries = useMemo(() => {
-    if (!activeDungeonSection) return definition.entries
-    return definition.entries.filter(
-      (entry) => entry.module === 'dungeons' && activeDungeonSection.categories.includes(entry.category),
-    )
-  }, [activeDungeonSection, definition.entries])
-  const headerTitle = activeDungeonSection ? t.dungeonSubPages[activeDungeonSection.key].title : copy.title
+    if (activeDungeonSection) {
+      return definition.entries.filter(
+        (entry) => entry.module === 'dungeons' && activeDungeonSection.categories.includes(entry.category),
+      )
+    }
+    if (activeItemSection) {
+      return definition.entries.filter(
+        (entry) => entry.module === 'items' && matchesItemSubPage(entry, activeItemSection),
+      )
+    }
+    return definition.entries
+  }, [activeDungeonSection, activeItemSection, definition.entries])
+  const headerTitle = activeDungeonSection
+    ? t.dungeonSubPages[activeDungeonSection.key].title
+    : activeItemSection
+      ? t.itemSubPages[activeItemSection.key].title
+      : copy.title
   const headerDescription = activeDungeonSection
     ? t.dungeonSubPages[activeDungeonSection.key].description
-    : copy.description
+    : activeItemSection
+      ? t.itemSubPages[activeItemSection.key].description
+      : copy.description
 
   const resetFilters = () => {
     setQuery('')
@@ -428,6 +450,27 @@ function ModuleListContent({ module, dungeonSubPage }: ModuleListPageProps) {
         </div>
       )}
 
+      {module === 'items' && (
+        <div className="row" style={{ gap: 6, marginBottom: 12 }}>
+          {ITEM_SUB_PAGES.map((section) => {
+            const count = definition.entries.filter(
+              (e) => e.module === 'items' && matchesItemSubPage(e, section),
+            ).length
+            return (
+              <NavLink
+                key={section.key}
+                to={localePath(`items/${section.path}`)}
+                className={({ isActive }) => (isActive ? 'md-pill accent' : 'md-pill')}
+                style={{ textDecoration: 'none' }}
+              >
+                <span>{t.itemSubPages[section.key].title}</span>
+                <span className="mono muted" style={{ fontSize: 11 }}>{count}</span>
+              </NavLink>
+            )
+          })}
+        </div>
+      )}
+
       <FilterBar
         query={query}
         onQueryChange={setQuery}
@@ -452,6 +495,13 @@ function ModuleListContent({ module, dungeonSubPage }: ModuleListPageProps) {
   )
 }
 
-export function ModuleListPage({ module, dungeonSubPage }: ModuleListPageProps) {
-  return <ModuleListContent key={`${module}:${dungeonSubPage ?? 'all'}`} module={module} dungeonSubPage={dungeonSubPage} />
+export function ModuleListPage({ module, dungeonSubPage, itemSubPage }: ModuleListPageProps) {
+  return (
+    <ModuleListContent
+      key={`${module}:${dungeonSubPage ?? itemSubPage ?? 'all'}`}
+      module={module}
+      dungeonSubPage={dungeonSubPage}
+      itemSubPage={itemSubPage}
+    />
+  )
 }

@@ -1,10 +1,12 @@
+import { Link } from 'react-router-dom'
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { DungeonEntry, DungeonStage, EquipmentEntry, ItemEntry } from '@/types/wiki'
-import { ElementBadge, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
-import { DROP_SOURCES_BY_REF } from './reverseIndexes'
-import { DropSourcesBlock, DungeonDropList } from './SourceBlocks'
+import { ElementBadge, ItemPill, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { CHARACTER_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { DROP_SOURCES_BY_REF, ITEM_USAGES_BY_ID } from './reverseIndexes'
+import { DropSourcesBlock, DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
 
 interface EquipmentProgressionSectionProps {
   entry: EquipmentEntry
@@ -339,9 +341,11 @@ interface ItemLoreSectionProps {
 }
 
 export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
-  const { locale, t } = useI18n()
+  const { locale, t, localePath } = useI18n()
   const hasDropSources = (DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0
-  if (!entry.specialDesc && !entry.obtainWay && !hasDropSources) {
+  const hasUsages = (ITEM_USAGES_BY_ID.get(entry.id)?.length ?? 0) > 0
+  const hasRewards = Boolean(entry.giftBagRewards && entry.giftBagRewards.length > 0)
+  if (!entry.specialDesc && !entry.obtainWay && !hasRewards && !hasDropSources && !hasUsages) {
     return <p className="muted">{t.detail.noExtraData}</p>
   }
 
@@ -359,7 +363,52 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
           <p className="pre-line" style={{ fontSize: 14 }}>{resolveLocalizedText(entry.obtainWay, locale)}</p>
         </div>
       )}
+      {hasRewards && entry.giftBagRewards && (
+        <div className="surface-sub stack-sm">
+          <div>
+            <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 600 }}>{t.detail.itemGiftBagRewards}</div>
+            <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.itemGiftBagRewardsHint}</div>
+          </div>
+          <div className="row" style={{ gap: 6 }}>
+            {entry.giftBagRewards.map((reward) => {
+              const item = ITEM_BY_ID.get(reward.itemId)
+              if (item) {
+                return <ItemPill key={reward.itemId} item={item} fallbackLabel={reward.itemId} count={reward.amount} />
+              }
+              const soul = SOULESSENCE_BY_ID.get(reward.itemId)
+              if (soul) {
+                const name = resolveLocalizedText(soul.name, locale)
+                return (
+                  <Link key={reward.itemId} to={localePath(`soulessences/${soul.slug}`)} className="md-pill">
+                    {soul.iconUrl && <img src={soul.iconUrl} alt={name} loading="lazy" style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover' }} />}
+                    <span>{name}</span>
+                    <span className="mono muted">×{reward.amount}</span>
+                  </Link>
+                )
+              }
+              const char = CHARACTER_BY_ID.get(reward.itemId)
+              if (char) {
+                const name = resolveLocalizedText(char.name, locale)
+                return (
+                  <Link key={reward.itemId} to={localePath(`characters/${char.slug}`)} className="md-pill accent">
+                    {char.iconUrl && <img src={char.iconUrl} alt={name} loading="lazy" style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover', objectPosition: 'top' }} />}
+                    <span>{name}</span>
+                    <span className="mono muted">×{reward.amount}</span>
+                  </Link>
+                )
+              }
+              return (
+                <span key={reward.itemId} className="md-pill">
+                  <span className="mono">{reward.itemId}</span>
+                  <span className="mono muted">×{reward.amount}</span>
+                </span>
+              )
+            })}
+          </div>
+        </div>
+      )}
       <DropSourcesBlock refId={entry.id} />
+      <ItemUsageSourcesBlock itemId={entry.id} />
     </div>
   )
 }

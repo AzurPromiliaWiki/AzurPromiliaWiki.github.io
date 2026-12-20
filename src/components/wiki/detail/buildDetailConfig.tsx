@@ -205,10 +205,15 @@ export function buildDetailConfig(
   } else if (entry.module === 'items') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.category) infoboxRows.push({ label: t.detail.category, value: <TagPill label={t.itemCategories[entry.category]} tone="accent" /> })
+    if (entry.typeName) infoboxRows.push({ label: t.detail.itemSubType, value: resolveLocalizedText(entry.typeName, locale) })
+    if (entry.bagTypeName) infoboxRows.push({ label: t.detail.itemBagType, value: resolveLocalizedText(entry.bagTypeName, locale) })
+    if (entry.useTypeName) infoboxRows.push({ label: t.detail.itemUseAction, value: resolveLocalizedText(entry.useTypeName, locale) })
     if (entry.sourceTable) infoboxRows.push({ label: t.detail.sourceTable, value: t.itemSourceTables[entry.sourceTable] })
     if (entry.grade !== undefined) infoboxRows.push({ label: t.detail.grade, value: entry.grade })
     if (entry.stackNum !== undefined) infoboxRows.push({ label: t.detail.stackNum, value: <span className="mono">{entry.stackNum.toLocaleString()}</span> })
     if (entry.maxNum !== undefined) infoboxRows.push({ label: t.detail.maxNum, value: <span className="mono">{entry.maxNum.toLocaleString()}</span> })
+    if (entry.holdLimit !== undefined) infoboxRows.push({ label: t.detail.itemHoldLimit, value: <span className="mono">{entry.holdLimit.toLocaleString()}</span> })
+    if (entry.isQuickBar) infoboxRows.push({ label: t.detail.itemQuickBar, value: t.detail.yes })
     tabs.push({ key: 'lore', label: t.detail.loreTab, content: <ItemLoreSection entry={entry} /> })
   } else if (entry.module === 'soulessences') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })

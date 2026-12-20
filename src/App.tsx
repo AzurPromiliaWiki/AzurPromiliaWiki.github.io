@@ -4,9 +4,11 @@ import { I18nProvider } from '@/contexts/I18nContext'
 import { ThemeProvider } from '@/contexts/ThemeContext'
 import { WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { ITEM_SUB_PAGES } from '@/data/itemSections'
 import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
 import { DungeonsHubPage } from '@/pages/DungeonsHubPage'
 import { HomePage } from '@/pages/HomePage'
+import { ItemsHubPage } from '@/pages/ItemsHubPage'
 import { ModuleDetailPage } from '@/pages/ModuleDetailPage'
 import { ModuleListPage } from '@/pages/ModuleListPage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
@@ -49,6 +51,17 @@ export function App() {
                         key={section.key}
                         path={section.path}
                         element={<ModuleListPage module="dungeons" dungeonSubPage={section.key} />}
+                      />
+                    ))}
+                  </>
+                ) : mod.key === 'items' ? (
+                  <>
+                    <Route index element={<ItemsHubPage />} />
+                    {ITEM_SUB_PAGES.map((section) => (
+                      <Route
+                        key={section.key}
+                        path={section.path}
+                        element={<ModuleListPage module="items" itemSubPage={section.key} />}
                       />
                     ))}
                   </>
