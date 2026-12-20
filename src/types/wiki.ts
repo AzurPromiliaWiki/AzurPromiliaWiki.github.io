@@ -190,11 +190,8 @@ export type WikiModuleKey =
   | 'items'
   | 'dungeons'
   | 'gacha'
-  | 'world'
-  | 'mechanics'
-  | 'updates'
 
-export type WikiNavGroup = 'overview' | 'database' | 'world'
+export type WikiNavGroup = 'overview' | 'database'
 
 export interface BaseWikiEntry {
   id: string
@@ -380,19 +377,131 @@ export interface CharacterEntry extends BaseWikiEntry {
   recommendedEquipment?: CharacterRecommendedEquipmentBuild[]
 }
 
+export type KiboSkillRole = 'signature' | 'active' | 'passive' | 'break' | 'mount'
+
+export type KiboDuelSkillRole = 'active' | 'ultimate' | 'passive'
+
+export interface KiboSkillLevel {
+  level: number
+  petLevel?: number
+  values?: string[]
+}
+
+export interface KiboSkill {
+  id: string
+  role: KiboSkillRole
+  slot?: number
+  name: LocalizedText
+  element?: ElementKey
+  iconUrl?: string
+  description?: LocalizedText
+  levels?: KiboSkillLevel[]
+}
+
+export interface KiboDuelTag {
+  id: number
+  key: string
+  name: LocalizedText
+  description?: LocalizedText
+  iconUrl?: string
+}
+
+export interface KiboDuelSkill {
+  id: string
+  role: KiboDuelSkillRole
+  slot?: number
+  name: LocalizedText
+  element?: ElementKey
+  iconUrl?: string
+  description?: LocalizedText
+  values?: string[]
+}
+
+export interface KiboDuelInfo {
+  kiboType?: number
+  deployTimeMs?: number
+  tags?: KiboDuelTag[]
+  skills?: KiboDuelSkill[]
+  baseStats?: CharacterStatBonus[]
+}
+
+export interface KiboRecommendedStat {
+  id: number
+  attrId: number
+  name: LocalizedText
+}
+
+export interface KiboDnaEntry {
+  id: number
+  name: LocalizedText
+  description?: LocalizedText
+  rarity?: number
+  isRarity?: boolean
+  gradeScore?: number
+  type?: number
+  typeName?: LocalizedText
+  typeIconUrl?: string
+  talentDnaType?: number
+  element?: ElementKey
+  evoDnaId?: number
+  fruitItemId?: string
+}
+
+export interface KiboStarsoulNode {
+  id: number
+  group: number
+  node: number
+  type: number
+  unlockLevel: number
+  costs?: ItemStack[]
+  echoCost?: number
+  statBonuses?: CharacterStatBonus[]
+  skillGain?: number
+  returnItems?: ItemStack[]
+  returnEcho?: number
+}
+
+export interface KiboFarmProduct {
+  dropId: number
+  itemId: string
+  dropTimeSec?: number
+  rate?: number
+  minAmount?: number
+  maxAmount?: number
+}
+
+export interface KiboHomesteadTalentLevel {
+  level: number
+  description: LocalizedText
+}
+
+export interface KiboHomesteadTalent {
+  groupId: number
+  name: LocalizedText
+  iconUrl?: string
+  tagIconUrl?: string
+  minLevel: number
+  maxLevel: number
+  levels: KiboHomesteadTalentLevel[]
+}
+
 export interface KiboLaborDetail {
   role: HomesteadRoleKey
   scoreRange: [number, number]
   upperRange?: [number, number]
+  talents?: KiboHomesteadTalent[]
 }
 
 export interface KiboHomesteadInfo {
   size?: HomesteadSizeKey
   satiety?: number
   moveSpeed?: number
+  waterSpeed?: number
+  feedSpeed?: number
   farmExp?: number
   recommended?: boolean
   laborDetails?: KiboLaborDetail[]
+  farmProducts?: KiboFarmProduct[]
 }
 
 export interface KiboEvolutionInfo {
@@ -402,6 +511,95 @@ export interface KiboEvolutionInfo {
   nextIds?: string[]
   levelNeed?: number
   items?: ItemStack[]
+}
+
+export interface KiboHabitatSpot {
+  id: number
+  cityId?: number
+  name: LocalizedText
+}
+
+export interface KiboEggProbEntry {
+  tier: number
+  weight: number
+}
+
+export interface KiboEggRef {
+  id: string
+  gameId: number
+  name: LocalizedText
+  specialDesc?: LocalizedText
+  rarity?: number
+  hatchSeconds?: number
+  iconUrl?: string
+  probWeights?: KiboEggProbEntry[]
+}
+
+export interface KiboCodexLevel {
+  level: number
+  name?: LocalizedText
+  exp: number
+  rewards?: ItemStack[]
+  statBonuses?: CharacterStatBonus[]
+}
+
+export interface KiboCodexTask {
+  id: number
+  name: LocalizedText
+  award: number
+}
+
+export interface KiboRefreshProb {
+  quality: number
+  weight: number
+}
+
+export interface KiboCodexResearch {
+  levels?: KiboCodexLevel[]
+  taskChains?: KiboCodexTask[][]
+  reportTimes?: number
+  reportRewards?: ItemStack[]
+  dailyRefreshProb?: KiboRefreshProb[]
+  onceRefreshProb?: KiboRefreshProb[]
+}
+
+export interface KiboSourceSummary {
+  wildCount: number
+  bossCount: number
+  fightCount: number
+}
+
+export interface KiboCharacterRewardLink {
+  characterId: string
+  characterName: LocalizedText
+  unlockDesc?: LocalizedText
+}
+
+export interface KiboSkin {
+  id: string
+  gameId: number
+  name: LocalizedText
+  description?: LocalizedText
+  rarity?: number
+  iconUrl?: string
+  splashUrl?: string
+}
+
+export interface KiboVariantInfo {
+  shinyName?: LocalizedText
+  shinyIconUrl?: string
+  shinyTalkIconUrl?: string
+  shinyPixelIconUrl?: string
+  shinyBoxCardIconUrl?: string
+  starColorName?: LocalizedText
+  isSpecial?: boolean
+  specialWeight?: string
+}
+
+export interface KiboCatchInfo {
+  hp?: number
+  modulus?: number
+  radianModulus?: number
 }
 
 export interface KiboEntry extends BaseWikiEntry {
@@ -415,16 +613,95 @@ export interface KiboEntry extends BaseWikiEntry {
   tags?: KiboTagKey[]
   catchable?: boolean
   isMutation?: boolean
+  isBattle?: boolean
+  isRename?: boolean
+  isRelease?: boolean
+  bodySize?: number
+  bodyType?: number
+  moveTypes?: number[]
+  battleTag?: number
+  puzzleType?: number
+  puzzleIconUrl?: string
+  talkIconUrl?: string
+  pixelIconUrl?: string
+  duelCardIconUrl?: string
+  boxCardIconUrl?: string
+  variant?: KiboVariantInfo
+  catchInfo?: KiboCatchInfo
   habitat?: LocalizedText
+  habitats?: KiboHabitatSpot[]
   howToGet?: LocalizedText
+  codexDrops?: string[]
+  codexResearch?: KiboCodexResearch
+  sourceSummary?: KiboSourceSummary
+  obtainedFromCharacters?: KiboCharacterRewardLink[]
+  eggs?: KiboEggRef[]
+  skins?: KiboSkin[]
+  growthStats?: CharacterStatBonus[]
+  recommendedStats?: KiboRecommendedStat[]
+  skills?: KiboSkill[]
+  duel?: KiboDuelInfo
   homesteadRoles?: HomesteadRoleKey[]
   homestead?: KiboHomesteadInfo
   evolution?: KiboEvolutionInfo
   starsoulId?: number
   starsoulItemId?: string
-  innateDnaIds?: number[]
-  specialDnaIds?: number[]
-  recommendedDnaIds?: number[]
+  starsoulNodes?: KiboStarsoulNode[]
+  innateDnas?: KiboDnaEntry[]
+  specialDnas?: KiboDnaEntry[]
+  recommendedDnas?: KiboDnaEntry[]
+}
+
+export interface KiboSystemReference {
+  favorability: Array<{
+    level: number
+    exp: number
+    inheritRatio: number
+    heroBonuses?: CharacterStatBonus[]
+    description: LocalizedText
+  }>
+  dnaLinks: Array<{
+    id: number
+    pattern: string
+    name: LocalizedText
+  }>
+  levelCurve: Array<{
+    level: number
+    exp: number
+  }>
+  grades: Array<{
+    grade: string
+    minScore: number
+    maxScore: number
+    iconUrl?: string
+  }>
+  trainCosts: Array<{
+    id: number
+    recommendCost?: ItemStack[]
+    notRecommendCost?: ItemStack[]
+  }>
+  eggSizes: Array<{
+    id: number
+    name: LocalizedText
+    sizeRatio: number
+  }>
+  catchCards: Array<{
+    type: number
+    rarityOrder: number
+    catchModulus: number
+  }>
+  starColors: Array<{
+    id: number
+    starcolorId: number
+    colorRgb1?: string
+    colorRgb2?: string
+  }>
+  charRewards: Array<{
+    characterId: string
+    characterName: LocalizedText
+    kiboId?: string
+    unlockDesc?: LocalizedText
+  }>
 }
 
 export interface EquipmentUpgradeLevel {
@@ -591,15 +868,6 @@ export interface GachaEntry extends BaseWikiEntry {
   upRewards?: GachaMilestoneReward[]
 }
 
-export interface ArticleEntry extends BaseWikiEntry {
-  module: 'world' | 'mechanics' | 'updates'
-  sections?: Array<{
-    id: string
-    heading: LocalizedText
-    body: LocalizedText
-  }>
-}
-
 export type AnyWikiEntry =
   | CharacterEntry
   | KiboEntry
@@ -608,4 +876,3 @@ export type AnyWikiEntry =
   | ItemEntry
   | DungeonEntry
   | GachaEntry
-  | ArticleEntry

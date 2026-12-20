@@ -13,7 +13,6 @@ import type {
   GachaEntry,
   ItemCount,
   ItemEntry,
-  KiboEntry,
   WikiModuleKey,
 } from '@/types/wiki'
 import {
@@ -24,13 +23,21 @@ import {
   CharacterSkillsTab,
 } from './CharacterDetailSections'
 import { GachaOverviewTab, GachaPoolTab, GachaRewardsTab } from './GachaDetailSections'
+import {
+  KiboAppearanceTab,
+  KiboCodexTab,
+  KiboDnaStarsoulTab,
+  KiboEvolutionTab,
+  KiboHomesteadTab,
+  KiboSkillsTab,
+} from './KiboDetailSections'
 import { ModuleIcon } from './ModuleIcon'
 import {
   SoulessenceReadingTab,
   SoulessenceSkillTab,
   SoulessenceStatsTab,
 } from './SoulessenceDetailSections'
-import { ElementBadge, ItemPill, ItemStackList, RarityPill, RarityThumb, TagPill } from './WikiBadges'
+import { ElementBadge, ItemPill, ItemStackList, RarityPill, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
@@ -99,177 +106,6 @@ interface DetailTabSection {
   key: string
   label: string
   content: ReactNode
-}
-
-function KiboEvolutionSection({ entry }: { entry: KiboEntry }) {
-  const { locale, t, localePath } = useI18n()
-  const evo = entry.evolution
-  const fromKibo = evo?.fromId ? KIBO_BY_ID.get(evo.fromId) : undefined
-  const nextKibos = (evo?.nextIds ?? [])
-    .map((id) => ({ id, kibo: KIBO_BY_ID.get(id) }))
-    .filter((item) => item.id)
-  const starsoulItem = entry.starsoulItemId ? ITEM_BY_ID.get(entry.starsoulItemId) : undefined
-
-  return (
-    <div className="stack">
-      {entry.howToGet && (
-        <div className="surface-sub stack-sm" style={{ gap: 4 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.howToGet}</div>
-          <p style={{ fontSize: 14 }}>{resolveLocalizedText(entry.howToGet, locale)}</p>
-        </div>
-      )}
-
-      {evo && (
-        <div className="surface-sub stack">
-          <div className="grid-2" style={{ fontSize: 13 }}>
-            {evo.groupName && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionFamily}</div>
-                <strong>{resolveLocalizedText(evo.groupName, locale)}</strong>
-              </div>
-            )}
-            {evo.levelNeed !== undefined && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionLevel}</div>
-                <strong className="mono">Lv.{evo.levelNeed}</strong>
-              </div>
-            )}
-            {evo.fromId && (
-              <div>
-                <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.evolvesFrom}</div>
-                {fromKibo ? (
-                  <Link to={localePath(`kibo/${fromKibo.slug}`)} className="md-pill accent">
-                    {resolveLocalizedText(fromKibo.name, locale)}
-                  </Link>
-                ) : (
-                  <span className="muted">{evo.fromId}</span>
-                )}
-              </div>
-            )}
-            {nextKibos.length > 0 && (
-              <div>
-                <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.evolvesTo}</div>
-                <div className="row" style={{ gap: 6 }}>
-                  {nextKibos.map(({ id, kibo }) =>
-                    kibo ? (
-                      <Link key={id} to={localePath(`kibo/${kibo.slug}`)} className="md-pill accent">
-                        {resolveLocalizedText(kibo.name, locale)}
-                      </Link>
-                    ) : (
-                      <span key={id} className="muted">{id}</span>
-                    ),
-                  )}
-                </div>
-              </div>
-            )}
-          </div>
-          {evo.items && evo.items.length > 0 && (
-            <>
-              <Divider />
-              <div className="stack-sm" style={{ gap: 6 }}>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionItems}</div>
-                <ItemStackList items={evo.items} />
-              </div>
-            </>
-          )}
-        </div>
-      )}
-
-      {(starsoulItem || entry.innateDnaIds?.length || entry.specialDnaIds?.length || entry.recommendedDnaIds?.length) && (
-        <div className="surface-sub stack-sm">
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.dnaSummary}</div>
-          <div className="grid-4" style={{ fontSize: 13 }}>
-            {starsoulItem && (
-              <div>
-                <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.starsoulItem}</div>
-                <ItemPill item={starsoulItem} />
-              </div>
-            )}
-            {entry.innateDnaIds && entry.innateDnaIds.length > 0 && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.innateDna}</div>
-                <strong>{formatMessage(t.detail.dnaCount, { count: entry.innateDnaIds.length })}</strong>
-              </div>
-            )}
-            {entry.specialDnaIds && entry.specialDnaIds.length > 0 && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.specialDna}</div>
-                <strong>{formatMessage(t.detail.dnaCount, { count: entry.specialDnaIds.length })}</strong>
-              </div>
-            )}
-            {entry.recommendedDnaIds && entry.recommendedDnaIds.length > 0 && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.recommendedDna}</div>
-                <strong>{formatMessage(t.detail.dnaCount, { count: entry.recommendedDnaIds.length })}</strong>
-              </div>
-            )}
-          </div>
-        </div>
-      )}
-    </div>
-  )
-}
-
-function KiboHomesteadSection({ entry }: { entry: KiboEntry }) {
-  const { t } = useI18n()
-  const hs = entry.homestead
-  if (!hs) return <p className="muted">{t.detail.noExtraData}</p>
-
-  return (
-    <div className="stack">
-      <div className="surface-sub grid-4" style={{ fontSize: 13 }}>
-        {hs.size && (
-          <div>
-            <div className="muted" style={{ fontSize: 12 }}>{t.detail.homesteadSize}</div>
-            <strong>{t.homesteadSizes[hs.size]}</strong>
-          </div>
-        )}
-        {hs.satiety !== undefined && (
-          <div>
-            <div className="muted" style={{ fontSize: 12 }}>{t.detail.satiety}</div>
-            <strong className="mono">{hs.satiety}</strong>
-          </div>
-        )}
-        {hs.moveSpeed !== undefined && (
-          <div>
-            <div className="muted" style={{ fontSize: 12 }}>{t.detail.moveSpeed}</div>
-            <strong className="mono">{hs.moveSpeed}</strong>
-          </div>
-        )}
-        {hs.farmExp !== undefined && (
-          <div>
-            <div className="muted" style={{ fontSize: 12 }}>{t.detail.farmExp}</div>
-            <strong className="mono">{hs.farmExp}</strong>
-          </div>
-        )}
-      </div>
-
-      {hs.laborDetails && hs.laborDetails.length > 0 && (
-        <div className="table-wrap">
-          <table className="md-table">
-            <thead>
-              <tr>
-                <th>{t.detail.homesteadRoles}</th>
-                <th>{t.detail.laborScore}</th>
-                <th>{t.detail.laborUpper}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {hs.laborDetails.map((detail) => (
-                <tr key={detail.role}>
-                  <td><TagPill label={t.homesteadRoles[detail.role]} tone="accent" /></td>
-                  <td className="mono">{detail.scoreRange[0]} – {detail.scoreRange[1]}</td>
-                  <td className="mono">
-                    {detail.upperRange ? `${detail.upperRange[0]} – ${detail.upperRange[1]}` : '—'}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-    </div>
-  )
 }
 
 function EquipmentProgressionSection({ entry }: { entry: EquipmentEntry }) {
@@ -571,8 +407,84 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
     }
     if (entry.catchable !== undefined) infoboxRows.push({ label: t.detail.catchable, value: entry.catchable ? t.detail.yes : t.detail.no })
     if (entry.isMutation !== undefined) infoboxRows.push({ label: t.detail.mutation, value: entry.isMutation ? t.detail.yes : t.detail.no })
-    tabs.push({ key: 'evolution', label: t.detail.evolutionTab, content: <KiboEvolutionSection entry={entry} /> })
-    if (entry.homestead) tabs.push({ key: 'homestead', label: t.detail.homesteadTab, content: <KiboHomesteadSection entry={entry} /> })
+    if (entry.bodySize !== undefined) infoboxRows.push({ label: t.detail.kiboBodySize, value: <span className="mono">{entry.bodySize.toLocaleString()}</span> })
+    if (entry.recommendedStats?.length) {
+      infoboxRows.push({
+        label: t.detail.kiboRecommendedStats,
+        value: <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>{entry.recommendedStats.map((rs) => <TagPill key={rs.id} label={resolveLocalizedText(rs.name, locale)} tone="accent" />)}</div>,
+      })
+    }
+    if (entry.growthStats?.length) {
+      infoboxRows.push({
+        label: t.detail.kiboGrowthStats,
+        value: (
+          <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>
+            {entry.growthStats.map((gs) => (
+              <span key={gs.attrId} className="md-pill" style={{ fontSize: 11 }}>
+                <StatIcon attrId={gs.attrId} size={13} />
+                <span>{resolveLocalizedText(gs.name, locale)}</span>
+                <span className="mono">{gs.value.toLocaleString()}</span>
+              </span>
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.variant?.shinyName) {
+      infoboxRows.push({ label: t.detail.kiboShinyName, value: resolveLocalizedText(entry.variant.shinyName, locale) })
+    }
+    if (entry.variant?.starColorName) {
+      infoboxRows.push({ label: t.detail.kiboStarColorName, value: resolveLocalizedText(entry.variant.starColorName, locale) })
+    }
+    if (entry.duel?.tags?.length) {
+      infoboxRows.push({
+        label: t.detail.kiboDuelTags,
+        value: <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>{entry.duel.tags.map((tg) => <TagPill key={tg.id} label={resolveLocalizedText(tg.name, locale)} />)}</div>,
+      })
+    }
+    if (entry.puzzleType !== undefined) {
+      infoboxRows.push({
+        label: t.detail.kiboPuzzleType,
+        value: (
+          <div className="row" style={{ justifyContent: 'flex-end', gap: 6 }}>
+            {entry.puzzleIconUrl && (
+              <img src={entry.puzzleIconUrl} alt="" loading="lazy" style={{ width: 18, height: 18, objectFit: 'contain' }} />
+            )}
+            <span className="mono">#{entry.puzzleType}</span>
+          </div>
+        ),
+      })
+    }
+    if (entry.bodyType !== undefined) infoboxRows.push({ label: t.detail.kiboBodyType, value: <span className="mono">#{entry.bodyType}</span> })
+    if (entry.battleTag !== undefined) infoboxRows.push({ label: t.detail.kiboBattleTag, value: <span className="mono">#{entry.battleTag}</span> })
+    if (entry.moveTypes?.length) infoboxRows.push({ label: t.detail.kiboMoveTypes, value: <span className="mono">{entry.moveTypes.join(' / ')}</span> })
+    if (entry.isBattle !== undefined || entry.isRename !== undefined || entry.isRelease !== undefined) {
+      infoboxRows.push({
+        label: t.detail.kiboFlags,
+        value: (
+          <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>
+            {entry.isBattle && <TagPill label={t.detail.kiboBattleFlag} />}
+            {entry.isRename && <TagPill label={t.detail.kiboRenameFlag} />}
+            {entry.isRelease && <TagPill label={t.detail.kiboReleaseFlag} />}
+            {entry.variant?.isSpecial && <TagPill label={t.detail.kiboSpecialForm} tone="accent" />}
+          </div>
+        ),
+      })
+    }
+    if (entry.skills?.length || entry.duel?.skills?.length) {
+      tabs.push({ key: 'skills', label: t.detail.skillsTab, content: <KiboSkillsTab entry={entry} /> })
+    }
+    if (entry.innateDnas?.length || entry.specialDnas?.length || entry.recommendedDnas?.length || entry.starsoulNodes?.length) {
+      tabs.push({ key: 'dna-starsoul', label: t.detail.kiboDnaStarsoulTab, content: <KiboDnaStarsoulTab entry={entry} /> })
+    }
+    if (entry.codexResearch) {
+      tabs.push({ key: 'codex', label: t.detail.kiboCodexTab, content: <KiboCodexTab entry={entry} /> })
+    }
+    tabs.push({ key: 'evolution', label: t.detail.evolutionTab, content: <KiboEvolutionTab entry={entry} /> })
+    if (entry.homestead) tabs.push({ key: 'homestead', label: t.detail.homesteadTab, content: <KiboHomesteadTab entry={entry} /> })
+    if (entry.skins?.length || entry.variant?.shinyIconUrl || entry.talkIconUrl || entry.pixelIconUrl || entry.duelCardIconUrl || entry.boxCardIconUrl) {
+      tabs.push({ key: 'appearance', label: t.detail.kiboAppearanceTab, content: <KiboAppearanceTab entry={entry} /> })
+    }
   } else if (entry.module === 'equipment') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.quality) infoboxRows.push({ label: t.detail.quality, value: t.equipmentQualities[entry.quality] })
@@ -629,7 +541,17 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
 
   const [portraitIdx, setPortraitIdx] = useState(0)
   const characterPortraits = entry.module === 'characters' ? (entry.portraits ?? []) : []
-  const activePortraitUrl = characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
+  const kiboPortraits =
+    entry.module === 'kibo' && entry.iconUrl && entry.variant?.shinyIconUrl
+      ? [
+          { key: 'normal', label: t.detail.kiboNormalForm, iconUrl: entry.iconUrl },
+          { key: 'shiny', label: t.detail.kiboShinyForm, iconUrl: entry.variant.shinyIconUrl },
+        ]
+      : []
+  const activePortraitUrl =
+    characterPortraits[portraitIdx]?.iconUrl ??
+    kiboPortraits[portraitIdx]?.iconUrl ??
+    entry.iconUrl
   const isCharacter = entry.module === 'characters'
   const isSoulessence = entry.module === 'soulessences'
   const isGacha = entry.module === 'gacha'
@@ -667,6 +589,22 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
                 ))}
               </ButtonGroup>
             )}
+            {kiboPortraits.length > 1 && (
+              <ButtonGroup
+                variant="outlined"
+                size="xs"
+                selection="single"
+                required
+                value={String(portraitIdx)}
+                onChange={(e) => {
+                  if (typeof e.detail.value === 'string') setPortraitIdx(Number(e.detail.value))
+                }}
+              >
+                {kiboPortraits.map((p, idx) => (
+                  <ButtonGroupItem key={p.key} value={String(idx)} label={p.label} />
+                ))}
+              </ButtonGroup>
+            )}
           </div>
         )}
 
@@ -694,22 +632,6 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
         <>
           <Divider />
           <GachaOverviewTab entry={entry} />
-        </>
-      )}
-
-      {'sections' in entry && entry.sections && entry.sections.length > 0 && (
-        <>
-          <Divider />
-          <div className="stack">
-            {entry.sections.map((section) => (
-              <section key={section.id} className="stack-sm">
-                <h3 style={{ fontSize: 16 }}>{resolveLocalizedText(section.heading, locale)}</h3>
-                <p className="muted pre-line" style={{ fontSize: 14, lineHeight: 1.7 }}>
-                  {resolveLocalizedText(section.body, locale)}
-                </p>
-              </section>
-            ))}
-          </div>
         </>
       )}
     </div>

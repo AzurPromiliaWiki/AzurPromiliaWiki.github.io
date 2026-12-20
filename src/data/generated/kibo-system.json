@@ -1,0 +1,1493 @@
+{
+  "favorability": [
+    {
+      "level": 1,
+      "exp": 50,
+      "inheritRatio": 900,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 10
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 2
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 40
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 5
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 9% 属性",
+        "ja": "同行者のステータスを9%継承"
+      }
+    },
+    {
+      "level": 2,
+      "exp": 100,
+      "inheritRatio": 1000,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 20
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 4
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 80
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 10
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 10% 属性",
+        "ja": "同行者のステータスを10%継承"
+      }
+    },
+    {
+      "level": 3,
+      "exp": 200,
+      "inheritRatio": 1100,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 30
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 6
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 120
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 15
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 11% 属性",
+        "ja": "同行者のステータスを11%継承"
+      }
+    },
+    {
+      "level": 4,
+      "exp": 400,
+      "inheritRatio": 1200,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 40
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 8
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 160
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 20
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 12% 属性",
+        "ja": "同行者のステータスを12%継承"
+      }
+    },
+    {
+      "level": 5,
+      "exp": 600,
+      "inheritRatio": 1300,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 50
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 10
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 200
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 25
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 13% 属性",
+        "ja": "同行者のステータスを13%継承"
+      }
+    },
+    {
+      "level": 6,
+      "exp": 800,
+      "inheritRatio": 1400,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 60
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 12
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 240
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 30
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 14% 属性",
+        "ja": "同行者のステータスを14%継承"
+      }
+    },
+    {
+      "level": 7,
+      "exp": 1000,
+      "inheritRatio": 1500,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 70
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 14
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 280
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 35
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 15% 属性",
+        "ja": "同行者のステータスを15%継承"
+      }
+    },
+    {
+      "level": 8,
+      "exp": 2000,
+      "inheritRatio": 1600,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 80
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 16
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 320
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 40
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 16% 属性",
+        "ja": "同行者のステータスを16%継承"
+      }
+    },
+    {
+      "level": 9,
+      "exp": 3000,
+      "inheritRatio": 1700,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 90
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 18
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 360
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 45
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 17% 属性",
+        "ja": "同行者のステータスを17%継承"
+      }
+    },
+    {
+      "level": 10,
+      "exp": 0,
+      "inheritRatio": 1800,
+      "heroBonuses": [
+        {
+          "attrId": 2001,
+          "attrKey": "EXTRA_ATK",
+          "name": {
+            "zh": "攻击",
+            "ja": "攻撃"
+          },
+          "value": 100
+        },
+        {
+          "attrId": 2003,
+          "attrKey": "EXTRA_DEF",
+          "name": {
+            "zh": "防御",
+            "ja": "防御"
+          },
+          "value": 20
+        },
+        {
+          "attrId": 2005,
+          "attrKey": "EXTRA_MAXHP",
+          "name": {
+            "zh": "生命",
+            "ja": "HP"
+          },
+          "value": 400
+        },
+        {
+          "attrId": 2229,
+          "attrKey": "EXTRA_MASTERY",
+          "name": {
+            "zh": "超限强度",
+            "ja": "EX強度"
+          },
+          "value": 50
+        }
+      ],
+      "description": {
+        "zh": "继承携带者 18% 属性",
+        "ja": "同行者のステータスを18%継承"
+      }
+    }
+  ],
+  "dnaLinks": [
+    {
+      "id": 1,
+      "pattern": "1|1|1",
+      "name": {
+        "zh": "攻击力连锁",
+        "ja": "攻撃力チェイン"
+      }
+    },
+    {
+      "id": 2,
+      "pattern": "2|2|2",
+      "name": {
+        "zh": "生命值连锁",
+        "ja": "HPチェイン"
+      }
+    },
+    {
+      "id": 3,
+      "pattern": "3|3|3",
+      "name": {
+        "zh": "暴击率连锁",
+        "ja": "会心率チェイン"
+      }
+    },
+    {
+      "id": 4,
+      "pattern": "4|4|4",
+      "name": {
+        "zh": "防御力连锁",
+        "ja": "防御力チェイン"
+      }
+    },
+    {
+      "id": 5,
+      "pattern": "1|1",
+      "name": {
+        "zh": "攻击力连锁",
+        "ja": "攻撃力チェイン"
+      }
+    },
+    {
+      "id": 6,
+      "pattern": "2|2",
+      "name": {
+        "zh": "生命值连锁",
+        "ja": "HPチェイン"
+      }
+    },
+    {
+      "id": 7,
+      "pattern": "3|3",
+      "name": {
+        "zh": "暴击率连锁",
+        "ja": "会心率チェイン"
+      }
+    },
+    {
+      "id": 8,
+      "pattern": "4|4",
+      "name": {
+        "zh": "防御力连锁",
+        "ja": "防御力チェイン"
+      }
+    }
+  ],
+  "levelCurve": [
+    {
+      "level": 1,
+      "exp": 10
+    },
+    {
+      "level": 2,
+      "exp": 15
+    },
+    {
+      "level": 3,
+      "exp": 20
+    },
+    {
+      "level": 4,
+      "exp": 25
+    },
+    {
+      "level": 5,
+      "exp": 30
+    },
+    {
+      "level": 6,
+      "exp": 35
+    },
+    {
+      "level": 7,
+      "exp": 40
+    },
+    {
+      "level": 8,
+      "exp": 45
+    },
+    {
+      "level": 9,
+      "exp": 50
+    },
+    {
+      "level": 10,
+      "exp": 135
+    },
+    {
+      "level": 11,
+      "exp": 140
+    },
+    {
+      "level": 12,
+      "exp": 145
+    },
+    {
+      "level": 13,
+      "exp": 155
+    },
+    {
+      "level": 14,
+      "exp": 160
+    },
+    {
+      "level": 15,
+      "exp": 165
+    },
+    {
+      "level": 16,
+      "exp": 175
+    },
+    {
+      "level": 17,
+      "exp": 185
+    },
+    {
+      "level": 18,
+      "exp": 200
+    },
+    {
+      "level": 19,
+      "exp": 235
+    },
+    {
+      "level": 20,
+      "exp": 270
+    },
+    {
+      "level": 21,
+      "exp": 300
+    },
+    {
+      "level": 22,
+      "exp": 330
+    },
+    {
+      "level": 23,
+      "exp": 400
+    },
+    {
+      "level": 24,
+      "exp": 470
+    },
+    {
+      "level": 25,
+      "exp": 530
+    },
+    {
+      "level": 26,
+      "exp": 600
+    },
+    {
+      "level": 27,
+      "exp": 670
+    },
+    {
+      "level": 28,
+      "exp": 730
+    },
+    {
+      "level": 29,
+      "exp": 800
+    },
+    {
+      "level": 30,
+      "exp": 1330
+    },
+    {
+      "level": 31,
+      "exp": 1400
+    },
+    {
+      "level": 32,
+      "exp": 1470
+    },
+    {
+      "level": 33,
+      "exp": 1530
+    },
+    {
+      "level": 34,
+      "exp": 1600
+    },
+    {
+      "level": 35,
+      "exp": 1670
+    },
+    {
+      "level": 36,
+      "exp": 1730
+    },
+    {
+      "level": 37,
+      "exp": 1800
+    },
+    {
+      "level": 38,
+      "exp": 1870
+    },
+    {
+      "level": 39,
+      "exp": 1930
+    },
+    {
+      "level": 40,
+      "exp": 2000
+    },
+    {
+      "level": 41,
+      "exp": 2070
+    },
+    {
+      "level": 42,
+      "exp": 2130
+    },
+    {
+      "level": 43,
+      "exp": 2200
+    },
+    {
+      "level": 44,
+      "exp": 2270
+    },
+    {
+      "level": 45,
+      "exp": 2330
+    },
+    {
+      "level": 46,
+      "exp": 2400
+    },
+    {
+      "level": 47,
+      "exp": 2470
+    },
+    {
+      "level": 48,
+      "exp": 2530
+    },
+    {
+      "level": 49,
+      "exp": 2600
+    },
+    {
+      "level": 50,
+      "exp": 3330
+    },
+    {
+      "level": 51,
+      "exp": 3400
+    },
+    {
+      "level": 52,
+      "exp": 3470
+    },
+    {
+      "level": 53,
+      "exp": 3530
+    },
+    {
+      "level": 54,
+      "exp": 3600
+    },
+    {
+      "level": 55,
+      "exp": 3670
+    },
+    {
+      "level": 56,
+      "exp": 3730
+    },
+    {
+      "level": 57,
+      "exp": 3800
+    },
+    {
+      "level": 58,
+      "exp": 3870
+    },
+    {
+      "level": 59,
+      "exp": 3930
+    },
+    {
+      "level": 60,
+      "exp": 4000
+    },
+    {
+      "level": 61,
+      "exp": 4100
+    },
+    {
+      "level": 62,
+      "exp": 4100
+    },
+    {
+      "level": 63,
+      "exp": 4200
+    },
+    {
+      "level": 64,
+      "exp": 4300
+    },
+    {
+      "level": 65,
+      "exp": 4300
+    },
+    {
+      "level": 66,
+      "exp": 4400
+    },
+    {
+      "level": 67,
+      "exp": 4500
+    },
+    {
+      "level": 68,
+      "exp": 4500
+    },
+    {
+      "level": 69,
+      "exp": 4600
+    },
+    {
+      "level": 70,
+      "exp": 6000
+    },
+    {
+      "level": 71,
+      "exp": 6100
+    },
+    {
+      "level": 72,
+      "exp": 6300
+    },
+    {
+      "level": 73,
+      "exp": 6400
+    },
+    {
+      "level": 74,
+      "exp": 6500
+    },
+    {
+      "level": 75,
+      "exp": 6700
+    },
+    {
+      "level": 76,
+      "exp": 6800
+    },
+    {
+      "level": 77,
+      "exp": 6900
+    },
+    {
+      "level": 78,
+      "exp": 7100
+    },
+    {
+      "level": 79,
+      "exp": 7200
+    },
+    {
+      "level": 80,
+      "exp": 9300
+    },
+    {
+      "level": 81,
+      "exp": 9500
+    },
+    {
+      "level": 82,
+      "exp": 9600
+    },
+    {
+      "level": 83,
+      "exp": 9700
+    },
+    {
+      "level": 84,
+      "exp": 9900
+    },
+    {
+      "level": 85,
+      "exp": 10000
+    },
+    {
+      "level": 86,
+      "exp": 10100
+    },
+    {
+      "level": 87,
+      "exp": 10300
+    },
+    {
+      "level": 88,
+      "exp": 10400
+    },
+    {
+      "level": 89,
+      "exp": 10500
+    },
+    {
+      "level": 90,
+      "exp": 13300
+    },
+    {
+      "level": 91,
+      "exp": 13800
+    },
+    {
+      "level": 92,
+      "exp": 14300
+    },
+    {
+      "level": 93,
+      "exp": 14800
+    },
+    {
+      "level": 94,
+      "exp": 15300
+    },
+    {
+      "level": 95,
+      "exp": 15800
+    },
+    {
+      "level": 96,
+      "exp": 16300
+    },
+    {
+      "level": 97,
+      "exp": 16800
+    },
+    {
+      "level": 98,
+      "exp": 17300
+    },
+    {
+      "level": 99,
+      "exp": 17800
+    },
+    {
+      "level": 100,
+      "exp": 0
+    }
+  ],
+  "grades": [
+    {
+      "grade": "F",
+      "minScore": 0,
+      "maxScore": 3071
+    },
+    {
+      "grade": "E",
+      "minScore": 3072,
+      "maxScore": 3359
+    },
+    {
+      "grade": "D",
+      "minScore": 3360,
+      "maxScore": 3839
+    },
+    {
+      "grade": "C",
+      "minScore": 3840,
+      "maxScore": 5279
+    },
+    {
+      "grade": "B",
+      "minScore": 5280,
+      "maxScore": 5759
+    },
+    {
+      "grade": "A",
+      "minScore": 5760,
+      "maxScore": 7679
+    },
+    {
+      "grade": "S",
+      "minScore": 7680,
+      "maxScore": 9599
+    },
+    {
+      "grade": "SS",
+      "minScore": 9600,
+      "maxScore": 11039
+    },
+    {
+      "grade": "SSS",
+      "minScore": 11040,
+      "maxScore": 99999
+    }
+  ],
+  "trainCosts": [
+    {
+      "id": 1,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 400
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 400
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 400
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 400
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 640
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 320
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 640
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 320
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 1200
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 600
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 1200
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 600
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "recommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 640
+        }
+      ],
+      "notRecommendCost": [
+        {
+          "itemId": "item-1760000",
+          "amount": 320
+        }
+      ]
+    }
+  ],
+  "eggSizes": [
+    {
+      "id": 1,
+      "name": {
+        "zh": "巨大的",
+        "ja": "巨大な"
+      },
+      "sizeRatio": 12000
+    },
+    {
+      "id": 2,
+      "name": {
+        "zh": "很大的",
+        "ja": "とても大きな"
+      },
+      "sizeRatio": 11000
+    },
+    {
+      "id": 3,
+      "name": {
+        "zh": "中等大小的",
+        "ja": "普通のサイズの"
+      },
+      "sizeRatio": 10000
+    },
+    {
+      "id": 4,
+      "name": {
+        "zh": "较小的",
+        "ja": "小さな"
+      },
+      "sizeRatio": 9000
+    },
+    {
+      "id": 5,
+      "name": {
+        "zh": "迷你的",
+        "ja": "とても小さな"
+      },
+      "sizeRatio": 8000
+    }
+  ],
+  "catchCards": [
+    {
+      "type": 1,
+      "rarityOrder": 1,
+      "catchModulus": 20
+    },
+    {
+      "type": 2,
+      "rarityOrder": 2,
+      "catchModulus": 28
+    },
+    {
+      "type": 7,
+      "rarityOrder": 3,
+      "catchModulus": 40
+    },
+    {
+      "type": 3,
+      "rarityOrder": 4,
+      "catchModulus": 48
+    },
+    {
+      "type": 8,
+      "rarityOrder": 5,
+      "catchModulus": 58
+    },
+    {
+      "type": 4,
+      "rarityOrder": 6,
+      "catchModulus": 68
+    },
+    {
+      "type": 6,
+      "rarityOrder": 7,
+      "catchModulus": 78
+    },
+    {
+      "type": 5,
+      "rarityOrder": 8,
+      "catchModulus": 90
+    },
+    {
+      "type": 9,
+      "rarityOrder": 9,
+      "catchModulus": 115
+    },
+    {
+      "type": 10,
+      "rarityOrder": 10,
+      "catchModulus": 9999
+    }
+  ],
+  "starColors": [
+    {
+      "id": 1,
+      "starcolorId": 1001,
+      "colorRgb1": "191|68|0|1|0.4389",
+      "colorRgb2": "255|210|69|1|0"
+    },
+    {
+      "id": 2,
+      "starcolorId": 1002,
+      "colorRgb1": "184|0|4|1|0",
+      "colorRgb2": "191|31|0|1|0.7169"
+    },
+    {
+      "id": 3,
+      "starcolorId": 1003,
+      "colorRgb1": "227|151|0|1|0",
+      "colorRgb2": "213|217|0|1|0"
+    },
+    {
+      "id": 4,
+      "starcolorId": 1004,
+      "colorRgb1": "0|132|106|1|0",
+      "colorRgb2": "107|191|112|1|0.5723"
+    },
+    {
+      "id": 5,
+      "starcolorId": 1005,
+      "colorRgb1": "42|126|0|1|0",
+      "colorRgb2": "191|187|72|1|0.8215"
+    },
+    {
+      "id": 6,
+      "starcolorId": 1006,
+      "colorRgb1": "0|118|121|1|0",
+      "colorRgb2": "132|191|174|1|0.8354"
+    },
+    {
+      "id": 7,
+      "starcolorId": 1007,
+      "colorRgb1": "0|50|177|1|0",
+      "colorRgb2": "0|198|255|1|0"
+    },
+    {
+      "id": 8,
+      "starcolorId": 1008,
+      "colorRgb1": "62|0|191|1|0.6959",
+      "colorRgb2": "0|37|191|1|1.6169"
+    },
+    {
+      "id": 9,
+      "starcolorId": 1009,
+      "colorRgb1": "20|20|191|1|1.7169",
+      "colorRgb2": "38|25|25|1|0"
+    },
+    {
+      "id": 10,
+      "starcolorId": 1010,
+      "colorRgb1": "249|0|255|1|0",
+      "colorRgb2": "111|29|191|1|1.5"
+    },
+    {
+      "id": 11,
+      "starcolorId": 1011,
+      "colorRgb1": "0|228|140|1|0",
+      "colorRgb2": "4|49|191|1|2.5"
+    },
+    {
+      "id": 12,
+      "starcolorId": 1012,
+      "colorRgb1": "191|18|0|1|2.1855",
+      "colorRgb2": "191|11|17|1|1.3297"
+    },
+    {
+      "id": 13,
+      "starcolorId": 1013,
+      "colorRgb1": "171|49|44|1|0.99",
+      "colorRgb2": "191|92|100|1|1.3"
+    },
+    {
+      "id": 14,
+      "starcolorId": 1014,
+      "colorRgb1": "13|85|163|1|0",
+      "colorRgb2": "141|163|191|1|1.4349"
+    },
+    {
+      "id": 15,
+      "starcolorId": 1015,
+      "colorRgb1": "199|46|11|1|0",
+      "colorRgb2": "191|118|32|1|0.8169"
+    }
+  ],
+  "charRewards": [
+    {
+      "characterId": "char-101007",
+      "characterName": {
+        "zh": "芃芃",
+        "ja": "ポンポン"
+      },
+      "kiboId": "kibo-500748",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-101014",
+      "characterName": {
+        "zh": "兰香子",
+        "ja": "蘭香子"
+      },
+      "kiboId": "kibo-500750",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-102001",
+      "characterName": {
+        "zh": "莉莉",
+        "ja": "リリィ"
+      },
+      "kiboId": "kibo-500544",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-103002",
+      "characterName": {
+        "zh": "红宝石",
+        "ja": "ルビーナ"
+      },
+      "kiboId": "kibo-500753",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-104001",
+      "characterName": {
+        "zh": "源千代",
+        "ja": "源千代"
+      },
+      "kiboId": "kibo-500639",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-107002",
+      "characterName": {
+        "zh": "米砂",
+        "ja": "メーツァ"
+      },
+      "kiboId": "kibo-500751",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-108001",
+      "characterName": {
+        "zh": "忒拉拉",
+        "ja": "テララ"
+      },
+      "unlockDesc": {
+        "zh": "主线任务获得",
+        "ja": "メインクエストで獲得"
+      }
+    },
+    {
+      "characterId": "char-108003",
+      "characterName": {
+        "zh": "米蒂",
+        "ja": "ミィティ"
+      },
+      "kiboId": "kibo-500747",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-108005",
+      "characterName": {
+        "zh": "卡塔露",
+        "ja": "カタル"
+      },
+      "kiboId": "kibo-500754",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-109001",
+      "characterName": {
+        "zh": "末音·聆剑之心·哈库茵",
+        "ja": "“剣魂の奏者” モーレン・ハクオン"
+      },
+      "kiboId": "kibo-500490",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-109002",
+      "characterName": {
+        "zh": "夏儿·伴羽者·恩希丝",
+        "ja": "“ツインフェザー” シャル・エンシス"
+      },
+      "kiboId": "kibo-500309",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-111001",
+      "characterName": {
+        "zh": "法兰塔",
+        "ja": "ファランタ"
+      },
+      "kiboId": "kibo-500296",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-112002",
+      "characterName": {
+        "zh": "艾妮丝",
+        "ja": "アニス"
+      },
+      "kiboId": "kibo-500752",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-199003",
+      "characterName": {
+        "zh": "诺诺",
+        "ja": "ノノ"
+      },
+      "kiboId": "kibo-500091",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    },
+    {
+      "characterId": "char-199008",
+      "characterName": {
+        "zh": "枫糖",
+        "ja": "メイプル"
+      },
+      "kiboId": "kibo-500755",
+      "unlockDesc": {
+        "zh": "牵绊等级6级领取",
+        "ja": "絆レベル6で受取可能"
+      }
+    }
+  ]
+}

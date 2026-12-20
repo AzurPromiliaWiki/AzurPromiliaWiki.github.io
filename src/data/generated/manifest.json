@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://.cache/ingest/game",
-      "syncedAt": "2026-12-20T01:48:18.270Z",
+      "syncedAt": "2026-12-20T11:50:50.897Z",
       "tableVersion": "35381908",
       "assetVersion": "3538223"
     }
@@ -39,6 +39,14 @@
       "removed": 0,
       "unchanged": 0,
       "sha256": "4a7bad1ef1b5b5bae27f014c89ae6717955572b7e438499b194330df850134c4"
+    },
+    "kibo": {
+      "count": 216,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 216,
+      "sha256": "82fc2c9083294889625f1d99d9a792746a5974c87239de2c60f412cce2c076c1"
     }
   }
 }

@@ -4,16 +4,17 @@ import equipmentData from './generated/equipment.json'
 import gachaData from './generated/gacha.json'
 import itemsData from './generated/items.json'
 import kiboData from './generated/kibo.json'
+import kiboSystemData from './generated/kibo-system.json'
 import soulessencesData from './generated/soulessences.json'
 import type {
   AnyWikiEntry,
-  ArticleEntry,
   CharacterEntry,
   DungeonEntry,
   EquipmentEntry,
   GachaEntry,
   ItemEntry,
   KiboEntry,
+  KiboSystemReference,
   SoulessenceEntry,
   WikiModuleKey,
   WikiNavGroup,
@@ -21,18 +22,15 @@ import type {
 
 /**
  * Generated game data registries.
- * Article modules remain manually authored.
  */
 export const CHARACTERS: CharacterEntry[] = charactersData as CharacterEntry[]
 export const KIBO_LIST: KiboEntry[] = kiboData as KiboEntry[]
+export const KIBO_SYSTEM: KiboSystemReference = kiboSystemData as KiboSystemReference
 export const SOULESSENCES_LIST: SoulessenceEntry[] = soulessencesData as SoulessenceEntry[]
 export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
 export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
 export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
 export const GACHA_LIST: GachaEntry[] = gachaData as GachaEntry[]
-export const WORLD_ARTICLES: ArticleEntry[] = []
-export const MECHANICS_ARTICLES: ArticleEntry[] = []
-export const UPDATE_ARTICLES: ArticleEntry[] = []
 
 export interface WikiModuleDefinition {
   key: WikiModuleKey
@@ -99,30 +97,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     dataFile: 'src/data/index.ts → GACHA_LIST',
     supportsDetail: true,
     entries: GACHA_LIST,
-  },
-  {
-    key: 'world',
-    group: 'world',
-    path: 'world',
-    dataFile: 'src/data/index.ts → WORLD_ARTICLES',
-    supportsDetail: true,
-    entries: WORLD_ARTICLES,
-  },
-  {
-    key: 'mechanics',
-    group: 'world',
-    path: 'mechanics',
-    dataFile: 'src/data/index.ts → MECHANICS_ARTICLES',
-    supportsDetail: true,
-    entries: MECHANICS_ARTICLES,
-  },
-  {
-    key: 'updates',
-    group: 'world',
-    path: 'updates',
-    dataFile: 'src/data/index.ts → UPDATE_ARTICLES',
-    supportsDetail: true,
-    entries: UPDATE_ARTICLES,
   },
 ]
 
