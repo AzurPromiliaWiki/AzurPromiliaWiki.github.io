@@ -40,10 +40,10 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
         </Link>
 
         <Link to={localePath()} style={{ minWidth: 0 }}>
-          <strong className="truncate" style={{ display: 'block', fontSize: 15 }}>
+          <strong className="truncate" style={{ display: 'block', fontSize: 16, lineHeight: '24px', fontWeight: 500, letterSpacing: '0.15px' }}>
             {t.site.name}
           </strong>
-          <div className="muted truncate hide-xs" style={{ fontSize: 11 }}>
+          <div className="muted truncate hide-xs" style={{ fontSize: 12, lineHeight: '16px', letterSpacing: '0.4px' }}>
             {t.site.subtitle}
           </div>
         </Link>
@@ -57,11 +57,11 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
           onClick={onOpenSearch}
         />
 
-        <Button className="hide-xs" variant="outlined" size="xs" onClick={onOpenSearch}>
+        <Button className="hide-xs" variant="outlined" onClick={onOpenSearch}>
           <span className="row-nowrap" style={{ gap: 8 }}>
-            <Search size={15} />
+            <Search size={18} />
             <span>{t.header.searchPlaceholder}</span>
-            <kbd className="mono hide-sm-down" style={{ fontSize: 11, opacity: 0.7 }}>
+            <kbd className="mono hide-sm-down" style={{ fontSize: 11, lineHeight: '16px', opacity: 0.7 }}>
               {t.header.searchShortcut}
             </kbd>
           </span>

@@ -16,8 +16,8 @@ export function EmptyContentState({ dataFile }: EmptyContentStateProps) {
       <span className="icon-box" style={{ width: 56, height: 56 }}>
         <Sparkles size={26} />
       </span>
-      <h2 style={{ fontSize: 18 }}>{t.empty.title}</h2>
-      <p className="muted" style={{ fontSize: 14, maxWidth: 420 }}>
+      <h2 style={{ fontSize: 22, lineHeight: '28px', fontWeight: 400 }}>{t.empty.title}</h2>
+      <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 420 }}>
         {t.empty.description}
       </p>
       <span className="md-pill mono">

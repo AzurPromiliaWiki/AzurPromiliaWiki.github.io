@@ -162,7 +162,7 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
         <>
           <Divider />
           <section className="stack-sm">
-            <h3 style={{ fontSize: 15 }}>{t.detail.recommendedCharacters}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedCharacters}</h3>
             <div className="grid-2">
               {recommendedCharacters.map(({ character, isPrimary }) => {
                 const charName = resolveLocalizedText(character.name, locale)
@@ -211,7 +211,7 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
       {stats.length > 0 && activePoint && (
         <section className="stack">
           <div className="row-between">
-            <h3 style={{ fontSize: 15 }}>{t.detail.soulessenceStatLevel}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.soulessenceStatLevel}</h3>
             <Chips
               selection="single"
               selectionRequired
@@ -235,7 +235,7 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
                   <StatIcon attrId={bonus.attrId} size={14} />
                   <span>{resolveLocalizedText(bonus.name, locale)}{bonus.isRatio ? ' %' : ''}</span>
                 </div>
-                <div className="mono" style={{ fontSize: 18, fontWeight: 700, marginTop: 4 }}>
+                <div className="mono" style={{ fontSize: 22, lineHeight: '28px', fontWeight: 500, marginTop: 4 }}>
                   {formatSoulessenceStatValue(bonus)}
                 </div>
               </div>
@@ -278,7 +278,7 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
         <>
           <Divider />
           <section className="stack-sm">
-            <h3 style={{ fontSize: 15 }}>{t.detail.ascensionTitle}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.ascensionTitle}</h3>
             <div className="table-wrap">
               <table className="md-table">
                 <thead>
@@ -321,7 +321,7 @@ export function SoulessenceReadingTab({ entry }: SoulessenceSectionProps) {
     <div className="stack">
       {summary && (
         <div className="surface-sub">
-          <p className="pre-line" style={{ fontSize: 14, lineHeight: 1.7 }}>{summary}</p>
+          <p className="pre-line" style={{ fontSize: 16, lineHeight: '24px', letterSpacing: '0.5px' }}>{summary}</p>
         </div>
       )}
 
@@ -338,7 +338,7 @@ export function SoulessenceReadingTab({ entry }: SoulessenceSectionProps) {
           {reading.intro && (
             <blockquote className="quote-block">{resolveLocalizedText(reading.intro, locale)}</blockquote>
           )}
-          <div className="pre-line" style={{ fontSize: 14, lineHeight: 1.8, marginTop: 6 }}>
+          <div className="pre-line" style={{ fontSize: 16, lineHeight: '24px', letterSpacing: '0.5px', marginTop: 6 }}>
             {resolveLocalizedText(reading.text, locale)}
           </div>
         </article>

@@ -39,24 +39,22 @@ export function FilterBar({
     <div className="row-between" style={{ marginBottom: 16 }}>
       <div className="row" style={{ flex: 1, gap: 10 }}>
         <TextField
+          className="filter-search"
           variant="outlined"
-          density="compact"
           placeholder={t.filters.searchInSection}
           aria-label={t.filters.searchInSection}
           value={query}
           onInput={(e) => onQueryChange(e.detail.value)}
-          style={{ minWidth: 200, flex: '0 1 260px' }}
         />
 
         {filters.map((filter) => (
           <Select
             key={filter.id}
+            className="filter-select"
             variant="outlined"
-            density="compact"
             label={filter.label}
             value={filter.value}
             onChange={(e) => filter.onChange(e.detail.value ?? '')}
-            style={{ minWidth: 140 }}
           >
             <SelectOption value="" label={t.filters.filterAll} />
             {filter.options.map((opt) => (
@@ -66,16 +64,16 @@ export function FilterBar({
         ))}
 
         {hasActiveFilters && onResetFilters && (
-          <Button variant="outlined" size="xs" onClick={onResetFilters}>
+          <Button variant="outlined" onClick={onResetFilters}>
             <span className="row-nowrap" style={{ gap: 6 }}>
-              <RotateCcw size={14} />
+              <RotateCcw size={18} />
               <span>{t.filters.resetFilters}</span>
             </span>
           </Button>
         )}
       </div>
 
-      <span className="muted" style={{ fontSize: 13, whiteSpace: 'nowrap' }}>
+      <span className="muted" style={{ fontSize: 14, lineHeight: '20px', whiteSpace: 'nowrap' }}>
         {formatMessage(t.filters.totalItems, { count: totalCount })}
       </span>
     </div>

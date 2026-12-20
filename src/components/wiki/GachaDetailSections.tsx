@@ -72,7 +72,7 @@ export function GachaOverviewTab({ entry }: GachaDetailTabProps) {
     <div className="stack-lg">
       {entry.featuredTargets.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.gachaFeaturedTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.gachaFeaturedTitle}</h3>
           <div className="grid-2">
             {entry.featuredTargets.map((target) => (
               <GachaTargetCard key={target.id} target={target} />
@@ -83,7 +83,7 @@ export function GachaOverviewTab({ entry }: GachaDetailTabProps) {
 
       {entry.guarantees.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.gachaGuaranteeTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.gachaGuaranteeTitle}</h3>
           {entry.guarantees.map((rule) => (
             <div key={rule.id} className="surface-sub stack-sm">
               <div className="row-between">
@@ -106,7 +106,7 @@ export function GachaOverviewTab({ entry }: GachaDetailTabProps) {
                 </div>
               </div>
               {rule.description && (
-                <p className="muted" style={{ fontSize: 13 }}>
+                <p className="muted" style={{ fontSize: 14, lineHeight: '20px' }}>
                   {resolveLocalizedText(rule.description, locale)}
                 </p>
               )}
@@ -117,7 +117,7 @@ export function GachaOverviewTab({ entry }: GachaDetailTabProps) {
 
       {probs && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.gachaProbTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.gachaProbTitle}</h3>
           <div className="grid-3">
             <div className="surface-sub">
               <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--mtrl-sys-color-warning)' }}>
@@ -173,7 +173,7 @@ export function GachaPoolTab({ entry }: GachaDetailTabProps) {
       {groups.map((group) => (
         <section key={group.key} className="stack-sm">
           <div className="row-between">
-            <h3 style={{ fontSize: 15 }}>{group.title}</h3>
+            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{group.title}</h3>
             <span className="md-pill">{group.items.length}</span>
           </div>
           <div className="grid-3">
@@ -199,11 +199,11 @@ function MilestoneRewardList({
   const { t } = useI18n()
   return (
     <section className="stack-sm">
-      <h3 style={{ fontSize: 15 }}>{title}</h3>
+      <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{title}</h3>
       {items.map((row) => (
         <div key={`${row.stage}-${row.count}`} className="surface-sub row-between">
           <div className="row">
-            <span className="mono" style={{ fontSize: 13, fontWeight: 600 }}>
+            <span className="mono" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>
               {formatMessage(countTemplate, { count: row.count })}
             </span>
             {row.isKeyStage && <TagPill label={t.detail.gachaKeyStage} tone="accent" />}
@@ -221,7 +221,7 @@ export function GachaRewardsTab({ entry }: GachaDetailTabProps) {
     <div className="stack-lg">
       {entry.selfChooseTargets && entry.selfChooseTargets.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.gachaSelfChooseTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.gachaSelfChooseTitle}</h3>
           {entry.selfChooseThreshold && entry.selfChooseLoop && (
             <p className="muted" style={{ fontSize: 12 }}>
               {formatMessage(t.detail.gachaSelfChooseHint, {
@@ -240,7 +240,7 @@ export function GachaRewardsTab({ entry }: GachaDetailTabProps) {
 
       {entry.selfChooseUpTargets && entry.selfChooseUpTargets.length > 0 && (
         <section className="stack-sm">
-          <h3 style={{ fontSize: 15 }}>{t.detail.gachaSelfChooseUpTitle}</h3>
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.gachaSelfChooseUpTitle}</h3>
           <p className="muted" style={{ fontSize: 12 }}>{t.detail.gachaSelfChooseUpHint}</p>
           <div className="grid-3">
             {entry.selfChooseUpTargets.map((target) => (

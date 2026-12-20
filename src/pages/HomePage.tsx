@@ -15,8 +15,8 @@ export function HomePage() {
     <div className="stack-lg">
       <section className="stack" style={{ padding: '8px 0 4px' }}>
         <div style={{ maxWidth: 720 }} className="stack">
-          <h1 style={{ fontSize: 36, lineHeight: 1.15 }}>{t.home.title}</h1>
-          <p className="muted" style={{ fontSize: 15 }}>
+          <h1 style={{ fontSize: 36, lineHeight: '44px', fontWeight: 400 }}>{t.home.title}</h1>
+          <p className="muted" style={{ fontSize: 16, lineHeight: '24px', letterSpacing: '0.5px' }}>
             {t.home.description}
           </p>
           <div className="row" style={{ gap: 12, marginTop: 4 }}>
@@ -54,11 +54,11 @@ export function HomePage() {
                     </span>
                     <span className="md-pill success">{t.home.statusReady}</span>
                   </div>
-                  <div className="primary-text" style={{ fontSize: 12, fontWeight: 600, marginTop: 4 }}>
+                  <div className="primary-text" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500, letterSpacing: '0.5px', marginTop: 4 }}>
                     {copy.category}
                   </div>
-                  <h3 style={{ fontSize: 16 }}>{copy.title}</h3>
-                  <p className="muted" style={{ fontSize: 13 }}>{copy.description}</p>
+                  <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500, letterSpacing: '0.15px' }}>{copy.title}</h3>
+                  <p className="muted" style={{ fontSize: 14, lineHeight: '20px', letterSpacing: '0.25px' }}>{copy.description}</p>
                 </div>
                 <div className="stack-sm">
                   <Divider />

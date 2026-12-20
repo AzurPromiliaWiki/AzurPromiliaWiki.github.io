@@ -79,9 +79,9 @@ export function Sidebar({
               onClick={onToggleCollapse}
             />
           ) : (
-            <Button variant="text" size="xs" onClick={onToggleCollapse} style={{ width: '100%' }}>
+            <Button variant="text" onClick={onToggleCollapse} style={{ width: '100%' }}>
               <span className="row-nowrap" style={{ gap: 8 }}>
-                <PanelLeftClose size={16} />
+                <PanelLeftClose size={18} />
                 <span>{t.nav.collapseSidebar}</span>
               </span>
             </Button>

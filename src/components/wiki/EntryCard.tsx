@@ -185,11 +185,11 @@ export function EntryCard({ entry }: EntryCardProps) {
       {entry.iconUrl && <RarityThumb entry={entry} size={44} />}
       <div style={{ minWidth: 0, flex: 1 }}>
         <div className="row" style={{ gap: 8 }}>
-          <strong style={{ fontSize: 14 }}>{title}</strong>
+          <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500, letterSpacing: '0.1px' }}>{title}</strong>
           {renderBadges()}
         </div>
         {previewText && (
-          <p className="muted truncate" style={{ fontSize: 12, marginTop: 4 }}>
+          <p className="muted truncate" style={{ fontSize: 12, lineHeight: '16px', letterSpacing: '0.4px', marginTop: 4 }}>
             {previewText}
           </p>
         )}
