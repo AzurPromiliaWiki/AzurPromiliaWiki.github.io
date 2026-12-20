@@ -316,9 +316,57 @@ p {
   color: var(--mtrl-sys-color-warning);
   border-color: transparent;
 }
-a.md-pill:hover {
+a.md-pill:not([class*='rarity-']):hover {
   border-color: var(--mtrl-sys-color-primary);
   color: var(--mtrl-sys-color-primary);
+}
+
+/* Official game rarity palette (rarity.json colorCircle: 1=White, 2=Green, 3=Blue, 4=Purple, 5=Gold) */
+.rarity-1 {
+  --rarity-color: #a0aeb7;
+  --rarity-ink: #3f4b54;
+  --rarity-ink-dark: #e2e8ec;
+}
+.rarity-2 {
+  --rarity-color: #27ae89;
+  --rarity-ink: #126b52;
+  --rarity-ink-dark: #7ee3c5;
+}
+.rarity-3 {
+  --rarity-color: #3ab3ff;
+  --rarity-ink: #0c629e;
+  --rarity-ink-dark: #9ad8ff;
+}
+.rarity-4 {
+  --rarity-color: #a264ff;
+  --rarity-ink: #6328c4;
+  --rarity-ink-dark: #d4b5ff;
+}
+.rarity-5 {
+  --rarity-color: #ffbf35;
+  --rarity-ink: #8f5d00;
+  --rarity-ink-dark: #ffe08c;
+}
+
+.md-pill[class*='rarity-'] {
+  background: color-mix(in srgb, var(--rarity-color) 16%, #ffffff);
+  border-color: color-mix(in srgb, var(--rarity-color) 52%, transparent);
+  color: var(--rarity-ink);
+}
+.md-pill.rarity-1 {
+  background: color-mix(in srgb, var(--rarity-color) 10%, #ffffff);
+}
+a.md-pill[class*='rarity-']:hover {
+  filter: brightness(0.95);
+  border-color: currentColor;
+}
+:root[data-theme-mode='dark'] .md-pill[class*='rarity-'] {
+  background: color-mix(in srgb, var(--rarity-color) 22%, transparent);
+  border-color: color-mix(in srgb, var(--rarity-color) 55%, transparent);
+  color: var(--rarity-ink-dark);
+}
+:root[data-theme-mode='dark'] a.md-pill[class*='rarity-']:hover {
+  filter: brightness(1.12);
 }
 
 /* Nav items */
@@ -375,6 +423,22 @@ a.md-pill:hover {
   display: block;
   width: 100%;
   height: 100%;
+}
+.thumb[class*='rarity-'] {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--rarity-color) 14%, #ffffff) 0%,
+    color-mix(in srgb, var(--rarity-color) 40%, #ffffff) 100%
+  );
+  border-color: color-mix(in srgb, var(--rarity-color) 65%, transparent);
+}
+:root[data-theme-mode='dark'] .thumb[class*='rarity-'] {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--rarity-color) 36%, transparent) 0%,
+    color-mix(in srgb, var(--rarity-color) 16%, transparent) 100%
+  );
+  border-color: color-mix(in srgb, var(--rarity-color) 58%, transparent);
 }
 
 /* Breadcrumbs */

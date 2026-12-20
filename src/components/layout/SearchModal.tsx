@@ -3,6 +3,8 @@ import { Chip, Chips, Dialog, Divider, TextField } from 'material/react'
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
+import { usesColorRarity } from '@/components/wiki/rarity'
+import { RarityThumb } from '@/components/wiki/WikiBadges'
 import { useI18n } from '@/contexts/I18nContext'
 import { getAllEntries, WIKI_MODULES } from '@/data'
 import { resolveLocalizedText } from '@/i18n'
@@ -94,7 +96,11 @@ function SearchModalContent({ onClose }: { onClose: () => void }) {
                   onClose()
                 }}
               >
-                <ModuleIcon module={entry.module} size={18} style={{ flexShrink: 0 }} />
+                {usesColorRarity(entry.module) && entry.iconUrl ? (
+                  <RarityThumb entry={entry} size={28} padding={3} borderRadius={8} />
+                ) : (
+                  <ModuleIcon module={entry.module} size={18} style={{ flexShrink: 0 }} />
+                )}
                 <div style={{ minWidth: 0, flex: 1 }}>
                   <div className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>
                     {resolveLocalizedText(entry.name, locale)}

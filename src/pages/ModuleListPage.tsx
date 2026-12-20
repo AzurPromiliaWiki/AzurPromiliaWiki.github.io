@@ -4,6 +4,7 @@ import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
 import { PageHeader } from '@/components/wiki/PageHeader'
+import { clampRarity } from '@/components/wiki/rarity'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
@@ -72,6 +73,21 @@ function ModuleListContent({ module }: ModuleListPageProps) {
   const filters = useMemo<FilterControl[]>(() => {
     const entries = definition.entries
     const controls: FilterControl[] = []
+    const makeRarityFilter = (rarities: Set<number>): FilterControl => ({
+      id: 'rarity',
+      label: t.filters.rarity,
+      value: rarityFilter,
+      options: [...rarities]
+        .sort((a, b) => b - a)
+        .map((r) => ({
+          value: String(r),
+          label: t.itemRarities[clampRarity(r)],
+        })),
+      onChange: (v) => {
+        setRarityFilter(v)
+        setVisibleCount(PAGE_SIZE)
+      },
+    })
 
     if (module === 'characters') {
       const elements = new Set<ElementKey>()
@@ -104,18 +120,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           setVisibleCount(PAGE_SIZE)
         },
       })
-      controls.push({
-        id: 'rarity',
-        label: t.filters.rarity,
-        value: rarityFilter,
-        options: [...rarities]
-          .sort((a, b) => b - a)
-          .map((r) => ({ value: String(r), label: `★${r}` })),
-        onChange: (v) => {
-          setRarityFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
-      })
+      controls.push(makeRarityFilter(rarities))
     } else if (module === 'kibo') {
       const elements = new Set<ElementKey>()
       const stages = new Set<KiboStageKey>()
@@ -179,18 +184,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         profOptions.push({ value: p, label: t.professions[p] })
       }
 
-      controls.push({
-        id: 'rarity',
-        label: t.filters.rarity,
-        value: rarityFilter,
-        options: [...rarities]
-          .sort((a, b) => b - a)
-          .map((r) => ({ value: String(r), label: `★${r}` })),
-        onChange: (v) => {
-          setRarityFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
-      })
+      controls.push(makeRarityFilter(rarities))
       controls.push({
         id: 'profession',
         label: t.filters.profession,
@@ -220,18 +214,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           setVisibleCount(PAGE_SIZE)
         },
       })
-      controls.push({
-        id: 'rarity',
-        label: t.filters.rarity,
-        value: rarityFilter,
-        options: [...rarities]
-          .sort((a, b) => b - a)
-          .map((r) => ({ value: String(r), label: `★${r}` })),
-        onChange: (v) => {
-          setRarityFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
-      })
+      controls.push(makeRarityFilter(rarities))
     } else if (module === 'items') {
       const categories = new Set<ItemCategoryKey>()
       const rarities = new Set<number>()
@@ -253,18 +236,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           setVisibleCount(PAGE_SIZE)
         },
       })
-      controls.push({
-        id: 'rarity',
-        label: t.filters.rarity,
-        value: rarityFilter,
-        options: [...rarities]
-          .sort((a, b) => b - a)
-          .map((r) => ({ value: String(r), label: `★${r}` })),
-        onChange: (v) => {
-          setRarityFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
-      })
+      controls.push(makeRarityFilter(rarities))
     } else if (module === 'dungeons') {
       const categoryOrder: DungeonCategoryKey[] = [
         'basicMaterial',

@@ -248,6 +248,47 @@
       "required": ["itemId", "amount"],
       "additionalProperties": false
     },
+    "ItemCount": {
+      "description": "Exact item quantity or [min, max] drop range.",
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "array",
+          "prefixItems": [
+            { "type": "integer", "minimum": 0 },
+            { "type": "integer", "minimum": 1 }
+          ],
+          "minItems": 2,
+          "maxItems": 2
+        }
+      ]
+    },
+    "RarityItem": {
+      "type": "object",
+      "description": "Minimal display shape shared by rarity-bearing Wiki entries (items, equipment, soulessences, characters).",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "slug": { "$ref": "#/$defs/Slug" },
+        "module": { "$ref": "#/$defs/WikiModuleKey" },
+        "name": { "$ref": "#/$defs/LocalizedText" },
+        "iconUrl": { "$ref": "#/$defs/AssetUrl" },
+        "rarity": { "$ref": "#/$defs/Rarity" }
+      },
+      "required": ["id", "slug", "module", "name"]
+    },
+    "ItemWithCount": {
+      "type": "object",
+      "description": "A rarity-bearing Wiki entry paired with an optional quantity or range.",
+      "properties": {
+        "item": { "$ref": "#/$defs/RarityItem" },
+        "fallbackLabel": { "type": "string", "minLength": 1 },
+        "count": { "$ref": "#/$defs/ItemCount" }
+      },
+      "additionalProperties": false
+    },
     "WikiModuleKey": {
       "type": "string",
       "enum": [

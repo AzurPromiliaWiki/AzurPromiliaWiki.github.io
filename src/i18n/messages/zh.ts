@@ -495,6 +495,13 @@ export const zh = {
     soulMaterial: '灵子素材',
     mysteryStarSealCard: '神秘星结卡',
   },
+  itemRarities: {
+    '1': '白色',
+    '2': '绿色',
+    '3': '蓝色',
+    '4': '紫色',
+    '5': '金色',
+  },
   gachaCategories: {
     limitedCharacter: '弦定观测',
     limitedSoulessence: '羁点观测',

@@ -7,7 +7,7 @@ import { EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST, SOULESSENCES_LIST } from '@/data
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { CharacterEntry, CharacterStatBonus } from '@/types/wiki'
 import { ModuleIcon } from './ModuleIcon'
-import { ElementBadge, ItemStackList, RarityBadge, TagPill } from './WikiBadges'
+import { ElementBadge, ItemPill, ItemStackList, RarityPill, RarityThumb, TagPill } from './WikiBadges'
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
@@ -147,7 +147,7 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
 }
 
 export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
-  const { locale, localePath, t } = useI18n()
+  const { locale, t } = useI18n()
   const grades = entry.grades ?? []
   const ascensions = entry.ascensions ?? []
   const talentRanks = entry.talentRanks ?? []
@@ -191,12 +191,7 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                     <div key={`${tr.rank}-${node.runeId}-${idx}`} className="surface stack-sm" style={{ padding: 12 }}>
                       <div className="row-between">
                         {runeItem ? (
-                          <Link to={localePath(`items/${runeItem.slug}`)} className="md-pill">
-                            {runeItem.iconUrl && (
-                              <img src={runeItem.iconUrl} alt={runeLabel} loading="lazy" style={{ width: 18, height: 18, objectFit: 'contain' }} />
-                            )}
-                            <span>{runeLabel}</span>
-                          </Link>
+                          <ItemPill item={runeItem} />
                         ) : (
                           <strong style={{ fontSize: 12 }}>{runeLabel}</strong>
                         )}
@@ -325,18 +320,16 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                   const eqName = resolveLocalizedText(eq.name, locale)
                   return (
                     <Link key={eqId} to={localePath(`equipment/${eq.slug}`)} className="card-link row-nowrap" style={{ padding: 10 }}>
-                      <div className="thumb" style={{ width: 44, height: 44, padding: 4, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                        {eq.iconUrl ? (
-                          <img src={eq.iconUrl} alt={eqName} loading="lazy" style={{ objectFit: 'contain' }} />
-                        ) : (
-                          <ModuleIcon module="equipment" size={20} />
-                        )}
-                      </div>
+                      <RarityThumb
+                        entry={eq}
+                        size={44}
+                        padding={4}
+                        fallback={<ModuleIcon module="equipment" size={20} />}
+                      />
                       <div style={{ minWidth: 0, flex: 1 }}>
                         <div className="truncate" style={{ fontSize: 13, fontWeight: 600 }}>{eqName}</div>
                         <div className="row" style={{ gap: 6, marginTop: 4 }}>
                           {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
-                          {eq.rarity !== undefined && <RarityBadge rarity={eq.rarity} />}
                         </div>
                         {eq.setName && (
                           <div className="muted truncate" style={{ fontSize: 11, marginTop: 4 }}>
@@ -359,24 +352,22 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
           <div className="grid-2">
             {soulessences.map((se) => {
               const linked = SOULESSENCE_BY_ID.get(se.id)
-              const iconUrl = linked?.iconUrl ?? se.iconUrl
               const label = resolveLocalizedText(linked?.name ?? se.name, locale)
               const inner = (
                 <div className="row-between">
                   <div className="row-nowrap" style={{ minWidth: 0 }}>
-                    {iconUrl ? (
-                      <div className="thumb" style={{ width: 36, height: 36 }}>
-                        <img src={iconUrl} alt={label} loading="lazy" style={{ objectFit: 'cover' }} />
-                      </div>
+                    {linked?.iconUrl ? (
+                      <RarityThumb entry={linked} size={36} padding={3} />
                     ) : (
                       <Sparkles size={16} />
                     )}
                     <span className="truncate" style={{ fontSize: 13, fontWeight: 600 }}>{label}</span>
                   </div>
-                  <div className="row" style={{ gap: 6 }}>
-                    {se.isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
-                    {se.rarity !== undefined && <RarityBadge rarity={se.rarity} />}
-                  </div>
+                  {se.isPrimary && (
+                    <div className="row" style={{ gap: 6 }}>
+                      <TagPill label={t.detail.primaryRecommendation} tone="accent" />
+                    </div>
+                  )}
                 </div>
               )
               return linked ? (
@@ -434,7 +425,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
 }
 
 export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
-  const { locale, localePath, t } = useI18n()
+  const { locale, t } = useI18n()
   const profile = entry.profile
   const stories = entry.stories ?? []
   const plots = entry.plots ?? []
@@ -496,13 +487,7 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
             {favoriteGiftIds.map((giftId) => {
               const gift = ITEM_BY_ID.get(giftId)
               if (!gift) return null
-              const giftName = resolveLocalizedText(gift.name, locale)
-              return (
-                <Link key={giftId} to={localePath(`items/${gift.slug}`)} className="md-pill">
-                  {gift.iconUrl && <img src={gift.iconUrl} alt={giftName} loading="lazy" style={{ width: 18, height: 18, objectFit: 'contain' }} />}
-                  <span>{giftName}</span>
-                </Link>
-              )
+              return <ItemPill key={giftId} item={gift} />
             })}
           </div>
         </section>
@@ -639,7 +624,7 @@ export function CharacterOutfitsTab({ entry }: CharacterSectionProps) {
         <div className="stack-sm" style={{ padding: 16 }}>
           <div className="row">
             <h3 style={{ fontSize: 15 }}>{activeName}</h3>
-            {active.rarity !== undefined && <RarityBadge rarity={active.rarity} />}
+            {active.rarity !== undefined && <RarityPill rarity={active.rarity} />}
           </div>
           {active.description && (
             <p className="muted pre-line" style={{ fontSize: 13 }}>{resolveLocalizedText(active.description, locale)}</p>

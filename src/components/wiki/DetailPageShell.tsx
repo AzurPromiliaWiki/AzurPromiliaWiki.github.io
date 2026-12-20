@@ -11,6 +11,7 @@ import type {
   DungeonEntry,
   EquipmentEntry,
   GachaEntry,
+  ItemCount,
   ItemEntry,
   KiboEntry,
   WikiModuleKey,
@@ -29,7 +30,7 @@ import {
   SoulessenceSkillTab,
   SoulessenceStatsTab,
 } from './SoulessenceDetailSections'
-import { ElementBadge, ItemStackList, RarityBadge, TagPill } from './WikiBadges'
+import { ElementBadge, ItemPill, ItemStackList, RarityPill, RarityThumb, TagPill } from './WikiBadges'
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
@@ -180,10 +181,8 @@ function KiboEvolutionSection({ entry }: { entry: KiboEntry }) {
           <div className="grid-4" style={{ fontSize: 13 }}>
             {starsoulItem && (
               <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.starsoulItem}</div>
-                <Link to={localePath(`items/${starsoulItem.slug}`)} className="primary-text" style={{ fontWeight: 600 }}>
-                  {resolveLocalizedText(starsoulItem.name, locale)}
-                </Link>
+                <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.starsoulItem}</div>
+                <ItemPill item={starsoulItem} />
               </div>
             )}
             {entry.innateDnaIds && entry.innateDnaIds.length > 0 && (
@@ -318,29 +317,23 @@ function EquipmentProgressionSection({ entry }: { entry: EquipmentEntry }) {
 }
 
 function DungeonDropList({ drops }: { drops: DungeonDrop[] }) {
-  const { locale, localePath } = useI18n()
   return (
     <div className="row" style={{ gap: 6 }}>
       {drops.map((drop) => {
         const linked = drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
-        const label = linked ? resolveLocalizedText(linked.name, locale) : drop.refId
-        const countLabel =
+        const count: ItemCount | undefined =
           drop.minAmount !== undefined && drop.maxAmount !== undefined
-            ? `×${drop.minAmount}–${drop.maxAmount}`
-            : drop.amount !== undefined
-              ? `×${drop.amount.toLocaleString()}`
-              : undefined
-        const cls = `md-pill${drop.isMain ? ' accent' : ''}`
-        const inner = (
-          <>
-            {linked?.iconUrl && <img src={linked.iconUrl} alt={label} loading="lazy" style={{ width: 16, height: 16, objectFit: 'contain' }} />}
-            <span>{label}</span>
-            {countLabel && <span className="mono" style={{ fontSize: 11, opacity: 0.8 }}>{countLabel}</span>}
-          </>
+            ? [drop.minAmount, drop.maxAmount]
+            : drop.amount
+        return (
+          <ItemPill
+            key={`${drop.kind}:${drop.refId}`}
+            item={linked}
+            fallbackLabel={drop.refId}
+            count={count}
+            tone={drop.isMain ? 'accent' : 'neutral'}
+          />
         )
-        if (!linked) return <span key={`${drop.kind}:${drop.refId}`} className={cls}>{inner}</span>
-        const target = drop.kind === 'item' ? localePath(`items/${linked.slug}`) : localePath(`equipment/${linked.slug}`)
-        return <Link key={`${drop.kind}:${drop.refId}`} to={target} className={cls}>{inner}</Link>
       })}
     </div>
   )
@@ -512,7 +505,7 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
   }
 
   if (entry.module === 'characters') {
-    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.elements?.length) {
       infoboxRows.push({
         label: t.detail.elements,
@@ -581,7 +574,7 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
     tabs.push({ key: 'evolution', label: t.detail.evolutionTab, content: <KiboEvolutionSection entry={entry} /> })
     if (entry.homestead) tabs.push({ key: 'homestead', label: t.detail.homesteadTab, content: <KiboHomesteadSection entry={entry} /> })
   } else if (entry.module === 'equipment') {
-    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.quality) infoboxRows.push({ label: t.detail.quality, value: t.equipmentQualities[entry.quality] })
     if (entry.slot) infoboxRows.push({ label: t.detail.slot, value: <TagPill label={t.equipmentSlots[entry.slot]} tone="accent" /> })
     if (entry.element) infoboxRows.push({ label: t.detail.elements, value: <ElementBadge element={entry.element} /> })
@@ -590,7 +583,7 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
     if (entry.smeltPoint !== undefined) infoboxRows.push({ label: t.detail.smeltPoint, value: <span className="mono">{entry.smeltPoint}</span> })
     tabs.push({ key: 'progression', label: t.detail.progressionTab, content: <EquipmentProgressionSection entry={entry} /> })
   } else if (entry.module === 'items') {
-    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.category) infoboxRows.push({ label: t.detail.category, value: <TagPill label={t.itemCategories[entry.category]} tone="accent" /> })
     if (entry.sourceTable) infoboxRows.push({ label: t.detail.sourceTable, value: t.itemSourceTables[entry.sourceTable] })
     if (entry.grade !== undefined) infoboxRows.push({ label: t.detail.grade, value: entry.grade })
@@ -598,7 +591,7 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
     if (entry.maxNum !== undefined) infoboxRows.push({ label: t.detail.maxNum, value: <span className="mono">{entry.maxNum.toLocaleString()}</span> })
     tabs.push({ key: 'lore', label: t.detail.loreTab, content: <ItemLoreSection entry={entry} /> })
   } else if (entry.module === 'soulessences') {
-    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     infoboxRows.push({
       label: t.detail.soulessenceProfessionRestriction,
       value: <TagPill label={entry.profession ? t.professions[entry.profession] : t.detail.soulessenceProfessionAll} tone={entry.profession ? 'accent' : 'neutral'} />,
@@ -652,23 +645,12 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
       <div className="row" style={{ alignItems: 'flex-start', gap: 24 }}>
         {activePortraitUrl && (
           <div className="stack-sm" style={{ alignItems: 'center', flexShrink: 0 }}>
-            <div
-              className="thumb"
-              style={{
-                width: isCharacter || isSoulessence ? 176 : 128,
-                height: isCharacter || isSoulessence ? 176 : 128,
-                padding: isCharacter || isSoulessence ? 0 : 12,
-              }}
-            >
-              <img
-                src={activePortraitUrl}
-                alt={title}
-                style={{
-                  objectFit: isCharacter || isSoulessence ? 'cover' : 'contain',
-                  objectPosition: isCharacter ? 'top' : 'center',
-                }}
-              />
-            </div>
+            <RarityThumb
+              entry={entry}
+              src={activePortraitUrl}
+              size={isCharacter || isSoulessence ? 176 : 128}
+              padding={isCharacter ? 0 : 12}
+            />
             {characterPortraits.length > 1 && (
               <ButtonGroup
                 variant="outlined"
@@ -752,16 +734,7 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
       <div>
         <div className="row-nowrap" style={{ paddingBottom: 16, alignItems: 'flex-start', gap: 16 }}>
           {entry.iconUrl ? (
-            <div className="thumb" style={{ width: 64, height: 64, padding: isCharacter || isSoulessence ? 0 : 6 }}>
-              <img
-                src={entry.iconUrl}
-                alt={title}
-                style={{
-                  objectFit: isCharacter || isSoulessence ? 'cover' : 'contain',
-                  objectPosition: isCharacter ? 'top' : 'center',
-                }}
-              />
-            </div>
+            <RarityThumb entry={entry} size={64} />
           ) : (
             <span className="icon-box" style={{ width: 48, height: 48 }}>
               <ModuleIcon module={module} size={24} />
@@ -770,7 +743,6 @@ function DetailPageContent({ module, entry, tab }: { module: WikiModuleKey; entr
           <div style={{ minWidth: 0, flex: 1 }}>
             <div className="row" style={{ gap: 8 }}>
               <span className="primary-text" style={{ fontSize: 12, fontWeight: 600 }}>{moduleText.category}</span>
-              {'rarity' in entry && entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
               {'elements' in entry && entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
             </div>
             <h1 style={{ fontSize: 26, marginTop: 4 }}>{title}</h1>

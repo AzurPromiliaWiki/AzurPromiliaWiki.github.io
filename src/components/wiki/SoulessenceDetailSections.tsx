@@ -6,7 +6,7 @@ import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { CharacterEntry, CharacterStatBonus, SoulessenceEntry } from '@/types/wiki'
-import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
+import { ElementBadge, RarityThumb, TagPill } from './WikiBadges'
 
 interface SoulessenceSectionProps {
   entry: SoulessenceEntry
@@ -173,15 +173,10 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
                     className="card-link row-between"
                   >
                     <div className="row-nowrap" style={{ minWidth: 0 }}>
-                      {character.iconUrl && (
-                        <div className="thumb" style={{ width: 44, height: 44 }}>
-                          <img src={character.iconUrl} alt={charName} loading="lazy" style={{ objectFit: 'cover', objectPosition: 'top' }} />
-                        </div>
-                      )}
+                      {character.iconUrl && <RarityThumb entry={character} size={44} />}
                       <div style={{ minWidth: 0 }}>
                         <div className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>{charName}</div>
                         <div className="row" style={{ gap: 6, marginTop: 4 }}>
-                          {character.rarity !== undefined && <RarityBadge rarity={character.rarity} />}
                           {character.elements?.map((el) => <ElementBadge key={el} element={el} />)}
                         </div>
                       </div>

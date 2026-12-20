@@ -3,7 +3,7 @@ import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { GachaEntry, GachaMilestoneReward, GachaPoolTarget } from '@/types/wiki'
-import { ElementBadge, ItemStackList, RarityBadge, TagPill } from './WikiBadges'
+import { ElementBadge, ItemStackList, RarityThumb, TagPill } from './WikiBadges'
 
 const CHARACTER_BY_ID = new Map(CHARACTERS.map((c) => [c.id, c]))
 const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((s) => [s.id, s]))
@@ -30,14 +30,7 @@ function GachaTargetCard({ target, compact = false }: GachaTargetCardProps) {
   const body = (
     <div className="row-nowrap">
       {linked?.iconUrl && (
-        <div className="thumb" style={{ width: size, height: size }}>
-          <img
-            src={linked.iconUrl}
-            alt={name}
-            loading="lazy"
-            style={{ objectFit: 'cover', objectPosition: isChar ? 'top' : 'center' }}
-          />
-        </div>
+        <RarityThumb entry={linked} size={size} padding={isChar ? 0 : 4} />
       )}
       <div style={{ minWidth: 0, flex: 1 }}>
         <div className="row" style={{ gap: 6 }}>
@@ -45,7 +38,6 @@ function GachaTargetCard({ target, compact = false }: GachaTargetCardProps) {
           {target.isUp && <TagPill label={t.detail.gachaUpBadge} tone="accent" />}
         </div>
         <div className="row" style={{ gap: 6, marginTop: 6 }}>
-          <RarityBadge rarity={target.rarity} />
           <TagPill label={isChar ? t.detail.gachaKindCharacter : t.detail.gachaKindSoulessence} />
           {!compact && char?.elements?.map((el) => <ElementBadge key={el} element={el} />)}
           {!compact && char?.profession && <TagPill label={t.professions[char.profession]} />}
