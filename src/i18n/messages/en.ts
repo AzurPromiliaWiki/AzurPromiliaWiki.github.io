@@ -159,6 +159,7 @@ export const en: TranslationSchema = {
     talentBreakthroughCost: 'Ascension Cost',
     requiredLevel: 'Req. Lv.{level}',
     skillLevelBonus: 'Skill Lv. +{bonus}',
+    skillLevelBonusNamed: '{skill} Lv. +{bonus}',
     levelCap: 'Lv. Cap',
     statBonuses: 'Stat Bonuses',
     birthday: 'Birthday',
@@ -376,6 +377,12 @@ export const en: TranslationSchema = {
     limit_evade: 'Perfect Dodge',
     counter: 'Counter',
     extreme_counter: 'Extreme Counter',
+  },
+  talentSkillSlots: {
+    0: 'Normal Attack',
+    1: 'Resonance Skill',
+    2: 'Ultimate',
+    3: 'Swap Skill',
   },
   homesteadRoles: {
     elemental: 'Elemental',

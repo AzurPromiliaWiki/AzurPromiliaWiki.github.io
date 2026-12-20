@@ -152,9 +152,35 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
   const grades = entry.grades ?? []
   const ascensions = entry.ascensions ?? []
   const talentRanks = entry.talentRanks ?? []
+  const skills = entry.skills ?? []
 
   if (grades.length === 0 && ascensions.length === 0 && talentRanks.length === 0) {
     return <p className="muted">{t.detail.noExtraData}</p>
+  }
+
+  const talentSlotLabels = t.talentSkillSlots as Record<number, string>
+  const skillByTalentSlot = new Map<number, (typeof skills)[number]>()
+  for (const sk of skills) {
+    if (sk.slot === 1) skillByTalentSlot.set(0, sk)
+    else if (sk.slot === 3) skillByTalentSlot.set(1, sk)
+    else if (sk.slot === 4) skillByTalentSlot.set(2, sk)
+    else if (sk.slot === 201 || sk.slot === 203) skillByTalentSlot.set(3, sk)
+  }
+
+  function formatTalentSkillBonus(skillSlot: number | undefined, bonus: number): string {
+    if (skillSlot === undefined) {
+      return formatMessage(t.detail.skillLevelBonus, { bonus })
+    }
+    const typeLabel = talentSlotLabels[skillSlot]
+    const matchedSkill = skillByTalentSlot.get(skillSlot)
+    const skillName = matchedSkill ? resolveLocalizedText(matchedSkill.name, locale) : ''
+    const target = typeLabel && skillName
+      ? `${typeLabel} · ${skillName}`
+      : skillName || typeLabel
+    if (!target) {
+      return formatMessage(t.detail.skillLevelBonus, { bonus })
+    }
+    return formatMessage(t.detail.skillLevelBonusNamed, { skill: target, bonus })
   }
 
   return (
@@ -197,7 +223,7 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                           <strong style={{ fontSize: 12 }}>{runeLabel}</strong>
                         )}
                         {node.skillLevelBonus !== undefined && (
-                          <TagPill label={formatMessage(t.detail.skillLevelBonus, { bonus: node.skillLevelBonus })} tone="accent" />
+                          <TagPill label={formatTalentSkillBonus(node.skillSlot, node.skillLevelBonus)} tone="accent" />
                         )}
                       </div>
                       {node.statBonuses && node.statBonuses.length > 0 && <StatBonusPills bonuses={node.statBonuses} />}
