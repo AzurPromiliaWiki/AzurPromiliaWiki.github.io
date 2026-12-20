@@ -321,6 +321,19 @@ a.md-pill:not([class*='rarity-']):hover {
   color: var(--mtrl-sys-color-primary);
 }
 
+/* Monochrome game stat icons (masked so they inherit currentColor in light/dark themes) */
+.stat-icon {
+  display: inline-block;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
 /* Official game rarity palette (rarity.json colorCircle: 1=White, 2=Green, 3=Blue, 4=Purple, 5=Gold) */
 .rarity-1 {
   --rarity-color: #a0aeb7;

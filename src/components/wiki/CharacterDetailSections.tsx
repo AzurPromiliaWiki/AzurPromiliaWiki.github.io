@@ -7,7 +7,7 @@ import { EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST, SOULESSENCES_LIST } from '@/data
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { CharacterEntry, CharacterStatBonus } from '@/types/wiki'
 import { ModuleIcon } from './ModuleIcon'
-import { ElementBadge, ItemPill, ItemStackList, RarityPill, RarityThumb, TagPill } from './WikiBadges'
+import { ElementBadge, ItemPill, ItemStackList, RarityPill, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
 const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
@@ -33,6 +33,7 @@ function StatBonusPills({ bonuses }: { bonuses: CharacterStatBonus[] }) {
     <div className="row" style={{ gap: 6 }}>
       {bonuses.map((bonus) => (
         <span key={`${bonus.attrId}-${bonus.value}`} className="md-pill accent">
+          <StatIcon attrId={bonus.attrId} size={13} />
           <span>{resolveLocalizedText(bonus.name, locale)}</span>
           <span className="mono">{formatStatValue(bonus)}</span>
         </span>
