@@ -1,4 +1,3 @@
-import { Box, Container, Typography } from '@mui/material'
 import { useEffect, useState } from 'react'
 import { Outlet } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
@@ -28,13 +27,13 @@ export function WikiLayout() {
   }, [])
 
   return (
-    <Box sx={{ display: 'flex', minHeight: '100vh', flexDirection: 'column' }}>
+    <div className="app-shell">
       <Header
         onOpenMobileMenu={() => setMobileMenuOpen(true)}
         onOpenSearch={() => setSearchOpen(true)}
       />
 
-      <Box sx={{ display: 'flex', flex: 1, width: '100%' }}>
+      <div className="app-body">
         <Sidebar
           collapsed={sidebarCollapsed}
           onToggleCollapse={() => setSidebarCollapsed((prev) => !prev)}
@@ -42,34 +41,21 @@ export function WikiLayout() {
           onCloseMobile={() => setMobileMenuOpen(false)}
         />
 
-        <Box sx={{ display: 'flex', minWidth: 0, flex: 1, flexDirection: 'column' }}>
-          <Container component="main" maxWidth="lg" sx={{ flex: 1, py: { xs: 3, lg: 4 } }}>
+        <div className="app-main-col">
+          <main className="app-main">
             <Outlet
               context={{ openSearch: () => setSearchOpen(true) } satisfies WikiLayoutOutletContext}
             />
-          </Container>
+          </main>
 
-          <Box
-            component="footer"
-            sx={{
-              borderTop: 1,
-              borderColor: 'divider',
-              py: 3,
-              px: 2,
-              textAlign: 'center',
-            }}
-          >
-            <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
-              {t.site.footerNotice}
-            </Typography>
-            <Typography variant="caption" color="text.disabled" sx={{ mt: 0.5 , display: 'block' }}>
-              {t.site.footerRights}
-            </Typography>
-          </Box>
-        </Box>
-      </Box>
+          <footer className="app-footer">
+            <p>{t.site.footerNotice}</p>
+            <p style={{ marginTop: 4 }}>{t.site.footerRights}</p>
+          </footer>
+        </div>
+      </div>
 
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
-    </Box>
+    </div>
   )
 }

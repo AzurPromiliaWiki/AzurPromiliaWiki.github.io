@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="baseline" data-theme-mode="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,10 @@
       ;(function () {
         try {
           var saved = localStorage.getItem('ap-wiki-theme')
-          document.documentElement.style.colorScheme = saved === 'dark' ? 'dark' : 'light'
+          var mode = saved === 'dark' ? 'dark' : 'light'
+          document.documentElement.dataset.theme = 'baseline'
+          document.documentElement.dataset.themeMode = mode
+          document.documentElement.style.colorScheme = mode
         } catch (_) {}
       })()
     </script>

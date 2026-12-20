@@ -1,22 +1,7 @@
-import {
-  Button,
-  FormControl,
-  InputAdornment,
-  InputLabel,
-  MenuItem,
-  Paper,
-  Select,
-  Stack,
-  TextField,
-  ToggleButton,
-  ToggleButtonGroup,
-  Typography,
-} from '@mui/material'
-import { LayoutGrid, List, RotateCcw, Search } from 'lucide-react'
+import { RotateCcw } from 'lucide-react'
+import { Button, Select, SelectOption, TextField } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage } from '@/i18n'
-
-export type ViewMode = 'grid' | 'list'
 
 export interface FilterOption {
   value: string
@@ -38,9 +23,6 @@ interface FilterBarProps {
   filters?: FilterControl[]
   hasActiveFilters?: boolean
   onResetFilters?: () => void
-  supportsViewToggle?: boolean
-  viewMode?: ViewMode
-  onViewModeChange?: (mode: ViewMode) => void
 }
 
 export function FilterBar({
@@ -50,98 +32,52 @@ export function FilterBar({
   filters = [],
   hasActiveFilters = false,
   onResetFilters,
-  supportsViewToggle = false,
-  viewMode = 'grid',
-  onViewModeChange,
 }: FilterBarProps) {
   const { t } = useI18n()
 
   return (
-    <Paper variant="outlined" sx={{ p: 2, mb: 3 }}>
-      <Stack
-        direction={{ xs: 'column', lg: 'row' }}
-        spacing={2}
-       sx={{ alignItems: { xs: 'stretch', lg: 'center' }, justifyContent: 'space-between' }}>
-        <Stack direction="row" spacing={1.5} useFlexGap  sx={{ flex: 1 , flexWrap: 'wrap', alignItems: 'center' }}>
-          <TextField
-            size="small"
-            value={query}
-            onChange={(e) => onQueryChange(e.target.value)}
-            placeholder={t.filters.searchInSection}
-            sx={{ minWidth: 200, flex: { xs: '1 1 200px', sm: '0 1 260px' } }}
-            slotProps={{
-              input: {
-                startAdornment: (
-                  <InputAdornment position="start">
-                    <Search size={16} />
-                  </InputAdornment>
-                ),
-              },
-              htmlInput: {
-                'aria-label': t.filters.searchInSection,
-              },
-            }}
-          />
+    <div className="row-between" style={{ marginBottom: 16 }}>
+      <div className="row" style={{ flex: 1, gap: 10 }}>
+        <TextField
+          variant="outlined"
+          density="compact"
+          placeholder={t.filters.searchInSection}
+          aria-label={t.filters.searchInSection}
+          value={query}
+          onInput={(e) => onQueryChange(e.detail.value)}
+          style={{ minWidth: 200, flex: '0 1 260px' }}
+        />
 
-          {filters.map((filter) => (
-            <FormControl key={filter.id} size="small" sx={{ minWidth: 130 }}>
-              <InputLabel id={`filter-label-${filter.id}`}>{filter.label}</InputLabel>
-              <Select
-                labelId={`filter-label-${filter.id}`}
-                value={filter.value}
-                label={filter.label}
-                onChange={(e) => filter.onChange(e.target.value)}
-              >
-                <MenuItem value="">{t.filters.filterAll}</MenuItem>
-                {filter.options.map((opt) => (
-                  <MenuItem key={opt.value} value={opt.value}>
-                    {opt.label}
-                  </MenuItem>
-                ))}
-              </Select>
-            </FormControl>
-          ))}
+        {filters.map((filter) => (
+          <Select
+            key={filter.id}
+            variant="outlined"
+            density="compact"
+            label={filter.label}
+            value={filter.value}
+            onChange={(e) => filter.onChange(e.detail.value ?? '')}
+            style={{ minWidth: 140 }}
+          >
+            <SelectOption value="" label={t.filters.filterAll} />
+            {filter.options.map((opt) => (
+              <SelectOption key={opt.value} value={opt.value} label={opt.label} />
+            ))}
+          </Select>
+        ))}
 
-          {hasActiveFilters && onResetFilters && (
-            <Button
-              variant="outlined"
-              size="small"
-              startIcon={<RotateCcw size={14} />}
-              onClick={onResetFilters}
-            >
-              {t.filters.resetFilters}
-            </Button>
-          )}
-        </Stack>
+        {hasActiveFilters && onResetFilters && (
+          <Button variant="outlined" size="xs" onClick={onResetFilters}>
+            <span className="row-nowrap" style={{ gap: 6 }}>
+              <RotateCcw size={14} />
+              <span>{t.filters.resetFilters}</span>
+            </span>
+          </Button>
+        )}
+      </div>
 
-        <Stack
-          direction="row"
-          spacing={1.5}
-         sx={{ alignItems: 'center', justifyContent: { xs: 'space-between', lg: 'flex-end' } }}>
-          <Typography variant="body2" color="text.secondary" noWrap>
-            {formatMessage(t.filters.totalItems, { count: totalCount })}
-          </Typography>
-
-          {supportsViewToggle && onViewModeChange && (
-            <ToggleButtonGroup
-              size="small"
-              exclusive
-              value={viewMode}
-              onChange={(_, next: ViewMode | null) => {
-                if (next) onViewModeChange(next)
-              }}
-              aria-label="View mode"
-            >
-              <ToggleButton value="grid" aria-label={t.filters.viewGrid} title={t.filters.viewGrid}>
-                <LayoutGrid size={16} />
-              </ToggleButton>
-              <ToggleButton value="list" aria-label={t.filters.viewList} title={t.filters.viewList}>
-                <List size={16} />
-              </ToggleButton>
-            </ToggleButtonGroup>
-          )}
-        </Stack>
-      </Stack>
-    </Paper>
+      <span className="muted" style={{ fontSize: 13, whiteSpace: 'nowrap' }}>
+        {formatMessage(t.filters.totalItems, { count: totalCount })}
+      </span>
+    </div>
   )
 }

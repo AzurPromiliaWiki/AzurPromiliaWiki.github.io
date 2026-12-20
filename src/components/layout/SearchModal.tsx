@@ -1,20 +1,5 @@
-import {
-  Box,
-  Chip,
-  Dialog,
-  DialogContent,
-  Divider,
-  IconButton,
-  InputAdornment,
-  List,
-  ListItemButton,
-  ListItemIcon,
-  ListItemText,
-  Stack,
-  TextField,
-  Typography,
-} from '@mui/material'
-import { Search, Sparkles, X } from 'lucide-react'
+import { Sparkles } from 'lucide-react'
+import { Chip, Chips, Dialog, Divider, TextField } from 'material/react'
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
@@ -29,14 +14,16 @@ interface SearchModalProps {
 }
 
 export function SearchModal({ open, onClose }: SearchModalProps) {
+  const { t } = useI18n()
+
   return (
-    <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm" aria-label="Search">
-      {open && <SearchModalDialogContent onClose={onClose} />}
+    <Dialog open={open} onClose={onClose} headline={t.search.title} closeButton size="lg">
+      {open && <SearchModalContent onClose={onClose} />}
     </Dialog>
   )
 }
 
-function SearchModalDialogContent({ onClose }: { onClose: () => void }) {
+function SearchModalContent({ onClose }: { onClose: () => void }) {
   const { locale, t, localePath } = useI18n()
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
@@ -47,9 +34,7 @@ function SearchModalDialogContent({ onClose }: { onClose: () => void }) {
   const results = useMemo(() => {
     const trimmed = query.trim().toLowerCase()
     return allEntries.filter((entry) => {
-      if (activeCategory !== 'all' && entry.module !== activeCategory) {
-        return false
-      }
+      if (activeCategory !== 'all' && entry.module !== activeCategory) return false
       if (!trimmed) return true
       const name = resolveLocalizedText(entry.name, locale).toLowerCase()
       const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
@@ -58,112 +43,77 @@ function SearchModalDialogContent({ onClose }: { onClose: () => void }) {
   }, [activeCategory, allEntries, locale, query])
 
   return (
-    <>
-      <Box sx={{ p: 2, pb: 1.5 }}>
-        <TextField
-          autoFocus
-          fullWidth
-          size="small"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder={t.search.placeholder}
-          slotProps={{
-            input: {
-              startAdornment: (
-                <InputAdornment position="start">
-                  <Search size={18} />
-                </InputAdornment>
-              ),
-              endAdornment: (
-                <InputAdornment position="end">
-                  <IconButton size="small" onClick={onClose} aria-label={t.nav.closeMenu}>
-                    <X size={16} />
-                  </IconButton>
-                </InputAdornment>
-              ),
-            },
-          }}
-        />
+    <div className="stack" style={{ minWidth: 'min(540px, 80vw)' }}>
+      <TextField
+        variant="outlined"
+        density="compact"
+        placeholder={t.search.placeholder}
+        value={query}
+        onInput={(e) => setQuery(e.detail.value)}
+        style={{ width: '100%' }}
+      />
 
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ mt: 1.5 , flexWrap: 'wrap' }}>
-          <Chip
-            label={t.search.allCategories}
-            size="small"
-            color={activeCategory === 'all' ? 'primary' : 'default'}
-            variant={activeCategory === 'all' ? 'filled' : 'outlined'}
-            onClick={() => setActiveCategory('all')}
-          />
-          {WIKI_MODULES.map((mod) => (
-            <Chip
-              key={mod.key}
-              size="small"
-              icon={<ModuleIcon module={mod.key} size={14} />}
-              label={t.modules[mod.key].title}
-              color={activeCategory === mod.key ? 'primary' : 'default'}
-              variant={activeCategory === mod.key ? 'filled' : 'outlined'}
-              onClick={() => setActiveCategory(mod.key)}
-            />
-          ))}
-        </Stack>
-      </Box>
+      <Chips
+        selection="single"
+        selectionRequired
+        value={activeCategory}
+        onChange={(e) => {
+          if (typeof e.detail.value === 'string') {
+            setActiveCategory(e.detail.value as WikiModuleKey | 'all')
+          }
+        }}
+      >
+        <Chip variant="filter" value="all" label={t.search.allCategories} />
+        {WIKI_MODULES.map((mod) => (
+          <Chip key={mod.key} variant="filter" value={mod.key} label={t.modules[mod.key].title} />
+        ))}
+      </Chips>
 
       <Divider />
 
-      <DialogContent sx={{ p: 1, maxHeight: 360 }}>
+      <div style={{ maxHeight: 340, overflowY: 'auto' }}>
         {allEntries.length === 0 ? (
-          <Stack spacing={1.5} sx={{ py: 5, textAlign: 'center' , alignItems: 'center' }}>
-            <Sparkles size={28} />
-            <Typography variant="body2" color="text.secondary" sx={{ maxWidth: 360 }}>
-              {t.search.emptyPrompt}
-            </Typography>
-          </Stack>
+          <div className="stack-sm" style={{ alignItems: 'center', padding: '32px 0', textAlign: 'center' }}>
+            <Sparkles size={24} />
+            <p className="muted" style={{ fontSize: 13 }}>{t.search.emptyPrompt}</p>
+          </div>
         ) : results.length === 0 ? (
-          <Typography variant="body2" color="text.secondary" align="center" sx={{ py: 5 }}>
+          <p className="muted" style={{ padding: '32px 0', textAlign: 'center', fontSize: 13 }}>
             {t.search.noResults}
-          </Typography>
+          </p>
         ) : (
-          <List dense disablePadding>
+          <div className="list-surface">
             {results.slice(0, 60).map((entry) => (
-              <ListItemButton
+              <button
                 key={`${entry.module}-${entry.id}`}
+                type="button"
+                className="list-row"
+                style={{ width: '100%', background: 'none', borderLeft: 'none', borderRight: 'none', borderTop: 'none', cursor: 'pointer', textAlign: 'left' }}
                 onClick={() => {
                   navigate(localePath(`${entry.module}/${entry.slug}`))
                   onClose()
                 }}
               >
-                <ListItemIcon sx={{ minWidth: 36 }}>
-                  <ModuleIcon module={entry.module} size={18} />
-                </ListItemIcon>
-                <ListItemText
-                  primary={resolveLocalizedText(entry.name, locale)}
-                  secondary={resolveLocalizedText(entry.summary, locale)}
-                  slotProps={{
-                    secondary: { noWrap: true },
-                  }}
-                />
-                <Chip
-                  label={t.modules[entry.module].title}
-                  size="small"
-                  variant="outlined"
-                  sx={{ ml: 1 }}
-                />
-              </ListItemButton>
+                <ModuleIcon module={entry.module} size={18} style={{ flexShrink: 0 }} />
+                <div style={{ minWidth: 0, flex: 1 }}>
+                  <div className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>
+                    {resolveLocalizedText(entry.name, locale)}
+                  </div>
+                  <div className="muted truncate" style={{ fontSize: 12 }}>
+                    {resolveLocalizedText(entry.summary, locale)}
+                  </div>
+                </div>
+                <span className="md-pill">{t.modules[entry.module].title}</span>
+              </button>
             ))}
-          </List>
+          </div>
         )}
-      </DialogContent>
+      </div>
 
-      <Divider />
-
-      <Stack
-        direction="row"
-        sx={{ px: 2, py: 1 , justifyContent: 'space-between', alignItems: 'center' }}
-      >
-        <Typography variant="caption" color="text.secondary">
-          {t.site.name}
-        </Typography>
-        <Chip label={t.search.escHint} size="small" variant="outlined" />
-      </Stack>
-    </>
+      <div className="row-between muted" style={{ fontSize: 12 }}>
+        <span>{t.site.name}</span>
+        <span className="md-pill mono">{t.search.escHint}</span>
+      </div>
+    </div>
   )
 }

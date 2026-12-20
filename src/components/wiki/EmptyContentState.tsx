@@ -1,6 +1,6 @@
-import { Avatar, Button, Chip, Paper, Stack, Typography } from '@mui/material'
 import { Database, Sparkles } from 'lucide-react'
-import { Link as RouterLink } from 'react-router-dom'
+import { Button } from 'material/react'
+import { useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 
 interface EmptyContentStateProps {
@@ -9,32 +9,24 @@ interface EmptyContentStateProps {
 
 export function EmptyContentState({ dataFile }: EmptyContentStateProps) {
   const { t, localePath } = useI18n()
+  const navigate = useNavigate()
 
   return (
-    <Paper variant="outlined" sx={{ px: 3, py: 8, textAlign: 'center' }}>
-      <Stack spacing={2} sx={{ maxWidth: 440, mx: 'auto' , alignItems: 'center' }}>
-        <Avatar sx={{ width: 56, height: 56, bgcolor: 'action.selected', color: 'primary.main' }}>
-          <Sparkles size={28} />
-        </Avatar>
-
-        <Typography variant="h6" sx={{ fontWeight: 600 }}>
-          {t.empty.title}
-        </Typography>
-        <Typography variant="body2" color="text.secondary">
-          {t.empty.description}
-        </Typography>
-
-        <Chip
-          icon={<Database size={14} />}
-          label={`${t.empty.schemaHint}: ${dataFile}`}
-          variant="outlined"
-          size="small"
-        />
-
-        <Button component={RouterLink} to={localePath()} variant="outlined" size="small">
-          {t.empty.backHome}
-        </Button>
-      </Stack>
-    </Paper>
+    <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '56px 16px' }}>
+      <span className="icon-box" style={{ width: 56, height: 56 }}>
+        <Sparkles size={26} />
+      </span>
+      <h2 style={{ fontSize: 18 }}>{t.empty.title}</h2>
+      <p className="muted" style={{ fontSize: 14, maxWidth: 420 }}>
+        {t.empty.description}
+      </p>
+      <span className="md-pill mono">
+        <Database size={13} />
+        <span>{t.empty.schemaHint}: {dataFile}</span>
+      </span>
+      <Button variant="outlined" onClick={() => navigate(localePath())}>
+        {t.empty.backHome}
+      </Button>
+    </div>
   )
 }

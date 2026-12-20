@@ -1,25 +1,7 @@
-import {
-  Avatar,
-  Box,
-  Card,
-  CardActionArea,
-  CardContent,
-  Divider,
-  Paper,
-  Stack,
-  Table,
-  TableBody,
-  TableCell,
-  TableContainer,
-  TableHead,
-  TableRow,
-  ToggleButton,
-  ToggleButtonGroup,
-  Typography,
-} from '@mui/material'
 import { BookOpen, Sparkles } from 'lucide-react'
+import { ButtonGroup, ButtonGroupItem, Divider } from 'material/react'
 import { Fragment, useMemo, useState } from 'react'
-import { Link as RouterLink } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
@@ -51,39 +33,19 @@ const RECOMMENDED_CHARS_BY_SE: Map<string, RecommendedCharacterMatch[]> = (() =>
 })()
 
 function formatSoulessenceStatValue(bonus: CharacterStatBonus): string {
-  if (bonus.isRatio) {
-    return `${Number((bonus.value / 100).toFixed(2))}%`
-  }
-  return bonus.value.toLocaleString()
+  return bonus.isRatio
+    ? `${Number((bonus.value / 100).toFixed(2))}%`
+    : bonus.value.toLocaleString()
 }
 
 function renderInterpolatedDescription(template: string, params: string[]) {
-  const tokens = template.split(/(\{\d+\})/g)
-  return tokens.map((token, idx) => {
+  return template.split(/(\{\d+\})/g).map((token, idx) => {
     const match = token.match(/^\{(\d+)\}$/)
-    if (!match) {
-      return <Fragment key={idx}>{token}</Fragment>
-    }
-    const paramIndex = Number(match[1])
-    const value = params[paramIndex] ?? token
+    if (!match) return <Fragment key={idx}>{token}</Fragment>
     return (
-      <Box
-        key={idx}
-        component="span"
-        sx={{
-          mx: 0.25,
-          px: 0.75,
-          py: 0.25,
-          borderRadius: 1,
-          bgcolor: 'action.selected',
-          color: 'primary.main',
-          fontFamily: 'monospace',
-          fontWeight: 700,
-          fontSize: '0.85em',
-        }}
-      >
-        {value}
-      </Box>
+      <span key={idx} className="inline-param">
+        {params[Number(match[1])] ?? token}
+      </span>
     )
   })
 }
@@ -95,187 +57,144 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
   const [selectedIdx, setSelectedIdx] = useState(0)
 
   const activeRank = ranks[selectedIdx] ?? ranks[0]
-  const recommendedCharacters = useMemo(
-    () => RECOMMENDED_CHARS_BY_SE.get(entry.id) ?? [],
-    [entry.id],
-  )
+  const recommendedCharacters = useMemo(() => RECOMMENDED_CHARS_BY_SE.get(entry.id) ?? [], [entry.id])
 
   if (!skill && recommendedCharacters.length === 0) {
-    return (
-      <Typography variant="body2" color="text.secondary">
-        {t.detail.noExtraData}
-      </Typography>
-    )
+    return <p className="muted">{t.detail.noExtraData}</p>
   }
 
   const descTemplate = skill ? resolveLocalizedText(skill.description, locale) : ''
   const paramCount = activeRank?.params.length ?? 0
 
   return (
-    <Stack spacing={3}>
+    <div className="stack-lg">
       {skill && (
-        <Stack spacing={2.5} component="section">
-          <Paper variant="outlined" sx={{ p: 2.5 }}>
-            <Stack
-              direction="row"
-              spacing={2}
-              useFlexGap
-             sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
-              <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
+        <section className="stack">
+          <div className="surface-sub stack">
+            <div className="row-between">
+              <div className="row-nowrap">
                 {skill.iconUrl ? (
-                  <Avatar
-                    variant="rounded"
-                    src={skill.iconUrl}
-                    alt={resolveLocalizedText(skill.name, locale)}
-                    sx={{ width: 44, height: 44, bgcolor: 'action.hover', '& img': { objectFit: 'contain' } }}
-                  />
+                  <div className="thumb" style={{ width: 44, height: 44, padding: 6 }}>
+                    <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale)} style={{ objectFit: 'contain' }} />
+                  </div>
                 ) : (
-                  <Avatar variant="rounded" sx={{ width: 44, height: 44, bgcolor: 'primary.main' }}>
+                  <span className="icon-box">
                     <Sparkles size={20} />
-                  </Avatar>
+                  </span>
                 )}
-                <Box>
-                  <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>
-                    {resolveLocalizedText(skill.name, locale)}
-                  </Typography>
-                  <Box sx={{ mt: 0.5 }}>
+                <div className="stack-sm" style={{ gap: 4 }}>
+                  <h3 style={{ fontSize: 16 }}>{resolveLocalizedText(skill.name, locale)}</h3>
+                  <div>
                     <TagPill
-                      label={
-                        entry.profession
-                          ? t.professions[entry.profession]
-                          : t.detail.soulessenceProfessionAll
-                      }
+                      label={entry.profession ? t.professions[entry.profession] : t.detail.soulessenceProfessionAll}
                       tone={entry.profession ? 'accent' : 'neutral'}
                     />
-                  </Box>
-                </Box>
-              </Stack>
+                  </div>
+                </div>
+              </div>
 
               {ranks.length > 1 && (
-                <ToggleButtonGroup
-                  size="small"
-                  exclusive
-                  value={selectedIdx}
-                  onChange={(_, next: number | null) => {
-                    if (next !== null) setSelectedIdx(next)
+                <ButtonGroup
+                  variant="outlined"
+                  size="xs"
+                  selection="single"
+                  required
+                  value={String(selectedIdx)}
+                  onChange={(e) => {
+                    if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
                   }}
                 >
                   {ranks.map((rk, idx) => (
-                    <ToggleButton key={rk.grade} value={idx}>
-                      {formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
-                    </ToggleButton>
+                    <ButtonGroupItem
+                      key={rk.grade}
+                      value={String(idx)}
+                      label={formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
+                    />
                   ))}
-                </ToggleButtonGroup>
+                </ButtonGroup>
               )}
-            </Stack>
+            </div>
 
             {descTemplate && (
-              <Typography variant="body2" sx={{ mt: 2, whiteSpace: 'pre-line', lineHeight: 1.7 }}>
+              <p className="pre-line" style={{ fontSize: 14, lineHeight: 1.7 }}>
                 {renderInterpolatedDescription(descTemplate, activeRank?.params ?? [])}
-              </Typography>
+              </p>
             )}
-          </Paper>
+          </div>
 
           {ranks.length > 1 && paramCount > 0 && (
-            <Box>
-              <Typography variant="overline" color="text.secondary" sx={{ mb: 1 , display: 'block' }}>
-                {t.detail.soulessenceAllRanks}
-              </Typography>
-              <TableContainer component={Paper} variant="outlined">
-                <Table size="small">
-                  <TableHead>
-                    <TableRow>
+            <div className="stack-sm">
+              <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.soulessenceAllRanks}</div>
+              <div className="table-wrap">
+                <table className="md-table">
+                  <thead>
+                    <tr>
                       {ranks.map((rk) => (
-                        <TableCell key={rk.grade} sx={{ fontWeight: 600 }}>
+                        <th key={rk.grade}>
                           {formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
-                        </TableCell>
+                        </th>
                       ))}
-                    </TableRow>
-                  </TableHead>
-                  <TableBody>
+                    </tr>
+                  </thead>
+                  <tbody>
                     {Array.from({ length: paramCount }, (_, pIdx) => (
-                      <TableRow key={pIdx}>
+                      <tr key={pIdx}>
                         {ranks.map((rk, rIdx) => (
-                          <TableCell
+                          <td
                             key={rk.grade}
-                            sx={{
-                              fontFamily: 'monospace',
-                              fontWeight: rIdx === selectedIdx ? 700 : 400,
-                              color: rIdx === selectedIdx ? 'primary.main' : 'text.primary',
-                              bgcolor: rIdx === selectedIdx ? 'action.selected' : undefined,
-                            }}
+                            className={`mono${rIdx === selectedIdx ? ' primary-text' : ''}`}
+                            style={{ fontWeight: rIdx === selectedIdx ? 700 : 400 }}
                           >
                             {rk.params[pIdx] ?? '-'}
-                          </TableCell>
+                          </td>
                         ))}
-                      </TableRow>
+                      </tr>
                     ))}
-                  </TableBody>
-                </Table>
-              </TableContainer>
-            </Box>
+                  </tbody>
+                </table>
+              </div>
+            </div>
           )}
-        </Stack>
+        </section>
       )}
 
       {recommendedCharacters.length > 0 && (
         <>
           <Divider />
-          <Box component="section">
-            <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
-              {t.detail.recommendedCharacters}
-            </Typography>
-            <Box
-              sx={{
-                display: 'grid',
-                gap: 1.5,
-                gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
-              }}
-            >
+          <section className="stack-sm">
+            <h3 style={{ fontSize: 15 }}>{t.detail.recommendedCharacters}</h3>
+            <div className="grid-2">
               {recommendedCharacters.map(({ character, isPrimary }) => {
                 const charName = resolveLocalizedText(character.name, locale)
                 return (
-                  <Card key={character.id} variant="outlined">
-                    <CardActionArea component={RouterLink} to={localePath(`characters/${character.slug}`)}>
-                      <CardContent sx={{ p: 1.5, '&:last-child': { pb: 1.5 } }}>
-                        <Stack direction="row" spacing={1.5} sx={{ justifyContent: 'space-between', alignItems: 'center' }}>
-                          <Stack direction="row" spacing={1.5} sx={{ minWidth: 0 , alignItems: 'center' }}>
-                            {character.iconUrl && (
-                              <Avatar
-                                variant="rounded"
-                                src={character.iconUrl}
-                                alt={charName}
-                                sx={{ width: 44, height: 44, '& img': { objectPosition: 'top' } }}
-                              />
-                            )}
-                            <Box sx={{ minWidth: 0 }}>
-                              <Typography variant="subtitle2" noWrap sx={{ fontWeight: 600 }}>
-                                {charName}
-                              </Typography>
-                              <Stack direction="row" spacing={0.5} useFlexGap sx={{ mt: 0.5 , alignItems: 'center', flexWrap: 'wrap' }}>
-                                {character.rarity !== undefined && (
-                                  <RarityBadge rarity={character.rarity} />
-                                )}
-                                {character.elements?.map((el) => (
-                                  <ElementBadge key={el} element={el} />
-                                ))}
-                              </Stack>
-                            </Box>
-                          </Stack>
-                          {isPrimary && (
-                            <TagPill label={t.detail.primaryRecommendation} tone="accent" />
-                          )}
-                        </Stack>
-                      </CardContent>
-                    </CardActionArea>
-                  </Card>
+                  <Link
+                    key={character.id}
+                    to={localePath(`characters/${character.slug}`)}
+                    className="card-link row-between"
+                  >
+                    <div className="row-nowrap" style={{ minWidth: 0 }}>
+                      {character.iconUrl && (
+                        <div className="thumb" style={{ width: 44, height: 44 }}>
+                          <img src={character.iconUrl} alt={charName} loading="lazy" style={{ objectFit: 'cover', objectPosition: 'top' }} />
+                        </div>
+                      )}
+                      <div style={{ minWidth: 0 }}>
+                        <div className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>{charName}</div>
+                        <div className="row" style={{ gap: 6, marginTop: 4 }}>
+                          {character.rarity !== undefined && <RarityBadge rarity={character.rarity} />}
+                          {character.elements?.map((el) => <ElementBadge key={el} element={el} />)}
+                        </div>
+                      </div>
+                    </div>
+                    {isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
+                  </Link>
                 )
               })}
-            </Box>
-          </Box>
+            </div>
+          </section>
         </>
       )}
-    </Stack>
+    </div>
   )
 }
 
@@ -286,132 +205,107 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
   const [selectedIdx, setSelectedIdx] = useState(Math.max(0, stats.length - 1))
 
   if (stats.length === 0 && ascensions.length === 0) {
-    return (
-      <Typography variant="body2" color="text.secondary">
-        {t.detail.noExtraData}
-      </Typography>
-    )
+    return <p className="muted">{t.detail.noExtraData}</p>
   }
 
   const activePoint = stats[selectedIdx] ?? stats[0]
   const attrColumns = stats[0]?.bonuses ?? []
 
   return (
-    <Stack spacing={3}>
+    <div className="stack-lg">
       {stats.length > 0 && activePoint && (
-        <Stack spacing={2} component="section">
-          <Stack
-            direction="row"
-            spacing={1.5}
-            useFlexGap
-           sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
-            <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>
-              {t.detail.soulessenceStatLevel}
-            </Typography>
-            <ToggleButtonGroup
-              size="small"
-              exclusive
-              value={selectedIdx}
-              onChange={(_, next: number | null) => {
-                if (next !== null) setSelectedIdx(next)
+        <section className="stack">
+          <div className="row-between">
+            <h3 style={{ fontSize: 15 }}>{t.detail.soulessenceStatLevel}</h3>
+            <ButtonGroup
+              variant="outlined"
+              size="xs"
+              selection="single"
+              required
+              value={String(selectedIdx)}
+              onChange={(e) => {
+                if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
               }}
-              sx={{ flexWrap: 'wrap' }}
             >
               {stats.map((pt, idx) => (
-                <ToggleButton key={pt.level} value={idx} sx={{ fontFamily: 'monospace' }}>
-                  Lv.{pt.level}
-                </ToggleButton>
+                <ButtonGroupItem key={pt.level} value={String(idx)} label={`Lv.${pt.level}`} />
               ))}
-            </ToggleButtonGroup>
-          </Stack>
+            </ButtonGroup>
+          </div>
 
-          <Box
-            sx={{
-              display: 'grid',
-              gap: 1.5,
-              gridTemplateColumns: { xs: 'repeat(2, 1fr)', sm: 'repeat(4, 1fr)' },
-            }}
-          >
+          <div className="grid-4">
             {activePoint.bonuses.map((bonus) => (
-              <Paper key={bonus.attrId} variant="outlined" sx={{ p: 1.75 }}>
-                <Typography variant="caption" color="text.secondary">
-                  {resolveLocalizedText(bonus.name, locale)}
-                  {bonus.isRatio ? ' %' : ''}
-                </Typography>
-                <Typography variant="h6" sx={{ mt: 0.5 , fontWeight: 700, fontFamily: 'monospace' }}>
+              <div key={bonus.attrId} className="surface-sub">
+                <div className="muted" style={{ fontSize: 12 }}>
+                  {resolveLocalizedText(bonus.name, locale)}{bonus.isRatio ? ' %' : ''}
+                </div>
+                <div className="mono" style={{ fontSize: 18, fontWeight: 700, marginTop: 4 }}>
                   {formatSoulessenceStatValue(bonus)}
-                </Typography>
-              </Paper>
+                </div>
+              </div>
             ))}
-          </Box>
+          </div>
 
-          <TableContainer component={Paper} variant="outlined">
-            <Table size="small">
-              <TableHead>
-                <TableRow>
-                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.level}</TableCell>
+          <div className="table-wrap">
+            <table className="md-table">
+              <thead>
+                <tr>
+                  <th>{t.detail.level}</th>
                   {attrColumns.map((col) => (
-                    <TableCell key={col.attrId} sx={{ fontWeight: 600 }}>
-                      {resolveLocalizedText(col.name, locale)}
-                      {col.isRatio ? ' (%)' : ''}
-                    </TableCell>
+                    <th key={col.attrId}>
+                      {resolveLocalizedText(col.name, locale)}{col.isRatio ? ' (%)' : ''}
+                    </th>
                   ))}
-                </TableRow>
-              </TableHead>
-              <TableBody>
+                </tr>
+              </thead>
+              <tbody>
                 {stats.map((pt, idx) => (
-                  <TableRow key={pt.level} selected={idx === selectedIdx}>
-                    <TableCell sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
-                      Lv.{pt.level}
-                    </TableCell>
+                  <tr key={pt.level} className={idx === selectedIdx ? 'selected' : undefined}>
+                    <td className="mono" style={{ fontWeight: 600 }}>Lv.{pt.level}</td>
                     {pt.bonuses.map((bonus) => (
-                      <TableCell key={bonus.attrId} sx={{ fontFamily: 'monospace' }}>
+                      <td key={bonus.attrId} className="mono">
                         {formatSoulessenceStatValue(bonus)}
-                      </TableCell>
+                      </td>
                     ))}
-                  </TableRow>
+                  </tr>
                 ))}
-              </TableBody>
-            </Table>
-          </TableContainer>
-        </Stack>
+              </tbody>
+            </table>
+          </div>
+        </section>
       )}
 
       {ascensions.length > 0 && (
         <>
           <Divider />
-          <Box component="section">
-            <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
-              {t.detail.ascensionTitle}
-            </Typography>
-            <TableContainer component={Paper} variant="outlined">
-              <Table size="small">
-                <TableHead>
-                  <TableRow>
-                    <TableCell sx={{ fontWeight: 600 }}>{t.detail.ascensionTitle}</TableCell>
-                    <TableCell sx={{ fontWeight: 600 }}>{t.detail.levelCap}</TableCell>
-                    <TableCell sx={{ fontWeight: 600 }}>{t.detail.cost}</TableCell>
-                  </TableRow>
-                </TableHead>
-                <TableBody>
+          <section className="stack-sm">
+            <h3 style={{ fontSize: 15 }}>{t.detail.ascensionTitle}</h3>
+            <div className="table-wrap">
+              <table className="md-table">
+                <thead>
+                  <tr>
+                    <th>{t.detail.ascensionTitle}</th>
+                    <th>{t.detail.levelCap}</th>
+                    <th>{t.detail.cost}</th>
+                  </tr>
+                </thead>
+                <tbody>
                   {ascensions.map((asc) => (
-                    <TableRow key={asc.rank}>
-                      <TableCell sx={{ fontWeight: 600 }}>
+                    <tr key={asc.rank}>
+                      <td style={{ fontWeight: 600 }}>
                         {formatMessage(t.detail.ascensionRank, { rank: asc.rank })}
-                      </TableCell>
-                      <TableCell sx={{ fontFamily: 'monospace' }}>Lv.{asc.levelLimit}</TableCell>
-                      <TableCell sx={{ fontFamily: 'monospace' }}>
-                        {asc.coinCost ? asc.coinCost.toLocaleString() : '—'}
-                      </TableCell>
-                    </TableRow>
+                      </td>
+                      <td className="mono">Lv.{asc.levelLimit}</td>
+                      <td className="mono">{asc.coinCost ? asc.coinCost.toLocaleString() : '—'}</td>
+                    </tr>
                   ))}
-                </TableBody>
-              </Table>
-            </TableContainer>
-          </Box>
+                </tbody>
+              </table>
+            </div>
+          </section>
         </>
       )}
-    </Stack>
+    </div>
   )
 }
 
@@ -421,53 +315,35 @@ export function SoulessenceReadingTab({ entry }: SoulessenceSectionProps) {
   const reading = entry.reading
 
   if (!summary && !reading) {
-    return (
-      <Typography variant="body2" color="text.secondary">
-        {t.detail.noExtraData}
-      </Typography>
-    )
+    return <p className="muted">{t.detail.noExtraData}</p>
   }
 
   return (
-    <Stack spacing={2.5}>
+    <div className="stack">
       {summary && (
-        <Paper variant="outlined" sx={{ p: 2 }}>
-          <Typography variant="body2" sx={{ whiteSpace: 'pre-line', lineHeight: 1.7 }}>
-            {summary}
-          </Typography>
-        </Paper>
+        <div className="surface-sub">
+          <p className="pre-line" style={{ fontSize: 14, lineHeight: 1.7 }}>{summary}</p>
+        </div>
       )}
 
       {reading && (
-        <Paper component="article" variant="outlined" sx={{ p: 2.5 }}>
-          <Stack direction="row" spacing={1} color="primary.main" sx={{ alignItems: 'center' }}>
+        <article className="surface-sub stack-sm">
+          <div className="row primary-text">
             <BookOpen size={18} />
-            <Typography variant="subtitle1" color="text.primary" sx={{ fontWeight: 700 }}>
+            <h3 style={{ fontSize: 16, color: 'var(--mtrl-sys-color-on-surface)' }}>
               {reading.title
                 ? resolveLocalizedText(reading.title, locale)
                 : resolveLocalizedText(entry.name, locale)}
-            </Typography>
-          </Stack>
+            </h3>
+          </div>
           {reading.intro && (
-            <Typography
-              variant="body2"
-              color="text.secondary"
-              sx={{
-                mt: 1.5,
-                pl: 1.5,
-                borderLeft: 2,
-                borderColor: 'primary.main',
-                fontStyle: 'italic',
-              }}
-            >
-              {resolveLocalizedText(reading.intro, locale)}
-            </Typography>
+            <blockquote className="quote-block">{resolveLocalizedText(reading.intro, locale)}</blockquote>
           )}
-          <Typography variant="body2" sx={{ mt: 2, whiteSpace: 'pre-line', lineHeight: 1.8 }}>
+          <div className="pre-line" style={{ fontSize: 14, lineHeight: 1.8, marginTop: 6 }}>
             {resolveLocalizedText(reading.text, locale)}
-          </Typography>
-        </Paper>
+          </div>
+        </article>
       )}
-    </Stack>
+    </div>
   )
 }

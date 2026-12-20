@@ -128,8 +128,6 @@ export const en: TranslationSchema = {
     homesteadRole: 'Homestead Role',
     slot: 'Slot',
     category: 'Category',
-    viewGrid: 'Grid view',
-    viewList: 'List view',
     totalItems: '{count} entries',
     loadMore: 'Load more ({remaining} remaining)',
   },

@@ -40,7 +40,6 @@ export interface WikiModuleDefinition {
   path: string
   dataFile: string
   supportsDetail: boolean
-  supportsViewToggle: boolean
   entries: AnyWikiEntry[]
 }
 
@@ -51,7 +50,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'characters',
     dataFile: 'src/data/index.ts → CHARACTERS',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: CHARACTERS,
   },
   {
@@ -60,7 +58,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'kibo',
     dataFile: 'src/data/index.ts → KIBO_LIST',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: KIBO_LIST,
   },
   {
@@ -69,7 +66,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'soulessences',
     dataFile: 'src/data/index.ts → SOULESSENCES_LIST',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: SOULESSENCES_LIST,
   },
   {
@@ -78,7 +74,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'equipment',
     dataFile: 'src/data/index.ts → EQUIPMENT_LIST',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: EQUIPMENT_LIST,
   },
   {
@@ -87,7 +82,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'items',
     dataFile: 'src/data/index.ts → ITEMS_LIST',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: ITEMS_LIST,
   },
   {
@@ -96,7 +90,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'dungeons',
     dataFile: 'src/data/index.ts → DUNGEONS_LIST',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: DUNGEONS_LIST,
   },
   {
@@ -105,7 +98,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'gacha',
     dataFile: 'src/data/index.ts → GACHA_LIST',
     supportsDetail: true,
-    supportsViewToggle: true,
     entries: GACHA_LIST,
   },
   {
@@ -114,7 +106,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'world',
     dataFile: 'src/data/index.ts → WORLD_ARTICLES',
     supportsDetail: true,
-    supportsViewToggle: false,
     entries: WORLD_ARTICLES,
   },
   {
@@ -123,7 +114,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'mechanics',
     dataFile: 'src/data/index.ts → MECHANICS_ARTICLES',
     supportsDetail: true,
-    supportsViewToggle: false,
     entries: MECHANICS_ARTICLES,
   },
   {
@@ -132,7 +122,6 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     path: 'updates',
     dataFile: 'src/data/index.ts → UPDATE_ARTICLES',
     supportsDetail: true,
-    supportsViewToggle: false,
     entries: UPDATE_ARTICLES,
   },
 ]

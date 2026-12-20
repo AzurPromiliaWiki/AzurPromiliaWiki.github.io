@@ -128,8 +128,6 @@ export const ja: TranslationSchema = {
     homesteadRole: '拠点作業',
     slot: '部位',
     category: 'カテゴリ',
-    viewGrid: 'カード表示',
-    viewList: 'リスト表示',
     totalItems: '全 {count} 件',
     loadMore: 'さらに表示（残り {remaining} 件）',
   },

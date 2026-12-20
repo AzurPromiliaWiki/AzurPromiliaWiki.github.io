@@ -1,6 +1,6 @@
-import { Avatar, Box, Breadcrumbs, Chip, Link, Paper, Stack, Typography } from '@mui/material'
+import { ChevronRight } from 'lucide-react'
 import type { ReactNode } from 'react'
-import { Link as RouterLink } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import type { WikiModuleKey } from '@/types/wiki'
 import { ModuleIcon } from './ModuleIcon'
@@ -23,37 +23,31 @@ export function PageHeader({
   const { t, localePath } = useI18n()
 
   return (
-    <Paper variant="outlined" sx={{ p: 3, mb: 3 }}>
-      <Breadcrumbs aria-label="Breadcrumb" sx={{ mb: 2 }}>
-        <Link component={RouterLink} to={localePath()} underline="hover" color="inherit" variant="body2">
-          {t.nav.home}
-        </Link>
-        <Typography variant="body2" color="text.primary">
-          {title}
-        </Typography>
-      </Breadcrumbs>
+    <section className="stack" style={{ marginBottom: 20 }}>
+      <nav aria-label="Breadcrumb" className="breadcrumbs">
+        <Link to={localePath()}>{t.nav.home}</Link>
+        <ChevronRight size={14} />
+        <span>{title}</span>
+      </nav>
 
-      <Stack
-        direction={{ xs: 'column', sm: 'row' }}
-        spacing={2}
-       sx={{ justifyContent: 'space-between', alignItems: { xs: 'flex-start', sm: 'flex-start' } }}>
-        <Stack direction="row" spacing={2} sx={{ alignItems: 'flex-start' }}>
-          <Avatar variant="rounded" sx={{ width: 48, height: 48, bgcolor: 'primary.main' }}>
+      <div className="row-between" style={{ alignItems: 'flex-start' }}>
+        <div className="row-nowrap" style={{ alignItems: 'flex-start', gap: 16 }}>
+          <span className="icon-box" style={{ width: 48, height: 48 }}>
             <ModuleIcon module={module} size={24} />
-          </Avatar>
-          <Box>
-            <Chip label={category} size="small" color="primary" variant="outlined" />
-            <Typography variant="h4" sx={{ mt: 1 , fontWeight: 700 }}>
-              {title}
-            </Typography>
-            <Typography variant="body2" color="text.secondary" sx={{ mt: 0.75, maxWidth: 680 }}>
+          </span>
+          <div className="stack-sm" style={{ gap: 6 }}>
+            <div>
+              <span className="md-pill accent">{category}</span>
+            </div>
+            <h1 style={{ fontSize: 28, lineHeight: 1.2 }}>{title}</h1>
+            <p className="muted" style={{ fontSize: 14, maxWidth: 680 }}>
               {description}
-            </Typography>
-          </Box>
-        </Stack>
+            </p>
+          </div>
+        </div>
 
-        {trailing && <Box sx={{ flexShrink: 0 }}>{trailing}</Box>}
-      </Stack>
-    </Paper>
+        {trailing && <div>{trailing}</div>}
+      </div>
+    </section>
   )
 }

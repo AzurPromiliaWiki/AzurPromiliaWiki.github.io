@@ -1,9 +1,12 @@
-import { AppBar, Box, Button, Chip, IconButton, Stack, Toolbar, Typography } from '@mui/material'
-import { Menu, Search, Sparkles } from 'lucide-react'
-import { Link as RouterLink } from 'react-router-dom'
+import { Search, Sparkles } from 'lucide-react'
+import { Button, IconButton } from 'material/react'
+import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import { ThemeToggle } from './ThemeToggle'
+
+const SEARCH_SVG =
+  '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>'
 
 interface HeaderProps {
   onOpenMobileMenu: () => void
@@ -14,94 +17,62 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
   const { t, localePath } = useI18n()
 
   return (
-    <AppBar position="sticky">
-      <Toolbar sx={{ gap: 1.5 }}>
-        <IconButton
-          color="inherit"
-          edge="start"
-          onClick={onOpenMobileMenu}
+    <header className="app-header">
+      <div className="app-header-left">
+        <button
+          type="button"
+          className="icon-box mobile-only"
+          style={{ width: 36, height: 36, border: 'none', cursor: 'pointer' }}
           aria-label={t.nav.openMenu}
-          sx={{ display: { lg: 'none' } }}
+          title={t.nav.openMenu}
+          onClick={onOpenMobileMenu}
         >
-          <Menu size={20} />
-        </IconButton>
+          <Sparkles size={18} />
+        </button>
 
-        <Box
-          component={RouterLink}
+        <Link
           to={localePath()}
-          sx={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 1.25,
-            color: 'inherit',
-            textDecoration: 'none',
-            mr: 'auto',
-          }}
+          className="icon-box desktop-only"
+          style={{ width: 36, height: 36 }}
+          aria-label={t.nav.home}
         >
-          <Sparkles size={22} />
-          <Box>
-            <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
-              <Typography variant="subtitle1" noWrap sx={{ fontWeight: 700 }}>
-                {t.site.name}
-              </Typography>
-              <Chip
-                label={t.site.badge}
-                size="small"
-                variant="outlined"
-                sx={{
-                  display: { xs: 'none', md: 'inline-flex' },
-                  color: 'inherit',
-                  borderColor: 'currentColor',
-                  height: 20,
-                }}
-              />
-            </Stack>
-            <Typography
-              variant="caption"
-              sx={{ display: { xs: 'none', sm: 'block' }, opacity: 0.85, lineHeight: 1.2 }}
-            >
-              {t.site.subtitle}
-            </Typography>
-          </Box>
-        </Box>
+          <Sparkles size={18} />
+        </Link>
 
-        <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
-          <Button
-            color="inherit"
-            variant="outlined"
-            size="small"
-            startIcon={<Search size={16} />}
-            onClick={onOpenSearch}
-            aria-label={t.header.searchPlaceholder}
-            sx={{
-              borderColor: 'rgba(255,255,255,0.35)',
-              textTransform: 'none',
-              display: { xs: 'none', sm: 'inline-flex' },
-              justifyContent: 'space-between',
-              minWidth: { sm: 200, md: 240 },
-            }}
-          >
-            <Typography variant="body2" noWrap sx={{ mr: 1 }}>
-              {t.header.searchPlaceholder}
-            </Typography>
-            <Typography variant="caption" sx={{ opacity: 0.8, fontFamily: 'monospace' }}>
+        <Link to={localePath()} style={{ minWidth: 0 }}>
+          <div className="row-nowrap" style={{ gap: 6 }}>
+            <strong className="truncate" style={{ fontSize: 15 }}>
+              {t.site.name}
+            </strong>
+            <span className="md-pill accent hide-sm-down">{t.site.badge}</span>
+          </div>
+          <div className="muted truncate hide-xs" style={{ fontSize: 11 }}>
+            {t.site.subtitle}
+          </div>
+        </Link>
+      </div>
+
+      <div className="app-header-right">
+        <IconButton
+          className="show-xs"
+          icon={SEARCH_SVG}
+          aria-label={t.header.searchPlaceholder}
+          onClick={onOpenSearch}
+        />
+
+        <Button className="hide-xs" variant="outlined" size="xs" onClick={onOpenSearch}>
+          <span className="row-nowrap" style={{ gap: 8 }}>
+            <Search size={15} />
+            <span>{t.header.searchPlaceholder}</span>
+            <kbd className="mono hide-sm-down" style={{ fontSize: 11, opacity: 0.7 }}>
               {t.header.searchShortcut}
-            </Typography>
-          </Button>
+            </kbd>
+          </span>
+        </Button>
 
-          <IconButton
-            color="inherit"
-            onClick={onOpenSearch}
-            aria-label={t.header.searchPlaceholder}
-            sx={{ display: { xs: 'inline-flex', sm: 'none' } }}
-          >
-            <Search size={20} />
-          </IconButton>
-
-          <LanguageSwitcher />
-          <ThemeToggle />
-        </Stack>
-      </Toolbar>
-    </AppBar>
+        <LanguageSwitcher />
+        <ThemeToggle />
+      </div>
+    </header>
   )
 }

@@ -1,65 +1,44 @@
-import { Button, ListItemIcon, ListItemText, Menu, MenuItem } from '@mui/material'
-import { Check, Globe } from 'lucide-react'
-import { useState, type MouseEvent } from 'react'
+import { Globe } from 'lucide-react'
+import { Button, Menu, MenuItem } from 'material/react'
+import { useState } from 'react'
 import { useI18n } from '@/contexts/I18nContext'
-import { LOCALE_META, SUPPORTED_LOCALES } from '@/i18n'
+import { LOCALE_META, SUPPORTED_LOCALES, type Locale } from '@/i18n'
 
 export function LanguageSwitcher() {
   const { locale, t, switchLocale } = useI18n()
+  const [open, setOpen] = useState(false)
   const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null)
-  const open = Boolean(anchorEl)
-
-  const handleOpen = (event: MouseEvent<HTMLButtonElement>) => {
-    setAnchorEl(event.currentTarget)
-  }
-
-  const handleClose = () => {
-    setAnchorEl(null)
-  }
 
   return (
     <>
       <Button
-        color="inherit"
-        size="small"
-        startIcon={<Globe size={16} />}
-        onClick={handleOpen}
+        variant="text"
+        size="xs"
         aria-label={t.header.languageLabel}
-        aria-expanded={open ? 'true' : undefined}
-        aria-haspopup="menu"
-        sx={{ textTransform: 'none', minWidth: 'auto' }}
+        onClick={(e) => {
+          setAnchorEl(e.currentTarget)
+          setOpen((prev) => !prev)
+        }}
       >
-        {LOCALE_META[locale].nativeLabel}
+        <span className="row-nowrap" style={{ gap: 6 }}>
+          <Globe size={16} />
+          <span className="hide-xs">{LOCALE_META[locale].nativeLabel}</span>
+          <span className="show-xs">{LOCALE_META[locale].shortLabel}</span>
+        </span>
       </Button>
 
       <Menu
-        anchorEl={anchorEl}
+        anchor={anchorEl ?? undefined}
         open={open}
-        onClose={handleClose}
-        anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
-        transformOrigin={{ vertical: 'top', horizontal: 'right' }}
+        onClose={() => setOpen(false)}
+        onSelect={(e) => {
+          switchLocale(e.detail.value as Locale)
+          setOpen(false)
+        }}
       >
-        {SUPPORTED_LOCALES.map((code) => {
-          const meta = LOCALE_META[code]
-          const active = code === locale
-          return (
-            <MenuItem
-              key={code}
-              selected={active}
-              onClick={() => {
-                switchLocale(code)
-                handleClose()
-              }}
-            >
-              <ListItemText>{meta.nativeLabel}</ListItemText>
-              {active && (
-                <ListItemIcon sx={{ minWidth: 'auto', ml: 2 }}>
-                  <Check size={16} />
-                </ListItemIcon>
-              )}
-            </MenuItem>
-          )
-        })}
+        {SUPPORTED_LOCALES.map((code) => (
+          <MenuItem key={code} value={code} label={LOCALE_META[code].nativeLabel} />
+        ))}
       </Menu>
     </>
   )
