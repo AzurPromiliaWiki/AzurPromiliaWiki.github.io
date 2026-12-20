@@ -1,6 +1,29 @@
+import {
+  Accordion,
+  AccordionDetails,
+  AccordionSummary,
+  Avatar,
+  Box,
+  Card,
+  CardActionArea,
+  CardContent,
+  Chip,
+  Divider,
+  Paper,
+  Stack,
+  Table,
+  TableBody,
+  TableCell,
+  TableContainer,
+  TableHead,
+  TableRow,
+  ToggleButton,
+  ToggleButtonGroup,
+  Typography,
+} from '@mui/material'
 import { ChevronDown, Sparkles } from 'lucide-react'
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link as RouterLink } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
@@ -34,17 +57,17 @@ interface StatBonusPillsProps {
 function StatBonusPills({ bonuses }: StatBonusPillsProps) {
   const { locale } = useI18n()
   return (
-    <div className="flex flex-wrap gap-1.5">
+    <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap' }}>
       {bonuses.map((bonus) => (
-        <span
+        <Chip
           key={`${bonus.attrId}-${bonus.value}`}
-          className="inline-flex items-center gap-1 rounded-lg border border-celestial-200/80 bg-celestial-50/70 px-2 py-0.5 text-[11px] font-medium text-celestial-700 dark:border-celestial-500/30 dark:bg-celestial-500/15 dark:text-celestial-300"
-        >
-          <span>{resolveLocalizedText(bonus.name, locale)}</span>
-          <span className="font-mono font-semibold">{formatStatValue(bonus)}</span>
-        </span>
+          size="small"
+          color="primary"
+          variant="outlined"
+          label={`${resolveLocalizedText(bonus.name, locale)} ${formatStatValue(bonus)}`}
+        />
       ))}
-    </div>
+    </Stack>
   )
 }
 
@@ -55,35 +78,34 @@ interface CompactItemStacksProps {
 function CompactItemStacks({ items }: CompactItemStacksProps) {
   const { locale, localePath } = useI18n()
   return (
-    <div className="flex flex-wrap gap-1.5">
+    <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap' }}>
       {items.map((stack) => {
         const linked = ITEM_BY_ID.get(stack.itemId)
         const label = linked ? resolveLocalizedText(linked.name, locale) : stack.itemId
-        const badge = (
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-white/90 px-2 py-0.5 text-xs text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300">
-            {linked?.iconUrl && (
-              <img
-                src={linked.iconUrl}
-                alt={label}
-                loading="lazy"
-                className="h-4 w-4 shrink-0 object-contain"
-              />
-            )}
-            <span>{label}</span>
-            <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-              ×{stack.amount.toLocaleString()}
-            </span>
-          </span>
-        )
+        const chipLabel = `${label} ×${stack.amount.toLocaleString()}`
+        const avatar = linked?.iconUrl ? <Avatar src={linked.iconUrl} alt={label} /> : undefined
         return linked ? (
-          <Link key={`${stack.itemId}-${stack.amount}`} to={localePath(`items/${linked.slug}`)}>
-            {badge}
-          </Link>
+          <Chip
+            key={`${stack.itemId}-${stack.amount}`}
+            component={RouterLink}
+            to={localePath(`items/${linked.slug}`)}
+            clickable
+            size="small"
+            variant="outlined"
+            avatar={avatar}
+            label={chipLabel}
+          />
         ) : (
-          <span key={`${stack.itemId}-${stack.amount}`}>{badge}</span>
+          <Chip
+            key={`${stack.itemId}-${stack.amount}`}
+            size="small"
+            variant="outlined"
+            avatar={avatar}
+            label={chipLabel}
+          />
         )
       })}
-    </div>
+    </Stack>
   )
 }
 
@@ -95,118 +117,128 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
   const { locale, t } = useI18n()
   const skills = entry.skills ?? []
   if (skills.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   const skillRoleMap = t.skillRoles as Record<string, string>
 
   return (
-    <div className="space-y-3.5">
+    <Stack spacing={2}>
       {skills.map((skill) => {
         const roleLabel = skillRoleMap[skill.role] ?? skill.role
         const description = skill.description
           ? stripUnityRichText(resolveLocalizedText(skill.description, locale))
           : ''
         const levelsWithData = (skill.levels ?? []).filter(
-          (lv) => (lv.values && lv.values.length > 0) || lv.goldCost || (lv.items && lv.items.length > 0),
+          (lv) =>
+            (lv.values && lv.values.length > 0) ||
+            lv.goldCost ||
+            (lv.items && lv.items.length > 0),
         )
 
         return (
-          <div
-            key={skill.id}
-            className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-          >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2.5">
+          <Paper key={skill.id} variant="outlined" sx={{ p: 2 }}>
+            <Stack
+              direction="row"
+              spacing={1.5}
+              useFlexGap
+             sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+              <Stack direction="row" spacing={1.25} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
                 {skill.iconUrl && (
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-700/60 bg-slate-900/90 p-1 shadow-2xs dark:border-slate-700 dark:bg-slate-800">
-                    <img
-                      src={skill.iconUrl}
-                      alt={resolveLocalizedText(skill.name, locale)}
-                      loading="lazy"
-                      className="h-full w-full object-contain"
-                    />
-                  </div>
+                  <Avatar
+                    variant="rounded"
+                    src={skill.iconUrl}
+                    alt={resolveLocalizedText(skill.name, locale)}
+                    sx={{ width: 40, height: 40, bgcolor: 'grey.900', p: 0.5, '& img': { objectFit: 'contain' } }}
+                  />
                 )}
-                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
                   {resolveLocalizedText(skill.name, locale)}
-                </h3>
+                </Typography>
                 <TagPill label={roleLabel} tone="accent" />
                 {skill.element && <ElementBadge element={skill.element} />}
-              </div>
-              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+              </Stack>
+
+              <Stack direction="row" spacing={1.5} useFlexGap sx={{ flexWrap: 'wrap' }}>
                 {skill.cooldownMs !== undefined && skill.cooldownMs > 0 && (
-                  <span>
+                  <Typography variant="caption" color="text.secondary">
                     {t.detail.cooldown}:{' '}
                     {formatMessage(t.detail.secondsUnit, {
                       value: Number((skill.cooldownMs / 1000).toFixed(1)),
                     })}
-                  </span>
+                  </Typography>
                 )}
                 {skill.spCost !== undefined && skill.spCost > 0 && (
-                  <span>
+                  <Typography variant="caption" color="text.secondary">
                     {t.detail.spCost}: {skill.spCost}
-                  </span>
+                  </Typography>
                 )}
                 {skill.maxLevel !== undefined && (
-                  <span>
+                  <Typography variant="caption" color="text.secondary">
                     {t.detail.maxSkillLevel}: Lv.{skill.maxLevel}
-                  </span>
+                  </Typography>
                 )}
-              </div>
-            </div>
+              </Stack>
+            </Stack>
+
             {description && (
-              <p className="mt-2.5 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+              <Typography variant="body2" color="text.secondary" sx={{ mt: 1.5, whiteSpace: 'pre-line' }}>
                 {description}
-              </p>
+              </Typography>
             )}
+
             {levelsWithData.length > 0 && (
-              <details className="group mt-3 rounded-xl border border-slate-200/80 bg-white/75 dark:border-slate-800 dark:bg-slate-900/50">
-                <summary className="flex cursor-pointer list-none items-center justify-between px-3 py-2 text-xs font-semibold text-slate-700 transition hover:text-celestial-600 dark:text-slate-300 dark:hover:text-celestial-300">
-                  <span>
+              <Accordion variant="outlined" disableGutters sx={{ mt: 1.5, '&:before': { display: 'none' } }}>
+                <AccordionSummary expandIcon={<ChevronDown size={16} />}>
+                  <Typography variant="caption" sx={{ fontWeight: 600 }}>
                     {t.detail.skillScaling} (Lv.1–{levelsWithData[levelsWithData.length - 1]?.level})
-                  </span>
-                  <ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" />
-                </summary>
-                <div className="overflow-x-auto border-t border-slate-200/70 px-3 py-2 dark:border-slate-800">
-                  <table className="w-full text-left text-xs">
-                    <thead>
-                      <tr className="border-b border-slate-200/70 text-[11px] text-slate-500 dark:border-slate-800 dark:text-slate-400">
-                        <th className="py-1.5 pr-3 font-semibold">{t.detail.level}</th>
-                        <th className="py-1.5 pr-3 font-semibold">{t.detail.skillScaling}</th>
-                        <th className="py-1.5 font-semibold">{t.detail.cost}</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-slate-200/50 dark:divide-slate-800/70">
-                      {levelsWithData.map((lv) => (
-                        <tr key={lv.level}>
-                          <td className="py-1.5 pr-3 font-mono font-semibold whitespace-nowrap text-slate-700 dark:text-slate-200">
-                            Lv.{lv.level}
-                          </td>
-                          <td className="py-1.5 pr-3 font-mono text-[11px] text-slate-600 dark:text-slate-300">
-                            {lv.values && lv.values.length > 0 ? lv.values.join(' / ') : '—'}
-                          </td>
-                          <td className="py-1.5">
-                            <CompactItemStacks
-                              items={[
-                                ...(lv.goldCost !== undefined && lv.goldCost > 0
-                                  ? [{ itemId: 'currency-2', amount: lv.goldCost }]
-                                  : []),
-                                ...(lv.items ?? []),
-                              ]}
-                            />
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </details>
+                  </Typography>
+                </AccordionSummary>
+                <AccordionDetails sx={{ p: 0 }}>
+                  <TableContainer>
+                    <Table size="small">
+                      <TableHead>
+                        <TableRow>
+                          <TableCell sx={{ fontWeight: 600 }}>{t.detail.level}</TableCell>
+                          <TableCell sx={{ fontWeight: 600 }}>{t.detail.skillScaling}</TableCell>
+                          <TableCell sx={{ fontWeight: 600 }}>{t.detail.cost}</TableCell>
+                        </TableRow>
+                      </TableHead>
+                      <TableBody>
+                        {levelsWithData.map((lv) => (
+                          <TableRow key={lv.level}>
+                            <TableCell sx={{ fontFamily: 'monospace', fontWeight: 600, whiteSpace: 'nowrap' }}>
+                              Lv.{lv.level}
+                            </TableCell>
+                            <TableCell sx={{ fontFamily: 'monospace', fontSize: '0.75rem' }}>
+                              {lv.values && lv.values.length > 0 ? lv.values.join(' / ') : '—'}
+                            </TableCell>
+                            <TableCell>
+                              <CompactItemStacks
+                                items={[
+                                  ...(lv.goldCost !== undefined && lv.goldCost > 0
+                                    ? [{ itemId: 'currency-2', amount: lv.goldCost }]
+                                    : []),
+                                  ...(lv.items ?? []),
+                                ]}
+                              />
+                            </TableCell>
+                          </TableRow>
+                        ))}
+                      </TableBody>
+                    </Table>
+                  </TableContainer>
+                </AccordionDetails>
+              </Accordion>
             )}
-          </div>
+          </Paper>
         )
       })}
-    </div>
+    </Stack>
   )
 }
 
@@ -217,24 +249,25 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
   const talentRanks = entry.talentRanks ?? []
 
   if (grades.length === 0 && ascensions.length === 0 && talentRanks.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   return (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {talentRanks.length > 0 && (
-        <section className="space-y-3">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
             {t.detail.talentRankTitle}
-          </h3>
-          <div className="space-y-3">
+          </Typography>
+          <Stack spacing={2}>
             {talentRanks.map((tr) => (
-              <div
-                key={tr.rank}
-                className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-              >
-                <div className="space-y-2 border-b border-slate-200/70 pb-3 dark:border-slate-800">
-                  <div className="flex flex-wrap items-center gap-2">
+              <Paper key={tr.rank} variant="outlined" sx={{ p: 2 }}>
+                <Stack spacing={1.25} sx={{ pb: 1.5 }}>
+                  <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
                     <TagPill
                       label={formatMessage(t.detail.talentRankTier, { rank: tr.rank })}
                       tone="accent"
@@ -247,47 +280,49 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                     {tr.statBonuses && tr.statBonuses.length > 0 && (
                       <StatBonusPills bonuses={tr.statBonuses} />
                     )}
-                  </div>
+                  </Stack>
                   {tr.breakthroughCosts && tr.breakthroughCosts.length > 0 && (
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                    <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+                      <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600 }}>
                         {t.detail.talentBreakthroughCost}:
-                      </span>
+                      </Typography>
                       <CompactItemStacks items={tr.breakthroughCosts} />
-                    </div>
+                    </Stack>
                   )}
-                </div>
-                <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                </Stack>
+
+                <Divider />
+
+                <Box
+                  sx={{
+                    mt: 1.5,
+                    display: 'grid',
+                    gap: 1.25,
+                    gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+                  }}
+                >
                   {tr.nodes.map((node, idx) => {
                     const runeItem = ITEM_BY_ID.get(node.runeItemId)
                     const runeLabel = runeItem
                       ? resolveLocalizedText(runeItem.name, locale)
                       : node.runeItemId
                     return (
-                      <div
-                        key={`${tr.rank}-${node.runeId}-${idx}`}
-                        className="rounded-xl border border-slate-200/80 bg-white/80 p-2.5 dark:border-slate-800 dark:bg-slate-900/60"
-                      >
-                        <div className="flex items-center justify-between gap-2">
+                      <Paper key={`${tr.rank}-${node.runeId}-${idx}`} variant="outlined" sx={{ p: 1.5 }}>
+                        <Stack direction="row" spacing={1} sx={{ justifyContent: 'space-between', alignItems: 'center' }}>
                           {runeItem ? (
-                            <Link
+                            <Chip
+                              component={RouterLink}
                               to={localePath(`items/${runeItem.slug}`)}
-                              className="inline-flex min-w-0 items-center gap-1.5 text-xs font-semibold text-slate-800 transition hover:text-celestial-600 dark:text-slate-100 dark:hover:text-celestial-300"
-                            >
-                              {runeItem.iconUrl && (
-                                <img
-                                  src={runeItem.iconUrl}
-                                  alt={runeLabel}
-                                  loading="lazy"
-                                  className="h-5 w-5 shrink-0 object-contain"
-                                />
-                              )}
-                              <span className="truncate">{runeLabel}</span>
-                            </Link>
+                              clickable
+                              size="small"
+                              variant="outlined"
+                              avatar={runeItem.iconUrl ? <Avatar src={runeItem.iconUrl} alt={runeLabel} /> : undefined}
+                              label={runeLabel}
+                            />
                           ) : (
-                            <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                            <Typography variant="caption" sx={{ fontWeight: 600 }}>
                               {runeLabel}
-                            </span>
+                            </Typography>
                           )}
                           {node.skillLevelBonus !== undefined && (
                             <TagPill
@@ -297,15 +332,15 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                               tone="accent"
                             />
                           )}
-                        </div>
+                        </Stack>
                         {node.statBonuses && node.statBonuses.length > 0 && (
-                          <div className="mt-2">
+                          <Box sx={{ mt: 1 }}>
                             <StatBonusPills bonuses={node.statBonuses} />
-                          </div>
+                          </Box>
                         )}
                         {((node.particleCosts && node.particleCosts.length > 0) ||
                           (node.coinCost !== undefined && node.coinCost > 0)) && (
-                          <div className="mt-2">
+                          <Box sx={{ mt: 1 }}>
                             <CompactItemStacks
                               items={[
                                 ...(node.particleCosts ?? []),
@@ -314,92 +349,102 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                                   : []),
                               ]}
                             />
-                          </div>
+                          </Box>
                         )}
-                      </div>
+                      </Paper>
                     )
                   })}
-                </div>
-              </div>
+                </Box>
+              </Paper>
             ))}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
 
       {grades.length > 0 && (
-        <section className="space-y-3">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
             {t.detail.resonanceTitle}
-          </h3>
-          <div className="space-y-3">
+          </Typography>
+          <Stack spacing={1.5}>
             {grades.map((grade) => {
               const desc = stripUnityRichText(resolveLocalizedText(grade.description, locale))
               return (
-                <div
-                  key={grade.grade}
-                  className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-                >
-                  <div className="flex flex-wrap items-center gap-2">
+                <Paper key={grade.grade} variant="outlined" sx={{ p: 2 }}>
+                  <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
                     <TagPill
                       label={formatMessage(t.detail.resonanceTier, { tier: grade.grade })}
                       tone="accent"
                     />
-                    <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                    <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
                       {resolveLocalizedText(grade.title, locale)}
-                    </h4>
-                  </div>
-                  <p className="mt-2 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+                    </Typography>
+                  </Stack>
+                  <Typography variant="body2" color="text.secondary" sx={{ mt: 1, whiteSpace: 'pre-line' }}>
                     {desc}
-                  </p>
+                  </Typography>
                   {grade.statBonuses && grade.statBonuses.length > 0 && (
-                    <div className="mt-2.5">
+                    <Box sx={{ mt: 1.25 }}>
                       <StatBonusPills bonuses={grade.statBonuses} />
-                    </div>
+                    </Box>
                   )}
                   {grade.quoteBody && (
-                    <blockquote className="mt-2.5 border-l-2 border-celestial-300/80 pl-3 text-[11px] italic text-slate-500 dark:border-celestial-500/40 dark:text-slate-400">
+                    <Typography
+                      variant="caption"
+                      color="text.secondary"
+                      component="blockquote"
+                      sx={{
+                        m: 0,
+                        mt: 1.25,
+                        pl: 1.5,
+                        borderLeft: 2,
+                        borderColor: 'primary.main',
+                        fontStyle: 'italic',
+                        display: 'block',
+                      }}
+                    >
                       {resolveLocalizedText(grade.quoteBody, locale)}
-                    </blockquote>
+                    </Typography>
                   )}
-                </div>
+                </Paper>
               )
             })}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
 
       {ascensions.length > 0 && (
-        <section className="space-y-3">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
             {t.detail.ascensionTitle}
-          </h3>
-          <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-950/40">
-            <table className="w-full text-left text-xs">
-              <thead>
-                <tr className="border-b border-slate-200/80 text-[11px] text-slate-500 dark:border-slate-800 dark:text-slate-400">
-                  <th className="px-3.5 py-2.5 font-semibold">{t.detail.ascensionTitle}</th>
-                  <th className="px-3.5 py-2.5 font-semibold">{t.detail.levelCap}</th>
-                  <th className="px-3.5 py-2.5 font-semibold">{t.detail.statBonuses}</th>
-                  <th className="px-3.5 py-2.5 font-semibold">{t.detail.cost}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200/60 dark:divide-slate-800/80">
+          </Typography>
+          <TableContainer component={Paper} variant="outlined">
+            <Table size="small">
+              <TableHead>
+                <TableRow>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.ascensionTitle}</TableCell>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.levelCap}</TableCell>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.statBonuses}</TableCell>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.cost}</TableCell>
+                </TableRow>
+              </TableHead>
+              <TableBody>
                 {ascensions.map((asc) => (
-                  <tr key={asc.rank}>
-                    <td className="px-3.5 py-2.5 font-semibold whitespace-nowrap text-slate-800 dark:text-slate-100">
+                  <TableRow key={asc.rank}>
+                    <TableCell sx={{ fontWeight: 600, whiteSpace: 'nowrap' }}>
                       {formatMessage(t.detail.ascensionRank, { rank: asc.rank })}
-                    </td>
-                    <td className="px-3.5 py-2.5 font-mono whitespace-nowrap text-slate-700 dark:text-slate-200">
+                    </TableCell>
+                    <TableCell sx={{ fontFamily: 'monospace', whiteSpace: 'nowrap' }}>
                       Lv.{asc.levelLimit}
-                    </td>
-                    <td className="px-3.5 py-2.5">
+                    </TableCell>
+                    <TableCell>
                       {asc.statBonuses && asc.statBonuses.length > 0 ? (
                         <StatBonusPills bonuses={asc.statBonuses} />
                       ) : (
-                        <span className="text-slate-400">—</span>
+                        '—'
                       )}
-                    </td>
-                    <td className="px-3.5 py-2.5">
+                    </TableCell>
+                    <TableCell>
                       {(asc.coinCost !== undefined && asc.coinCost > 0) ||
                       (asc.items && asc.items.length > 0) ? (
                         <CompactItemStacks
@@ -411,17 +456,17 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                           ]}
                         />
                       ) : (
-                        <span className="text-slate-400">—</span>
+                        '—'
                       )}
-                    </td>
-                  </tr>
+                    </TableCell>
+                  </TableRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
+              </TableBody>
+            </Table>
+          </TableContainer>
+        </Box>
       )}
-    </div>
+    </Stack>
   )
 }
 
@@ -432,163 +477,168 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
   const kiboIds = entry.recommendedKiboIds ?? []
 
   if (builds.length === 0 && soulessences.length === 0 && kiboIds.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   return (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {builds.length > 0 && (
-        <section className="space-y-3.5">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Stack spacing={2} component="section">
+          <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>
             {t.detail.recommendedEquipmentTab}
-          </h3>
+          </Typography>
           {builds.map((build) => (
-            <div
-              key={build.caseId}
-              className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-            >
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+            <Paper key={build.caseId} variant="outlined" sx={{ p: 2 }}>
+              <Stack
+                direction="row"
+                spacing={1}
+                useFlexGap
+                sx={{ mb: 1.5 , justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}
+              >
+                <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
                   {resolveLocalizedText(build.name, locale)}
-                </h4>
+                </Typography>
                 <TagPill
                   label={formatMessage(t.detail.recommendedStarSenseLevel, {
                     level: build.recommendedLevel,
                   })}
                   tone="accent"
                 />
-              </div>
-              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+              </Stack>
+              <Box
+                sx={{
+                  display: 'grid',
+                  gap: 1.25,
+                  gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+                }}
+              >
                 {build.equipmentIds.map((eqId) => {
                   const eq = EQUIPMENT_BY_ID.get(eqId)
                   if (!eq) {
                     return (
-                      <div
-                        key={eqId}
-                        className="rounded-xl border border-slate-200/80 bg-white/75 px-3 py-2.5 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-400"
-                      >
-                        {eqId}
-                      </div>
+                      <Paper key={eqId} variant="outlined" sx={{ p: 1.5 }}>
+                        <Typography variant="caption" color="text.secondary">
+                          {eqId}
+                        </Typography>
+                      </Paper>
                     )
                   }
 
                   const eqName = resolveLocalizedText(eq.name, locale)
                   return (
-                    <Link
-                      key={eqId}
-                      to={localePath(`equipment/${eq.slug}`)}
-                      className="group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/80 p-2.5 transition hover:border-celestial-300 hover:bg-celestial-50/40 dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-celestial-500/40 dark:hover:bg-celestial-950/30"
-                    >
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200/80 bg-slate-100/80 p-1 dark:border-slate-700/80 dark:bg-slate-800/80">
-                        {eq.iconUrl ? (
-                          <img
-                            src={eq.iconUrl}
-                            alt={eqName}
-                            loading="lazy"
-                            className="h-full w-full object-contain"
-                          />
-                        ) : (
-                          <ModuleIcon
-                            module="equipment"
-                            className="h-5 w-5 text-slate-400 dark:text-slate-500"
-                          />
-                        )}
-                      </div>
-                      <div className="min-w-0 flex-1">
-                        <div className="truncate text-xs font-semibold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
-                          {eqName}
-                        </div>
-                        <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                          {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
-                          {eq.rarity !== undefined && <RarityBadge rarity={eq.rarity} />}
-                        </div>
-                        {eq.setName && (
-                          <div className="mt-1 truncate text-[11px] text-slate-500 dark:text-slate-400">
-                            {resolveLocalizedText(eq.setName, locale)}
-                          </div>
-                        )}
-                      </div>
-                    </Link>
+                    <Card key={eqId} variant="outlined">
+                      <CardActionArea component={RouterLink} to={localePath(`equipment/${eq.slug}`)}>
+                        <CardContent sx={{ p: 1.25, '&:last-child': { pb: 1.25 } }}>
+                          <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
+                            <Avatar
+                              variant="rounded"
+                              src={eq.iconUrl}
+                              alt={eqName}
+                              sx={{ width: 44, height: 44, bgcolor: 'action.hover', '& img': { objectFit: 'contain' } }}
+                            >
+                              <ModuleIcon module="equipment" size={20} />
+                            </Avatar>
+                            <Box sx={{ minWidth: 0, flex: 1 }}>
+                              <Typography variant="subtitle2" noWrap sx={{ fontWeight: 600 }}>
+                                {eqName}
+                              </Typography>
+                              <Stack direction="row" spacing={0.5} useFlexGap sx={{ mt: 0.5 , flexWrap: 'wrap' }}>
+                                {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
+                                {eq.rarity !== undefined && <RarityBadge rarity={eq.rarity} />}
+                              </Stack>
+                              {eq.setName && (
+                                <Typography variant="caption" color="text.secondary" noWrap  sx={{ mt: 0.5 , display: 'block' }}>
+                                  {resolveLocalizedText(eq.setName, locale)}
+                                </Typography>
+                              )}
+                            </Box>
+                          </Stack>
+                        </CardContent>
+                      </CardActionArea>
+                    </Card>
                   )
                 })}
-              </div>
-            </div>
+              </Box>
+            </Paper>
           ))}
-        </section>
+        </Stack>
       )}
 
       {soulessences.length > 0 && (
-        <section className="space-y-3">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
             {t.detail.recommendedSoulessences}
-          </h3>
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          </Typography>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.25,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+            }}
+          >
             {soulessences.map((se) => {
               const linked = SOULESSENCE_BY_ID.get(se.id)
               const iconUrl = linked?.iconUrl ?? se.iconUrl
               const label = resolveLocalizedText(linked?.name ?? se.name, locale)
-              const cardContent = (
-                <>
-                  <div className="flex min-w-0 items-center gap-2.5">
-                    {iconUrl ? (
-                      <div className="h-9 w-9 shrink-0 overflow-hidden rounded-lg border border-slate-200/80 bg-white/80 dark:border-slate-700/80 dark:bg-slate-900">
-                        <img
-                          src={iconUrl}
-                          alt={label}
-                          loading="lazy"
-                          className="h-full w-full object-cover"
-                        />
-                      </div>
-                    ) : (
-                      <Sparkles className="h-4 w-4 shrink-0 text-celestial-500 dark:text-celestial-400" />
-                    )}
-                    <span className="truncate text-xs font-semibold text-slate-800 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
-                      {label}
-                    </span>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-1.5">
-                    {se.isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
-                    {se.rarity !== undefined && <RarityBadge rarity={se.rarity} />}
-                  </div>
-                </>
+              const inner = (
+                <CardContent sx={{ p: 1.25, '&:last-child': { pb: 1.25 } }}>
+                  <Stack direction="row" spacing={1} sx={{ justifyContent: 'space-between', alignItems: 'center' }}>
+                    <Stack direction="row" spacing={1.25} sx={{ minWidth: 0 , alignItems: 'center' }}>
+                      <Avatar variant="rounded" src={iconUrl} alt={label} sx={{ width: 36, height: 36 }}>
+                        <Sparkles size={16} />
+                      </Avatar>
+                      <Typography variant="subtitle2" noWrap sx={{ fontWeight: 600 }}>
+                        {label}
+                      </Typography>
+                    </Stack>
+                    <Stack direction="row" spacing={0.5} sx={{ flexShrink: 0 }}>
+                      {se.isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
+                      {se.rarity !== undefined && <RarityBadge rarity={se.rarity} />}
+                    </Stack>
+                  </Stack>
+                </CardContent>
               )
-              return linked ? (
-                <Link
-                  key={se.id}
-                  to={localePath(`soulessences/${linked.slug}`)}
-                  className="group flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2 transition hover:border-celestial-300 hover:bg-white dark:border-slate-800 dark:bg-slate-950/40 dark:hover:border-celestial-500/50 dark:hover:bg-slate-900/70"
-                >
-                  {cardContent}
-                </Link>
-              ) : (
-                <div
-                  key={se.id}
-                  className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2 dark:border-slate-800 dark:bg-slate-950/40"
-                >
-                  {cardContent}
-                </div>
+              return (
+                <Card key={se.id} variant="outlined">
+                  {linked ? (
+                    <CardActionArea component={RouterLink} to={localePath(`soulessences/${linked.slug}`)}>
+                      {inner}
+                    </CardActionArea>
+                  ) : (
+                    inner
+                  )}
+                </Card>
               )
             })}
-          </div>
-        </section>
+          </Box>
+        </Box>
       )}
 
       {kiboIds.length > 0 && (
-        <section className="space-y-3">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 700 }}>
             {t.detail.recommendedKibo}
-          </h3>
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          </Typography>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.25,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+            }}
+          >
             {kiboIds.map((kiboId) => {
               const kibo = KIBO_BY_ID.get(kiboId)
               if (!kibo) {
                 return (
-                  <div
-                    key={kiboId}
-                    className="rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2.5 font-mono text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-950/40 dark:text-slate-400"
-                  >
-                    {kiboId}
-                  </div>
+                  <Paper key={kiboId} variant="outlined" sx={{ p: 1.5 }}>
+                    <Typography variant="caption" color="text.secondary" sx={{ fontFamily: 'monospace' }}>
+                      {kiboId}
+                    </Typography>
+                  </Paper>
                 )
               }
               const kiboName = resolveLocalizedText(kibo.name, locale)
@@ -597,52 +647,47 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                   ? `#${String(kibo.codexNumber).padStart(3, '0')}${kibo.codexSuffix ?? ''}`
                   : undefined
               return (
-                <Link
-                  key={kiboId}
-                  to={localePath(`kibo/${kibo.slug}`)}
-                  className="group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-slate-50/60 p-2.5 transition hover:border-celestial-300 hover:bg-celestial-50/40 dark:border-slate-800 dark:bg-slate-950/40 dark:hover:border-celestial-500/40 dark:hover:bg-celestial-950/30"
-                >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200/80 bg-white/80 p-1 dark:border-slate-700/80 dark:bg-slate-800/80">
-                    {kibo.iconUrl ? (
-                      <img
-                        src={kibo.iconUrl}
-                        alt={kiboName}
-                        loading="lazy"
-                        className="h-full w-full object-contain"
-                      />
-                    ) : (
-                      <ModuleIcon
-                        module="kibo"
-                        className="h-5 w-5 text-slate-400 dark:text-slate-500"
-                      />
-                    )}
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-1.5">
-                      {codexLabel && (
-                        <span className="shrink-0 font-mono text-[11px] font-semibold text-slate-400 dark:text-slate-500">
-                          {codexLabel}
-                        </span>
-                      )}
-                      <span className="truncate text-xs font-semibold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
-                        {kiboName}
-                      </span>
-                    </div>
-                    {kibo.elements && kibo.elements.length > 0 && (
-                      <div className="mt-1 flex flex-wrap items-center gap-1">
-                        {kibo.elements.map((el) => (
-                          <ElementBadge key={el} element={el} />
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                </Link>
+                <Card key={kiboId} variant="outlined">
+                  <CardActionArea component={RouterLink} to={localePath(`kibo/${kibo.slug}`)}>
+                    <CardContent sx={{ p: 1.25, '&:last-child': { pb: 1.25 } }}>
+                      <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
+                        <Avatar
+                          variant="rounded"
+                          src={kibo.iconUrl}
+                          alt={kiboName}
+                          sx={{ width: 44, height: 44, bgcolor: 'action.hover', '& img': { objectFit: 'contain' } }}
+                        >
+                          <ModuleIcon module="kibo" size={20} />
+                        </Avatar>
+                        <Box sx={{ minWidth: 0, flex: 1 }}>
+                          <Stack direction="row" spacing={0.75} sx={{ alignItems: 'center' }}>
+                            {codexLabel && (
+                              <Typography variant="caption" color="text.secondary" sx={{ fontFamily: 'monospace' }}>
+                                {codexLabel}
+                              </Typography>
+                            )}
+                            <Typography variant="subtitle2" noWrap sx={{ fontWeight: 600 }}>
+                              {kiboName}
+                            </Typography>
+                          </Stack>
+                          {kibo.elements && kibo.elements.length > 0 && (
+                            <Stack direction="row" spacing={0.5} sx={{ mt: 0.5 }}>
+                              {kibo.elements.map((el) => (
+                                <ElementBadge key={el} element={el} />
+                              ))}
+                            </Stack>
+                          )}
+                        </Box>
+                      </Stack>
+                    </CardContent>
+                  </CardActionArea>
+                </Card>
               )
             })}
-          </div>
-        </section>
+          </Box>
+        </Box>
       )}
-    </div>
+    </Stack>
   )
 }
 
@@ -662,217 +707,222 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
     voiceLines.length === 0 &&
     favorability.length === 0
   ) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   return (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {profile && (
-        <section className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <dl className="grid grid-cols-1 gap-3 text-xs sm:grid-cols-2">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+            }}
+          >
             {profile.birthday && (
-              <div>
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.birthday}</dt>
-                <dd className="mt-0.5 font-semibold text-slate-800 dark:text-slate-100">
+              <Box>
+                <Typography variant="caption" color="text.secondary">
+                  {t.detail.birthday}
+                </Typography>
+                <Typography variant="body2" sx={{ fontWeight: 600 }}>
                   {resolveLocalizedText(profile.birthday, locale)}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
             {profile.race && (
-              <div>
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.race}</dt>
-                <dd className="mt-0.5 font-semibold text-slate-800 dark:text-slate-100">
+              <Box>
+                <Typography variant="caption" color="text.secondary">
+                  {t.detail.race}
+                </Typography>
+                <Typography variant="body2" sx={{ fontWeight: 600 }}>
                   {resolveLocalizedText(profile.race, locale)}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
             {profile.cv && (
-              <div className="sm:col-span-2">
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.voiceActors}</dt>
-                <dd className="mt-1 flex flex-wrap gap-2 text-slate-700 dark:text-slate-200">
+              <Box sx={{ gridColumn: { sm: '1 / -1' } }}>
+                <Typography variant="caption" color="text.secondary" sx={{ mb: 0.75 , display: 'block' }}>
+                  {t.detail.voiceActors}
+                </Typography>
+                <Stack direction="row" spacing={0.75} useFlexGap sx={{ flexWrap: 'wrap' }}>
                   {profile.cv.zh && <TagPill label={`CN: ${profile.cv.zh}`} />}
                   {profile.cv.ja && <TagPill label={`JP: ${profile.cv.ja}`} />}
                   {profile.cv.en && <TagPill label={`EN: ${profile.cv.en}`} />}
                   {profile.cv.kr && <TagPill label={`KR: ${profile.cv.kr}`} />}
-                </dd>
-              </div>
+                </Stack>
+              </Box>
             )}
-          </dl>
+          </Box>
           {profile.introduction && (
-            <div className="mt-3 border-t border-slate-200/70 pt-3 dark:border-slate-800">
-              <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <>
+              <Divider sx={{ my: 1.5 }} />
+              <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600, display: 'block' }}>
                 {t.detail.characterIntro}
-              </div>
-              <p className="mt-1.5 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+              </Typography>
+              <Typography variant="body2" color="text.secondary" sx={{ mt: 0.75, whiteSpace: 'pre-line' }}>
                 {resolveLocalizedText(profile.introduction, locale)}
-              </p>
-            </div>
+              </Typography>
+            </>
           )}
-        </section>
+        </Paper>
       )}
 
       {favoriteGiftIds.length > 0 && (
-        <section className="space-y-2.5">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.25 , fontWeight: 700 }}>
             {t.detail.favoriteGifts}
-          </h3>
-          <div className="flex flex-wrap gap-2">
+          </Typography>
+          <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
             {favoriteGiftIds.map((giftId) => {
               const gift = ITEM_BY_ID.get(giftId)
               if (!gift) return null
               const giftName = resolveLocalizedText(gift.name, locale)
               return (
-                <Link
+                <Chip
                   key={giftId}
+                  component={RouterLink}
                   to={localePath(`items/${gift.slug}`)}
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200/80 bg-slate-50/70 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-800 dark:bg-slate-950/40 dark:text-slate-200 dark:hover:border-celestial-500/40 dark:hover:text-celestial-300"
-                >
-                  {gift.iconUrl && (
-                    <img
-                      src={gift.iconUrl}
-                      alt={giftName}
-                      loading="lazy"
-                      className="h-5 w-5 shrink-0 object-contain"
-                    />
-                  )}
-                  <span>{giftName}</span>
-                </Link>
+                  clickable
+                  variant="outlined"
+                  avatar={gift.iconUrl ? <Avatar src={gift.iconUrl} alt={giftName} /> : undefined}
+                  label={giftName}
+                />
               )
             })}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
 
       {favorability.length > 0 && (
-        <section className="space-y-2.5">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.25 , fontWeight: 700 }}>
             {t.detail.favorabilityTitle}
-          </h3>
-          <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-950/40">
-            <table className="w-full text-left text-xs">
-              <thead>
-                <tr className="border-b border-slate-200/80 text-[11px] text-slate-500 dark:border-slate-800 dark:text-slate-400">
-                  <th className="px-3.5 py-2 font-semibold">{t.detail.level}</th>
-                  <th className="px-3.5 py-2 font-semibold">{t.detail.statBonuses}</th>
-                  <th className="px-3.5 py-2 font-semibold">{t.detail.rewards}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200/60 dark:divide-slate-800/80">
+          </Typography>
+          <TableContainer component={Paper} variant="outlined">
+            <Table size="small">
+              <TableHead>
+                <TableRow>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.level}</TableCell>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.statBonuses}</TableCell>
+                  <TableCell sx={{ fontWeight: 600 }}>{t.detail.rewards}</TableCell>
+                </TableRow>
+              </TableHead>
+              <TableBody>
                 {favorability.map((fav) => (
-                  <tr key={fav.level}>
-                    <td className="px-3.5 py-2 font-mono font-semibold whitespace-nowrap text-slate-800 dark:text-slate-100">
+                  <TableRow key={fav.level}>
+                    <TableCell sx={{ fontFamily: 'monospace', fontWeight: 600, whiteSpace: 'nowrap' }}>
                       {formatMessage(t.detail.favorabilityLevel, { level: fav.level })}
-                    </td>
-                    <td className="px-3.5 py-2">
-                      <div className="space-y-1">
+                    </TableCell>
+                    <TableCell>
+                      <Stack spacing={0.5}>
                         {fav.statBonuses && fav.statBonuses.length > 0 && (
                           <StatBonusPills bonuses={fav.statBonuses} />
                         )}
                         {fav.info && (
-                          <div className="text-[11px] text-slate-600 dark:text-slate-300">
+                          <Typography variant="caption" color="text.secondary">
                             {resolveLocalizedText(fav.info, locale)}
-                          </div>
+                          </Typography>
                         )}
-                      </div>
-                    </td>
-                    <td className="px-3.5 py-2">
+                      </Stack>
+                    </TableCell>
+                    <TableCell>
                       {fav.rewards && fav.rewards.length > 0 ? (
                         <CompactItemStacks items={fav.rewards} />
                       ) : (
-                        <span className="text-slate-400">—</span>
+                        '—'
                       )}
-                    </td>
-                  </tr>
+                    </TableCell>
+                  </TableRow>
                 ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
+              </TableBody>
+            </Table>
+          </TableContainer>
+        </Box>
       )}
 
       {plots.length > 0 && (
-        <section className="space-y-2.5">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.25 , fontWeight: 700 }}>
             {t.detail.plotsTitle}
-          </h3>
-          <div className="space-y-2.5">
+          </Typography>
+          <Stack spacing={1.25}>
             {plots.map((plot) => (
-              <div
-                key={plot.id}
-                className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-              >
-                <div className="flex flex-wrap items-center gap-2">
+              <Paper key={plot.id} variant="outlined" sx={{ p: 2 }}>
+                <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
                   {plot.code && <TagPill label={plot.code} tone="accent" />}
-                  <h4 className="text-xs font-bold text-slate-900 dark:text-slate-100">
+                  <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
                     {resolveLocalizedText(plot.title, locale)}
-                  </h4>
-                </div>
-                <p className="mt-2 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+                  </Typography>
+                </Stack>
+                <Typography variant="body2" color="text.secondary" sx={{ mt: 1, whiteSpace: 'pre-line' }}>
                   {resolveLocalizedText(plot.text, locale)}
-                </p>
-              </div>
+                </Typography>
+              </Paper>
             ))}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
 
       {stories.length > 0 && (
-        <section className="space-y-2.5">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.25 , fontWeight: 700 }}>
             {t.detail.storiesTitle}
-          </h3>
-          <div className="space-y-2">
+          </Typography>
+          <Stack spacing={1}>
             {stories.map((story) => (
-              <details
-                key={story.id}
-                className="group rounded-2xl border border-slate-200/80 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-950/40"
-              >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-4 py-3 text-xs font-semibold text-slate-800 transition hover:text-celestial-600 dark:text-slate-100 dark:hover:text-celestial-300">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span>{resolveLocalizedText(story.title, locale)}</span>
+              <Accordion key={story.id} variant="outlined" disableGutters sx={{ '&:before': { display: 'none' } }}>
+                <AccordionSummary expandIcon={<ChevronDown size={18} />}>
+                  <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+                    <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
+                      {resolveLocalizedText(story.title, locale)}
+                    </Typography>
                     {story.unlockCondition && (
                       <TagPill label={resolveLocalizedText(story.unlockCondition, locale)} />
                     )}
-                  </div>
-                  <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
-                </summary>
-                <div className="border-t border-slate-200/70 px-4 py-3 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:border-slate-800 dark:text-slate-300">
-                  {resolveLocalizedText(story.text, locale)}
-                </div>
-              </details>
+                  </Stack>
+                </AccordionSummary>
+                <AccordionDetails>
+                  <Typography variant="body2" color="text.secondary" sx={{ whiteSpace: 'pre-line' }}>
+                    {resolveLocalizedText(story.text, locale)}
+                  </Typography>
+                </AccordionDetails>
+              </Accordion>
             ))}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
 
       {voiceLines.length > 0 && (
-        <section className="space-y-2.5">
-          <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.25 , fontWeight: 700 }}>
             {t.detail.voiceLinesTitle}
-          </h3>
-          <div className="space-y-2">
+          </Typography>
+          <Stack spacing={1}>
             {voiceLines.map((voice) => (
-              <div
-                key={voice.id}
-                className="rounded-xl border border-slate-200/80 bg-slate-50/60 px-4 py-3 dark:border-slate-800 dark:bg-slate-950/40"
-              >
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs font-bold text-slate-800 dark:text-slate-100">
+              <Paper key={voice.id} variant="outlined" sx={{ p: 2 }}>
+                <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+                  <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
                     {resolveLocalizedText(voice.title, locale)}
-                  </span>
+                  </Typography>
                   {voice.unlockCondition && (
                     <TagPill label={resolveLocalizedText(voice.unlockCondition, locale)} />
                   )}
-                </div>
-                <p className="mt-1.5 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+                </Stack>
+                <Typography variant="body2" color="text.secondary" sx={{ mt: 0.75, whiteSpace: 'pre-line' }}>
                   {resolveLocalizedText(voice.text, locale)}
-                </p>
-              </div>
+                </Typography>
+              </Paper>
             ))}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
-    </div>
+    </Stack>
   )
 }
 
@@ -882,7 +932,11 @@ export function CharacterOutfitsTab({ entry }: CharacterSectionProps) {
   const [selectedIdx, setSelectedIdx] = useState(0)
 
   if (outfits.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   const active = outfits[selectedIdx] ?? outfits[0]
@@ -890,64 +944,61 @@ export function CharacterOutfitsTab({ entry }: CharacterSectionProps) {
   const activeSplash = active.splashUrl ?? entry.splashUrl ?? active.iconUrl
 
   return (
-    <div className="space-y-4">
+    <Stack spacing={2}>
       {outfits.length > 1 && (
-        <div className="flex flex-wrap gap-2">
-          {outfits.map((outfit, idx) => {
-            const label = outfit.name
-              ? resolveLocalizedText(outfit.name, locale)
-              : t.detail.defaultOutfit
-            return (
-              <button
-                key={outfit.clothingId}
-                type="button"
-                onClick={() => setSelectedIdx(idx)}
-                className={`rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${
-                  idx === selectedIdx
-                    ? 'border-celestial-500 bg-celestial-600 text-white shadow-xs'
-                    : 'border-slate-200/80 bg-slate-50/80 text-slate-700 hover:border-celestial-300 dark:border-slate-700 dark:bg-slate-800/70 dark:text-slate-200'
-                }`}
-              >
-                {label}
-              </button>
-            )
-          })}
-        </div>
+        <ToggleButtonGroup
+          size="small"
+          exclusive
+          value={selectedIdx}
+          onChange={(_, next: number | null) => {
+            if (next !== null) setSelectedIdx(next)
+          }}
+          sx={{ flexWrap: 'wrap' }}
+        >
+          {outfits.map((outfit, idx) => (
+            <ToggleButton key={outfit.clothingId} value={idx}>
+              {outfit.name ? resolveLocalizedText(outfit.name, locale) : t.detail.defaultOutfit}
+            </ToggleButton>
+          ))}
+        </ToggleButtonGroup>
       )}
 
-      <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-gradient-to-br from-celestial-50/80 via-white to-astral-50/80 dark:border-slate-800 dark:from-slate-900 dark:via-slate-950 dark:to-celestial-950/40">
+      <Card variant="outlined">
         {activeSplash && (
-          <div className="flex items-center justify-center p-4">
-            <img
+          <Box sx={{ display: 'flex', justifyContent: 'center', p: 2, bgcolor: 'action.hover' }}>
+            <Box
+              component="img"
               src={activeSplash}
               alt={activeName}
               loading="lazy"
-              className="max-h-[28rem] w-auto object-contain"
+              sx={{ maxHeight: 440, maxWidth: '100%', objectFit: 'contain' }}
             />
-          </div>
+          </Box>
         )}
-        <div className="border-t border-slate-200/70 bg-white/80 p-4 dark:border-slate-800 dark:bg-slate-900/70">
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">{activeName}</h3>
+        <CardContent>
+          <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+            <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>
+              {activeName}
+            </Typography>
             {active.rarity !== undefined && <RarityBadge rarity={active.rarity} />}
-          </div>
+          </Stack>
           {active.description && (
-            <p className="mt-2 text-xs leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+            <Typography variant="body2" color="text.secondary" sx={{ mt: 1, whiteSpace: 'pre-line' }}>
               {resolveLocalizedText(active.description, locale)}
-            </p>
+            </Typography>
           )}
           {active.gachaQuote && (
-            <div className="mt-3 rounded-xl border border-celestial-200/60 bg-celestial-50/50 px-3 py-2 dark:border-celestial-500/20 dark:bg-celestial-500/10">
-              <div className="text-[11px] font-semibold text-celestial-700 dark:text-celestial-300">
+            <Paper variant="outlined" sx={{ mt: 2, p: 1.5 }}>
+              <Typography variant="caption" color="primary.main" sx={{ fontWeight: 600, display: 'block' }}>
                 {t.detail.gachaQuote}
-              </div>
-              <p className="mt-0.5 text-xs italic text-slate-700 dark:text-slate-200">
+              </Typography>
+              <Typography variant="body2" sx={{ mt: 0.5, fontStyle: 'italic' }}>
                 “{resolveLocalizedText(active.gachaQuote, locale)}”
-              </p>
-            </div>
+              </Typography>
+            </Paper>
           )}
-        </div>
-      </div>
-    </div>
+        </CardContent>
+      </Card>
+    </Stack>
   )
 }

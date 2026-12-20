@@ -1,5 +1,21 @@
+import {
+  Box,
+  Chip,
+  Dialog,
+  DialogContent,
+  Divider,
+  IconButton,
+  InputAdornment,
+  List,
+  ListItemButton,
+  ListItemIcon,
+  ListItemText,
+  Stack,
+  TextField,
+  Typography,
+} from '@mui/material'
 import { Search, Sparkles, X } from 'lucide-react'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
@@ -13,14 +29,16 @@ interface SearchModalProps {
 }
 
 export function SearchModal({ open, onClose }: SearchModalProps) {
-  if (!open) return null
-  return <SearchModalDialog onClose={onClose} />
+  return (
+    <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm" aria-label="Search">
+      {open && <SearchModalDialogContent onClose={onClose} />}
+    </Dialog>
+  )
 }
 
-function SearchModalDialog({ onClose }: { onClose: () => void }) {
+function SearchModalDialogContent({ onClose }: { onClose: () => void }) {
   const { locale, t, localePath } = useI18n()
   const navigate = useNavigate()
-  const inputRef = useRef<HTMLInputElement>(null)
   const [query, setQuery] = useState('')
   const [activeCategory, setActiveCategory] = useState<WikiModuleKey | 'all'>('all')
 
@@ -39,143 +57,113 @@ function SearchModalDialog({ onClose }: { onClose: () => void }) {
     })
   }, [activeCategory, allEntries, locale, query])
 
-  useEffect(() => {
-    const timer = window.setTimeout(() => inputRef.current?.focus(), 20)
-    return () => window.clearTimeout(timer)
-  }, [])
-
-  useEffect(() => {
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === 'Escape') {
-        onClose()
-      }
-    }
-    window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
-  }, [onClose])
-
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-slate-950/45 px-4 pt-16 backdrop-blur-xs sm:pt-24"
-      onClick={onClose}
-      role="dialog"
-      aria-modal="true"
-      aria-label={t.search.title}
-    >
-      <div
-        className="w-full max-w-2xl overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 shadow-2xl shadow-slate-900/20 backdrop-blur-xl dark:border-slate-700/80 dark:bg-slate-900/95"
-        onClick={(e) => e.stopPropagation()}
-      >
-        {/* Search Input Row */}
-        <div className="flex items-center gap-3 border-b border-slate-200/80 px-5 py-4 dark:border-slate-800">
-          <Search className="h-5 w-5 shrink-0 text-celestial-500" />
-          <input
-            ref={inputRef}
-            type="text"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={t.search.placeholder}
-            className="w-full bg-transparent text-base text-slate-900 outline-none placeholder:text-slate-400 dark:text-slate-100 dark:placeholder:text-slate-500"
-          />
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label={t.nav.closeMenu}
-            className="rounded-lg p-1 text-slate-400 transition hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800 dark:hover:text-slate-200"
-          >
-            <X className="h-4 w-4" />
-          </button>
-        </div>
+    <>
+      <Box sx={{ p: 2, pb: 1.5 }}>
+        <TextField
+          autoFocus
+          fullWidth
+          size="small"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder={t.search.placeholder}
+          slotProps={{
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  <Search size={18} />
+                </InputAdornment>
+              ),
+              endAdornment: (
+                <InputAdornment position="end">
+                  <IconButton size="small" onClick={onClose} aria-label={t.nav.closeMenu}>
+                    <X size={16} />
+                  </IconButton>
+                </InputAdornment>
+              ),
+            },
+          }}
+        />
 
-        {/* Category Filter Chips */}
-        <div className="flex flex-wrap items-center gap-1.5 border-b border-slate-200/60 bg-slate-50/70 px-5 py-2.5 dark:border-slate-800/80 dark:bg-slate-950/40">
-          <button
-            type="button"
+        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ mt: 1.5 , flexWrap: 'wrap' }}>
+          <Chip
+            label={t.search.allCategories}
+            size="small"
+            color={activeCategory === 'all' ? 'primary' : 'default'}
+            variant={activeCategory === 'all' ? 'filled' : 'outlined'}
             onClick={() => setActiveCategory('all')}
-            className={`rounded-full px-3 py-1 text-xs font-medium transition ${
-              activeCategory === 'all'
-                ? 'bg-celestial-600 text-white shadow-xs'
-                : 'bg-white text-slate-600 hover:bg-slate-100 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-slate-800'
-            }`}
-          >
-            {t.search.allCategories}
-          </button>
+          />
           {WIKI_MODULES.map((mod) => (
-            <button
+            <Chip
               key={mod.key}
-              type="button"
+              size="small"
+              icon={<ModuleIcon module={mod.key} size={14} />}
+              label={t.modules[mod.key].title}
+              color={activeCategory === mod.key ? 'primary' : 'default'}
+              variant={activeCategory === mod.key ? 'filled' : 'outlined'}
               onClick={() => setActiveCategory(mod.key)}
-              className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium transition ${
-                activeCategory === mod.key
-                  ? 'bg-celestial-600 text-white shadow-xs'
-                  : 'bg-white text-slate-600 hover:bg-slate-100 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-slate-800'
-              }`}
-            >
-              <ModuleIcon module={mod.key} className="h-3 w-3" />
-              {t.modules[mod.key].title}
-            </button>
+            />
           ))}
-        </div>
+        </Stack>
+      </Box>
 
-        {/* Results / Empty State */}
-        <div className="max-h-80 overflow-y-auto p-5">
-          {allEntries.length === 0 ? (
-            <div className="flex flex-col items-center justify-center py-8 text-center">
-              <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-500 dark:bg-celestial-500/15 dark:text-celestial-300">
-                <Sparkles className="h-6 w-6" />
-              </div>
-              <p className="max-w-md text-sm text-slate-500 dark:text-slate-400">
-                {t.search.emptyPrompt}
-              </p>
-            </div>
-          ) : results.length === 0 ? (
-            <div className="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
-              {t.search.noResults}
-            </div>
-          ) : (
-            <ul className="space-y-1.5">
-              {results.map((entry) => (
-                <li key={`${entry.module}-${entry.id}`}>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      navigate(localePath(`${entry.module}/${entry.slug}`))
-                      onClose()
-                    }}
-                    className="flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left transition hover:bg-celestial-50/80 dark:hover:bg-slate-800/80"
-                  >
-                    <div className="flex items-center gap-3">
-                      <ModuleIcon
-                        module={entry.module}
-                        className="h-4 w-4 text-celestial-500"
-                      />
-                      <div>
-                        <div className="text-sm font-medium text-slate-900 dark:text-slate-100">
-                          {resolveLocalizedText(entry.name, locale)}
-                        </div>
-                        <div className="text-xs text-slate-500 dark:text-slate-400">
-                          {resolveLocalizedText(entry.summary, locale)}
-                        </div>
-                      </div>
-                    </div>
-                    <span className="rounded-md bg-slate-100 px-2 py-0.5 text-xs text-slate-500 dark:bg-slate-800 dark:text-slate-400">
-                      {t.modules[entry.module].title}
-                    </span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
+      <Divider />
 
-        {/* Footer Hint */}
-        <div className="flex items-center justify-between border-t border-slate-200/70 bg-slate-50/60 px-5 py-2.5 text-xs text-slate-400 dark:border-slate-800 dark:bg-slate-950/40 dark:text-slate-500">
-          <span>{t.site.name}</span>
-          <kbd className="rounded-md border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[11px] text-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400">
-            {t.search.escHint}
-          </kbd>
-        </div>
-      </div>
-    </div>
+      <DialogContent sx={{ p: 1, maxHeight: 360 }}>
+        {allEntries.length === 0 ? (
+          <Stack spacing={1.5} sx={{ py: 5, textAlign: 'center' , alignItems: 'center' }}>
+            <Sparkles size={28} />
+            <Typography variant="body2" color="text.secondary" sx={{ maxWidth: 360 }}>
+              {t.search.emptyPrompt}
+            </Typography>
+          </Stack>
+        ) : results.length === 0 ? (
+          <Typography variant="body2" color="text.secondary" align="center" sx={{ py: 5 }}>
+            {t.search.noResults}
+          </Typography>
+        ) : (
+          <List dense disablePadding>
+            {results.slice(0, 60).map((entry) => (
+              <ListItemButton
+                key={`${entry.module}-${entry.id}`}
+                onClick={() => {
+                  navigate(localePath(`${entry.module}/${entry.slug}`))
+                  onClose()
+                }}
+              >
+                <ListItemIcon sx={{ minWidth: 36 }}>
+                  <ModuleIcon module={entry.module} size={18} />
+                </ListItemIcon>
+                <ListItemText
+                  primary={resolveLocalizedText(entry.name, locale)}
+                  secondary={resolveLocalizedText(entry.summary, locale)}
+                  slotProps={{
+                    secondary: { noWrap: true },
+                  }}
+                />
+                <Chip
+                  label={t.modules[entry.module].title}
+                  size="small"
+                  variant="outlined"
+                  sx={{ ml: 1 }}
+                />
+              </ListItemButton>
+            ))}
+          </List>
+        )}
+      </DialogContent>
+
+      <Divider />
+
+      <Stack
+        direction="row"
+        sx={{ px: 2, py: 1 , justifyContent: 'space-between', alignItems: 'center' }}
+      >
+        <Typography variant="caption" color="text.secondary">
+          {t.site.name}
+        </Typography>
+        <Chip label={t.search.escHint} size="small" variant="outlined" />
+      </Stack>
+    </>
   )
 }

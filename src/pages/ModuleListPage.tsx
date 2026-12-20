@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { Box, Button, Divider, List, Paper } from '@mui/material'
+import { Fragment, useMemo, useState } from 'react'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl, type ViewMode } from '@/components/wiki/FilterBar'
@@ -461,29 +462,39 @@ function ModuleListContent({ module }: ModuleListPageProps) {
       ) : (
         <>
           {viewMode === 'grid' ? (
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <Box
+              sx={{
+                display: 'grid',
+                gap: 2,
+                gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' },
+              }}
+            >
               {displayedEntries.map((entry) => (
                 <EntryCard key={entry.id} entry={entry} viewMode="grid" />
               ))}
-            </div>
+            </Box>
           ) : (
-            <div className="divide-y divide-slate-200/80 overflow-hidden rounded-2xl border border-slate-200/80 bg-white/80 dark:divide-slate-800 dark:border-slate-800/80 dark:bg-slate-900/65">
-              {displayedEntries.map((entry) => (
-                <EntryCard key={entry.id} entry={entry} viewMode="list" />
-              ))}
-            </div>
+            <Paper variant="outlined" sx={{ overflow: 'hidden' }}>
+              <List disablePadding>
+                {displayedEntries.map((entry, idx) => (
+                  <Fragment key={entry.id}>
+                    {idx > 0 && <Divider />}
+                    <EntryCard entry={entry} viewMode="list" />
+                  </Fragment>
+                ))}
+              </List>
+            </Paper>
           )}
 
           {remaining > 0 && (
-            <div className="mt-6 text-center">
-              <button
-                type="button"
+            <Box sx={{ mt: 3, textAlign: 'center' }}>
+              <Button
+                variant="outlined"
                 onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
-                className="inline-flex items-center justify-center rounded-2xl border border-slate-200/90 bg-white/85 px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-2xs transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-celestial-500/60 dark:hover:text-celestial-300"
               >
                 {formatMessage(t.filters.loadMore, { remaining })}
-              </button>
-            </div>
+              </Button>
+            </Box>
           )}
         </>
       )}
