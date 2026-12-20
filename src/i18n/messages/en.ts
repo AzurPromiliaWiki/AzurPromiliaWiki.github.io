@@ -101,7 +101,8 @@ export const en: TranslationSchema = {
   detail: {
     overviewTab: 'Overview',
     skillsTab: 'Combat Skills',
-    resonanceAscensionTab: 'Resonance & Ascension',
+    resonanceTab: 'Resonance',
+    ascensionTab: 'Ascension',
     buildsTab: 'Builds & Gear',
     profileBondTab: 'Profile & Bond',
     outfitsTab: 'Outfits & Art',

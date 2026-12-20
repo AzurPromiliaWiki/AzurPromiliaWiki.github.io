@@ -99,7 +99,8 @@ export const zh = {
   detail: {
     overviewTab: '概览',
     skillsTab: '战斗技能',
-    resonanceAscensionTab: '定弦与突破',
+    resonanceTab: '定弦',
+    ascensionTab: '突破',
     buildsTab: '配装与搭配',
     profileBondTab: '档案与牵绊',
     outfitsTab: '装扮与立绘',
