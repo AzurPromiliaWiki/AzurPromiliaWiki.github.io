@@ -3,10 +3,11 @@ import { Link } from 'react-router-dom'
 import type { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
+import { CharacterAscensionTab } from '@/components/wiki/character-detail/CharacterAscensionTab'
 import { CharacterBuildsTab } from '@/components/wiki/character-detail/CharacterBuildsTab'
 import { CharacterOutfitsTab } from '@/components/wiki/character-detail/CharacterOutfitsTab'
 import { CharacterProfileBondTab } from '@/components/wiki/character-detail/CharacterProfileBondTab'
-import { CharacterProgressionTab } from '@/components/wiki/character-detail/CharacterProgressionTab'
+import { CharacterResonanceTab } from '@/components/wiki/character-detail/CharacterResonanceTab'
 import { CharacterSkillsTab } from '@/components/wiki/character-detail/CharacterSkillsTab'
 import { GachaPoolTab, GachaRewardsTab } from '@/components/wiki/GachaDetailSections'
 import { KiboAppearanceTab } from '@/components/wiki/kibo-detail/KiboAppearanceTab'
@@ -77,8 +78,11 @@ export function buildDetailConfig(
       })
     }
     tabs.push({ key: 'skills', label: t.detail.skillsTab, content: <CharacterSkillsTab entry={entry} /> })
-    if (entry.grades?.length || entry.ascensions?.length || entry.talentRanks?.length) {
-      tabs.push({ key: 'progression', label: t.detail.resonanceAscensionTab, content: <CharacterProgressionTab entry={entry} /> })
+    if (entry.grades?.length) {
+      tabs.push({ key: 'resonance', label: t.detail.resonanceTab, content: <CharacterResonanceTab entry={entry} /> })
+    }
+    if (entry.talentRanks?.length || entry.ascensions?.length) {
+      tabs.push({ key: 'ascension', label: t.detail.ascensionTab, content: <CharacterAscensionTab entry={entry} /> })
     }
     if (entry.recommendedEquipment?.length || entry.recommendedSoulessences?.length || entry.recommendedKiboIds?.length) {
       tabs.push({ key: 'builds', label: t.detail.buildsTab, content: <CharacterBuildsTab entry={entry} /> })

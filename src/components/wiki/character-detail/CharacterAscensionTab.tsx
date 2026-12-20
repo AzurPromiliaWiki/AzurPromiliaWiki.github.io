@@ -1,19 +1,17 @@
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import { stripUnityRichText } from '@/components/wiki/detailTextUtils'
 import { ItemPill, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
 import { ITEM_BY_ID } from '@/data/indexes'
 import { StatBonusPills, type CharacterSectionProps } from './shared'
 
-export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
+export function CharacterAscensionTab({ entry }: CharacterSectionProps) {
   const { locale, t } = useI18n()
-  const grades = entry.grades ?? []
   const ascensions = entry.ascensions ?? []
   const talentRanks = entry.talentRanks ?? []
   const skills = entry.skills ?? []
 
-  if (grades.length === 0 && ascensions.length === 0 && talentRanks.length === 0) {
+  if (ascensions.length === 0 && talentRanks.length === 0) {
     return <p className="muted">{t.detail.noExtraData}</p>
   }
 
@@ -101,27 +99,6 @@ export function CharacterProgressionTab({ entry }: CharacterSectionProps) {
                   )
                 })}
               </div>
-            </div>
-          ))}
-        </section>
-      )}
-
-      {grades.length > 0 && (
-        <section className="stack-sm">
-          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.resonanceTitle}</h3>
-          {grades.map((grade) => (
-            <div key={grade.grade} className="surface-sub stack-sm">
-              <div className="row">
-                <TagPill label={formatMessage(t.detail.resonanceTier, { tier: grade.grade })} tone="accent" />
-                <h4 style={{ fontSize: 14 }}>{resolveLocalizedText(grade.title, locale)}</h4>
-              </div>
-              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>
-                {stripUnityRichText(resolveLocalizedText(grade.description, locale))}
-              </p>
-              {grade.statBonuses && grade.statBonuses.length > 0 && <StatBonusPills bonuses={grade.statBonuses} />}
-              {grade.quoteBody && (
-                <blockquote className="quote-block">{resolveLocalizedText(grade.quoteBody, locale)}</blockquote>
-              )}
             </div>
           ))}
         </section>

@@ -19,51 +19,6 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
 
   return (
     <div className="stack-lg">
-      {builds.length > 0 && (
-        <section className="stack">
-          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedEquipmentTab}</h3>
-          {builds.map((build) => (
-            <div key={build.caseId} className="surface-sub stack-sm">
-              <div className="row-between">
-                <h4 style={{ fontSize: 14 }}>{resolveLocalizedText(build.name, locale)}</h4>
-                <TagPill
-                  label={formatMessage(t.detail.recommendedStarSenseLevel, { level: build.recommendedLevel })}
-                  tone="accent"
-                />
-              </div>
-              <div className="grid-2">
-                {build.equipmentIds.map((eqId) => {
-                  const eq = EQUIPMENT_BY_ID.get(eqId)
-                  if (!eq) return <div key={eqId} className="surface muted" style={{ padding: 10, fontSize: 12 }}>{eqId}</div>
-                  const eqName = resolveLocalizedText(eq.name, locale)
-                  return (
-                    <Link key={eqId} to={localePath(`equipment/${eq.slug}`)} className="card-link row-nowrap" style={{ padding: 10 }}>
-                      <RarityThumb
-                        entry={eq}
-                        size={44}
-                        padding={4}
-                        fallback={<ModuleIcon module="equipment" size={20} />}
-                      />
-                      <div style={{ minWidth: 0, flex: 1 }}>
-                        <div className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{eqName}</div>
-                        <div className="row" style={{ gap: 6, marginTop: 4 }}>
-                          {eq.slot && <TagPill label={t.equipmentSlots[eq.slot]} />}
-                        </div>
-                        {eq.setName && (
-                          <div className="muted truncate" style={{ fontSize: 12, lineHeight: '16px', marginTop: 4 }}>
-                            {resolveLocalizedText(eq.setName, locale)}
-                          </div>
-                        )}
-                      </div>
-                    </Link>
-                  )
-                })}
-              </div>
-            </div>
-          ))}
-        </section>
-      )}
-
       {soulessences.length > 0 && (
         <section className="stack-sm">
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedSoulessences}</h3>
@@ -100,6 +55,68 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
         </section>
       )}
 
+      {builds.length > 0 && (
+        <section className="stack-sm">
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedEquipmentTab}</h3>
+          <div className="grid-2">
+          {builds.map((build) => {
+            const setNames: string[] = []
+            for (const eqId of build.equipmentIds) {
+              const eq = EQUIPMENT_BY_ID.get(eqId)
+              if (!eq?.setName) continue
+              const name = resolveLocalizedText(eq.setName, locale)
+              if (name && !setNames.includes(name)) setNames.push(name)
+            }
+            return (
+              <div key={build.caseId} className="surface-sub stack-sm">
+                <div className="row-between">
+                  <div className="row" style={{ gap: 8 }}>
+                    <h4 style={{ fontSize: 14 }}>{resolveLocalizedText(build.name, locale)}</h4>
+                    {setNames.map((setName) => (
+                      <TagPill key={setName} label={setName} />
+                    ))}
+                  </div>
+                  <TagPill
+                    label={formatMessage(t.detail.recommendedStarSenseLevel, { level: build.recommendedLevel })}
+                    tone="accent"
+                  />
+                </div>
+                <div className="row" style={{ gap: 10 }}>
+                  {build.equipmentIds.map((eqId) => {
+                    const eq = EQUIPMENT_BY_ID.get(eqId)
+                    if (!eq) {
+                      return (
+                        <div key={eqId} className="thumb muted mono" style={{ width: 52, height: 52, fontSize: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 4 }}>
+                          {eqId}
+                        </div>
+                      )
+                    }
+                    const eqName = resolveLocalizedText(eq.name, locale)
+                    return (
+                      <Link
+                        key={eqId}
+                        to={localePath(`equipment/${eq.slug}`)}
+                        aria-label={eqName}
+                        title={eqName}
+                        style={{ display: 'inline-flex', borderRadius: 12 }}
+                      >
+                        <RarityThumb
+                          entry={eq}
+                          size={52}
+                          padding={5}
+                          fallback={<ModuleIcon module="equipment" size={22} />}
+                        />
+                      </Link>
+                    )
+                  })}
+                </div>
+              </div>
+            )
+          })}
+          </div>
+        </section>
+      )}
+
       {kiboIds.length > 0 && (
         <section className="stack-sm">
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedKibo}</h3>
@@ -113,24 +130,26 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                   ? `#${String(kibo.codexNumber).padStart(3, '0')}${kibo.codexSuffix ?? ''}`
                   : undefined
               return (
-                <Link key={kiboId} to={localePath(`kibo/${kibo.slug}`)} className="card-link row-nowrap" style={{ padding: 10 }}>
-                  <div className="thumb" style={{ width: 44, height: 44, padding: 4, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    {kibo.iconUrl ? (
-                      <img src={kibo.iconUrl} alt={kiboName} loading="lazy" style={{ objectFit: 'contain' }} />
-                    ) : (
-                      <ModuleIcon module="kibo" size={20} />
-                    )}
-                  </div>
-                  <div style={{ minWidth: 0, flex: 1 }}>
-                    <div className="row" style={{ gap: 6 }}>
-                      {codexLabel && <span className="mono muted" style={{ fontSize: 11 }}>{codexLabel}</span>}
-                      <strong className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{kiboName}</strong>
+                <Link key={kiboId} to={localePath(`kibo/${kibo.slug}`)} className="card-link" style={{ padding: 10 }}>
+                  <div className="row-nowrap">
+                    <div className="thumb" style={{ width: 44, height: 44, padding: 4, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                      {kibo.iconUrl ? (
+                        <img src={kibo.iconUrl} alt={kiboName} loading="lazy" style={{ objectFit: 'contain' }} />
+                      ) : (
+                        <ModuleIcon module="kibo" size={20} />
+                      )}
                     </div>
-                    {kibo.elements && kibo.elements.length > 0 && (
-                      <div className="row" style={{ gap: 4, marginTop: 4 }}>
-                        {kibo.elements.map((el) => <ElementBadge key={el} element={el} />)}
+                    <div style={{ minWidth: 0, flex: 1 }}>
+                      <div className="row" style={{ gap: 6 }}>
+                        {codexLabel && <span className="mono muted" style={{ fontSize: 11 }}>{codexLabel}</span>}
+                        <strong className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{kiboName}</strong>
                       </div>
-                    )}
+                      {kibo.elements && kibo.elements.length > 0 && (
+                        <div className="row" style={{ gap: 4, marginTop: 4 }}>
+                          {kibo.elements.map((el) => <ElementBadge key={el} element={el} />)}
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </Link>
               )

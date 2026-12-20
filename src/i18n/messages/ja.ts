@@ -101,7 +101,8 @@ export const ja: TranslationSchema = {
   detail: {
     overviewTab: '概要',
     skillsTab: '戦闘スキル',
-    resonanceAscensionTab: '定弦・突破',
+    resonanceTab: '定弦',
+    ascensionTab: '突破',
     buildsTab: 'おすすめ編成',
     profileBondTab: 'プロフィール・絆',
     outfitsTab: '衣装・イラスト',
