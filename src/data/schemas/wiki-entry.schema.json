@@ -15,9 +15,6 @@
     },
     {
       "$ref": "./item.schema.json"
-    },
-    {
-      "$ref": "./article.schema.json"
     }
   ]
 }

@@ -1,4 +1,4 @@
-import { ArrowRight, BookMarked, Globe2, Layers, Search, Sparkles } from 'lucide-react'
+import { ArrowRight, Search } from 'lucide-react'
 import { Button, Divider } from 'material/react'
 import { Link, useNavigate, useOutletContext } from 'react-router-dom'
 import type { WikiLayoutOutletContext } from '@/components/layout/WikiLayout'
@@ -11,22 +11,10 @@ export function HomePage() {
   const navigate = useNavigate()
   const { openSearch } = useOutletContext<WikiLayoutOutletContext>()
 
-  const features = [
-    { key: 'multilingual' as const, icon: Globe2 },
-    { key: 'readOnly' as const, icon: BookMarked },
-    { key: 'modular' as const, icon: Layers },
-  ]
-
   return (
     <div className="stack-lg">
       <section className="stack" style={{ padding: '8px 0 4px' }}>
         <div style={{ maxWidth: 720 }} className="stack">
-          <div>
-            <span className="md-pill accent">
-              <Sparkles size={13} />
-              <span>{t.home.eyebrow}</span>
-            </span>
-          </div>
           <h1 style={{ fontSize: 36, lineHeight: 1.15 }}>{t.home.title}</h1>
           <p className="muted" style={{ fontSize: 15 }}>
             {t.home.description}
@@ -49,11 +37,6 @@ export function HomePage() {
       </section>
 
       <section className="stack">
-        <div>
-          <h2 style={{ fontSize: 22 }}>{t.home.sectionsTitle}</h2>
-          <p className="muted" style={{ fontSize: 14, marginTop: 4 }}>{t.home.sectionsSubtitle}</p>
-        </div>
-
         <div className="grid-3">
           {WIKI_MODULES.map((mod) => {
             const copy = t.modules[mod.key]
@@ -87,21 +70,6 @@ export function HomePage() {
               </Link>
             )
           })}
-        </div>
-      </section>
-
-      <section className="stack">
-        <h2 style={{ fontSize: 20 }}>{t.home.architectureTitle}</h2>
-        <div className="grid-3">
-          {features.map(({ key, icon: Icon }) => (
-            <div key={key} className="surface stack-sm">
-              <span className="icon-box" style={{ width: 40, height: 40 }}>
-                <Icon size={18} />
-              </span>
-              <h3 style={{ fontSize: 15 }}>{t.home.features[key].title}</h3>
-              <p className="muted" style={{ fontSize: 13 }}>{t.home.features[key].description}</p>
-            </div>
-          ))}
         </div>
       </section>
     </div>

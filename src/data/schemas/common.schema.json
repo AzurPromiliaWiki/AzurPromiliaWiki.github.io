@@ -295,17 +295,9 @@
         "characters",
         "kibo",
         "equipment",
-        "items",
-        "world",
-        "mechanics",
-        "updates"
+        "items"
       ],
       "description": "Identifier of a top-level Wiki module."
-    },
-    "ArticleModuleKey": {
-      "type": "string",
-      "enum": ["world", "mechanics", "updates"],
-      "description": "Module keys that use the ArticleEntry structure."
     },
     "BaseWikiEntry": {
       "type": "object",
@@ -362,26 +354,6 @@
         }
       },
       "required": ["id", "slug", "module", "name", "summary"]
-    },
-    "ArticleSection": {
-      "type": "object",
-      "description": "A titled content section inside an ArticleEntry.",
-      "properties": {
-        "id": {
-          "$ref": "#/$defs/Slug",
-          "description": "Section anchor identifier."
-        },
-        "heading": {
-          "$ref": "#/$defs/LocalizedText",
-          "description": "Localized section heading."
-        },
-        "body": {
-          "$ref": "#/$defs/LocalizedText",
-          "description": "Localized section body content."
-        }
-      },
-      "required": ["id", "heading", "body"],
-      "additionalProperties": false
     }
   }
 }

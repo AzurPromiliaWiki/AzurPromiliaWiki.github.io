@@ -26,7 +26,6 @@ export function Sidebar({
   const navigate = useNavigate()
 
   const databaseModules = WIKI_MODULES.filter((m) => m.group === 'database')
-  const worldModules = WIKI_MODULES.filter((m) => m.group === 'world')
 
   const activeValue =
     WIKI_MODULES.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
@@ -64,14 +63,6 @@ export function Sidebar({
 
           <div className="stack-sm" style={{ gap: 2 }}>
             {databaseModules.map((mod) =>
-              renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length),
-            )}
-          </div>
-
-          <Divider />
-
-          <div className="stack-sm" style={{ gap: 2 }}>
-            {worldModules.map((mod) =>
               renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length),
             )}
           </div>
@@ -113,16 +104,6 @@ export function Sidebar({
         <NavigationDrawerItem value="__home__" label={t.nav.home} icon={getModuleIconSvg('home')} />
         <NavigationDrawerItem type="divider" />
         {databaseModules.map((mod) => (
-          <NavigationDrawerItem
-            key={mod.key}
-            value={mod.path}
-            label={t.nav[mod.key]}
-            icon={getModuleIconSvg(mod.key)}
-            badge={String(mod.entries.length)}
-          />
-        ))}
-        <NavigationDrawerItem type="divider" />
-        {worldModules.map((mod) => (
           <NavigationDrawerItem
             key={mod.key}
             value={mod.path}
