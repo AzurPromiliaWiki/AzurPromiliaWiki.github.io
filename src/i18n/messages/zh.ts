@@ -157,6 +157,7 @@ export const zh = {
     talentBreakthroughCost: '升阶消耗',
     requiredLevel: '需要 Lv.{level}',
     skillLevelBonus: '技能等级 +{bonus}',
+    skillLevelBonusNamed: '{skill} Lv.+{bonus}',
     levelCap: '等级上限',
     statBonuses: '属性加成',
     birthday: '生日',
@@ -374,6 +375,12 @@ export const zh = {
     limit_evade: '极限闪避',
     counter: '反制',
     extreme_counter: '极限反制',
+  },
+  talentSkillSlots: {
+    0: '普攻',
+    1: '星鸣技',
+    2: '星决技',
+    3: '星携技',
   },
   homesteadRoles: {
     elemental: '元素',

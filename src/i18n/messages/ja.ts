@@ -159,6 +159,7 @@ export const ja: TranslationSchema = {
     talentBreakthroughCost: '昇階素材',
     requiredLevel: '必要 Lv.{level}',
     skillLevelBonus: 'スキルLv +{bonus}',
+    skillLevelBonusNamed: '{skill} Lv.+{bonus}',
     levelCap: 'Lv上限',
     statBonuses: 'ステータス補正',
     birthday: '誕生日',
@@ -376,6 +377,12 @@ export const ja: TranslationSchema = {
     limit_evade: '極限回避',
     counter: 'カウンター',
     extreme_counter: '極限カウンター',
+  },
+  talentSkillSlots: {
+    0: '通常攻撃',
+    1: '星響スキル',
+    2: '星極スキル',
+    3: '星閃スキル',
   },
   homesteadRoles: {
     elemental: '元素',
