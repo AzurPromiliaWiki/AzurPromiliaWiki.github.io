@@ -6,7 +6,7 @@ import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { CharacterEntry, CharacterStatBonus, SoulessenceEntry } from '@/types/wiki'
-import { ElementBadge, RarityThumb, TagPill } from './WikiBadges'
+import { ElementBadge, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 interface SoulessenceSectionProps {
   entry: SoulessenceEntry
@@ -231,8 +231,9 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
           <div className="grid-4">
             {activePoint.bonuses.map((bonus) => (
               <div key={bonus.attrId} className="surface-sub">
-                <div className="muted" style={{ fontSize: 12 }}>
-                  {resolveLocalizedText(bonus.name, locale)}{bonus.isRatio ? ' %' : ''}
+                <div className="row muted" style={{ fontSize: 12, gap: 6 }}>
+                  <StatIcon attrId={bonus.attrId} size={14} />
+                  <span>{resolveLocalizedText(bonus.name, locale)}{bonus.isRatio ? ' %' : ''}</span>
                 </div>
                 <div className="mono" style={{ fontSize: 18, fontWeight: 700, marginTop: 4 }}>
                   {formatSoulessenceStatValue(bonus)}
@@ -248,7 +249,10 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
                   <th>{t.detail.level}</th>
                   {attrColumns.map((col) => (
                     <th key={col.attrId}>
-                      {resolveLocalizedText(col.name, locale)}{col.isRatio ? ' (%)' : ''}
+                      <span className="row-nowrap" style={{ gap: 5 }}>
+                        <StatIcon attrId={col.attrId} size={13} />
+                        <span>{resolveLocalizedText(col.name, locale)}{col.isRatio ? ' (%)' : ''}</span>
+                      </span>
                     </th>
                   ))}
                 </tr>

@@ -39,6 +39,79 @@ export function ElementBadge({ element }: ElementBadgeProps) {
   )
 }
 
+const STAT_ICON_BASE = '/images/UI/Page/BSCommon'
+
+const STAT_ICON_BY_BASE_ID: Record<number, string> = {
+  1: `${STAT_ICON_BASE}/tex_icon_status_atk.png`,
+  2: `${STAT_ICON_BASE}/tex_icon_status_atk.png`,
+  3: `${STAT_ICON_BASE}/tex_icon_status_def.png`,
+  4: `${STAT_ICON_BASE}/tex_icon_status_res.png`,
+  5: `${STAT_ICON_BASE}/tex_icon_status_hp.png`,
+  7: `${STAT_ICON_BASE}/tex_icon_status_bjl.png`,
+  8: `${STAT_ICON_BASE}/tex_icon_status_bjsh.png`,
+  21: `${STAT_ICON_BASE}/tex_icon_status_zf.png`,
+  22: `${STAT_ICON_BASE}/tex_icon_status_sj.png`,
+  23: `${STAT_ICON_BASE}/tex_icon_status_zhljc.png`,
+  24: `${STAT_ICON_BASE}/tex_icon_status_zhljc2.png`,
+  25: `${STAT_ICON_BASE}/tex_icon_status_wlct.png`,
+  26: `${STAT_ICON_BASE}/tex_icon_status_mfct.png`,
+  29: `${STAT_ICON_BASE}/tex_icon_status_wswf.png`,
+  30: `${STAT_ICON_BASE}/tex_icon_status_wsmf.png`,
+  51: `${STAT_ICON_BASE}/tex_icon_status_wuzf.png`,
+  52: `${STAT_ICON_BASE}/tex_icon_status_huozf.png`,
+  53: `${STAT_ICON_BASE}/tex_icon_status_fengzf.png`,
+  54: `${STAT_ICON_BASE}/tex_icon_status_dizf.png`,
+  55: `${STAT_ICON_BASE}/tex_icon_status_muzf.png`,
+  56: `${STAT_ICON_BASE}/tex_icon_status_bingzf.png`,
+  57: `${STAT_ICON_BASE}/tex_icon_status_shuizf.png`,
+  58: `${STAT_ICON_BASE}/tex_icon_status_leizf.png`,
+  59: `${STAT_ICON_BASE}/tex_icon_status_guangzf.png`,
+  60: `${STAT_ICON_BASE}/tex_icon_status_anzf.png`,
+  105: `${STAT_ICON_BASE}/tex_icon_status_nlhfzf.png`,
+  115: `${STAT_ICON_BASE}/tex_icon_status_js.png`,
+  229: `${STAT_ICON_BASE}/tex_icon_status_jstk.png`,
+  230: `${STAT_ICON_BASE}/tex_icon_status_brk.png`,
+  231: `${STAT_ICON_BASE}/tex_icon_status_cxhxl.png`,
+}
+
+const DEFAULT_STAT_ICON_URL = `${STAT_ICON_BASE}/tex_icon_status_star2.png`
+
+function getStatIconUrl(attrId: number): string {
+  const direct = STAT_ICON_BY_BASE_ID[attrId]
+  if (direct) return direct
+  // PER_* (1000+) and EXTRA_* (2000+) variants share their base attribute icon
+  if (attrId >= 1000) {
+    const base = STAT_ICON_BY_BASE_ID[attrId % 1000]
+    if (base) return base
+  }
+  return DEFAULT_STAT_ICON_URL
+}
+
+interface StatIconProps {
+  attrId: number
+  size?: number
+  label?: string
+}
+
+export function StatIcon({ attrId, size = 14, label }: StatIconProps) {
+  const url = getStatIconUrl(attrId)
+  return (
+    <span
+      className="stat-icon"
+      role={label ? 'img' : undefined}
+      aria-label={label}
+      aria-hidden={label ? undefined : true}
+      title={label}
+      style={{
+        width: size,
+        height: size,
+        WebkitMaskImage: `url(${url})`,
+        maskImage: `url(${url})`,
+      }}
+    />
+  )
+}
+
 interface RarityPillProps {
   rarity: number
 }

@@ -3,7 +3,7 @@ import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, EQUIPMENT_LIST, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
-import { ElementBadge, ItemPill, RarityThumb, TagPill } from './WikiBadges'
+import { ElementBadge, ItemPill, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
@@ -72,13 +72,15 @@ export function EntryCard({ entry }: EntryCardProps) {
             tone={entry.profession ? 'accent' : 'neutral'}
           />
           {uniqueSubstat && (
-            <TagPill
-              label={`${resolveLocalizedText(uniqueSubstat.name, locale)} ${
-                uniqueSubstat.isRatio
+            <span className="md-pill">
+              <StatIcon attrId={uniqueSubstat.attrId} size={12} />
+              <span>
+                {resolveLocalizedText(uniqueSubstat.name, locale)}{' '}
+                {uniqueSubstat.isRatio
                   ? `${Number((uniqueSubstat.value / 100).toFixed(2))}%`
-                  : uniqueSubstat.value.toLocaleString()
-              }`}
-            />
+                  : uniqueSubstat.value.toLocaleString()}
+              </span>
+            </span>
           )}
         </div>
       )
