@@ -3,7 +3,9 @@ import { WikiLayout } from '@/components/layout/WikiLayout'
 import { I18nProvider } from '@/contexts/I18nContext'
 import { ThemeProvider } from '@/contexts/ThemeContext'
 import { WIKI_MODULES } from '@/data'
+import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
 import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
+import { DungeonsHubPage } from '@/pages/DungeonsHubPage'
 import { HomePage } from '@/pages/HomePage'
 import { ModuleDetailPage } from '@/pages/ModuleDetailPage'
 import { ModuleListPage } from '@/pages/ModuleListPage'
@@ -39,7 +41,20 @@ export function App() {
 
             {WIKI_MODULES.map((mod) => (
               <Route key={mod.key} path={mod.path}>
-                <Route index element={<ModuleListPage module={mod.key} />} />
+                {mod.key === 'dungeons' ? (
+                  <>
+                    <Route index element={<DungeonsHubPage />} />
+                    {DUNGEON_SUB_PAGES.map((section) => (
+                      <Route
+                        key={section.key}
+                        path={section.path}
+                        element={<ModuleListPage module="dungeons" dungeonSubPage={section.key} />}
+                      />
+                    ))}
+                  </>
+                ) : (
+                  <Route index element={<ModuleListPage module={mod.key} />} />
+                )}
                 {mod.supportsDetail && (
                   <>
                     <Route path=":slug" element={<ModuleDetailPage module={mod.key} />} />

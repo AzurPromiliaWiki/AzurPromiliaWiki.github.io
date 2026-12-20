@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { NavLink } from 'react-router-dom'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
@@ -7,6 +8,11 @@ import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
 import { useI18n } from '@/contexts/I18nContext'
 import { getModuleDefinition } from '@/data'
+import {
+  DUNGEON_SUB_PAGES,
+  getDungeonSubPage,
+  type DungeonSubPageKey,
+} from '@/data/dungeonSections'
 import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
 import type {
@@ -23,10 +29,11 @@ import type {
 
 interface ModuleListPageProps {
   module: WikiModuleKey
+  dungeonSubPage?: DungeonSubPageKey
 }
 
-function ModuleListContent({ module }: ModuleListPageProps) {
-  const { locale, t } = useI18n()
+function ModuleListContent({ module, dungeonSubPage }: ModuleListPageProps) {
+  const { locale, t, localePath } = useI18n()
   const [query, setQuery] = useState('')
 
   // Module-specific filter states
@@ -40,6 +47,18 @@ function ModuleListContent({ module }: ModuleListPageProps) {
 
   const definition = getModuleDefinition(module)
   const copy = t.modules[module]
+  const activeDungeonSection =
+    module === 'dungeons' && dungeonSubPage ? getDungeonSubPage(dungeonSubPage) : undefined
+  const scopedEntries = useMemo(() => {
+    if (!activeDungeonSection) return definition.entries
+    return definition.entries.filter(
+      (entry) => entry.module === 'dungeons' && activeDungeonSection.categories.includes(entry.category),
+    )
+  }, [activeDungeonSection, definition.entries])
+  const headerTitle = activeDungeonSection ? t.dungeonSubPages[activeDungeonSection.key].title : copy.title
+  const headerDescription = activeDungeonSection
+    ? t.dungeonSubPages[activeDungeonSection.key].description
+    : copy.description
 
   const resetFilters = () => {
     setQuery('')
@@ -64,7 +83,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
   )
 
   const filters = useMemo<FilterControl[]>(() => {
-    const entries = definition.entries
+    const entries = scopedEntries
     const controls: FilterControl[] = []
     const makeRarityFilter = (rarities: Set<number>): FilterControl => ({
       id: 'rarity',
@@ -211,6 +230,10 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         'weeklyBoss',
         'mainCommission',
         'crisisCrusade',
+        'abyss',
+        'worldBoss',
+        'training',
+        'repeatEvent',
       ]
       const categories = new Set<DungeonCategoryKey>()
       for (const e of entries) {
@@ -218,15 +241,17 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         categories.add(e.category)
       }
 
-      controls.push({
-        id: 'category',
-        label: t.filters.category,
-        value: categoryFilter,
-        options: categoryOrder
-          .filter((c) => categories.has(c))
-          .map((c) => ({ value: c, label: t.dungeonCategories[c] })),
-        onChange: (v) => setCategoryFilter(v),
-      })
+      if (!activeDungeonSection || activeDungeonSection.categories.length > 1) {
+        controls.push({
+          id: 'category',
+          label: t.filters.category,
+          value: categoryFilter,
+          options: categoryOrder
+            .filter((c) => categories.has(c))
+            .map((c) => ({ value: c, label: t.dungeonCategories[c] })),
+          onChange: (v) => setCategoryFilter(v),
+        })
+      }
     } else if (module === 'gacha') {
       const categoryOrder: GachaCategoryKey[] = [
         'limitedCharacter',
@@ -254,8 +279,9 @@ function ModuleListContent({ module }: ModuleListPageProps) {
 
     return controls
   }, [
+    activeDungeonSection,
     categoryFilter,
-    definition.entries,
+    scopedEntries,
     elementFilter,
     homesteadFilter,
     locale,
@@ -269,7 +295,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
 
   const filteredEntries = useMemo(() => {
     const trimmed = query.trim().toLowerCase()
-    return definition.entries.filter((entry) => {
+    return scopedEntries.filter((entry) => {
       if (trimmed) {
         const name = resolveLocalizedText(entry.name, locale).toLowerCase()
         const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
@@ -280,21 +306,32 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           matched = skillName.includes(trimmed) || skillDesc.includes(trimmed)
         }
         if (!matched && entry.module === 'dungeons') {
-          matched = entry.stages.some((stage) => {
-            if (stage.name && resolveLocalizedText(stage.name, locale).toLowerCase().includes(trimmed)) {
-              return true
-            }
-            return stage.drops.some((drop) => {
-              if (drop.kind === 'item') {
-                const item = ITEM_BY_ID.get(drop.refId)
-                return item ? resolveLocalizedText(item.name, locale).toLowerCase().includes(trimmed) : false
+          if (entry.groupName && resolveLocalizedText(entry.groupName, locale).toLowerCase().includes(trimmed)) {
+            matched = true
+          } else {
+            matched = entry.stages.some((stage) => {
+              if (stage.code && stage.code.toLowerCase().includes(trimmed)) return true
+              if (stage.name && resolveLocalizedText(stage.name, locale).toLowerCase().includes(trimmed)) {
+                return true
               }
-              const eq = EQUIPMENT_BY_ID.get(drop.refId)
-              if (!eq) return false
-              if (resolveLocalizedText(eq.name, locale).toLowerCase().includes(trimmed)) return true
-              return eq.setName ? resolveLocalizedText(eq.setName, locale).toLowerCase().includes(trimmed) : false
+              if (stage.entrustNpc && resolveLocalizedText(stage.entrustNpc, locale).toLowerCase().includes(trimmed)) {
+                return true
+              }
+              if (stage.enemies?.some((en) => resolveLocalizedText(en.name, locale).toLowerCase().includes(trimmed))) {
+                return true
+              }
+              return stage.drops.some((drop) => {
+                if (drop.kind === 'item') {
+                  const item = ITEM_BY_ID.get(drop.refId)
+                  return item ? resolveLocalizedText(item.name, locale).toLowerCase().includes(trimmed) : false
+                }
+                const eq = EQUIPMENT_BY_ID.get(drop.refId)
+                if (!eq) return false
+                if (resolveLocalizedText(eq.name, locale).toLowerCase().includes(trimmed)) return true
+                return eq.setName ? resolveLocalizedText(eq.setName, locale).toLowerCase().includes(trimmed) : false
+              })
             })
-          })
+          }
         }
         if (!matched && entry.module === 'gacha') {
           const typeName = resolveLocalizedText(entry.typeName, locale).toLowerCase()
@@ -350,7 +387,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
     })
   }, [
     categoryFilter,
-    definition.entries,
+    scopedEntries,
     elementFilter,
     homesteadFilter,
     locale,
@@ -366,9 +403,30 @@ function ModuleListContent({ module }: ModuleListPageProps) {
       <PageHeader
         module={module}
         category={copy.category}
-        title={copy.title}
-        description={copy.description}
+        title={headerTitle}
+        description={headerDescription}
       />
+
+      {module === 'dungeons' && (
+        <div className="row" style={{ gap: 6, marginBottom: 12 }}>
+          {DUNGEON_SUB_PAGES.map((section) => {
+            const count = definition.entries.filter(
+              (e) => e.module === 'dungeons' && section.categories.includes(e.category),
+            ).length
+            return (
+              <NavLink
+                key={section.key}
+                to={localePath(`dungeons/${section.path}`)}
+                className={({ isActive }) => (isActive ? 'md-pill accent' : 'md-pill')}
+                style={{ textDecoration: 'none' }}
+              >
+                <span>{t.dungeonSubPages[section.key].title}</span>
+                <span className="mono muted" style={{ fontSize: 11 }}>{count}</span>
+              </NavLink>
+            )
+          })}
+        </div>
+      )}
 
       <FilterBar
         query={query}
@@ -394,6 +452,6 @@ function ModuleListContent({ module }: ModuleListPageProps) {
   )
 }
 
-export function ModuleListPage({ module }: ModuleListPageProps) {
-  return <ModuleListContent key={module} module={module} />
+export function ModuleListPage({ module, dungeonSubPage }: ModuleListPageProps) {
+  return <ModuleListContent key={`${module}:${dungeonSubPage ?? 'all'}`} module={module} dungeonSubPage={dungeonSubPage} />
 }

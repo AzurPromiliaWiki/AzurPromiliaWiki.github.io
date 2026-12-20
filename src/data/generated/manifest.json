@@ -2,7 +2,7 @@
   "sources": {
     "AzurPromiliaData": {
       "baseUrl": "https://github.com/X-Zero-L/AzurPromiliaData",
-      "syncedAt": "2026-12-20T01:46:33.444Z",
+      "syncedAt": "2026-12-20T14:05:46.906Z",
       "cnClientVersion": "1.0.1",
       "cnResourceVersion": "35102512",
       "jpClientVersion": "jp-android-1.0.0",
@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://.cache/ingest/game",
-      "syncedAt": "2026-12-20T11:50:50.897Z",
+      "syncedAt": "2026-12-20T14:05:47.939Z",
       "tableVersion": "35381908",
       "assetVersion": "3538223"
     }
@@ -47,6 +47,14 @@
       "removed": 0,
       "unchanged": 216,
       "sha256": "82fc2c9083294889625f1d99d9a792746a5974c87239de2c60f412cce2c076c1"
+    },
+    "dungeons": {
+      "count": 103,
+      "added": 0,
+      "updated": 103,
+      "removed": 0,
+      "unchanged": 0,
+      "sha256": "e51a265d33bd2c0a756c9cabae04850ea3e7aa2f73526688e7ee8d56be7b7271"
     }
   }
 }

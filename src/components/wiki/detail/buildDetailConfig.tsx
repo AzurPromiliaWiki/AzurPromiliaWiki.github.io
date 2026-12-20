@@ -227,12 +227,25 @@ export function buildDetailConfig(
     if (entry.reading) tabs.push({ key: 'reading', label: t.detail.soulessenceReadingTab, content: <SoulessenceReadingTab entry={entry} /> })
   } else if (entry.module === 'dungeons') {
     infoboxRows.push({ label: t.detail.dungeonCategory, value: <TagPill label={t.dungeonCategories[entry.category]} tone="accent" /> })
+    if (entry.groupName) infoboxRows.push({ label: t.detail.dungeonGroup, value: resolveLocalizedText(entry.groupName, locale) })
+    if (entry.recommendedElements?.length) {
+      infoboxRows.push({
+        label: t.detail.recommendedElements,
+        value: <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>{entry.recommendedElements.map((el) => <ElementBadge key={el} element={el} />)}</div>,
+      })
+    }
     if (entry.minLevel !== undefined) {
       const levelText = entry.maxLevel !== undefined && entry.maxLevel !== entry.minLevel ? `Lv.${entry.minLevel}–${entry.maxLevel}` : `Lv.${entry.minLevel}`
       infoboxRows.push({ label: t.detail.levelRange, value: <span className="mono">{levelText}</span> })
     }
     if (entry.staminaCost) infoboxRows.push({ label: t.detail.staminaCost, value: <ItemStackList items={[entry.staminaCost]} /> })
-    infoboxRows.push({ label: t.detail.stageCount, value: formatMessage(t.detail.stageCountUnit, { count: entry.stages.length }) })
+    if (entry.catchHp !== undefined) infoboxRows.push({ label: t.detail.catchHpThreshold, value: <span className="mono">{entry.catchHp.toLocaleString()}</span> })
+    if (entry.rebornText) infoboxRows.push({ label: t.detail.rebornInterval, value: <span className="mono">{entry.rebornText}</span> })
+    if (entry.schedules?.length) {
+      const sc = entry.schedules[0]
+      infoboxRows.push({ label: t.detail.scheduleWindow, value: <span className="mono" style={{ fontSize: 12 }}>{sc.startTime} ~ {sc.endTime}</span> })
+    }
+    if (entry.stages.length > 1) infoboxRows.push({ label: t.detail.stageCount, value: formatMessage(t.detail.stageCountUnit, { count: entry.stages.length }) })
     tabs.push({ key: 'stages', label: t.detail.stagesTab, content: <DungeonStagesSection entry={entry} /> })
   } else if (entry.module === 'gacha') {
     infoboxRows.push({ label: t.detail.gachaCategory, value: <TagPill label={t.gachaCategories[entry.category]} tone="accent" /> })

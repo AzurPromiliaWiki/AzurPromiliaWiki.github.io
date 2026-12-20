@@ -1,8 +1,8 @@
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
-import { resolveLocalizedText } from '@/i18n'
-import type { DungeonEntry, EquipmentEntry, ItemEntry } from '@/types/wiki'
-import { ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
+import type { DungeonEntry, DungeonStage, EquipmentEntry, ItemEntry } from '@/types/wiki'
+import { ElementBadge, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
 import { DROP_SOURCES_BY_REF } from './reverseIndexes'
 import { DropSourcesBlock, DungeonDropList } from './SourceBlocks'
 
@@ -62,62 +62,274 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
   const { locale, t } = useI18n()
   if (entry.stages.length === 0) return <p className="muted">{t.detail.noExtraData}</p>
 
-  return (
-    <div className="stack">
-      {entry.stages.map((stage) => {
-        const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
-        const targetText = stage.target ? resolveLocalizedText(stage.target, locale) : undefined
-        const headerLabel = stage.code
-          ? stageName
-            ? `${stage.code} · ${stageName}`
-            : `${resolveLocalizedText(entry.name, locale)} ${stage.code}`
-          : (stageName ?? stage.id)
+  const hasSurprise = entry.stages.some((s) => s.isSurprise)
+  const hasMixed = hasSurprise && entry.stages.some((s) => !s.isSurprise)
+  const renderStageCard = (stage: DungeonStage) => {
+    const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
+    const targetText = stage.target ? resolveLocalizedText(stage.target, locale) : undefined
+    const descText = stage.description ? resolveLocalizedText(stage.description, locale) : undefined
+    const npcText = stage.entrustNpc ? resolveLocalizedText(stage.entrustNpc, locale) : undefined
+    const unlockLabel = stage.unlockText ? resolveLocalizedText(stage.unlockText, locale) : undefined
+    const headerLabel = stage.code
+      ? stageName
+        ? `${stage.code} · ${stageName}`
+        : `${resolveLocalizedText(entry.name, locale)} ${stage.code}`
+      : (stageName ?? resolveLocalizedText(entry.name, locale))
 
-        return (
-          <div key={stage.id} className="surface-sub stack-sm">
-            <div className="row-between">
-              <div className="row">
-                <h3 style={{ fontSize: 14 }}>{headerLabel}</h3>
-                {stage.isSurprise && <TagPill label={t.detail.surpriseStage} tone="accent" />}
-              </div>
-              <div className="row">
-                {stage.recommendedLevel !== undefined && (
-                  <span className="mono" style={{ fontSize: 12, fontWeight: 600 }}>Lv.{stage.recommendedLevel}</span>
-                )}
-                {stage.staminaCost && <ItemStackList items={[stage.staminaCost]} />}
-              </div>
-            </div>
-
-            {targetText && <p className="muted" style={{ fontSize: 12 }}>{t.detail.objective}: {targetText}</p>}
-
-            {stage.drops.length > 0 && (
-              <div className="stack-sm" style={{ gap: 4 }}>
-                <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.clearDrops}</div>
-                <DungeonDropList drops={stage.drops} />
-              </div>
+    return (
+      <div key={stage.id} className="surface-sub stack-sm">
+        <div className="row-between">
+          <div className="row" style={{ gap: 6 }}>
+            <h3 style={{ fontSize: 14 }}>{headerLabel}</h3>
+            {stage.isSurprise && <TagPill label={t.detail.surpriseStage} tone="accent" />}
+            {stage.tags?.map((tag, idx) => (
+              <TagPill key={`${stage.id}-tag-${idx}`} label={resolveLocalizedText(tag, locale)} />
+            ))}
+            {stage.mountAvailable && <TagPill label={t.detail.mountAvailable} />}
+            {stage.recommendedElements?.map((el) => <ElementBadge key={el} element={el} />)}
+          </div>
+          <div className="row" style={{ gap: 6 }}>
+            {unlockLabel && <TagPill label={`${t.detail.unlockRequirement}: ${unlockLabel}`} />}
+            {stage.recommendedLevel !== undefined && (
+              <span className="mono" style={{ fontSize: 12, fontWeight: 600 }}>Lv.{stage.recommendedLevel}</span>
             )}
+            {stage.monsterLevel !== undefined && stage.monsterLevel !== stage.recommendedLevel && (
+              <TagPill label={`${t.detail.monsterLevel} Lv.${stage.monsterLevel}`} />
+            )}
+            {stage.staminaCost && <ItemStackList items={[stage.staminaCost]} />}
+          </div>
+        </div>
 
-            {stage.starRewards && stage.starRewards.length > 0 && (
-              <>
-                <Divider />
-                <div className="stack-sm" style={{ gap: 6 }}>
-                  <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.firstClearStars}</div>
-                  <div className="row">
-                    {stage.starRewards.map((rewards, idx) => (
-                      <div key={`${stage.id}-star-${idx + 1}`} className="surface row" style={{ padding: '6px 10px' }}>
-                        <span className="mono" style={{ fontSize: 12, fontWeight: 700, color: 'var(--mtrl-sys-color-warning)' }}>
-                          {idx + 1}★
-                        </span>
-                        <DungeonDropList drops={rewards} />
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </>
+        {(npcText || targetText || stage.contributionValue !== undefined) && (
+          <div className="row muted" style={{ fontSize: 12, gap: 12 }}>
+            {npcText && <span>{t.detail.entrustNpc}: <strong>{npcText}</strong></span>}
+            {targetText && <span>{t.detail.objective}: {targetText}</span>}
+            {stage.contributionValue !== undefined && (
+              <span className="mono">{t.detail.contributionValue}: {stage.contributionValue}</span>
             )}
           </div>
-        )
-      })}
+        )}
+
+        {descText && <p className="muted pre-line" style={{ fontSize: 12, lineHeight: 1.6 }}>{descText}</p>}
+
+        {stage.timeScores && stage.timeScores.length > 0 && (
+          <div className="row" style={{ gap: 6 }}>
+            <span className="nav-group-label" style={{ padding: 0 }}>{t.detail.timeBonus}</span>
+            {stage.timeScores.map((ts) => (
+              <span key={ts.seconds} className="md-pill mono" style={{ fontSize: 11 }}>
+                ≤{ts.seconds}s · {ts.percent}%
+              </span>
+            ))}
+          </div>
+        )}
+
+        {stage.buffs && stage.buffs.length > 0 && (
+          <div className="stack-sm" style={{ gap: 4 }}>
+            <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.stageBuffs}</div>
+            {stage.buffs.map((buff) => (
+              <div key={buff.id} className="surface" style={{ padding: '6px 10px', fontSize: 12 }}>
+                <strong>{resolveLocalizedText(buff.name, locale)}</strong>
+                {buff.description && <span className="muted"> — {resolveLocalizedText(buff.description, locale)}</span>}
+              </div>
+            ))}
+          </div>
+        )}
+
+        {stage.enemies && stage.enemies.length > 0 && (
+          <div className="stack-sm" style={{ gap: 4 }}>
+            <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.dungeonEnemies}</div>
+            <div className="row" style={{ gap: 6 }}>
+              {stage.enemies.map((enemy) => {
+                const enemyName = resolveLocalizedText(enemy.name, locale)
+                return (
+                  <span key={enemy.enemyId} className="md-pill" style={{ fontSize: 12, paddingLeft: enemy.iconUrl ? 4 : undefined }}>
+                    {enemy.iconUrl && (
+                      <img
+                        src={enemy.iconUrl}
+                        alt={enemyName}
+                        loading="lazy"
+                        style={{ width: 22, height: 22, borderRadius: 6, objectFit: 'cover', flexShrink: 0 }}
+                      />
+                    )}
+                    <span>{enemyName}</span>
+                    <span className="mono muted">×{enemy.count}</span>
+                  </span>
+                )
+              })}
+            </div>
+          </div>
+        )}
+
+        {stage.subStages && stage.subStages.length > 0 && (
+          <div className="stack-sm" style={{ gap: 6 }}>
+            {stage.subStages.map((sub, idx) => (
+              <div key={`${stage.id}-sub-${sub.dungeonId}`} className="surface row" style={{ padding: '6px 10px', gap: 6 }}>
+                <span style={{ fontSize: 12, fontWeight: 600 }}>
+                  {formatMessage(t.detail.teamLabel, { index: idx + 1 })}
+                </span>
+                {sub.monsterLevel !== undefined && (
+                  <span className="mono muted" style={{ fontSize: 11 }}>Lv.{sub.monsterLevel}</span>
+                )}
+                {sub.recommendedElement && <ElementBadge element={sub.recommendedElement} />}
+                {sub.enemies?.map((enemy) => {
+                  const enemyName = resolveLocalizedText(enemy.name, locale)
+                  return (
+                    <span key={enemy.enemyId} className="md-pill" style={{ fontSize: 12, paddingLeft: enemy.iconUrl ? 4 : undefined }}>
+                      {enemy.iconUrl && (
+                        <img
+                          src={enemy.iconUrl}
+                          alt={enemyName}
+                          loading="lazy"
+                          style={{ width: 22, height: 22, borderRadius: 6, objectFit: 'cover', flexShrink: 0 }}
+                        />
+                      )}
+                      <span>{enemyName}</span>
+                      <span className="mono muted">×{enemy.count}</span>
+                    </span>
+                  )
+                })}
+              </div>
+            ))}
+          </div>
+        )}
+
+        {stage.challengeDescriptions && stage.challengeDescriptions.length > 0 && (
+          <div className="stack-sm" style={{ gap: 4 }}>
+            <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.challengeObjectives}</div>
+            <div className="row" style={{ gap: 6 }}>
+              {stage.challengeDescriptions.map((ch, idx) => (
+                <span key={`${stage.id}-ch-${idx}`} className="md-pill" style={{ fontSize: 12 }}>
+                  <span className="mono" style={{ fontWeight: 700, color: 'var(--mtrl-sys-color-warning)' }}>
+                    {formatMessage(t.detail.starsUnit, { count: idx + 1 })}
+                  </span>
+                  <span>{resolveLocalizedText(ch, locale)}</span>
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {stage.drops.length > 0 && (
+          <div className="stack-sm" style={{ gap: 4 }}>
+            <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.clearDrops}</div>
+            <DungeonDropList drops={stage.drops} />
+          </div>
+        )}
+
+        {stage.firstClearDrops && stage.firstClearDrops.length > 0 && (
+          <div className="stack-sm" style={{ gap: 4 }}>
+            <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.firstClearDrops}</div>
+            <DungeonDropList drops={stage.firstClearDrops} />
+          </div>
+        )}
+
+        {stage.extraDrops && stage.extraDrops.length > 0 && (
+          <div className="stack-sm" style={{ gap: 4 }}>
+            <div className="nav-group-label" style={{ padding: 0 }}>
+              {stage.extraDropLimit
+                ? formatMessage(t.detail.extraDropsWithLimit, { count: stage.extraDropLimit })
+                : t.detail.extraDrops}
+            </div>
+            <DungeonDropList drops={stage.extraDrops} />
+          </div>
+        )}
+
+        {stage.starRewards && stage.starRewards.length > 0 && (
+          <>
+            <Divider />
+            <div className="stack-sm" style={{ gap: 6 }}>
+              <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.firstClearStars}</div>
+              <div className="row">
+                {stage.starRewards.map((rewards, idx) => (
+                  <div key={`${stage.id}-star-${idx + 1}`} className="surface row" style={{ padding: '6px 10px' }}>
+                    <span className="mono" style={{ fontSize: 12, fontWeight: 700, color: 'var(--mtrl-sys-color-warning)' }}>
+                      {idx + 1}★
+                    </span>
+                    <DungeonDropList drops={rewards} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </>
+        )}
+      </div>
+    )
+  }
+
+  const extrasBlock = (entry.schedules?.length || entry.milestoneRewards?.length || entry.worldLevels?.length) ? (
+    <div className="stack">
+      {entry.schedules?.map((sc) => (
+        <div key={sc.id} className="surface-sub stack-sm">
+          <div className="row-between">
+            <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.scheduleWindow}</div>
+            <span className="mono" style={{ fontSize: 12 }}>{sc.startTime} ~ {sc.endTime}</span>
+          </div>
+          {sc.buff && (
+            <div style={{ fontSize: 12 }}>
+              <strong>{resolveLocalizedText(sc.buff.name, locale)}</strong>
+              {sc.buff.description && <span className="muted"> — {resolveLocalizedText(sc.buff.description, locale)}</span>}
+            </div>
+          )}
+        </div>
+      ))}
+
+      {entry.worldLevels && entry.worldLevels.length > 0 && (
+        <div className="surface-sub stack-sm">
+          <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.worldLevelScaling}</div>
+          <div className="row" style={{ gap: 6 }}>
+            {entry.worldLevels.map((wl) => (
+              <span key={wl.worldLevel} className="md-pill" style={{ fontSize: 12 }}>
+                <span>{formatMessage(t.detail.worldLevelLabel, { level: wl.worldLevel })}</span>
+                <span className="mono" style={{ fontWeight: 600 }}>Lv.{wl.level}</span>
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {entry.milestoneRewards && entry.milestoneRewards.length > 0 && (
+        <div className="surface-sub stack-sm">
+          <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.milestoneRewards}</div>
+          <div className="row" style={{ gap: 6 }}>
+            {entry.milestoneRewards.map((ms) => (
+              <div key={ms.stars} className="surface row" style={{ padding: '6px 10px' }}>
+                <span className="mono" style={{ fontSize: 12, fontWeight: 700, color: 'var(--mtrl-sys-color-warning)' }}>
+                  {formatMessage(t.detail.starsUnit, { count: ms.stars })}
+                </span>
+                <DungeonDropList drops={ms.drops} />
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  ) : null
+
+  if (hasMixed) {
+    const regular = entry.stages.filter((s) => !s.isSurprise)
+    const surprise = entry.stages.filter((s) => s.isSurprise)
+    const groups = [
+      { key: 'regular', label: t.detail.regularStages, items: regular },
+      { key: 'surprise', label: t.detail.surpriseStages, items: surprise },
+    ].filter((g) => g.items.length > 0)
+
+    return (
+      <div className="stack-lg">
+        {extrasBlock}
+        {groups.map((group) => (
+          <div key={group.key} className="stack-sm">
+            <div className="nav-group-label" style={{ padding: 0 }}>{group.label}</div>
+            <div className="stack">{group.items.map(renderStageCard)}</div>
+          </div>
+        ))}
+      </div>
+    )
+  }
+
+  return (
+    <div className="stack-lg">
+      {extrasBlock}
+      <div className="stack">{entry.stages.map(renderStageCard)}</div>
     </div>
   )
 }

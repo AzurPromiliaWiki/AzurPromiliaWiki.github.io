@@ -133,12 +133,20 @@ export type DungeonCategoryKey =
   | 'weeklyBoss'
   | 'mainCommission'
   | 'crisisCrusade'
+  | 'abyss'
+  | 'worldBoss'
+  | 'training'
+  | 'repeatEvent'
 
 export type DungeonSourceTable =
   | 'dungeon_material'
   | 'dungeon_weekly'
   | 'dungeon_entrust'
   | 'dungeon_crisiscrusade'
+  | 'abbys_level'
+  | 'world_bosses'
+  | 'train_task'
+  | 'repeat_event_level'
 
 export interface DungeonDrop {
   kind: 'item' | 'equipment'
@@ -147,6 +155,48 @@ export interface DungeonDrop {
   minAmount?: number
   maxAmount?: number
   isMain?: boolean
+}
+
+export interface DungeonEnemyRef {
+  enemyId: number
+  name: LocalizedText
+  count: number
+  iconUrl?: string
+}
+
+export interface DungeonBuffInfo {
+  id: number
+  name: LocalizedText
+  description?: LocalizedText
+}
+
+export interface DungeonTimeScore {
+  seconds: number
+  percent: number
+}
+
+export interface DungeonSubStage {
+  dungeonId: number
+  monsterLevel?: number
+  recommendedElement?: ElementKey
+  enemies?: DungeonEnemyRef[]
+}
+
+export interface DungeonScheduleWindow {
+  id: number
+  startTime: string
+  endTime: string
+  buff?: DungeonBuffInfo
+}
+
+export interface DungeonMilestoneReward {
+  stars: number
+  drops: DungeonDrop[]
+}
+
+export interface DungeonWorldLevel {
+  worldLevel: number
+  level: number
 }
 
 export interface DungeonStage {
@@ -158,9 +208,25 @@ export interface DungeonStage {
   difficulty?: number
   isSurprise?: boolean
   recommendedLevel?: number
+  monsterLevel?: number
+  recommendedElements?: ElementKey[]
   staminaCost?: ItemStack
   target?: LocalizedText
+  description?: LocalizedText
+  entrustNpc?: LocalizedText
+  tags?: LocalizedText[]
+  unlockText?: LocalizedText
+  mountAvailable?: boolean
+  contributionValue?: number
+  timeScores?: DungeonTimeScore[]
+  enemies?: DungeonEnemyRef[]
+  subStages?: DungeonSubStage[]
+  buffs?: DungeonBuffInfo[]
+  challengeDescriptions?: LocalizedText[]
   drops: DungeonDrop[]
+  firstClearDrops?: DungeonDrop[]
+  extraDrops?: DungeonDrop[]
+  extraDropLimit?: number
   starRewards?: DungeonDrop[][]
 }
 
@@ -743,9 +809,16 @@ export interface DungeonEntry extends BaseWikiEntry {
   module: 'dungeons'
   category: DungeonCategoryKey
   sourceTable: DungeonSourceTable
+  groupName?: LocalizedText
   staminaCost?: ItemStack
   minLevel?: number
   maxLevel?: number
+  recommendedElements?: ElementKey[]
+  catchHp?: number
+  rebornText?: string
+  schedules?: DungeonScheduleWindow[]
+  milestoneRewards?: DungeonMilestoneReward[]
+  worldLevels?: DungeonWorldLevel[]
   featuredDrops?: DungeonDrop[]
   stages: DungeonStage[]
 }
