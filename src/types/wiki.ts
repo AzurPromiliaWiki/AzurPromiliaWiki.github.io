@@ -798,9 +798,22 @@ export interface ItemEntry extends BaseWikiEntry {
   rarity?: number
   category?: ItemCategoryKey
   rawTypeId?: number
+  typeName?: LocalizedText
+  bagTypeId?: number
+  bagTypeName?: LocalizedText
+  subTypeId?: number
+  subId?: number
   grade?: number
   maxNum?: number
+  holdLimit?: number
   stackNum?: number
+  useTypeId?: number
+  useTypeName?: LocalizedText
+  effectType?: number
+  isQuickBar?: boolean
+  rouletteTab?: number
+  rouletteType?: number
+  giftBagRewards?: ItemStack[]
   specialDesc?: LocalizedText
   obtainWay?: LocalizedText
 }

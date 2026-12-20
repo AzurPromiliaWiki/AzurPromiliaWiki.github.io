@@ -29,6 +29,29 @@
       "minimum": 0,
       "description": "Original numeric type ID from common_item_type."
     },
+    "typeName": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized sub-type name resolved from common_item_type.typeName."
+    },
+    "bagTypeId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Inventory bag tab ID (common_item.bagType)."
+    },
+    "bagTypeName": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized bag tab name resolved from common_item_bag_type.name."
+    },
+    "subTypeId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Inventory sub-type ID (common_item.subType)."
+    },
+    "subId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Sub-item reference ID (common_item.subId)."
+    },
     "grade": {
       "type": "integer",
       "minimum": 0,
@@ -37,12 +60,52 @@
     "maxNum": {
       "type": "integer",
       "minimum": 0,
-      "description": "Maximum carry limit (common_item.maxNum)."
+      "description": "Maximum carry limit (common_item.maxNum or currency.maxNum)."
+    },
+    "holdLimit": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Currency hold limit (currency.holdLimit)."
     },
     "stackNum": {
       "type": "integer",
       "minimum": 0,
       "description": "Maximum stack size per inventory slot (common_item.stackNum)."
+    },
+    "useTypeId": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Item use type ID (common_item.useType)."
+    },
+    "useTypeName": {
+      "$ref": "./common.schema.json#/$defs/LocalizedText",
+      "description": "Localized use action name resolved from common_item_use_type.name."
+    },
+    "effectType": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Item effect type ID (common_item.EffectType)."
+    },
+    "isQuickBar": {
+      "type": "boolean",
+      "description": "Whether the item can be placed in the quick bar (common_item.isQuickBar)."
+    },
+    "rouletteTab": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Roulette tab index (common_item.rouletteTab)."
+    },
+    "rouletteType": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Roulette slot type (common_item.rouletteType)."
+    },
+    "giftBagRewards": {
+      "type": "array",
+      "items": {
+        "$ref": "./common.schema.json#/$defs/ItemStack"
+      },
+      "description": "Parsed contents of gift bag / bundle items (common_item.giftBagReward)."
     },
     "specialDesc": {
       "$ref": "./common.schema.json#/$defs/LocalizedText",

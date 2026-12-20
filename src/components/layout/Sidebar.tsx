@@ -3,8 +3,9 @@ import { Button, Divider, IconButton, NavigationDrawer, NavigationDrawerItem } f
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
-import { DUNGEONS_LIST, WIKI_MODULES } from '@/data'
+import { DUNGEONS_LIST, ITEMS_LIST, WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { ITEM_SUB_PAGES, matchesItemSubPage } from '@/data/itemSections'
 
 const EXPAND_SVG =
   '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><polyline points="14 9 17 12 14 15"/></svg>'
@@ -29,8 +30,10 @@ export function Sidebar({
   const databaseModules = WIKI_MODULES.filter((m) => m.group === 'database')
 
   const activeValue = (() => {
-    const subMatch = DUNGEON_SUB_PAGES.find((s) => pathname.includes(`/dungeons/${s.path}`))
-    if (subMatch) return `dungeons/${subMatch.path}`
+    const dungeonSub = DUNGEON_SUB_PAGES.find((s) => pathname.includes(`/dungeons/${s.path}`))
+    if (dungeonSub) return `dungeons/${dungeonSub.path}`
+    const itemSub = ITEM_SUB_PAGES.find((s) => pathname.includes(`/items/${s.path}`))
+    if (itemSub) return `items/${itemSub.path}`
     return WIKI_MODULES.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
   })()
 
@@ -67,34 +70,61 @@ export function Sidebar({
 
           <div className="stack-sm" style={{ gap: 2 }}>
             {databaseModules.map((mod) => {
-              if (mod.key !== 'dungeons') {
-                return renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length)
+              if (mod.key === 'dungeons') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        {DUNGEON_SUB_PAGES.map((section) => {
+                          const count = DUNGEONS_LIST.filter((e) => section.categories.includes(e.category)).length
+                          return (
+                            <NavLink
+                              key={section.key}
+                              to={localePath(`dungeons/${section.path}`)}
+                              className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                              style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                            >
+                              <span className="truncate" style={{ flex: 1 }}>
+                                {t.dungeonSubPages[section.key].title}
+                              </span>
+                              <span className="md-pill" style={{ fontSize: 11 }}>{count}</span>
+                            </NavLink>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
               }
-              return (
-                <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
-                  {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length, true)}
-                  {!collapsed && (
-                    <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
-                      {DUNGEON_SUB_PAGES.map((section) => {
-                        const count = DUNGEONS_LIST.filter((e) => section.categories.includes(e.category)).length
-                        return (
-                          <NavLink
-                            key={section.key}
-                            to={localePath(`dungeons/${section.path}`)}
-                            className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
-                            style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
-                          >
-                            <span className="truncate" style={{ flex: 1 }}>
-                              {t.dungeonSubPages[section.key].title}
-                            </span>
-                            <span className="md-pill" style={{ fontSize: 11 }}>{count}</span>
-                          </NavLink>
-                        )
-                      })}
-                    </div>
-                  )}
-                </div>
-              )
+              if (mod.key === 'items') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        {ITEM_SUB_PAGES.map((section) => {
+                          const count = ITEMS_LIST.filter((e) => matchesItemSubPage(e, section)).length
+                          return (
+                            <NavLink
+                              key={section.key}
+                              to={localePath(`items/${section.path}`)}
+                              className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                              style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                            >
+                              <span className="truncate" style={{ flex: 1 }}>
+                                {t.itemSubPages[section.key].title}
+                              </span>
+                              <span className="md-pill" style={{ fontSize: 11 }}>{count}</span>
+                            </NavLink>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
+              return renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length)
             })}
           </div>
         </nav>
@@ -135,37 +165,59 @@ export function Sidebar({
         <NavigationDrawerItem value="__home__" label={t.nav.home} icon={getModuleIconSvg('home')} />
         <NavigationDrawerItem type="divider" />
         {databaseModules.map((mod) => {
-          if (mod.key !== 'dungeons') {
-            return (
+          if (mod.key === 'dungeons') {
+            return [
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
                 badge={String(mod.entries.length)}
-              />
-            )
+              />,
+              ...DUNGEON_SUB_PAGES.map((section) => {
+                const count = DUNGEONS_LIST.filter((e) => section.categories.includes(e.category)).length
+                return (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`dungeons/${section.path}`}
+                    label={`  ${t.dungeonSubPages[section.key].title}`}
+                    badge={String(count)}
+                  />
+                )
+              }),
+            ]
           }
-          return [
+          if (mod.key === 'items') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+                badge={String(mod.entries.length)}
+              />,
+              ...ITEM_SUB_PAGES.map((section) => {
+                const count = ITEMS_LIST.filter((e) => matchesItemSubPage(e, section)).length
+                return (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`items/${section.path}`}
+                    label={`  ${t.itemSubPages[section.key].title}`}
+                    badge={String(count)}
+                  />
+                )
+              }),
+            ]
+          }
+          return (
             <NavigationDrawerItem
               key={mod.key}
               value={mod.path}
               label={t.nav[mod.key]}
               icon={getModuleIconSvg(mod.key)}
               badge={String(mod.entries.length)}
-            />,
-            ...DUNGEON_SUB_PAGES.map((section) => {
-              const count = DUNGEONS_LIST.filter((e) => section.categories.includes(e.category)).length
-              return (
-                <NavigationDrawerItem
-                  key={`${mod.key}-${section.key}`}
-                  value={`dungeons/${section.path}`}
-                  label={`  ${t.dungeonSubPages[section.key].title}`}
-                  badge={String(count)}
-                />
-              )
-            }),
-          ]
+            />
+          )
         })}
       </NavigationDrawer>
     </>
