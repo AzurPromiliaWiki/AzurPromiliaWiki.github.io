@@ -172,6 +172,7 @@ export interface ItemStack {
 export type WikiModuleKey =
   | 'characters'
   | 'kibo'
+  | 'soulessences'
   | 'equipment'
   | 'items'
   | 'dungeons'
@@ -458,6 +459,52 @@ export interface DungeonEntry extends BaseWikiEntry {
   stages: DungeonStage[]
 }
 
+export interface SoulessenceSkillRank {
+  grade: number
+  params: string[]
+}
+
+export interface SoulessenceSkill {
+  id: number
+  name: LocalizedText
+  iconUrl?: string
+  description: LocalizedText
+  ranks: SoulessenceSkillRank[]
+}
+
+export interface SoulessenceStatPoint {
+  level: number
+  bonuses: CharacterStatBonus[]
+}
+
+export interface SoulessenceAscension {
+  rank: number
+  levelLimit: number
+  coinCost?: number
+  requiredLevel?: number
+}
+
+export interface SoulessenceReading {
+  seriesId: number
+  title?: LocalizedText
+  intro?: LocalizedText
+  text: LocalizedText
+}
+
+export interface SoulessenceEntry extends BaseWikiEntry {
+  module: 'soulessences'
+  rarity?: number
+  profession?: ProfessionKey
+  inHandbook?: boolean
+  fodderExp?: number
+  decomposed?: ItemStack[]
+  obtainWay?: LocalizedText
+  skill?: SoulessenceSkill
+  stats?: SoulessenceStatPoint[]
+  ascensions?: SoulessenceAscension[]
+  reading?: SoulessenceReading
+}
+
 export interface ArticleEntry extends BaseWikiEntry {
   module: 'world' | 'mechanics' | 'updates'
   sections?: Array<{
@@ -470,6 +517,7 @@ export interface ArticleEntry extends BaseWikiEntry {
 export type AnyWikiEntry =
   | CharacterEntry
   | KiboEntry
+  | SoulessenceEntry
   | EquipmentEntry
   | ItemEntry
   | DungeonEntry

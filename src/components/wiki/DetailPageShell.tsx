@@ -22,6 +22,11 @@ import {
   CharacterSkillsTab,
 } from './CharacterDetailSections'
 import { ModuleIcon } from './ModuleIcon'
+import {
+  SoulessenceReadingTab,
+  SoulessenceSkillTab,
+  SoulessenceStatsTab,
+} from './SoulessenceDetailSections'
 import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
@@ -934,6 +939,75 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       label: t.detail.loreTab,
       content: <ItemLoreSection entry={entry} />,
     })
+  } else if (entry.module === 'soulessences') {
+    if (entry.rarity !== undefined) {
+      infoboxRows.push({ label: t.detail.rarity, value: <RarityBadge rarity={entry.rarity} /> })
+    }
+    infoboxRows.push({
+      label: t.detail.soulessenceProfessionRestriction,
+      value: (
+        <TagPill
+          label={
+            entry.profession
+              ? t.professions[entry.profession]
+              : t.detail.soulessenceProfessionAll
+          }
+          tone={entry.profession ? 'accent' : 'neutral'}
+        />
+      ),
+    })
+    const maxAscLevel = entry.ascensions?.[entry.ascensions.length - 1]?.levelLimit
+    if (maxAscLevel !== undefined) {
+      infoboxRows.push({
+        label: t.detail.maxLevel,
+        value: <span className="font-mono">Lv.{maxAscLevel}</span>,
+      })
+    }
+    if (entry.obtainWay) {
+      infoboxRows.push({
+        label: t.detail.obtainWay,
+        value: resolveLocalizedText(entry.obtainWay, locale),
+      })
+    }
+    if (entry.fodderExp !== undefined) {
+      infoboxRows.push({
+        label: t.detail.soulessenceFodderExp,
+        value: <span className="font-mono">{entry.fodderExp.toLocaleString()}</span>,
+      })
+    }
+    if (entry.decomposed && entry.decomposed.length > 0) {
+      infoboxRows.push({
+        label: t.detail.soulessenceDecomposed,
+        value: (
+          <div className="flex justify-end">
+            <ItemStackList items={entry.decomposed} />
+          </div>
+        ),
+      })
+    }
+    if (entry.inHandbook !== undefined) {
+      infoboxRows.push({
+        label: t.detail.soulessenceHandbook,
+        value: entry.inHandbook ? t.detail.yes : t.detail.no,
+      })
+    }
+    tabs.push({
+      key: 'skill',
+      label: t.detail.soulessenceSkillTab,
+      content: <SoulessenceSkillTab entry={entry} />,
+    })
+    tabs.push({
+      key: 'stats',
+      label: t.detail.soulessenceStatsTab,
+      content: <SoulessenceStatsTab entry={entry} />,
+    })
+    if (entry.reading) {
+      tabs.push({
+        key: 'reading',
+        label: t.detail.soulessenceReadingTab,
+        content: <SoulessenceReadingTab entry={entry} />,
+      })
+    }
   } else if (entry.module === 'dungeons') {
     infoboxRows.push({
       label: t.detail.dungeonCategory,
@@ -975,15 +1049,25 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const activePortraitUrl =
     characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
   const isCharacter = entry.module === 'characters'
+  const isSoulessence = entry.module === 'soulessences'
 
   const overviewContent = (
     <div className="space-y-6">
+      {isSoulessence && entry.coverUrl && (
+        <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-950/90 shadow-xs dark:border-slate-800">
+          <img
+            src={entry.coverUrl}
+            alt={title}
+            className="max-h-[420px] w-full object-cover"
+          />
+        </div>
+      )}
       <div className="flex flex-col gap-6 md:flex-row md:items-start">
         {activePortraitUrl && (
           <div className="shrink-0">
             <div
               className={`mx-auto flex items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-                isCharacter
+                isCharacter || isSoulessence
                   ? 'aspect-square w-44 bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
                   : 'h-32 w-32 bg-slate-100/80 p-3 dark:bg-slate-800/80'
               }`}
@@ -991,7 +1075,13 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
               <img
                 src={activePortraitUrl}
                 alt={title}
-                className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+                className={`h-full w-full ${
+                  isCharacter
+                    ? 'object-cover object-top'
+                    : isSoulessence
+                      ? 'object-cover'
+                      : 'object-contain'
+                }`}
               />
             </div>
             {characterPortraits.length > 1 && (
@@ -1103,7 +1193,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
           {entry.iconUrl ? (
             <div
               className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-                isCharacter
+                isCharacter || isSoulessence
                   ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
                   : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
               }`}
@@ -1111,7 +1201,13 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
               <img
                 src={entry.iconUrl}
                 alt={title}
-                className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+                className={`h-full w-full ${
+                  isCharacter
+                    ? 'object-cover object-top'
+                    : isSoulessence
+                      ? 'object-cover'
+                      : 'object-contain'
+                }`}
               />
             </div>
           ) : (

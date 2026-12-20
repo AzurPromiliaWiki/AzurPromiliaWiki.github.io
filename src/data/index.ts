@@ -3,6 +3,7 @@ import dungeonsData from './generated/dungeons.json'
 import equipmentData from './generated/equipment.json'
 import itemsData from './generated/items.json'
 import kiboData from './generated/kibo.json'
+import soulessencesData from './generated/soulessences.json'
 import type {
   AnyWikiEntry,
   ArticleEntry,
@@ -11,6 +12,7 @@ import type {
   EquipmentEntry,
   ItemEntry,
   KiboEntry,
+  SoulessenceEntry,
   WikiModuleKey,
   WikiNavGroup,
 } from '@/types/wiki'
@@ -21,6 +23,7 @@ import type {
  */
 export const CHARACTERS: CharacterEntry[] = charactersData as CharacterEntry[]
 export const KIBO_LIST: KiboEntry[] = kiboData as KiboEntry[]
+export const SOULESSENCES_LIST: SoulessenceEntry[] = soulessencesData as SoulessenceEntry[]
 export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
 export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
 export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
@@ -56,6 +59,15 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     supportsDetail: true,
     supportsViewToggle: true,
     entries: KIBO_LIST,
+  },
+  {
+    key: 'soulessences',
+    group: 'database',
+    path: 'soulessences',
+    dataFile: 'src/data/index.ts → SOULESSENCES_LIST',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: SOULESSENCES_LIST,
   },
   {
     key: 'equipment',

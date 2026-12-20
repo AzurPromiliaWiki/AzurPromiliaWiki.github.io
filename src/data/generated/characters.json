@@ -4112,7 +4112,8 @@
           "ja": "暴走機関鳶"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101003_149.png"
       },
       {
         "id": "soulessence-10241",
@@ -4120,7 +4121,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -4128,7 +4130,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -4136,7 +4139,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -4144,7 +4148,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -8301,7 +8306,8 @@
           "ja": "カンフーの極意"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101007_011.png"
       },
       {
         "id": "soulessence-10241",
@@ -8309,7 +8315,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -8317,7 +8324,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -8325,7 +8333,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -8333,7 +8342,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -12471,7 +12481,8 @@
           "ja": "修行中"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101008_021.png"
       },
       {
         "id": "soulessence-10248",
@@ -12480,7 +12491,8 @@
           "ja": "はじめてのおつかい"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101008_248.png"
       },
       {
         "id": "soulessence-10237",
@@ -12488,7 +12500,8 @@
           "zh": "碧水激浪",
           "ja": "碧水の激浪"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_237.png"
       },
       {
         "id": "soulessence-10218",
@@ -12496,7 +12509,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -12504,7 +12518,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -12512,7 +12527,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10222",
@@ -12520,7 +12536,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10048",
@@ -12528,7 +12545,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10070",
@@ -12536,7 +12554,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10074",
@@ -12544,7 +12563,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -12552,7 +12572,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -12560,7 +12581,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -16725,7 +16747,8 @@
           "ja": "花ノ舞"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101010_122.png"
       },
       {
         "id": "soulessence-10121",
@@ -16734,7 +16757,8 @@
           "ja": "儚き紙に心寄せ"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101010_121.png"
       },
       {
         "id": "soulessence-10123",
@@ -16743,7 +16767,8 @@
           "ja": "桃花の御札"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101010_123.png"
       },
       {
         "id": "soulessence-10239",
@@ -16751,7 +16776,8 @@
           "zh": "猛攻对决",
           "ja": "猛攻対決"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_239.png"
       },
       {
         "id": "soulessence-10218",
@@ -16759,7 +16785,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10219",
@@ -16767,7 +16794,8 @@
           "zh": "迫不及待",
           "ja": "待ちきれなくて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_219.png"
       },
       {
         "id": "soulessence-10220",
@@ -16775,7 +16803,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -16783,7 +16812,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10222",
@@ -16791,7 +16821,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10048",
@@ -16799,7 +16830,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10068",
@@ -16807,7 +16839,8 @@
           "zh": "苍鹰图腾",
           "ja": "蒼鷹のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_068.png"
       },
       {
         "id": "soulessence-10069",
@@ -16815,7 +16848,8 @@
           "zh": "狼魂图腾",
           "ja": "狼魂のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_069.png"
       },
       {
         "id": "soulessence-10015",
@@ -16823,7 +16857,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       }
     ],
     "recommendedEquipment": [
@@ -21060,7 +21095,8 @@
           "ja": "千朔の夢"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101014_083.png"
       },
       {
         "id": "soulessence-10120",
@@ -21069,7 +21105,8 @@
           "ja": "闇に潜む者"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101014_120.png"
       },
       {
         "id": "soulessence-10241",
@@ -21077,7 +21114,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -21085,7 +21123,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -21093,7 +21132,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -21101,7 +21141,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -25245,7 +25286,8 @@
           "ja": "スイーツタイム"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_102001_095.png"
       },
       {
         "id": "soulessence-10241",
@@ -25253,7 +25295,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -25261,7 +25304,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -25269,7 +25313,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -25277,7 +25322,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -29338,7 +29384,8 @@
           "ja": "月下の秘儀"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_103002_154.png"
       },
       {
         "id": "soulessence-10155",
@@ -29347,7 +29394,8 @@
           "ja": "イタズラ大作戦"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_103002_155.png"
       },
       {
         "id": "soulessence-10239",
@@ -29355,7 +29403,8 @@
           "zh": "猛攻对决",
           "ja": "猛攻対決"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_239.png"
       },
       {
         "id": "soulessence-10218",
@@ -29363,7 +29412,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -29371,7 +29421,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -29379,7 +29430,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10222",
@@ -29387,7 +29439,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10060",
@@ -29395,7 +29448,8 @@
           "zh": "宵祝",
           "ja": "宵祭り"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_060.png"
       },
       {
         "id": "soulessence-10070",
@@ -29403,7 +29457,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10074",
@@ -29411,7 +29466,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -29419,7 +29475,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -29427,7 +29484,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -33592,7 +33650,8 @@
           "ja": "妖影斬り"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_164.png"
       },
       {
         "id": "soulessence-10086",
@@ -33601,7 +33660,8 @@
           "ja": "時雨降る庭"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_086.png"
       },
       {
         "id": "soulessence-10148",
@@ -33610,7 +33670,8 @@
           "ja": "ふしぎな妖ノ市"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_148.png"
       },
       {
         "id": "soulessence-10237",
@@ -33618,7 +33679,8 @@
           "zh": "碧水激浪",
           "ja": "碧水の激浪"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_237.png"
       },
       {
         "id": "soulessence-10221",
@@ -33626,7 +33688,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10218",
@@ -33634,7 +33697,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -33642,7 +33706,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10222",
@@ -33650,7 +33715,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10015",
@@ -33658,7 +33724,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10060",
@@ -33666,7 +33733,8 @@
           "zh": "宵祝",
           "ja": "宵祭り"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_060.png"
       }
     ],
     "recommendedEquipment": [
@@ -37804,7 +37872,8 @@
           "ja": "風が語る願い"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107001_084.png"
       },
       {
         "id": "soulessence-10239",
@@ -37812,7 +37881,8 @@
           "zh": "猛攻对决",
           "ja": "猛攻対決"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_239.png"
       },
       {
         "id": "soulessence-10218",
@@ -37820,7 +37890,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10219",
@@ -37828,7 +37899,8 @@
           "zh": "迫不及待",
           "ja": "待ちきれなくて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_219.png"
       },
       {
         "id": "soulessence-10220",
@@ -37836,7 +37908,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -37844,7 +37917,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10222",
@@ -37852,7 +37926,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10048",
@@ -37860,7 +37935,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10068",
@@ -37868,7 +37944,8 @@
           "zh": "苍鹰图腾",
           "ja": "蒼鷹のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_068.png"
       },
       {
         "id": "soulessence-10069",
@@ -37876,7 +37953,8 @@
           "zh": "狼魂图腾",
           "ja": "狼魂のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_069.png"
       },
       {
         "id": "soulessence-10015",
@@ -37884,7 +37962,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       }
     ],
     "recommendedEquipment": [
@@ -42111,7 +42190,8 @@
           "ja": "新生"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107002_146.png"
       },
       {
         "id": "soulessence-10132",
@@ -42120,7 +42200,8 @@
           "ja": "木漏れ日の眼差し"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107002_132.png"
       },
       {
         "id": "soulessence-10240",
@@ -42128,7 +42209,8 @@
           "zh": "林间舞会",
           "ja": "森の舞踏会"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_240.png"
       },
       {
         "id": "soulessence-10196",
@@ -42136,7 +42218,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10223",
@@ -42144,7 +42227,8 @@
           "zh": "嘟噜的自我修养",
           "ja": "ドゥルの心得"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_223.png"
       },
       {
         "id": "soulessence-10052",
@@ -42152,7 +42236,8 @@
           "zh": "小小木雕",
           "ja": "小さな木彫り"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_052.png"
       },
       {
         "id": "soulessence-10067",
@@ -42160,7 +42245,8 @@
           "zh": "水境之灵",
           "ja": "水境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_067.png"
       }
     ],
     "recommendedEquipment": [
@@ -46303,7 +46389,8 @@
           "ja": "エネルギー補給"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107003_147.png"
       },
       {
         "id": "soulessence-10008",
@@ -46312,7 +46399,8 @@
           "ja": "はむはむするの"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107003_008.png"
       },
       {
         "id": "soulessence-10238",
@@ -46320,7 +46408,8 @@
           "zh": "破坏大王",
           "ja": "破壊大王"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_238.png"
       },
       {
         "id": "soulessence-10218",
@@ -46328,7 +46417,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -46336,7 +46426,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -46344,7 +46435,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10225",
@@ -46352,7 +46444,8 @@
           "zh": "美味稍等片刻",
           "ja": "ごちそうまであと少し"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_225.png"
       },
       {
         "id": "soulessence-10224",
@@ -46360,7 +46453,8 @@
           "zh": "加大火力",
           "ja": "火力強化"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_224.png"
       },
       {
         "id": "soulessence-10048",
@@ -46368,7 +46462,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10070",
@@ -46376,7 +46471,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10066",
@@ -46384,7 +46480,8 @@
           "zh": "森境之灵",
           "ja": "森境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_066.png"
       },
       {
         "id": "soulessence-10073",
@@ -46392,7 +46489,8 @@
           "zh": "岚境之灵",
           "ja": "嵐境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_073.png"
       },
       {
         "id": "soulessence-10074",
@@ -46400,7 +46498,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -46408,7 +46507,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -46416,7 +46516,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -50474,7 +50575,8 @@
           "ja": "狩りの心得"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_108001_044.png"
       },
       {
         "id": "soulessence-10239",
@@ -50482,7 +50584,8 @@
           "zh": "猛攻对决",
           "ja": "猛攻対決"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_239.png"
       },
       {
         "id": "soulessence-10218",
@@ -50490,7 +50593,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10219",
@@ -50498,7 +50602,8 @@
           "zh": "迫不及待",
           "ja": "待ちきれなくて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_219.png"
       },
       {
         "id": "soulessence-10220",
@@ -50506,7 +50611,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -50514,7 +50620,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10198",
@@ -50522,7 +50629,8 @@
           "zh": "星之种",
           "ja": "星の種子"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_198.png"
       },
       {
         "id": "soulessence-10048",
@@ -50530,7 +50638,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10068",
@@ -50538,7 +50647,8 @@
           "zh": "苍鹰图腾",
           "ja": "蒼鷹のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_068.png"
       },
       {
         "id": "soulessence-10069",
@@ -50546,7 +50656,8 @@
           "zh": "狼魂图腾",
           "ja": "狼魂のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_069.png"
       },
       {
         "id": "soulessence-10015",
@@ -50554,7 +50665,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       }
     ],
     "recommendedEquipment": [
@@ -54828,7 +54940,8 @@
           "ja": "霊の呼び声"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_108002_032.png"
       },
       {
         "id": "soulessence-10107",
@@ -54837,7 +54950,8 @@
           "ja": "籠いっぱいの薬草"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_108002_107.png"
       },
       {
         "id": "soulessence-10240",
@@ -54845,7 +54959,8 @@
           "zh": "林间舞会",
           "ja": "森の舞踏会"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_240.png"
       },
       {
         "id": "soulessence-10196",
@@ -54853,7 +54968,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10223",
@@ -54861,7 +54977,8 @@
           "zh": "嘟噜的自我修养",
           "ja": "ドゥルの心得"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_223.png"
       },
       {
         "id": "soulessence-10052",
@@ -54869,7 +54986,8 @@
           "zh": "小小木雕",
           "ja": "小さな木彫り"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_052.png"
       },
       {
         "id": "soulessence-10067",
@@ -54877,7 +54995,8 @@
           "zh": "水境之灵",
           "ja": "水境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_067.png"
       }
     ],
     "recommendedEquipment": [
@@ -59082,7 +59201,8 @@
           "ja": "飛行訓練"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_108003_018.png"
       },
       {
         "id": "soulessence-10241",
@@ -59090,7 +59210,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -59098,7 +59219,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -59106,7 +59228,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -59114,7 +59237,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -63299,7 +63423,8 @@
           "ja": "かわいい木登り"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_108005_170.png"
       },
       {
         "id": "soulessence-10240",
@@ -63307,7 +63432,8 @@
           "zh": "林间舞会",
           "ja": "森の舞踏会"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_240.png"
       },
       {
         "id": "soulessence-10196",
@@ -63315,7 +63441,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10217",
@@ -63323,7 +63450,8 @@
           "zh": "编织温暖",
           "ja": "温もりを紡いで"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_217.png"
       },
       {
         "id": "soulessence-10055",
@@ -63331,7 +63459,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -67413,7 +67542,8 @@
           "ja": "キッチンの秘密"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_109001_037.png"
       },
       {
         "id": "soulessence-10078",
@@ -67422,7 +67552,8 @@
           "ja": "星夜の追憶"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_109001_078.png"
       },
       {
         "id": "soulessence-10239",
@@ -67430,7 +67561,8 @@
           "zh": "猛攻对决",
           "ja": "猛攻対決"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_239.png"
       },
       {
         "id": "soulessence-10218",
@@ -67438,7 +67570,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10219",
@@ -67446,7 +67579,8 @@
           "zh": "迫不及待",
           "ja": "待ちきれなくて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_219.png"
       },
       {
         "id": "soulessence-10220",
@@ -67454,7 +67588,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -67462,7 +67597,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10222",
@@ -67470,7 +67606,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10048",
@@ -67478,7 +67615,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10068",
@@ -67486,7 +67624,8 @@
           "zh": "苍鹰图腾",
           "ja": "蒼鷹のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_068.png"
       },
       {
         "id": "soulessence-10069",
@@ -67494,7 +67633,8 @@
           "zh": "狼魂图腾",
           "ja": "狼魂のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_069.png"
       },
       {
         "id": "soulessence-10015",
@@ -67502,7 +67642,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       }
     ],
     "recommendedEquipment": [
@@ -71692,7 +71833,8 @@
           "ja": "夜に羽ばたく想い"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_109002_071.png"
       },
       {
         "id": "soulessence-10094",
@@ -71701,7 +71843,8 @@
           "ja": "寄り添う思い出"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_109002_094.png"
       },
       {
         "id": "soulessence-10098",
@@ -71710,7 +71853,8 @@
           "ja": "わが身は槍となす"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_109002_098.png"
       },
       {
         "id": "soulessence-10237",
@@ -71718,7 +71862,8 @@
           "zh": "碧水激浪",
           "ja": "碧水の激浪"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_237.png"
       },
       {
         "id": "soulessence-10218",
@@ -71726,7 +71871,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -71734,7 +71880,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -71742,7 +71889,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10222",
@@ -71750,7 +71898,8 @@
           "zh": "拉锯！战！",
           "ja": "一進一退の攻防！"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_222.png"
       },
       {
         "id": "soulessence-10048",
@@ -71758,7 +71907,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10070",
@@ -71766,7 +71916,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10074",
@@ -71774,7 +71925,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -71782,7 +71934,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -71790,7 +71943,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -75898,7 +76052,8 @@
           "ja": "碧き空の下で"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_111001_076.png"
       },
       {
         "id": "soulessence-10101",
@@ -75907,7 +76062,8 @@
           "ja": "帰還"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_111001_101.png"
       },
       {
         "id": "soulessence-10238",
@@ -75915,7 +76071,8 @@
           "zh": "破坏大王",
           "ja": "破壊大王"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_238.png"
       },
       {
         "id": "soulessence-10218",
@@ -75923,7 +76080,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -75931,7 +76089,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -75939,7 +76098,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10225",
@@ -75947,7 +76107,8 @@
           "zh": "美味稍等片刻",
           "ja": "ごちそうまであと少し"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_225.png"
       },
       {
         "id": "soulessence-10224",
@@ -75955,7 +76116,8 @@
           "zh": "加大火力",
           "ja": "火力強化"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_224.png"
       },
       {
         "id": "soulessence-10048",
@@ -75963,7 +76125,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10070",
@@ -75971,7 +76134,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10066",
@@ -75979,7 +76143,8 @@
           "zh": "森境之灵",
           "ja": "森境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_066.png"
       },
       {
         "id": "soulessence-10073",
@@ -75987,7 +76152,8 @@
           "zh": "岚境之灵",
           "ja": "嵐境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_073.png"
       },
       {
         "id": "soulessence-10074",
@@ -75995,7 +76161,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -76003,7 +76170,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -76011,7 +76179,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -80139,7 +80308,8 @@
           "ja": "徹底掃除！"
         },
         "rarity": 5,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_112001_255.png"
       },
       {
         "id": "soulessence-10130",
@@ -80148,7 +80318,8 @@
           "ja": "メイドの羽休め"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_112001_130.png"
       },
       {
         "id": "soulessence-10238",
@@ -80156,7 +80327,8 @@
           "zh": "破坏大王",
           "ja": "破壊大王"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_238.png"
       },
       {
         "id": "soulessence-10218",
@@ -80164,7 +80336,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -80172,7 +80345,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -80180,7 +80354,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10225",
@@ -80188,7 +80363,8 @@
           "zh": "美味稍等片刻",
           "ja": "ごちそうまであと少し"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_225.png"
       },
       {
         "id": "soulessence-10224",
@@ -80196,7 +80372,8 @@
           "zh": "加大火力",
           "ja": "火力強化"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_224.png"
       },
       {
         "id": "soulessence-10048",
@@ -80204,7 +80381,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10070",
@@ -80212,7 +80390,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10066",
@@ -80220,7 +80399,8 @@
           "zh": "森境之灵",
           "ja": "森境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_066.png"
       },
       {
         "id": "soulessence-10073",
@@ -80228,7 +80408,8 @@
           "zh": "岚境之灵",
           "ja": "嵐境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_073.png"
       },
       {
         "id": "soulessence-10074",
@@ -80236,7 +80417,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -80244,7 +80426,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -80252,7 +80435,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -84423,7 +84607,8 @@
           "ja": "痛くな～い♪"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_112002_175.png"
       },
       {
         "id": "soulessence-10240",
@@ -84431,7 +84616,8 @@
           "zh": "林间舞会",
           "ja": "森の舞踏会"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_240.png"
       },
       {
         "id": "soulessence-10196",
@@ -84439,7 +84625,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10223",
@@ -84447,7 +84634,8 @@
           "zh": "嘟噜的自我修养",
           "ja": "ドゥルの心得"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_223.png"
       },
       {
         "id": "soulessence-10052",
@@ -84455,7 +84643,8 @@
           "zh": "小小木雕",
           "ja": "小さな木彫り"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_052.png"
       },
       {
         "id": "soulessence-10067",
@@ -84463,7 +84652,8 @@
           "zh": "水境之灵",
           "ja": "水境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_067.png"
       }
     ],
     "recommendedEquipment": [
@@ -88408,7 +88598,8 @@
           "ja": "星の意志"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_199001_253.png"
       },
       {
         "id": "soulessence-10241",
@@ -88416,7 +88607,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -88424,7 +88616,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -88432,7 +88625,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -88440,7 +88634,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -92385,7 +92580,8 @@
           "ja": "星の意志"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_199001_253.png"
       },
       {
         "id": "soulessence-10241",
@@ -92393,7 +92589,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -92401,7 +92598,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -92409,7 +92607,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -92417,7 +92616,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [
@@ -96491,7 +96691,8 @@
           "ja": "チシキは力なり"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_199003_001.png"
       },
       {
         "id": "soulessence-10238",
@@ -96499,7 +96700,8 @@
           "zh": "破坏大王",
           "ja": "破壊大王"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_238.png"
       },
       {
         "id": "soulessence-10218",
@@ -96507,7 +96709,8 @@
           "zh": "点滴积累",
           "ja": "積み重ねる努力"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_218.png"
       },
       {
         "id": "soulessence-10220",
@@ -96515,7 +96718,8 @@
           "zh": "捕捉「闪亮」",
           "ja": "『キラキラ』を捕まえて"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_220.png"
       },
       {
         "id": "soulessence-10221",
@@ -96523,7 +96727,8 @@
           "zh": "利箭锋芒",
           "ja": "鋭き矢の威光"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_221.png"
       },
       {
         "id": "soulessence-10225",
@@ -96531,7 +96736,8 @@
           "zh": "美味稍等片刻",
           "ja": "ごちそうまであと少し"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_225.png"
       },
       {
         "id": "soulessence-10224",
@@ -96539,7 +96745,8 @@
           "zh": "加大火力",
           "ja": "火力強化"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_224.png"
       },
       {
         "id": "soulessence-10048",
@@ -96547,7 +96754,8 @@
           "zh": "璇枢",
           "ja": "乾坤"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_048.png"
       },
       {
         "id": "soulessence-10070",
@@ -96555,7 +96763,8 @@
           "zh": "夜鸮图腾",
           "ja": "夜梟のトーテム"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_070.png"
       },
       {
         "id": "soulessence-10066",
@@ -96563,7 +96772,8 @@
           "zh": "森境之灵",
           "ja": "森境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_066.png"
       },
       {
         "id": "soulessence-10073",
@@ -96571,7 +96781,8 @@
           "zh": "岚境之灵",
           "ja": "嵐境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_073.png"
       },
       {
         "id": "soulessence-10074",
@@ -96579,7 +96790,8 @@
           "zh": "焰境之灵",
           "ja": "焔境の霊"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_074.png"
       },
       {
         "id": "soulessence-10015",
@@ -96587,7 +96799,8 @@
           "zh": "黯星花",
           "ja": "暗星花"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_015.png"
       },
       {
         "id": "soulessence-10014",
@@ -96595,7 +96808,8 @@
           "zh": "怀疑",
           "ja": "疑心"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_014.png"
       }
     ],
     "recommendedEquipment": [
@@ -100760,7 +100974,8 @@
           "ja": "未来のスター"
         },
         "rarity": 4,
-        "isPrimary": true
+        "isPrimary": true,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_199008_200.png"
       },
       {
         "id": "soulessence-10241",
@@ -100768,7 +100983,8 @@
           "zh": "夜栖鸮语",
           "ja": "夜に棲む梟の声"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_241.png"
       },
       {
         "id": "soulessence-10196",
@@ -100776,7 +100992,8 @@
           "zh": "热火朝天",
           "ja": "熱気あふれる"
         },
-        "rarity": 5
+        "rarity": 5,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_196.png"
       },
       {
         "id": "soulessence-10216",
@@ -100784,7 +101001,8 @@
           "zh": "耕种之时",
           "ja": "畑仕事の時間"
         },
-        "rarity": 4
+        "rarity": 4,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_1_216.png"
       },
       {
         "id": "soulessence-10055",
@@ -100792,7 +101010,8 @@
           "zh": "远古秘钥",
           "ja": "太古の鍵"
         },
-        "rarity": 3
+        "rarity": 3,
+        "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_0_055.png"
       }
     ],
     "recommendedEquipment": [

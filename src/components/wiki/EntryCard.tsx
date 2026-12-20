@@ -19,13 +19,25 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
   const summary = resolveLocalizedText(entry.summary, locale)
   const to = localePath(`${entry.module}/${entry.slug}`)
   const isCharacter = entry.module === 'characters'
+  const isSoulessence = entry.module === 'soulessences'
+
+  const previewText = (() => {
+    if (entry.module === 'soulessences' && entry.skill) {
+      const desc = resolveLocalizedText(entry.skill.description, locale)
+      if (desc) {
+        const params = entry.skill.ranks[0]?.params ?? []
+        return desc.replace(/\{(\d+)\}/g, (match, idxStr: string) => params[Number(idxStr)] ?? match)
+      }
+    }
+    return summary
+  })()
 
   const renderThumbnail = (sizeClass: string) => {
     if (!entry.iconUrl) return null
     return (
       <div
         className={`shrink-0 overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-          isCharacter
+          isCharacter || isSoulessence
             ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
             : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
         } ${sizeClass}`}
@@ -34,7 +46,13 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
           src={entry.iconUrl}
           alt={title}
           loading="lazy"
-          className={`h-full w-full ${isCharacter ? 'object-cover object-top' : 'object-contain'}`}
+          className={`h-full w-full ${
+            isCharacter
+              ? 'object-cover object-top'
+              : isSoulessence
+                ? 'object-cover'
+                : 'object-contain'
+          }`}
         />
       </div>
     )
@@ -68,6 +86,35 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
           {entry.homesteadRoles?.slice(0, 2).map((role) => (
             <TagPill key={role} label={t.homesteadRoles[role]} />
           ))}
+        </div>
+      )
+    }
+
+    if (entry.module === 'soulessences') {
+      const maxStatPoint = entry.stats?.[entry.stats.length - 1]
+      const uniqueSubstat = maxStatPoint?.bonuses.find(
+        (b) => b.attrId !== 1 && b.attrId !== 3 && b.attrId !== 5,
+      )
+      return (
+        <div className="flex flex-wrap items-center gap-1.5">
+          {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
+          <TagPill
+            label={
+              entry.profession
+                ? t.professions[entry.profession]
+                : t.detail.soulessenceProfessionAll
+            }
+            tone={entry.profession ? 'accent' : 'neutral'}
+          />
+          {uniqueSubstat && (
+            <TagPill
+              label={`${resolveLocalizedText(uniqueSubstat.name, locale)} ${
+                uniqueSubstat.isRatio
+                  ? `${Number((uniqueSubstat.value / 100).toFixed(2))}%`
+                  : uniqueSubstat.value.toLocaleString()
+              }`}
+            />
+          )}
         </div>
       )
     }
@@ -169,9 +216,9 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
             </span>
             {renderBadges()}
           </div>
-          {summary && (
+          {previewText && (
             <p className="mt-1 line-clamp-1 text-xs text-slate-500 dark:text-slate-400">
-              {summary}
+              {previewText}
             </p>
           )}
           {renderDungeonDropPreview()}
@@ -187,7 +234,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
     >
       <div>
         <div className="flex items-start gap-3.5">
-          {renderThumbnail(isCharacter ? 'h-16 w-16' : 'h-12 w-12')}
+          {renderThumbnail(isCharacter ? 'h-16 w-16' : isSoulessence ? 'h-14 w-14' : 'h-12 w-12')}
           <div className="min-w-0 flex-1">
             <div className="mb-2">{renderBadges()}</div>
             <h3 className="text-base font-bold text-slate-900 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
@@ -195,9 +242,9 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
             </h3>
           </div>
         </div>
-        {summary && (
+        {previewText && (
           <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-            {summary}
+            {previewText}
           </p>
         )}
         {renderDungeonDropPreview()}

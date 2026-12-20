@@ -2,13 +2,14 @@ import { ChevronDown, Sparkles } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST } from '@/data'
+import { EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { CharacterEntry, CharacterStatBonus, ItemStack } from '@/types/wiki'
 import { ModuleIcon } from './ModuleIcon'
 import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
 
 const KIBO_BY_ID = new Map(KIBO_LIST.map((item) => [item.id, item]))
+const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
 
@@ -522,23 +523,52 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
             {t.detail.recommendedSoulessences}
           </h3>
           <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-            {soulessences.map((se) => (
-              <div
-                key={se.id}
-                className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-950/40"
-              >
-                <div className="flex min-w-0 items-center gap-2">
-                  <Sparkles className="h-4 w-4 shrink-0 text-celestial-500 dark:text-celestial-400" />
-                  <span className="truncate text-xs font-semibold text-slate-800 dark:text-slate-100">
-                    {resolveLocalizedText(se.name, locale)}
-                  </span>
+            {soulessences.map((se) => {
+              const linked = SOULESSENCE_BY_ID.get(se.id)
+              const iconUrl = linked?.iconUrl ?? se.iconUrl
+              const label = resolveLocalizedText(linked?.name ?? se.name, locale)
+              const cardContent = (
+                <>
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    {iconUrl ? (
+                      <div className="h-9 w-9 shrink-0 overflow-hidden rounded-lg border border-slate-200/80 bg-white/80 dark:border-slate-700/80 dark:bg-slate-900">
+                        <img
+                          src={iconUrl}
+                          alt={label}
+                          loading="lazy"
+                          className="h-full w-full object-cover"
+                        />
+                      </div>
+                    ) : (
+                      <Sparkles className="h-4 w-4 shrink-0 text-celestial-500 dark:text-celestial-400" />
+                    )}
+                    <span className="truncate text-xs font-semibold text-slate-800 transition group-hover:text-celestial-600 dark:text-slate-100 dark:group-hover:text-celestial-300">
+                      {label}
+                    </span>
+                  </div>
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    {se.isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
+                    {se.rarity !== undefined && <RarityBadge rarity={se.rarity} />}
+                  </div>
+                </>
+              )
+              return linked ? (
+                <Link
+                  key={se.id}
+                  to={localePath(`soulessences/${linked.slug}`)}
+                  className="group flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2 transition hover:border-celestial-300 hover:bg-white dark:border-slate-800 dark:bg-slate-950/40 dark:hover:border-celestial-500/50 dark:hover:bg-slate-900/70"
+                >
+                  {cardContent}
+                </Link>
+              ) : (
+                <div
+                  key={se.id}
+                  className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2 dark:border-slate-800 dark:bg-slate-950/40"
+                >
+                  {cardContent}
                 </div>
-                <div className="flex shrink-0 items-center gap-1.5">
-                  {se.isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
-                  {se.rarity !== undefined && <RarityBadge rarity={se.rarity} />}
-                </div>
-              </div>
-            ))}
+              )
+            })}
           </div>
         </section>
       )}
