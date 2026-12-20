@@ -1,12 +1,14 @@
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { EQUIPMENT_LIST, ITEMS_LIST } from '@/data'
+import { CHARACTERS, EQUIPMENT_LIST, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
 import { ElementBadge, RarityBadge, TagPill } from './WikiBadges'
 
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
+const CHARACTER_BY_ID = new Map(CHARACTERS.map((char) => [char.id, char]))
+const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
 
 interface EntryCardProps {
   entry: AnyWikiEntry
@@ -20,6 +22,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
   const to = localePath(`${entry.module}/${entry.slug}`)
   const isCharacter = entry.module === 'characters'
   const isSoulessence = entry.module === 'soulessences'
+  const isGacha = entry.module === 'gacha'
 
   const previewText = (() => {
     if (entry.module === 'soulessences' && entry.skill) {
@@ -37,7 +40,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
     return (
       <div
         className={`shrink-0 overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-          isCharacter || isSoulessence
+          isCharacter || isSoulessence || isGacha
             ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
             : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
         } ${sizeClass}`}
@@ -49,7 +52,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
           className={`h-full w-full ${
             isCharacter
               ? 'object-cover object-top'
-              : isSoulessence
+              : isSoulessence || isGacha
                 ? 'object-cover'
                 : 'object-contain'
           }`}
@@ -160,12 +163,46 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
       )
     }
 
+    if (entry.module === 'gacha') {
+      const mainPity = entry.guarantees.find((g) => g.count >= 30)?.count
+      return (
+        <div className="flex flex-wrap items-center gap-1.5">
+          <TagPill label={t.gachaCategories[entry.category]} tone="accent" />
+          {mainPity !== undefined && (
+            <TagPill label={formatMessage(t.detail.gachaPityCount, { count: mainPity })} />
+          )}
+          {entry.pullLimit !== undefined && (
+            <TagPill
+              label={formatMessage(t.detail.gachaPullLimitValue, { count: entry.pullLimit })}
+            />
+          )}
+        </div>
+      )
+    }
+
     return null
   }
 
   const renderDungeonDropPreview = () => {
     if (entry.module !== 'dungeons' || !entry.featuredDrops || entry.featuredDrops.length === 0) {
-      return null
+      if (entry.module === 'gacha') {
+      const mainPity = entry.guarantees.find((g) => g.count >= 30)?.count
+      return (
+        <div className="flex flex-wrap items-center gap-1.5">
+          <TagPill label={t.gachaCategories[entry.category]} tone="accent" />
+          {mainPity !== undefined && (
+            <TagPill label={formatMessage(t.detail.gachaPityCount, { count: mainPity })} />
+          )}
+          {entry.pullLimit !== undefined && (
+            <TagPill
+              label={formatMessage(t.detail.gachaPullLimitValue, { count: entry.pullLimit })}
+            />
+          )}
+        </div>
+      )
+    }
+
+    return null
     }
     const maxShown = viewMode === 'list' ? 4 : 3
     const shown = entry.featuredDrops.slice(0, maxShown)
@@ -202,6 +239,49 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
     )
   }
 
+  const renderGachaFeaturedPreview = () => {
+    if (entry.module !== 'gacha' || entry.featuredTargets.length === 0) {
+      return null
+    }
+    const maxShown = viewMode === 'list' ? 4 : 3
+    const shown = entry.featuredTargets.slice(0, maxShown)
+    const extra = entry.featuredTargets.length - shown.length
+    return (
+      <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
+        {shown.map((target) => {
+          const linked =
+            target.kind === 'character'
+              ? CHARACTER_BY_ID.get(target.id)
+              : SOULESSENCE_BY_ID.get(target.id)
+          const label = linked ? resolveLocalizedText(linked.name, locale) : target.id
+          return (
+            <span
+              key={target.id}
+              className="inline-flex max-w-[160px] items-center gap-1 rounded-lg border border-slate-200/80 bg-slate-50/90 px-2 py-0.5 text-[11px] text-slate-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-300"
+            >
+              {linked?.iconUrl && (
+                <img
+                  src={linked.iconUrl}
+                  alt={label}
+                  loading="lazy"
+                  className="h-3.5 w-3.5 shrink-0 rounded-sm object-cover object-top"
+                />
+              )}
+              <span className="truncate">
+                ★{target.rarity} {label}
+              </span>
+            </span>
+          )
+        })}
+        {extra > 0 && (
+          <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
+            +{extra}
+          </span>
+        )}
+      </div>
+    )
+  }
+
   if (viewMode === 'list') {
     return (
       <Link
@@ -222,6 +302,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
             </p>
           )}
           {renderDungeonDropPreview()}
+          {renderGachaFeaturedPreview()}
         </div>
       </Link>
     )
@@ -248,6 +329,7 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
           </p>
         )}
         {renderDungeonDropPreview()}
+        {renderGachaFeaturedPreview()}
       </div>
     </Link>
   )

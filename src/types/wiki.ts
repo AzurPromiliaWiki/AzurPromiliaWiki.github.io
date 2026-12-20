@@ -176,6 +176,7 @@ export type WikiModuleKey =
   | 'equipment'
   | 'items'
   | 'dungeons'
+  | 'gacha'
   | 'world'
   | 'mechanics'
   | 'updates'
@@ -505,6 +506,78 @@ export interface SoulessenceEntry extends BaseWikiEntry {
   reading?: SoulessenceReading
 }
 
+export type GachaCategoryKey =
+  | 'limitedCharacter'
+  | 'limitedSoulessence'
+  | 'beginner'
+  | 'standardCharacter'
+  | 'standardSoulessence'
+
+export interface GachaPoolTarget {
+  kind: 'character' | 'soulessence'
+  id: string
+  gameId: number
+  rarity: 3 | 4 | 5
+  isUp?: boolean
+}
+
+export interface GachaGuaranteeRule {
+  id: number
+  count: number
+  isRepeatable: boolean
+  isInheritable: boolean
+  poolTypes: string[]
+  baseProbability?: number
+  description?: LocalizedText
+}
+
+export interface GachaProbabilities {
+  probListId: number
+  ssr: number
+  sr: number
+  r: number
+  upSsrCharacterRatio?: number
+  upSsrSoulessenceRatio?: number
+  nonUpSsrCharacterRatio?: number
+  nonUpSsrSoulessenceRatio?: number
+  upSrCharacterRatio?: number
+  upSrSoulessenceRatio?: number
+  nonUpSrCharacterRatio?: number
+  nonUpSrSoulessenceRatio?: number
+}
+
+export interface GachaMilestoneReward {
+  stage: number
+  count: number
+  isKeyStage?: boolean
+  rewards: ItemStack[]
+}
+
+export interface GachaEntry extends BaseWikiEntry {
+  module: 'gacha'
+  category: GachaCategoryKey
+  gachaTypeId: number
+  typeName: LocalizedText
+  order?: number
+  costItemId?: string
+  pullLimit?: number
+  onlyTenPull?: boolean
+  tenPullDiscount?: number
+  specialRule?: string
+  timelimitId?: number
+  selfChooseThreshold?: number
+  selfChooseLoop?: number
+  selfChooseTargets?: GachaPoolTarget[]
+  selfChooseUpEntry?: boolean
+  selfChooseUpTargets?: GachaPoolTarget[]
+  probabilities?: GachaProbabilities
+  guarantees: GachaGuaranteeRule[]
+  featuredTargets: GachaPoolTarget[]
+  poolTargets: GachaPoolTarget[]
+  stepRewards?: GachaMilestoneReward[]
+  upRewards?: GachaMilestoneReward[]
+}
+
 export interface ArticleEntry extends BaseWikiEntry {
   module: 'world' | 'mechanics' | 'updates'
   sections?: Array<{
@@ -521,4 +594,5 @@ export type AnyWikiEntry =
   | EquipmentEntry
   | ItemEntry
   | DungeonEntry
+  | GachaEntry
   | ArticleEntry

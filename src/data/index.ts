@@ -1,6 +1,7 @@
 import charactersData from './generated/characters.json'
 import dungeonsData from './generated/dungeons.json'
 import equipmentData from './generated/equipment.json'
+import gachaData from './generated/gacha.json'
 import itemsData from './generated/items.json'
 import kiboData from './generated/kibo.json'
 import soulessencesData from './generated/soulessences.json'
@@ -10,6 +11,7 @@ import type {
   CharacterEntry,
   DungeonEntry,
   EquipmentEntry,
+  GachaEntry,
   ItemEntry,
   KiboEntry,
   SoulessenceEntry,
@@ -27,6 +29,7 @@ export const SOULESSENCES_LIST: SoulessenceEntry[] = soulessencesData as Souless
 export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
 export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
 export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
+export const GACHA_LIST: GachaEntry[] = gachaData as GachaEntry[]
 export const WORLD_ARTICLES: ArticleEntry[] = []
 export const MECHANICS_ARTICLES: ArticleEntry[] = []
 export const UPDATE_ARTICLES: ArticleEntry[] = []
@@ -95,6 +98,15 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     supportsDetail: true,
     supportsViewToggle: true,
     entries: DUNGEONS_LIST,
+  },
+  {
+    key: 'gacha',
+    group: 'database',
+    path: 'gacha',
+    dataFile: 'src/data/index.ts → GACHA_LIST',
+    supportsDetail: true,
+    supportsViewToggle: true,
+    entries: GACHA_LIST,
   },
   {
     key: 'world',

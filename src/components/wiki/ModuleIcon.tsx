@@ -7,6 +7,7 @@ import {
   History,
   Home,
   Sparkles,
+  Star,
   Swords,
   Users,
   type LucideProps,
@@ -33,6 +34,8 @@ export function ModuleIcon({ module, ...props }: ModuleIconProps) {
       return <Backpack {...props} />
     case 'dungeons':
       return <Castle {...props} />
+    case 'gacha':
+      return <Star {...props} />
     case 'world':
       return <Compass {...props} />
     case 'mechanics':

@@ -1,0 +1,3476 @@
+[
+  {
+    "id": "gacha-1001",
+    "gameId": 1001,
+    "slug": "gacha-1001",
+    "module": "gacha",
+    "name": {
+      "zh": "桃笺为契",
+      "ja": "桃花の契り"
+    },
+    "summary": {
+      "zh": "弦定观测 · 五星UP：涂山小玉 · 90抽保底",
+      "ja": "星弦の観測 · ★5PU：塗山小玉 · 90回天井"
+    },
+    "category": "limitedCharacter",
+    "gachaTypeId": 1,
+    "typeName": {
+      "zh": "弦定观测",
+      "ja": "星弦の観測"
+    },
+    "order": 1,
+    "costItemId": "item-501001",
+    "timelimitId": 90,
+    "probabilities": {
+      "probListId": 1,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "upSsrCharacterRatio": 50,
+      "nonUpSsrCharacterRatio": 50,
+      "upSrCharacterRatio": 50,
+      "nonUpSrCharacterRatio": 25,
+      "nonUpSrSoulessenceRatio": 25
+    },
+    "guarantees": [
+      {
+        "id": 101,
+        "count": 90,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_hero_SSR"
+        ],
+        "baseProbability": 0.8,
+        "description": {
+          "zh": "90 次观测必定获得",
+          "ja": "90回の観測で必ず獲得"
+        }
+      },
+      {
+        "id": 103,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_hero_SR#2",
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [
+      {
+        "kind": "character",
+        "id": "hero-101010",
+        "gameId": 101010,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4,
+        "isUp": true
+      }
+    ],
+    "poolTargets": [
+      {
+        "kind": "character",
+        "id": "hero-101010",
+        "gameId": 101010,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10121",
+        "gameId": 10121,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "stepRewards": [
+      {
+        "stage": 1,
+        "count": 10,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "count": 20,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 3,
+        "count": 30,
+        "isKeyStage": true,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 4,
+        "count": 40,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "count": 50,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 6,
+        "count": 60,
+        "isKeyStage": true,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "count": 70,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 8,
+        "count": 80,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 9,
+        "count": 90,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 10,
+        "count": 100,
+        "isKeyStage": true,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      }
+    ],
+    "upRewards": [
+      {
+        "stage": 1,
+        "count": 1,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "count": 2,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 3,
+        "count": 3,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101010.png",
+    "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_101010.png",
+    "updatedAt": "game-client-r35381908"
+  },
+  {
+    "id": "gacha-1002",
+    "gameId": 1002,
+    "slug": "gacha-1002",
+    "module": "gacha",
+    "name": {
+      "zh": "胧月绮影",
+      "ja": "焔心を秘めし刀"
+    },
+    "summary": {
+      "zh": "弦定观测 · 五星UP：源千代 · 90抽保底",
+      "ja": "星弦の観測 · ★5PU：源千代 · 90回天井"
+    },
+    "category": "limitedCharacter",
+    "gachaTypeId": 1,
+    "typeName": {
+      "zh": "弦定观测",
+      "ja": "星弦の観測"
+    },
+    "order": 1,
+    "costItemId": "item-501001",
+    "timelimitId": 106,
+    "probabilities": {
+      "probListId": 1,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "upSsrCharacterRatio": 50,
+      "nonUpSsrCharacterRatio": 50,
+      "upSrCharacterRatio": 50,
+      "nonUpSrCharacterRatio": 25,
+      "nonUpSrSoulessenceRatio": 25
+    },
+    "guarantees": [
+      {
+        "id": 101,
+        "count": 90,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_hero_SSR"
+        ],
+        "baseProbability": 0.8,
+        "description": {
+          "zh": "90 次观测必定获得",
+          "ja": "90回の観測で必ず獲得"
+        }
+      },
+      {
+        "id": 103,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_hero_SR#2",
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [
+      {
+        "kind": "character",
+        "id": "hero-104001",
+        "gameId": 104001,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4,
+        "isUp": true
+      }
+    ],
+    "poolTargets": [
+      {
+        "kind": "character",
+        "id": "hero-104001",
+        "gameId": 104001,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10086",
+        "gameId": 10086,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "stepRewards": [
+      {
+        "stage": 1,
+        "count": 10,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "count": 20,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 3,
+        "count": 30,
+        "isKeyStage": true,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 4,
+        "count": 40,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "count": 50,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 6,
+        "count": 60,
+        "isKeyStage": true,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "count": 70,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 8,
+        "count": 80,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 9,
+        "count": 90,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 10,
+        "count": 100,
+        "isKeyStage": true,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      }
+    ],
+    "upRewards": [
+      {
+        "stage": 1,
+        "count": 1,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "count": 2,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "stage": 3,
+        "count": 3,
+        "rewards": [
+          {
+            "itemId": "currency-1",
+            "amount": 150
+          }
+        ]
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_104001.png",
+    "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_104001.png",
+    "updatedAt": "game-client-r35381908"
+  },
+  {
+    "id": "gacha-2001",
+    "gameId": 2001,
+    "slug": "gacha-2001",
+    "module": "gacha",
+    "name": {
+      "zh": "绯影入怀",
+      "ja": "花霞を胸に"
+    },
+    "summary": {
+      "zh": "羁点观测 · 五星UP：花之舞 · 80抽保底",
+      "ja": "絆心の観測 · ★5PU：花ノ舞 · 80回天井"
+    },
+    "category": "limitedSoulessence",
+    "gachaTypeId": 2,
+    "typeName": {
+      "zh": "羁点观测",
+      "ja": "絆心の観測"
+    },
+    "order": 2,
+    "costItemId": "item-501002",
+    "timelimitId": 91,
+    "probabilities": {
+      "probListId": 2,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "upSsrSoulessenceRatio": 50,
+      "nonUpSsrSoulessenceRatio": 50,
+      "upSrSoulessenceRatio": 50,
+      "nonUpSrCharacterRatio": 25,
+      "nonUpSrSoulessenceRatio": 25
+    },
+    "guarantees": [
+      {
+        "id": 201,
+        "count": 80,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_soulessence_SSR"
+        ],
+        "baseProbability": 1.2,
+        "description": {
+          "zh": "80 次观测必定获得",
+          "ja": "80回の観測で必ず獲得"
+        }
+      },
+      {
+        "id": 203,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_soulessence_SR#2",
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10122",
+        "gameId": 10122,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10121",
+        "gameId": 10121,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4,
+        "isUp": true
+      }
+    ],
+    "poolTargets": [
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10122",
+        "gameId": 10122,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10121",
+        "gameId": 10121,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101010_122.png",
+    "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_101010_122.png",
+    "updatedAt": "game-client-r35381908"
+  },
+  {
+    "id": "gacha-2002",
+    "gameId": 2002,
+    "slug": "gacha-2002",
+    "module": "gacha",
+    "name": {
+      "zh": "一刃入鞘",
+      "ja": "孤剣は鞘へ"
+    },
+    "summary": {
+      "zh": "羁点观测 · 五星UP：斩尽妖影 · 80抽保底",
+      "ja": "絆心の観測 · ★5PU：妖影斬り · 80回天井"
+    },
+    "category": "limitedSoulessence",
+    "gachaTypeId": 2,
+    "typeName": {
+      "zh": "羁点观测",
+      "ja": "絆心の観測"
+    },
+    "order": 2,
+    "costItemId": "item-501002",
+    "timelimitId": 107,
+    "probabilities": {
+      "probListId": 2,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "upSsrSoulessenceRatio": 50,
+      "nonUpSsrSoulessenceRatio": 50,
+      "upSrSoulessenceRatio": 50,
+      "nonUpSrCharacterRatio": 25,
+      "nonUpSrSoulessenceRatio": 25
+    },
+    "guarantees": [
+      {
+        "id": 201,
+        "count": 80,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_soulessence_SSR"
+        ],
+        "baseProbability": 1.2,
+        "description": {
+          "zh": "80 次观测必定获得",
+          "ja": "80回の観測で必ず獲得"
+        }
+      },
+      {
+        "id": 203,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "UP_soulessence_SR#2",
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10164",
+        "gameId": 10164,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10086",
+        "gameId": 10086,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4,
+        "isUp": true
+      }
+    ],
+    "poolTargets": [
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10164",
+        "gameId": 10164,
+        "rarity": 5,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10086",
+        "gameId": 10086,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4,
+        "isUp": true
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_164.png",
+    "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_104001_164.png",
+    "updatedAt": "game-client-r35381908"
+  },
+  {
+    "id": "gacha-8001",
+    "gameId": 8001,
+    "slug": "gacha-8001",
+    "module": "gacha",
+    "name": {
+      "zh": "始源观测",
+      "ja": "始源の観測"
+    },
+    "summary": {
+      "zh": "新手观测 · 30抽保底",
+      "ja": "始源の観測 · 30回天井"
+    },
+    "category": "beginner",
+    "gachaTypeId": 8,
+    "typeName": {
+      "zh": "新手观测",
+      "ja": "始源の観測"
+    },
+    "order": 8,
+    "costItemId": "item-501000",
+    "pullLimit": 30,
+    "onlyTenPull": true,
+    "tenPullDiscount": 8,
+    "timelimitId": 92,
+    "probabilities": {
+      "probListId": 8,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "nonUpSsrCharacterRatio": 100,
+      "nonUpSrCharacterRatio": 50,
+      "nonUpSrSoulessenceRatio": 50
+    },
+    "guarantees": [
+      {
+        "id": 801,
+        "count": 30,
+        "isRepeatable": false,
+        "isInheritable": false,
+        "poolTypes": [
+          "hero_SSR"
+        ],
+        "description": {
+          "zh": "30 次观测必定获得五星角色",
+          "ja": "30回の観測で★5キャラクターを必ず獲得"
+        }
+      },
+      {
+        "id": 803,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [],
+    "poolTargets": [
+      {
+        "kind": "character",
+        "id": "hero-107002",
+        "gameId": 107002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-109001",
+        "gameId": 109001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-111001",
+        "gameId": 111001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-108002",
+        "gameId": 108002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-109002",
+        "gameId": 109002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-107003",
+        "gameId": 107003,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-103002",
+        "gameId": 103002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-101014",
+        "gameId": 101014,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-112001",
+        "gameId": 112001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
+    "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
+    "updatedAt": "game-client-r35381908"
+  },
+  {
+    "id": "gacha-9001",
+    "gameId": 9001,
+    "slug": "gacha-9001",
+    "module": "gacha",
+    "name": {
+      "zh": "恒常观测",
+      "ja": "恒常観測"
+    },
+    "summary": {
+      "zh": "角色常驻 · 90抽保底",
+      "ja": "恒常観測 · 90回天井"
+    },
+    "category": "standardCharacter",
+    "gachaTypeId": 9,
+    "typeName": {
+      "zh": "角色常驻",
+      "ja": "恒常観測"
+    },
+    "order": 9,
+    "costItemId": "item-501000",
+    "specialRule": "FIRST_FREE",
+    "timelimitId": 93,
+    "selfChooseThreshold": 50,
+    "selfChooseLoop": 200,
+    "selfChooseTargets": [
+      {
+        "kind": "character",
+        "id": "hero-107002",
+        "gameId": 107002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-109001",
+        "gameId": 109001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-111001",
+        "gameId": 111001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-108002",
+        "gameId": 108002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-109002",
+        "gameId": 109002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-107003",
+        "gameId": 107003,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-103002",
+        "gameId": 103002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-101014",
+        "gameId": 101014,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-112001",
+        "gameId": 112001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-101008",
+        "gameId": 101008,
+        "rarity": 5
+      }
+    ],
+    "probabilities": {
+      "probListId": 9,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "nonUpSsrCharacterRatio": 50,
+      "nonUpSsrSoulessenceRatio": 50,
+      "nonUpSrCharacterRatio": 50,
+      "nonUpSrSoulessenceRatio": 50
+    },
+    "guarantees": [
+      {
+        "id": 900,
+        "count": 1,
+        "isRepeatable": false,
+        "isInheritable": false,
+        "poolTypes": [
+          "aim"
+        ]
+      },
+      {
+        "id": 901,
+        "count": 90,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "hero_SSR"
+        ],
+        "baseProbability": 0.8,
+        "description": {
+          "zh": "90 次观测必定获得五星角色",
+          "ja": "90回の観測で★5キャラクターを必ず獲得"
+        }
+      },
+      {
+        "id": 903,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [],
+    "poolTargets": [
+      {
+        "kind": "character",
+        "id": "hero-107002",
+        "gameId": 107002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-109001",
+        "gameId": 109001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-111001",
+        "gameId": 111001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-108002",
+        "gameId": 108002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-109002",
+        "gameId": 109002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-107003",
+        "gameId": 107003,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-103002",
+        "gameId": 103002,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-101014",
+        "gameId": 101014,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-112001",
+        "gameId": 112001,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-101008",
+        "gameId": 101008,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
+    "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
+    "updatedAt": "game-client-r35381908"
+  },
+  {
+    "id": "gacha-10001",
+    "gameId": 10001,
+    "slug": "gacha-10001",
+    "module": "gacha",
+    "name": {
+      "zh": "恒序观测",
+      "ja": "恒序観測"
+    },
+    "summary": {
+      "zh": "灵子常驻 · 80抽保底",
+      "ja": "恒序観測 · 80回天井"
+    },
+    "category": "standardSoulessence",
+    "gachaTypeId": 10,
+    "typeName": {
+      "zh": "灵子常驻",
+      "ja": "恒序観測"
+    },
+    "order": 10,
+    "costItemId": "item-501000",
+    "timelimitId": 94,
+    "selfChooseUpEntry": true,
+    "selfChooseUpTargets": [
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10032",
+        "gameId": 10032,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10037",
+        "gameId": 10037,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10071",
+        "gameId": 10071,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10076",
+        "gameId": 10076,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10083",
+        "gameId": 10083,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10146",
+        "gameId": 10146,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10147",
+        "gameId": 10147,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10154",
+        "gameId": 10154,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10255",
+        "gameId": 10255,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10021",
+        "gameId": 10021,
+        "rarity": 5
+      }
+    ],
+    "probabilities": {
+      "probListId": 9,
+      "ssr": 1,
+      "sr": 5,
+      "r": 94,
+      "nonUpSsrCharacterRatio": 50,
+      "nonUpSsrSoulessenceRatio": 50,
+      "nonUpSrCharacterRatio": 50,
+      "nonUpSrSoulessenceRatio": 50
+    },
+    "guarantees": [
+      {
+        "id": 1001,
+        "count": 80,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "soulessence_SSR"
+        ],
+        "baseProbability": 1.2,
+        "description": {
+          "zh": "80 次观测必定获得选定五星灵子",
+          "ja": "80回の観測で選択した★5アニマを必ず獲得"
+        }
+      },
+      {
+        "id": 1003,
+        "count": 10,
+        "isRepeatable": true,
+        "isInheritable": true,
+        "poolTypes": [
+          "hero_SR#1",
+          "soulessence_SR#1"
+        ],
+        "baseProbability": 6,
+        "description": {
+          "zh": "10 次观测必定获得四星及以上内容",
+          "ja": "10回の観測で★4以上を必ず獲得"
+        }
+      }
+    ],
+    "featuredTargets": [],
+    "poolTargets": [
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10146",
+        "gameId": 10146,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10037",
+        "gameId": 10037,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10076",
+        "gameId": 10076,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10032",
+        "gameId": 10032,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10071",
+        "gameId": 10071,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10147",
+        "gameId": 10147,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10154",
+        "gameId": 10154,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10083",
+        "gameId": 10083,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10255",
+        "gameId": 10255,
+        "rarity": 5
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10021",
+        "gameId": 10021,
+        "rarity": 5
+      },
+      {
+        "kind": "character",
+        "id": "hero-199003",
+        "gameId": 199003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108001",
+        "gameId": 108001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-107001",
+        "gameId": 107001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101003",
+        "gameId": 101003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-102001",
+        "gameId": 102001,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108003",
+        "gameId": 108003,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-101007",
+        "gameId": 101007,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-108005",
+        "gameId": 108005,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-199008",
+        "gameId": 199008,
+        "rarity": 4
+      },
+      {
+        "kind": "character",
+        "id": "hero-112002",
+        "gameId": 112002,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10200",
+        "gameId": 10200,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10175",
+        "gameId": 10175,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10132",
+        "gameId": 10132,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10078",
+        "gameId": 10078,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10101",
+        "gameId": 10101,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10107",
+        "gameId": 10107,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10094",
+        "gameId": 10094,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10008",
+        "gameId": 10008,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10155",
+        "gameId": 10155,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10120",
+        "gameId": 10120,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10130",
+        "gameId": 10130,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10248",
+        "gameId": 10248,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10001",
+        "gameId": 10001,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10044",
+        "gameId": 10044,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10084",
+        "gameId": 10084,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10149",
+        "gameId": 10149,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10095",
+        "gameId": 10095,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10018",
+        "gameId": 10018,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10011",
+        "gameId": 10011,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10170",
+        "gameId": 10170,
+        "rarity": 4
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10066",
+        "gameId": 10066,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10067",
+        "gameId": 10067,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10014",
+        "gameId": 10014,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10034",
+        "gameId": 10034,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10059",
+        "gameId": 10059,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10060",
+        "gameId": 10060,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10062",
+        "gameId": 10062,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10063",
+        "gameId": 10063,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10047",
+        "gameId": 10047,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10048",
+        "gameId": 10048,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10050",
+        "gameId": 10050,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10052",
+        "gameId": 10052,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10055",
+        "gameId": 10055,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10056",
+        "gameId": 10056,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10057",
+        "gameId": 10057,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10058",
+        "gameId": 10058,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10068",
+        "gameId": 10068,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10069",
+        "gameId": 10069,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10070",
+        "gameId": 10070,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10073",
+        "gameId": 10073,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10074",
+        "gameId": 10074,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10015",
+        "gameId": 10015,
+        "rarity": 3
+      },
+      {
+        "kind": "soulessence",
+        "id": "soulessence-10061",
+        "gameId": 10061,
+        "rarity": 3
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107002_146.png",
+    "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_107002_146.png",
+    "updatedAt": "game-client-r35381908"
+  }
+]
