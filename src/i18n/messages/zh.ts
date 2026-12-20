@@ -126,8 +126,6 @@ export const zh = {
     homesteadRole: '家园工种',
     slot: '部位',
     category: '分类',
-    viewGrid: '卡片视图',
-    viewList: '列表视图',
     totalItems: '共 {count} 条记录',
     loadMore: '加载更多（剩余 {remaining} 条）',
   },

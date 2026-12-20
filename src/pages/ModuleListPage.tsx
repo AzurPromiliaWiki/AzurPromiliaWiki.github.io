@@ -1,8 +1,8 @@
-import { Box, Button, Divider, List, Paper } from '@mui/material'
-import { Fragment, useMemo, useState } from 'react'
+import { Button } from 'material/react'
+import { useMemo, useState } from 'react'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
-import { FilterBar, type FilterControl, type ViewMode } from '@/components/wiki/FilterBar'
+import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
@@ -32,7 +32,6 @@ interface ModuleListPageProps {
 function ModuleListContent({ module }: ModuleListPageProps) {
   const { locale, t } = useI18n()
   const [query, setQuery] = useState('')
-  const [viewMode, setViewMode] = useState<ViewMode>('grid')
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
 
   // Module-specific filter states
@@ -452,49 +451,24 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         filters={filters}
         hasActiveFilters={hasActiveFilters}
         onResetFilters={resetFilters}
-        supportsViewToggle={definition.supportsViewToggle}
-        viewMode={viewMode}
-        onViewModeChange={setViewMode}
       />
 
       {filteredEntries.length === 0 ? (
         <EmptyContentState dataFile={definition.dataFile} />
       ) : (
         <>
-          {viewMode === 'grid' ? (
-            <Box
-              sx={{
-                display: 'grid',
-                gap: 2,
-                gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' },
-              }}
-            >
-              {displayedEntries.map((entry) => (
-                <EntryCard key={entry.id} entry={entry} viewMode="grid" />
-              ))}
-            </Box>
-          ) : (
-            <Paper variant="outlined" sx={{ overflow: 'hidden' }}>
-              <List disablePadding>
-                {displayedEntries.map((entry, idx) => (
-                  <Fragment key={entry.id}>
-                    {idx > 0 && <Divider />}
-                    <EntryCard entry={entry} viewMode="list" />
-                  </Fragment>
-                ))}
-              </List>
-            </Paper>
-          )}
+          <div className="list-surface">
+            {displayedEntries.map((entry) => (
+              <EntryCard key={entry.id} entry={entry} />
+            ))}
+          </div>
 
           {remaining > 0 && (
-            <Box sx={{ mt: 3, textAlign: 'center' }}>
-              <Button
-                variant="outlined"
-                onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
-              >
+            <div style={{ marginTop: 24, textAlign: 'center' }}>
+              <Button variant="outlined" onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}>
                 {formatMessage(t.filters.loadMore, { remaining })}
               </Button>
-            </Box>
+            </div>
           )}
         </>
       )}

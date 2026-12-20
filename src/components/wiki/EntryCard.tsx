@@ -1,15 +1,4 @@
-import {
-  Avatar,
-  Box,
-  Card,
-  CardActionArea,
-  CardContent,
-  Chip,
-  ListItemButton,
-  Stack,
-  Typography,
-} from '@mui/material'
-import { Link as RouterLink } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, EQUIPMENT_LIST, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
@@ -23,10 +12,9 @@ const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
 
 interface EntryCardProps {
   entry: AnyWikiEntry
-  viewMode: 'grid' | 'list'
 }
 
-export function EntryCard({ entry, viewMode }: EntryCardProps) {
+export function EntryCard({ entry }: EntryCardProps) {
   const { locale, t, localePath } = useI18n()
   const title = resolveLocalizedText(entry.name, locale)
   const summary = resolveLocalizedText(entry.summary, locale)
@@ -48,58 +36,42 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
 
   const renderThumbnail = (size: number) => {
     if (!entry.iconUrl) return null
+    const cover = isCharacter || isSoulessence || isGacha
     return (
-      <Box
-        sx={{
-          width: size,
-          height: size,
-          flexShrink: 0,
-          overflow: 'hidden',
-          borderRadius: 1.5,
-          border: 1,
-          borderColor: 'divider',
-          bgcolor: 'action.hover',
-          p: isCharacter || isSoulessence || isGacha ? 0 : 0.75,
-        }}
-      >
-        <Box
-          component="img"
+      <div className="thumb" style={{ width: size, height: size, padding: cover ? 0 : 6 }}>
+        <img
           src={entry.iconUrl}
           alt={title}
           loading="lazy"
-          sx={{
-            width: '100%',
-            height: '100%',
-            display: 'block',
-            objectFit: isCharacter || isSoulessence || isGacha ? 'cover' : 'contain',
+          style={{
+            objectFit: cover ? 'cover' : 'contain',
             objectPosition: isCharacter ? 'top' : 'center',
           }}
         />
-      </Box>
+      </div>
     )
   }
 
   const renderBadges = () => {
     if (entry.module === 'characters') {
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           {entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
           {entry.profession && <TagPill label={t.professions[entry.profession]} tone="accent" />}
           {entry.weaponType && <TagPill label={t.weaponTypes[entry.weaponType]} />}
           {entry.faction && <TagPill label={resolveLocalizedText(entry.faction, locale)} />}
-        </Stack>
+        </div>
       )
     }
 
     if (entry.module === 'kibo') {
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           {entry.codexNumber !== undefined && (
-            <Typography variant="caption" color="text.secondary" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
-              #{String(entry.codexNumber).padStart(3, '0')}
-              {entry.codexSuffix ?? ''}
-            </Typography>
+            <span className="mono muted" style={{ fontSize: 11, fontWeight: 600 }}>
+              #{String(entry.codexNumber).padStart(3, '0')}{entry.codexSuffix ?? ''}
+            </span>
           )}
           {entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
           {entry.stage && <TagPill label={t.kiboStages[entry.stage]} tone="accent" />}
@@ -107,24 +79,19 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
           {entry.homesteadRoles?.slice(0, 2).map((role) => (
             <TagPill key={role} label={t.homesteadRoles[role]} />
           ))}
-        </Stack>
+        </div>
       )
     }
 
     if (entry.module === 'soulessences') {
-      const maxStatPoint = entry.stats?.[entry.stats.length - 1]
-      const uniqueSubstat = maxStatPoint?.bonuses.find(
+      const uniqueSubstat = entry.stats?.[entry.stats.length - 1]?.bonuses.find(
         (b) => b.attrId !== 1 && b.attrId !== 3 && b.attrId !== 5,
       )
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           <TagPill
-            label={
-              entry.profession
-                ? t.professions[entry.profession]
-                : t.detail.soulessenceProfessionAll
-            }
+            label={entry.profession ? t.professions[entry.profession] : t.detail.soulessenceProfessionAll}
             tone={entry.profession ? 'accent' : 'neutral'}
           />
           {uniqueSubstat && (
@@ -136,28 +103,28 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
               }`}
             />
           )}
-        </Stack>
+        </div>
       )
     }
 
     if (entry.module === 'equipment') {
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           {entry.slot && <TagPill label={t.equipmentSlots[entry.slot]} tone="accent" />}
           {entry.quality && <TagPill label={t.equipmentQualities[entry.quality]} />}
           {entry.setName && <TagPill label={resolveLocalizedText(entry.setName, locale)} />}
-        </Stack>
+        </div>
       )
     }
 
     if (entry.module === 'items') {
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           {entry.rarity !== undefined && <RarityBadge rarity={entry.rarity} />}
           {entry.category && <TagPill label={t.itemCategories[entry.category]} tone="accent" />}
           {entry.sourceTable === 'currency' && <TagPill label={t.itemSourceTables.currency} />}
-        </Stack>
+        </div>
       )
     }
 
@@ -169,163 +136,90 @@ export function EntryCard({ entry, viewMode }: EntryCardProps) {
             : `Lv.${entry.minLevel}`
           : undefined
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           <TagPill label={t.dungeonCategories[entry.category]} tone="accent" />
           {levelText && <TagPill label={levelText} />}
-          <TagPill
-            label={formatMessage(t.detail.stageCountUnit, { count: entry.stages.length })}
-          />
-        </Stack>
+          <TagPill label={formatMessage(t.detail.stageCountUnit, { count: entry.stages.length })} />
+        </div>
       )
     }
 
     if (entry.module === 'gacha') {
       const mainPity = entry.guarantees.find((g) => g.count >= 30)?.count
       return (
-        <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
+        <div className="row" style={{ gap: 6 }}>
           <TagPill label={t.gachaCategories[entry.category]} tone="accent" />
           {mainPity !== undefined && (
             <TagPill label={formatMessage(t.detail.gachaPityCount, { count: mainPity })} />
           )}
           {entry.pullLimit !== undefined && (
-            <TagPill
-              label={formatMessage(t.detail.gachaPullLimitValue, { count: entry.pullLimit })}
-            />
+            <TagPill label={formatMessage(t.detail.gachaPullLimitValue, { count: entry.pullLimit })} />
           )}
-        </Stack>
+        </div>
       )
     }
 
     return null
   }
 
-  const renderDungeonDropPreview = () => {
-    if (entry.module !== 'dungeons' || !entry.featuredDrops || entry.featuredDrops.length === 0) {
-      return null
+  const renderExtraPreview = () => {
+    const maxShown = 4
+    if (entry.module === 'dungeons' && entry.featuredDrops?.length) {
+      const shown = entry.featuredDrops.slice(0, maxShown)
+      const extra = entry.featuredDrops.length - shown.length
+      return (
+        <div className="row" style={{ gap: 6, marginTop: 8 }}>
+          {shown.map((drop) => {
+            const linked = drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
+            const label = linked ? resolveLocalizedText(linked.name, locale) : drop.refId
+            return (
+              <span key={`${drop.kind}:${drop.refId}`} className="md-pill" style={{ maxWidth: 160 }}>
+                {linked?.iconUrl && <img src={linked.iconUrl} alt={label} loading="lazy" style={{ width: 14, height: 14, objectFit: 'contain' }} />}
+                <span className="truncate">{label}</span>
+              </span>
+            )
+          })}
+          {extra > 0 && <span className="muted" style={{ fontSize: 11 }}>+{extra}</span>}
+        </div>
+      )
     }
-    const maxShown = viewMode === 'list' ? 4 : 3
-    const shown = entry.featuredDrops.slice(0, maxShown)
-    const extra = entry.featuredDrops.length - shown.length
-    return (
-      <Stack direction="row" spacing={0.75} useFlexGap  sx={{ mt: 1.25 , flexWrap: 'wrap', alignItems: 'center' }}>
-        {shown.map((drop) => {
-          const linked =
-            drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
-          const label = linked ? resolveLocalizedText(linked.name, locale) : drop.refId
-          return (
-            <Chip
-              key={`${drop.kind}:${drop.refId}`}
-              size="small"
-              variant="outlined"
-              avatar={linked?.iconUrl ? <Avatar src={linked.iconUrl} alt={label} /> : undefined}
-              label={label}
-              sx={{ maxWidth: 160 }}
-            />
-          )
-        })}
-        {extra > 0 && (
-          <Typography variant="caption" color="text.secondary">
-            +{extra}
-          </Typography>
-        )}
-      </Stack>
-    )
-  }
-
-  const renderGachaFeaturedPreview = () => {
-    if (entry.module !== 'gacha' || entry.featuredTargets.length === 0) {
-      return null
+    if (entry.module === 'gacha' && entry.featuredTargets.length > 0) {
+      const shown = entry.featuredTargets.slice(0, maxShown)
+      const extra = entry.featuredTargets.length - shown.length
+      return (
+        <div className="row" style={{ gap: 6, marginTop: 8 }}>
+          {shown.map((target) => {
+            const linked = target.kind === 'character' ? CHARACTER_BY_ID.get(target.id) : SOULESSENCE_BY_ID.get(target.id)
+            const label = linked ? resolveLocalizedText(linked.name, locale) : target.id
+            return (
+              <span key={target.id} className="md-pill" style={{ maxWidth: 160 }}>
+                {linked?.iconUrl && <img src={linked.iconUrl} alt={label} loading="lazy" style={{ width: 14, height: 14, objectFit: 'cover', borderRadius: 3 }} />}
+                <span className="truncate">★{target.rarity} {label}</span>
+              </span>
+            )
+          })}
+          {extra > 0 && <span className="muted" style={{ fontSize: 11 }}>+{extra}</span>}
+        </div>
+      )
     }
-    const maxShown = viewMode === 'list' ? 4 : 3
-    const shown = entry.featuredTargets.slice(0, maxShown)
-    const extra = entry.featuredTargets.length - shown.length
-    return (
-      <Stack direction="row" spacing={0.75} useFlexGap  sx={{ mt: 1.25 , flexWrap: 'wrap', alignItems: 'center' }}>
-        {shown.map((target) => {
-          const linked =
-            target.kind === 'character'
-              ? CHARACTER_BY_ID.get(target.id)
-              : SOULESSENCE_BY_ID.get(target.id)
-          const label = linked ? resolveLocalizedText(linked.name, locale) : target.id
-          return (
-            <Chip
-              key={target.id}
-              size="small"
-              variant="outlined"
-              avatar={linked?.iconUrl ? <Avatar src={linked.iconUrl} alt={label} /> : undefined}
-              label={`★${target.rarity} ${label}`}
-              sx={{ maxWidth: 160 }}
-            />
-          )
-        })}
-        {extra > 0 && (
-          <Typography variant="caption" color="text.secondary">
-            +{extra}
-          </Typography>
-        )}
-      </Stack>
-    )
-  }
-
-  if (viewMode === 'list') {
-    return (
-      <ListItemButton component={RouterLink} to={to} sx={{ py: 1.5, px: 2.5, gap: 2 }}>
-        {renderThumbnail(44)}
-        <Box sx={{ minWidth: 0, flex: 1 }}>
-          <Stack direction="row" spacing={1} useFlexGap  sx={{ flexWrap: 'wrap', alignItems: 'center' }}>
-            <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
-              {title}
-            </Typography>
-            {renderBadges()}
-          </Stack>
-          {previewText && (
-            <Typography variant="caption" color="text.secondary" noWrap  sx={{ mt: 0.5 , display: 'block' }}>
-              {previewText}
-            </Typography>
-          )}
-          {renderDungeonDropPreview()}
-          {renderGachaFeaturedPreview()}
-        </Box>
-      </ListItemButton>
-    )
+    return null
   }
 
   return (
-    <Card variant="outlined" sx={{ height: '100%', display: 'flex', flexDirection: 'column' }}>
-      <CardActionArea
-        component={RouterLink}
-        to={to}
-        sx={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'stretch', justifyContent: 'flex-start' }}
-      >
-        <CardContent sx={{ width: '100%' }}>
-          <Stack direction="row" spacing={1.75} sx={{ alignItems: 'flex-start' }}>
-            {renderThumbnail(isCharacter ? 64 : isSoulessence ? 56 : 48)}
-            <Box sx={{ minWidth: 0, flex: 1 }}>
-              <Box sx={{ mb: 1 }}>{renderBadges()}</Box>
-              <Typography variant="subtitle1" noWrap sx={{ fontWeight: 700 }}>
-                {title}
-              </Typography>
-            </Box>
-          </Stack>
-          {previewText && (
-            <Typography
-              variant="body2"
-              color="text.secondary"
-              sx={{
-                mt: 1.25,
-                display: '-webkit-box',
-                WebkitLineClamp: 2,
-                WebkitBoxOrient: 'vertical',
-                overflow: 'hidden',
-              }}
-            >
-              {previewText}
-            </Typography>
-          )}
-          {renderDungeonDropPreview()}
-          {renderGachaFeaturedPreview()}
-        </CardContent>
-      </CardActionArea>
-    </Card>
+    <Link to={to} className="list-row">
+      {renderThumbnail(44)}
+      <div style={{ minWidth: 0, flex: 1 }}>
+        <div className="row" style={{ gap: 8 }}>
+          <strong style={{ fontSize: 14 }}>{title}</strong>
+          {renderBadges()}
+        </div>
+        {previewText && (
+          <p className="muted truncate" style={{ fontSize: 12, marginTop: 4 }}>
+            {previewText}
+          </p>
+        )}
+        {renderExtraPreview()}
+      </div>
+    </Link>
   )
 }

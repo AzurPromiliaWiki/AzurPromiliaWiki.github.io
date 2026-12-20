@@ -1,35 +1,30 @@
-import { Avatar, Button, Paper, Stack, Typography } from '@mui/material'
 import { ArrowLeft, Compass } from 'lucide-react'
-import { Link as RouterLink } from 'react-router-dom'
+import { Button } from 'material/react'
+import { useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 
 export function NotFoundPage() {
   const { t, localePath } = useI18n()
+  const navigate = useNavigate()
 
   return (
-    <Paper variant="outlined" sx={{ px: 3, py: 10, textAlign: 'center' }}>
-      <Stack spacing={2} sx={{ alignItems: 'center' }}>
-        <Avatar sx={{ width: 64, height: 64, bgcolor: 'primary.main' }}>
-          <Compass size={32} />
-        </Avatar>
-        <Typography variant="overline" color="primary.main" sx={{ fontFamily: 'monospace', fontWeight: 700 }}>
-          {t.notFound.code}
-        </Typography>
-        <Typography variant="h4" sx={{ fontWeight: 700 }}>
-          {t.notFound.title}
-        </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ maxWidth: 440 }}>
-          {t.notFound.description}
-        </Typography>
-        <Button
-          component={RouterLink}
-          to={localePath()}
-          variant="contained"
-          startIcon={<ArrowLeft size={16} />}
-        >
-          {t.notFound.backHome}
-        </Button>
-      </Stack>
-    </Paper>
+    <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '72px 16px' }}>
+      <span className="icon-box" style={{ width: 64, height: 64 }}>
+        <Compass size={32} />
+      </span>
+      <span className="mono primary-text" style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.1em' }}>
+        {t.notFound.code}
+      </span>
+      <h1 style={{ fontSize: 28 }}>{t.notFound.title}</h1>
+      <p className="muted" style={{ fontSize: 14, maxWidth: 440 }}>
+        {t.notFound.description}
+      </p>
+      <Button variant="filled" onClick={() => navigate(localePath())}>
+        <span className="row-nowrap" style={{ gap: 8 }}>
+          <ArrowLeft size={16} />
+          <span>{t.notFound.backHome}</span>
+        </span>
+      </Button>
+    </div>
   )
 }

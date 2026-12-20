@@ -1,24 +1,12 @@
-import {
-  Box,
-  Button,
-  Chip,
-  Divider,
-  Drawer,
-  IconButton,
-  List,
-  ListItemButton,
-  ListItemIcon,
-  ListItemText,
-  ListSubheader,
-  Toolbar,
-  Tooltip,
-  Typography,
-} from '@mui/material'
-import { PanelLeftClose, PanelLeftOpen, X } from 'lucide-react'
-import { Link as RouterLink, useLocation } from 'react-router-dom'
-import { ModuleIcon } from '@/components/wiki/ModuleIcon'
+import { PanelLeftClose } from 'lucide-react'
+import { Button, Divider, IconButton, NavigationDrawer, NavigationDrawerItem } from 'material/react'
+import { NavLink, useLocation, useNavigate } from 'react-router-dom'
+import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
 import { WIKI_MODULES } from '@/data'
+
+const EXPAND_SVG =
+  '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><polyline points="14 9 17 12 14 15"/></svg>'
 
 interface SidebarProps {
   collapsed: boolean
@@ -26,9 +14,6 @@ interface SidebarProps {
   mobileOpen: boolean
   onCloseMobile: () => void
 }
-
-const EXPANDED_WIDTH = 256
-const COLLAPSED_WIDTH = 72
 
 export function Sidebar({
   collapsed,
@@ -38,192 +23,115 @@ export function Sidebar({
 }: SidebarProps) {
   const { t, localePath } = useI18n()
   const { pathname } = useLocation()
+  const navigate = useNavigate()
 
   const databaseModules = WIKI_MODULES.filter((m) => m.group === 'database')
   const worldModules = WIKI_MODULES.filter((m) => m.group === 'world')
 
-  const isRouteActive = (targetPath: string, end = false) => {
-    const normalizedCurrent = pathname.replace(/\/+$/, '')
-    const normalizedTarget = targetPath.replace(/\/+$/, '')
-    if (end) return normalizedCurrent === normalizedTarget
-    return (
-      normalizedCurrent === normalizedTarget ||
-      normalizedCurrent.startsWith(`${normalizedTarget}/`)
-    )
-  }
+  const activeValue =
+    WIKI_MODULES.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
 
-  const renderNavContent = (isCompact: boolean, onNavigate?: () => void) => (
-    <Box sx={{ flex: 1, overflowY: 'auto', py: 1 }}>
-      <List
-        dense
-        subheader={
-          !isCompact ? (
-            <ListSubheader component="div" disableSticky>
-              {t.nav.groups.overview}
-            </ListSubheader>
-          ) : undefined
-        }
-      >
-        <Tooltip title={isCompact ? t.nav.home : ''} placement="right">
-          <ListItemButton
-            component={RouterLink}
-            to={localePath()}
-            selected={isRouteActive(localePath(), true)}
-            onClick={onNavigate}
-            sx={{ justifyContent: isCompact ? 'center' : 'flex-start' }}
-          >
-            <ListItemIcon sx={{ minWidth: isCompact ? 0 : 36 }}>
-              <ModuleIcon module="home" size={18} />
-            </ListItemIcon>
-            {!isCompact && <ListItemText primary={t.nav.home} />}
-          </ListItemButton>
-        </Tooltip>
-      </List>
-
-      <Divider sx={{ my: 0.5 }} />
-
-      <List
-        dense
-        subheader={
-          !isCompact ? (
-            <ListSubheader component="div" disableSticky>
-              {t.nav.groups.database}
-            </ListSubheader>
-          ) : undefined
-        }
-      >
-        {databaseModules.map((mod) => {
-          const to = localePath(mod.path)
-          return (
-            <Tooltip key={mod.key} title={isCompact ? t.nav[mod.key] : ''} placement="right">
-              <ListItemButton
-                component={RouterLink}
-                to={to}
-                selected={isRouteActive(to)}
-                onClick={onNavigate}
-                sx={{ justifyContent: isCompact ? 'center' : 'flex-start' }}
-              >
-                <ListItemIcon sx={{ minWidth: isCompact ? 0 : 36 }}>
-                  <ModuleIcon module={mod.key} size={18} />
-                </ListItemIcon>
-                {!isCompact && (
-                  <>
-                    <ListItemText primary={t.nav[mod.key]} />
-                    <Chip label={mod.entries.length} size="small" variant="outlined" />
-                  </>
-                )}
-              </ListItemButton>
-            </Tooltip>
-          )
-        })}
-      </List>
-
-      <Divider sx={{ my: 0.5 }} />
-
-      <List
-        dense
-        subheader={
-          !isCompact ? (
-            <ListSubheader component="div" disableSticky>
-              {t.nav.groups.world}
-            </ListSubheader>
-          ) : undefined
-        }
-      >
-        {worldModules.map((mod) => {
-          const to = localePath(mod.path)
-          return (
-            <Tooltip key={mod.key} title={isCompact ? t.nav[mod.key] : ''} placement="right">
-              <ListItemButton
-                component={RouterLink}
-                to={to}
-                selected={isRouteActive(to)}
-                onClick={onNavigate}
-                sx={{ justifyContent: isCompact ? 'center' : 'flex-start' }}
-              >
-                <ListItemIcon sx={{ minWidth: isCompact ? 0 : 36 }}>
-                  <ModuleIcon module={mod.key} size={18} />
-                </ListItemIcon>
-                {!isCompact && (
-                  <>
-                    <ListItemText primary={t.nav[mod.key]} />
-                    <Chip label={mod.entries.length} size="small" variant="outlined" />
-                  </>
-                )}
-              </ListItemButton>
-            </Tooltip>
-          )
-        })}
-      </List>
-    </Box>
+  const renderLink = (
+    to: string,
+    label: string,
+    module: Parameters<typeof ModuleIcon>[0]['module'],
+    count?: number,
+    end = false,
+  ) => (
+    <NavLink
+      key={to}
+      to={to}
+      end={end}
+      title={collapsed ? label : undefined}
+      className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+      style={{ justifyContent: collapsed ? 'center' : 'flex-start' }}
+    >
+      <ModuleIcon module={module} size={18} style={{ flexShrink: 0 }} />
+      {!collapsed && <span className="truncate" style={{ flex: 1 }}>{label}</span>}
+      {!collapsed && count !== undefined && <span className="md-pill">{count}</span>}
+    </NavLink>
   )
 
   return (
     <>
-      <Box
-        component="aside"
-        sx={{
-          display: { xs: 'none', lg: 'flex' },
-          flexDirection: 'column',
-          flexShrink: 0,
-          width: collapsed ? COLLAPSED_WIDTH : EXPANDED_WIDTH,
-          position: 'sticky',
-          top: 64,
-          height: 'calc(100vh - 64px)',
-          borderRight: 1,
-          borderColor: 'divider',
-          bgcolor: 'background.paper',
-          transition: (theme) =>
-            theme.transitions.create('width', {
-              duration: theme.transitions.duration.shorter,
-            }),
-        }}
-      >
-        {renderNavContent(collapsed)}
+      <aside className={`app-sidebar${collapsed ? ' collapsed' : ''}`}>
+        <nav className="stack" style={{ flex: 1, overflowY: 'auto', padding: 10 }}>
+          <div className="stack-sm" style={{ gap: 2 }}>
+            {renderLink(localePath(), t.nav.home, 'home', undefined, true)}
+          </div>
+
+          <Divider />
+
+          <div className="stack-sm" style={{ gap: 2 }}>
+            {databaseModules.map((mod) =>
+              renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length),
+            )}
+          </div>
+
+          <Divider />
+
+          <div className="stack-sm" style={{ gap: 2 }}>
+            {worldModules.map((mod) =>
+              renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length),
+            )}
+          </div>
+        </nav>
+
         <Divider />
-        <Box sx={{ p: 1, display: 'flex', justifyContent: 'center' }}>
+
+        <div style={{ padding: 8, display: 'flex', justifyContent: 'center' }}>
           {collapsed ? (
-            <Tooltip title={t.nav.expandSidebar} placement="right">
-              <IconButton onClick={onToggleCollapse} aria-label={t.nav.expandSidebar} size="small">
-                <PanelLeftOpen size={18} />
-              </IconButton>
-            </Tooltip>
-          ) : (
-            <Button
-              fullWidth
-              size="small"
-              color="inherit"
-              startIcon={<PanelLeftClose size={16} />}
+            <IconButton
+              icon={EXPAND_SVG}
+              aria-label={t.nav.expandSidebar}
+              title={t.nav.expandSidebar}
               onClick={onToggleCollapse}
-            >
-              {t.nav.collapseSidebar}
+            />
+          ) : (
+            <Button variant="text" size="xs" onClick={onToggleCollapse} style={{ width: '100%' }}>
+              <span className="row-nowrap" style={{ gap: 8 }}>
+                <PanelLeftClose size={16} />
+                <span>{t.nav.collapseSidebar}</span>
+              </span>
             </Button>
           )}
-        </Box>
-      </Box>
+        </div>
+      </aside>
 
-      <Drawer
-        anchor="left"
+      <NavigationDrawer
+        modal
         open={mobileOpen}
+        headline={t.site.name}
+        value={activeValue}
         onClose={onCloseMobile}
-        sx={{ display: { lg: 'none' } }}
-        slotProps={{
-          paper: {
-            sx: { width: EXPANDED_WIDTH, maxWidth: '82vw' },
-          },
+        onChange={(e) => {
+          const val = e.detail.value
+          navigate(val === '__home__' ? localePath() : localePath(val))
+          onCloseMobile()
         }}
       >
-        <Toolbar sx={{ justifyContent: 'space-between' }}>
-          <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>
-            {t.site.name}
-          </Typography>
-          <IconButton onClick={onCloseMobile} aria-label={t.nav.closeMenu} size="small">
-            <X size={18} />
-          </IconButton>
-        </Toolbar>
-        <Divider />
-        {renderNavContent(false, onCloseMobile)}
-      </Drawer>
+        <NavigationDrawerItem value="__home__" label={t.nav.home} icon={getModuleIconSvg('home')} />
+        <NavigationDrawerItem type="divider" />
+        {databaseModules.map((mod) => (
+          <NavigationDrawerItem
+            key={mod.key}
+            value={mod.path}
+            label={t.nav[mod.key]}
+            icon={getModuleIconSvg(mod.key)}
+            badge={String(mod.entries.length)}
+          />
+        ))}
+        <NavigationDrawerItem type="divider" />
+        {worldModules.map((mod) => (
+          <NavigationDrawerItem
+            key={mod.key}
+            value={mod.path}
+            label={t.nav[mod.key]}
+            icon={getModuleIconSvg(mod.key)}
+            badge={String(mod.entries.length)}
+          />
+        ))}
+      </NavigationDrawer>
     </>
   )
 }
