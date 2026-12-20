@@ -1,4 +1,3 @@
-import { Button } from 'material/react'
 import { useMemo, useState } from 'react'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
@@ -8,7 +7,7 @@ import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
-import { formatMessage, resolveLocalizedText } from '@/i18n'
+import { resolveLocalizedText } from '@/i18n'
 import type {
   DungeonCategoryKey,
   ElementKey,
@@ -21,7 +20,6 @@ import type {
   WikiModuleKey,
 } from '@/types/wiki'
 
-const PAGE_SIZE = 60
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
 const CHARACTER_BY_ID = new Map(CHARACTERS.map((char) => [char.id, char]))
@@ -34,7 +32,6 @@ interface ModuleListPageProps {
 function ModuleListContent({ module }: ModuleListPageProps) {
   const { locale, t } = useI18n()
   const [query, setQuery] = useState('')
-  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
 
   // Module-specific filter states
   const [elementFilter, setElementFilter] = useState('')
@@ -57,7 +54,6 @@ function ModuleListContent({ module }: ModuleListPageProps) {
     setHomesteadFilter('')
     setSlotFilter('')
     setCategoryFilter('')
-    setVisibleCount(PAGE_SIZE)
   }
 
   const hasActiveFilters = Boolean(
@@ -84,10 +80,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           value: String(r),
           label: t.itemRarities[clampRarity(r)],
         })),
-      onChange: (v) => {
-        setRarityFilter(v)
-        setVisibleCount(PAGE_SIZE)
-      },
+      onChange: (v) => setRarityFilter(v),
     })
 
     if (module === 'characters') {
@@ -106,20 +99,14 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         label: t.filters.element,
         value: elementFilter,
         options: [...elements].map((el) => ({ value: el, label: t.elements[el] })),
-        onChange: (v) => {
-          setElementFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setElementFilter(v),
       })
       controls.push({
         id: 'profession',
         label: t.filters.profession,
         value: professionFilter,
         options: [...professions].map((p) => ({ value: p, label: t.professions[p] })),
-        onChange: (v) => {
-          setProfessionFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setProfessionFilter(v),
       })
       controls.push(makeRarityFilter(rarities))
     } else if (module === 'kibo') {
@@ -138,30 +125,21 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         label: t.filters.element,
         value: elementFilter,
         options: [...elements].map((el) => ({ value: el, label: t.elements[el] })),
-        onChange: (v) => {
-          setElementFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setElementFilter(v),
       })
       controls.push({
         id: 'stage',
         label: t.filters.stage,
         value: stageFilter,
         options: [...stages].map((s) => ({ value: s, label: t.kiboStages[s] })),
-        onChange: (v) => {
-          setStageFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setStageFilter(v),
       })
       controls.push({
         id: 'homesteadRole',
         label: t.filters.homesteadRole,
         value: homesteadFilter,
         options: [...roles].map((r) => ({ value: r, label: t.homesteadRoles[r] })),
-        onChange: (v) => {
-          setHomesteadFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setHomesteadFilter(v),
       })
     } else if (module === 'soulessences') {
       const professions = new Set<ProfessionKey>()
@@ -191,10 +169,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         label: t.filters.profession,
         value: professionFilter,
         options: profOptions,
-        onChange: (v) => {
-          setProfessionFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setProfessionFilter(v),
       })
     } else if (module === 'equipment') {
       const slots = new Set<EquipmentSlotKey>()
@@ -210,10 +185,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         label: t.filters.slot,
         value: slotFilter,
         options: [...slots].map((s) => ({ value: s, label: t.equipmentSlots[s] })),
-        onChange: (v) => {
-          setSlotFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setSlotFilter(v),
       })
       controls.push(makeRarityFilter(rarities))
     } else if (module === 'items') {
@@ -232,10 +204,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         options: [...categories]
           .map((c) => ({ value: c, label: t.itemCategories[c] }))
           .sort((a, b) => a.label.localeCompare(b.label, locale)),
-        onChange: (v) => {
-          setCategoryFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setCategoryFilter(v),
       })
       controls.push(makeRarityFilter(rarities))
     } else if (module === 'dungeons') {
@@ -260,10 +229,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         options: categoryOrder
           .filter((c) => categories.has(c))
           .map((c) => ({ value: c, label: t.dungeonCategories[c] })),
-        onChange: (v) => {
-          setCategoryFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setCategoryFilter(v),
       })
     } else if (module === 'gacha') {
       const categoryOrder: GachaCategoryKey[] = [
@@ -286,10 +252,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         options: categoryOrder
           .filter((c) => categories.has(c))
           .map((c) => ({ value: c, label: t.gachaCategories[c] })),
-        onChange: (v) => {
-          setCategoryFilter(v)
-          setVisibleCount(PAGE_SIZE)
-        },
+        onChange: (v) => setCategoryFilter(v),
       })
     }
 
@@ -402,9 +365,6 @@ function ModuleListContent({ module }: ModuleListPageProps) {
     stageFilter,
   ])
 
-  const displayedEntries = filteredEntries.slice(0, visibleCount)
-  const remaining = filteredEntries.length - displayedEntries.length
-
   return (
     <div>
       <PageHeader
@@ -416,10 +376,7 @@ function ModuleListContent({ module }: ModuleListPageProps) {
 
       <FilterBar
         query={query}
-        onQueryChange={(val) => {
-          setQuery(val)
-          setVisibleCount(PAGE_SIZE)
-        }}
+        onQueryChange={setQuery}
         totalCount={filteredEntries.length}
         filters={filters}
         hasActiveFilters={hasActiveFilters}
@@ -429,21 +386,11 @@ function ModuleListContent({ module }: ModuleListPageProps) {
       {filteredEntries.length === 0 ? (
         <EmptyContentState dataFile={definition.dataFile} />
       ) : (
-        <>
-          <div className="list-surface">
-            {displayedEntries.map((entry) => (
-              <EntryCard key={entry.id} entry={entry} />
-            ))}
-          </div>
-
-          {remaining > 0 && (
-            <div style={{ marginTop: 24, textAlign: 'center' }}>
-              <Button variant="outlined" onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}>
-                {formatMessage(t.filters.loadMore, { remaining })}
-              </Button>
-            </div>
-          )}
-        </>
+        <div className="list-surface">
+          {filteredEntries.map((entry) => (
+            <EntryCard key={entry.id} entry={entry} />
+          ))}
+        </div>
       )}
 
       {module === 'kibo' && <KiboSystemReferencePanel />}

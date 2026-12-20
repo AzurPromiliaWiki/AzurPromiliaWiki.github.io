@@ -89,7 +89,6 @@ export const zh = {
     slot: '部位',
     category: '分类',
     totalItems: '共 {count} 条记录',
-    loadMore: '加载更多（剩余 {remaining} 条）',
   },
   empty: {
     title: '内容尚未录入',
