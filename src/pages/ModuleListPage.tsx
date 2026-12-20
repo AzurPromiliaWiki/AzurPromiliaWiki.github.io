@@ -4,12 +4,13 @@ import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl, type ViewMode } from '@/components/wiki/FilterBar'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
-import { EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST } from '@/data'
+import { CHARACTERS, EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type {
   DungeonCategoryKey,
   ElementKey,
   EquipmentSlotKey,
+  GachaCategoryKey,
   HomesteadRoleKey,
   ItemCategoryKey,
   KiboStageKey,
@@ -20,6 +21,8 @@ import type {
 const PAGE_SIZE = 60
 const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
+const CHARACTER_BY_ID = new Map(CHARACTERS.map((char) => [char.id, char]))
+const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
 
 interface ModuleListPageProps {
   module: WikiModuleKey
@@ -289,6 +292,32 @@ function ModuleListContent({ module }: ModuleListPageProps) {
           setVisibleCount(PAGE_SIZE)
         },
       })
+    } else if (module === 'gacha') {
+      const categoryOrder: GachaCategoryKey[] = [
+        'limitedCharacter',
+        'limitedSoulessence',
+        'beginner',
+        'standardCharacter',
+        'standardSoulessence',
+      ]
+      const categories = new Set<GachaCategoryKey>()
+      for (const e of entries) {
+        if (e.module !== 'gacha') continue
+        categories.add(e.category)
+      }
+
+      controls.push({
+        id: 'category',
+        label: t.filters.category,
+        value: categoryFilter,
+        options: categoryOrder
+          .filter((c) => categories.has(c))
+          .map((c) => ({ value: c, label: t.gachaCategories[c] })),
+        onChange: (v) => {
+          setCategoryFilter(v)
+          setVisibleCount(PAGE_SIZE)
+        },
+      })
     }
 
     return controls
@@ -335,6 +364,22 @@ function ModuleListContent({ module }: ModuleListPageProps) {
             })
           })
         }
+        if (!matched && entry.module === 'gacha') {
+          const typeName = resolveLocalizedText(entry.typeName, locale).toLowerCase()
+          if (typeName.includes(trimmed)) {
+            matched = true
+          } else {
+            matched = entry.poolTargets.some((target) => {
+              const linked =
+                target.kind === 'character'
+                  ? CHARACTER_BY_ID.get(target.id)
+                  : SOULESSENCE_BY_ID.get(target.id)
+              return linked
+                ? resolveLocalizedText(linked.name, locale).toLowerCase().includes(trimmed)
+                : false
+            })
+          }
+        }
         if (!matched) {
           return false
         }
@@ -364,6 +409,8 @@ function ModuleListContent({ module }: ModuleListPageProps) {
         if (categoryFilter && entry.category !== categoryFilter) return false
         if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
       } else if (entry.module === 'dungeons') {
+        if (categoryFilter && entry.category !== categoryFilter) return false
+      } else if (entry.module === 'gacha') {
         if (categoryFilter && entry.category !== categoryFilter) return false
       }
 

@@ -2,13 +2,14 @@ import { ArrowLeft, ChevronRight, Layers } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { DUNGEONS_LIST, EQUIPMENT_LIST, ITEMS_LIST, KIBO_LIST } from '@/data'
+import { DUNGEONS_LIST, EQUIPMENT_LIST, GACHA_LIST, ITEMS_LIST, KIBO_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type {
   AnyWikiEntry,
   DungeonDrop,
   DungeonEntry,
   EquipmentEntry,
+  GachaEntry,
   ItemEntry,
   ItemStack,
   KiboEntry,
@@ -21,6 +22,7 @@ import {
   CharacterProgressionTab,
   CharacterSkillsTab,
 } from './CharacterDetailSections'
+import { GachaOverviewTab, GachaPoolTab, GachaRewardsTab } from './GachaDetailSections'
 import { ModuleIcon } from './ModuleIcon'
 import {
   SoulessenceReadingTab,
@@ -66,6 +68,28 @@ const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
     result.set(refId, [...byDungeon.values()])
   }
   return result
+})()
+
+const GACHA_SOURCES_BY_TARGET: Map<string, GachaEntry[]> = (() => {
+  const map = new Map<string, GachaEntry[]>()
+  for (const gacha of GACHA_LIST) {
+    for (const target of gacha.featuredTargets) {
+      let list = map.get(target.id)
+      if (!list) {
+        list = []
+        map.set(target.id, list)
+      }
+      if (!list.some((item) => item.id === gacha.id)) {
+        list.push(gacha)
+      }
+    }
+  }
+  for (const list of map.values()) {
+    list.sort(
+      (a, b) => (a.order ?? 99) - (b.order ?? 99) || (a.gameId ?? 0) - (b.gameId ?? 0),
+    )
+  }
+  return map
 })()
 
 interface DetailPageShellProps {
@@ -459,6 +483,49 @@ function DungeonDropList({ drops }: { drops: DungeonDrop[] }) {
           </Link>
         )
       })}
+    </div>
+  )
+}
+
+function GachaSourcesBlock({ targetId }: { targetId: string }) {
+  const { locale, t, localePath } = useI18n()
+  const sources = GACHA_SOURCES_BY_TARGET.get(targetId)
+  if (!sources || sources.length === 0) return null
+
+  return (
+    <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
+      <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        {t.detail.gachaSources}
+      </div>
+      <p className="mt-0.5 text-xs text-slate-400 dark:text-slate-500">
+        {t.detail.gachaSourcesHint}
+      </p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {sources.map((gacha) => {
+          const typeLabel = resolveLocalizedText(gacha.typeName, locale)
+          const bannerName = resolveLocalizedText(gacha.name, locale)
+          const displayLabel =
+            typeLabel && typeLabel !== bannerName ? `${typeLabel} · ${bannerName}` : bannerName
+          return (
+            <Link
+              key={gacha.id}
+              to={localePath(`gacha/${gacha.slug}`)}
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300"
+            >
+              {gacha.iconUrl && (
+                <img
+                  src={gacha.iconUrl}
+                  alt={bannerName}
+                  loading="lazy"
+                  className="h-5 w-5 shrink-0 rounded-md object-cover object-top"
+                />
+              )}
+              <span>{displayLabel}</span>
+              <TagPill label={t.detail.gachaUpBadge} tone="accent" />
+            </Link>
+          )
+        })}
+      </div>
     </div>
   )
 }
@@ -1042,6 +1109,67 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       label: t.detail.stagesTab,
       content: <DungeonStagesSection entry={entry} />,
     })
+  } else if (entry.module === 'gacha') {
+    infoboxRows.push({
+      label: t.detail.gachaCategory,
+      value: <TagPill label={t.gachaCategories[entry.category]} tone="accent" />,
+    })
+    if (entry.costItemId) {
+      infoboxRows.push({
+        label: t.detail.gachaCostItem,
+        value: (
+          <div className="flex justify-end">
+            <ItemStackList items={[{ itemId: entry.costItemId, amount: 1 }]} />
+          </div>
+        ),
+      })
+    }
+    if (entry.pullLimit !== undefined) {
+      infoboxRows.push({
+        label: t.detail.gachaPullLimit,
+        value: formatMessage(t.detail.gachaPullLimitValue, { count: entry.pullLimit }),
+      })
+    }
+    if (entry.onlyTenPull) {
+      infoboxRows.push({
+        label: t.detail.gachaOnlyTenPull,
+        value: t.detail.yes,
+      })
+    }
+    if (entry.tenPullDiscount !== undefined) {
+      infoboxRows.push({
+        label: t.detail.gachaTenPullDiscount,
+        value: formatMessage(t.detail.gachaTenPullDiscountValue, {
+          discount: entry.tenPullDiscount,
+        }),
+      })
+    }
+    if (entry.specialRule === 'FIRST_FREE') {
+      infoboxRows.push({
+        label: t.detail.gachaFirstFree,
+        value: t.detail.yes,
+      })
+    }
+
+    tabs.push({
+      key: 'pool',
+      label: t.detail.gachaPoolTab,
+      content: <GachaPoolTab entry={entry} />,
+    })
+
+    const hasRewardsTab = Boolean(
+      (entry.selfChooseTargets && entry.selfChooseTargets.length > 0) ||
+        (entry.selfChooseUpTargets && entry.selfChooseUpTargets.length > 0) ||
+        (entry.stepRewards && entry.stepRewards.length > 0) ||
+        (entry.upRewards && entry.upRewards.length > 0),
+    )
+    if (hasRewardsTab) {
+      tabs.push({
+        key: 'rewards',
+        label: t.detail.gachaRewardsTab,
+        content: <GachaRewardsTab entry={entry} />,
+      })
+    }
   }
 
   const [portraitIdx, setPortraitIdx] = useState(0)
@@ -1050,15 +1178,16 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
   const isCharacter = entry.module === 'characters'
   const isSoulessence = entry.module === 'soulessences'
+  const isGacha = entry.module === 'gacha'
 
   const overviewContent = (
     <div className="space-y-6">
-      {isSoulessence && entry.coverUrl && (
+      {(isSoulessence || isGacha) && entry.coverUrl && (
         <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-950/90 shadow-xs dark:border-slate-800">
           <img
             src={entry.coverUrl}
             alt={title}
-            className="max-h-[420px] w-full object-cover"
+            className="max-h-[420px] w-full object-cover object-top"
           />
         </div>
       )}
@@ -1134,6 +1263,14 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
           )}
         </div>
       </div>
+
+      {(isCharacter || isSoulessence) && <GachaSourcesBlock targetId={entry.id} />}
+
+      {entry.module === 'gacha' && (
+        <div className="border-t border-slate-200/80 pt-5 dark:border-slate-800">
+          <GachaOverviewTab entry={entry} />
+        </div>
+      )}
 
       {'sections' in entry && entry.sections && entry.sections.length > 0 && (
         <div className="space-y-5 border-t border-slate-200/80 pt-5 dark:border-slate-800">

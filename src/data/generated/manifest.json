@@ -2,7 +2,7 @@
   "sources": {
     "AzurPromiliaData": {
       "baseUrl": "https://github.com/X-Zero-L/AzurPromiliaData",
-      "syncedAt": "2026-12-20T01:24:11.090Z",
+      "syncedAt": "2026-12-20T01:46:33.444Z",
       "cnClientVersion": "1.0.1",
       "cnResourceVersion": "35102512",
       "jpClientVersion": "jp-android-1.0.0",
@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://.cache/ingest/game",
-      "syncedAt": "2026-12-20T01:24:12.042Z",
+      "syncedAt": "2026-12-20T01:48:18.270Z",
       "tableVersion": "35381908",
       "assetVersion": "3538223"
     }
@@ -31,6 +31,14 @@
       "removed": 0,
       "unchanged": 0,
       "sha256": "0c2710a9559b8c5c42c0dfb834b807e62c4c97c753475f63badfa5111bb3f155"
+    },
+    "gacha": {
+      "count": 7,
+      "added": 0,
+      "updated": 7,
+      "removed": 0,
+      "unchanged": 0,
+      "sha256": "4a7bad1ef1b5b5bae27f014c89ae6717955572b7e438499b194330df850134c4"
     }
   }
 }
