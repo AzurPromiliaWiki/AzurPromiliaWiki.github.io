@@ -1,12 +1,10 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { ITEMS_LIST } from '@/data'
+import { ITEM_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, ElementKey, ItemStack, ItemWithCount } from '@/types/wiki'
 import { clampRarity, formatItemCount, getRarityClass } from './rarity'
-
-const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
 
 const ELEMENT_ICON_URLS: Record<ElementKey, string> = {
   none: '/images/UI/Icon/PetElem/tex_icon_petelem_wu.png',

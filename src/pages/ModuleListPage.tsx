@@ -6,7 +6,8 @@ import { KiboSystemReferencePanel } from '@/components/wiki/KiboSystemReferenceP
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
 import { useI18n } from '@/contexts/I18nContext'
-import { CHARACTERS, EQUIPMENT_LIST, getModuleDefinition, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
+import { getModuleDefinition } from '@/data'
+import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
 import type {
   DungeonCategoryKey,
@@ -19,11 +20,6 @@ import type {
   ProfessionKey,
   WikiModuleKey,
 } from '@/types/wiki'
-
-const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
-const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
-const CHARACTER_BY_ID = new Map(CHARACTERS.map((char) => [char.id, char]))
-const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
 
 interface ModuleListPageProps {
   module: WikiModuleKey

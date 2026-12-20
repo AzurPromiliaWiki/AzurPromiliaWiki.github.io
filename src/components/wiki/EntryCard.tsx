@@ -1,14 +1,9 @@
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { CHARACTERS, EQUIPMENT_LIST, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
+import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
 import { ElementBadge, ItemPill, RarityThumb, StatIcon, TagPill } from './WikiBadges'
-
-const ITEM_BY_ID = new Map(ITEMS_LIST.map((item) => [item.id, item]))
-const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((eq) => [eq.id, eq]))
-const CHARACTER_BY_ID = new Map(CHARACTERS.map((char) => [char.id, char]))
-const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((se) => [se.id, se]))
 
 interface EntryCardProps {
   entry: AnyWikiEntry
