@@ -8,9 +8,9 @@ interface ModuleDetailPageProps {
 }
 
 export function ModuleDetailPage({ module }: ModuleDetailPageProps) {
-  const { slug } = useParams<{ slug: string }>()
+  const { slug, tab } = useParams<{ slug: string; tab?: string }>()
   const definition = getModuleDefinition(module)
   const entry = definition.entries.find((item) => item.slug === slug || item.id === slug)
 
-  return <DetailPageShell module={module} entry={entry} slug={slug} />
+  return <DetailPageShell module={module} entry={entry} slug={slug} tab={tab} />
 }
