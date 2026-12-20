@@ -1,10 +1,7 @@
 import {
   Backpack,
-  BookOpen,
   Castle,
-  Compass,
   Gem,
-  History,
   Home,
   Sparkles,
   Star,
@@ -38,12 +35,6 @@ const MODULE_ICON_PATHS: Record<ModuleIconKey, string> = {
     '<path d="M22 20v-9H2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z"/><path d="M18 11V4H6v7"/><path d="M15 22v-4a3 3 0 0 0-3-3a3 3 0 0 0-3 3v4"/><path d="M22 11V9"/><path d="M2 11V9"/><path d="M6 4V2"/><path d="M18 4V2"/><path d="M10 4V2"/><path d="M14 4V2"/>',
   gacha:
     '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
-  world:
-    '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
-  mechanics:
-    '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
-  updates:
-    '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/>',
 }
 
 export function getModuleIconSvg(module: ModuleIconKey): string {
@@ -68,11 +59,5 @@ export function ModuleIcon({ module, ...props }: ModuleIconProps) {
       return <Castle {...props} />
     case 'gacha':
       return <Star {...props} />
-    case 'world':
-      return <Compass {...props} />
-    case 'mechanics':
-      return <BookOpen {...props} />
-    case 'updates':
-      return <History {...props} />
   }
 }

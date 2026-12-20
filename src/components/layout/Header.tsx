@@ -40,12 +40,9 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
         </Link>
 
         <Link to={localePath()} style={{ minWidth: 0 }}>
-          <div className="row-nowrap" style={{ gap: 6 }}>
-            <strong className="truncate" style={{ fontSize: 15 }}>
-              {t.site.name}
-            </strong>
-            <span className="md-pill accent hide-sm-down">{t.site.badge}</span>
-          </div>
+          <strong className="truncate" style={{ display: 'block', fontSize: 15 }}>
+            {t.site.name}
+          </strong>
           <div className="muted truncate hide-xs" style={{ fontSize: 11 }}>
             {t.site.subtitle}
           </div>
