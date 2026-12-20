@@ -1,9 +1,10 @@
 import { ArrowLeft, ChevronRight, Layers } from 'lucide-react'
 import { Button, ButtonGroup, ButtonGroupItem, Divider, Tab, Tabs } from 'material/react'
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { getDungeonSubPageForCategory } from '@/data/dungeonSections'
+import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
@@ -31,6 +32,24 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const moduleText = t.modules[module]
   const title = resolveLocalizedText(entry.name, locale)
   const summary = resolveLocalizedText(entry.summary, locale)
+  const seoImage =
+    ('coverUrl' in entry && entry.coverUrl ? entry.coverUrl : undefined) ?? entry.iconUrl
+  const breadcrumbs = useMemo(
+    () => [
+      { name: t.site.name, path: '' },
+      { name: moduleText.title, path: module },
+      { name: title, path: `${module}/${entry.slug}` },
+    ],
+    [entry.slug, module, moduleText.title, t.site.name, title],
+  )
+
+  usePageSeo({
+    title: `${title} · ${moduleText.title}`,
+    description: summary || moduleText.description,
+    path: `${module}/${entry.slug}`,
+    image: seoImage,
+    breadcrumbs,
+  })
 
   const { infoboxRows, tabs } = buildDetailConfig(entry, { locale, t, localePath })
 
@@ -198,28 +217,39 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   )
 }
 
-export function DetailPageShell({ module, entry, slug, tab }: DetailPageShellProps) {
+function DetailNotFoundState({ module, slug }: { module: WikiModuleKey; slug?: string }) {
   const { t, localePath } = useI18n()
   const navigate = useNavigate()
 
-  if (!entry) {
-    return (
-      <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '56px 16px' }}>
-        <span className="icon-box" style={{ width: 56, height: 56 }}>
-          <Layers size={28} />
+  usePageSeo({
+    title: t.detail.notFoundTitle,
+    description: t.detail.notFoundDescription,
+    path: slug ? `${module}/${slug}` : module,
+    noindex: true,
+  })
+
+  return (
+    <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '56px 16px' }}>
+      <span className="icon-box" style={{ width: 56, height: 56 }}>
+        <Layers size={28} />
+      </span>
+      <h1 style={{ fontSize: 22, lineHeight: '28px', fontWeight: 400 }}>{t.detail.notFoundTitle}</h1>
+      <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 440 }}>
+        {t.detail.notFoundDescription}{slug ? ` (${slug})` : ''}
+      </p>
+      <Button variant="filled" onClick={() => navigate(localePath(module))}>
+        <span className="row-nowrap" style={{ gap: 6 }}>
+          <ArrowLeft size={16} />
+          <span>{t.detail.backToList}</span>
         </span>
-        <h1 style={{ fontSize: 22, lineHeight: '28px', fontWeight: 400 }}>{t.detail.notFoundTitle}</h1>
-        <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 440 }}>
-          {t.detail.notFoundDescription}{slug ? ` (${slug})` : ''}
-        </p>
-        <Button variant="filled" onClick={() => navigate(localePath(module))}>
-          <span className="row-nowrap" style={{ gap: 6 }}>
-            <ArrowLeft size={16} />
-            <span>{t.detail.backToList}</span>
-          </span>
-        </Button>
-      </div>
-    )
+      </Button>
+    </div>
+  )
+}
+
+export function DetailPageShell({ module, entry, slug, tab }: DetailPageShellProps) {
+  if (!entry) {
+    return <DetailNotFoundState module={module} slug={slug} />
   }
 
   return <DetailPageContent key={entry.id} module={module} entry={entry} tab={tab} />

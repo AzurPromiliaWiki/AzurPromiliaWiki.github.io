@@ -1,13 +1,29 @@
 import { ChevronRight } from 'lucide-react'
+import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
 import { ITEMS_LIST } from '@/data'
 import { ITEM_SUB_PAGES, matchesItemSubPage } from '@/data/itemSections'
+import { usePageSeo } from '@/hooks/usePageSeo'
 
 export function ItemsHubPage() {
   const { t, localePath } = useI18n()
   const copy = t.modules.items
+  const breadcrumbs = useMemo(
+    () => [
+      { name: t.site.name, path: '' },
+      { name: copy.title, path: 'items' },
+    ],
+    [copy.title, t.site.name],
+  )
+
+  usePageSeo({
+    title: copy.title,
+    description: copy.description,
+    path: 'items',
+    breadcrumbs,
+  })
 
   return (
     <div>

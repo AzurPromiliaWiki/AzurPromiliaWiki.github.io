@@ -30,13 +30,12 @@ export function I18nProvider({ locale, children }: I18nProviderProps) {
 
   useEffect(() => {
     document.documentElement.lang = LOCALE_META[locale].htmlLang
-    document.title = `${t.site.name} · ${t.site.subtitle}`
     try {
       window.localStorage.setItem(LOCALE_STORAGE_KEY, locale)
     } catch {
       // ignore storage errors
     }
-  }, [locale, t.site.name, t.site.subtitle])
+  }, [locale])
 
   const localePath = useCallback(
     (path = '') => {

@@ -5,11 +5,18 @@ import type { WikiLayoutOutletContext } from '@/components/layout/WikiLayout'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
 import { WIKI_MODULES } from '@/data'
+import { usePageSeo } from '@/hooks/usePageSeo'
 
 export function HomePage() {
   const { t, localePath } = useI18n()
   const navigate = useNavigate()
   const { openSearch } = useOutletContext<WikiLayoutOutletContext>()
+
+  usePageSeo({
+    description: t.home.description,
+    path: '',
+    isHome: true,
+  })
 
   return (
     <div className="stack-lg">
