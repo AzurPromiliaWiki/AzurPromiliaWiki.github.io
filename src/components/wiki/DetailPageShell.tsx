@@ -1,6 +1,28 @@
-import { ArrowLeft, ChevronRight, Layers } from 'lucide-react'
+import {
+  Avatar,
+  Box,
+  Breadcrumbs,
+  Button,
+  Chip,
+  Divider,
+  Link,
+  Paper,
+  Stack,
+  Tab,
+  Table,
+  TableBody,
+  TableCell,
+  TableContainer,
+  TableHead,
+  TableRow,
+  Tabs,
+  ToggleButton,
+  ToggleButtonGroup,
+  Typography,
+} from '@mui/material'
+import { ArrowLeft, Layers } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
-import { Link } from 'react-router-dom'
+import { Link as RouterLink } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { DUNGEONS_LIST, EQUIPMENT_LIST, GACHA_LIST, ITEMS_LIST, KIBO_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
@@ -44,7 +66,8 @@ const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
   const map = new Map<string, Map<string, ReverseDropSource>>()
   for (const dungeon of DUNGEONS_LIST) {
     for (const stage of dungeon.stages) {
-      const stageLabel = stage.code ?? (stage.difficulty ? `Lv.${stage.recommendedLevel ?? stage.difficulty}` : '')
+      const stageLabel =
+        stage.code ?? (stage.difficulty ? `Lv.${stage.recommendedLevel ?? stage.difficulty}` : '')
       for (const drop of stage.drops) {
         if (drop.refId === 'currency-10') continue
         let byDungeon = map.get(drop.refId)
@@ -85,9 +108,7 @@ const GACHA_SOURCES_BY_TARGET: Map<string, GachaEntry[]> = (() => {
     }
   }
   for (const list of map.values()) {
-    list.sort(
-      (a, b) => (a.order ?? 99) - (b.order ?? 99) || (a.gameId ?? 0) - (b.gameId ?? 0),
-    )
+    list.sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || (a.gameId ?? 0) - (b.gameId ?? 0))
   }
   return map
 })()
@@ -113,35 +134,34 @@ interface DetailTabSection {
 function ItemStackList({ items }: { items: ItemStack[] }) {
   const { locale, localePath } = useI18n()
   return (
-    <div className="flex flex-wrap gap-1.5">
+    <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap' }}>
       {items.map((stack) => {
         const linked = ITEM_BY_ID.get(stack.itemId)
         const label = linked ? resolveLocalizedText(linked.name, locale) : stack.itemId
-        const badge = (
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-slate-50/90 px-2 py-0.5 text-xs text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300">
-            {linked?.iconUrl && (
-              <img
-                src={linked.iconUrl}
-                alt={label}
-                loading="lazy"
-                className="h-4 w-4 shrink-0 object-contain"
-              />
-            )}
-            <span>{label}</span>
-            <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-              ×{stack.amount.toLocaleString()}
-            </span>
-          </span>
-        )
+        const chipLabel = `${label} ×${stack.amount.toLocaleString()}`
+        const avatar = linked?.iconUrl ? <Avatar src={linked.iconUrl} alt={label} /> : undefined
         return linked ? (
-          <Link key={`${stack.itemId}-${stack.amount}`} to={localePath(`items/${linked.slug}`)}>
-            {badge}
-          </Link>
+          <Chip
+            key={`${stack.itemId}-${stack.amount}`}
+            component={RouterLink}
+            to={localePath(`items/${linked.slug}`)}
+            clickable
+            size="small"
+            variant="outlined"
+            avatar={avatar}
+            label={chipLabel}
+          />
         ) : (
-          <span key={`${stack.itemId}-${stack.amount}`}>{badge}</span>
+          <Chip
+            key={`${stack.itemId}-${stack.amount}`}
+            size="small"
+            variant="outlined"
+            avatar={avatar}
+            label={chipLabel}
+          />
         )
       })}
-    </div>
+    </Stack>
   )
 }
 
@@ -155,146 +175,174 @@ function KiboEvolutionSection({ entry }: { entry: KiboEntry }) {
   const starsoulItem = entry.starsoulItemId ? ITEM_BY_ID.get(entry.starsoulItemId) : undefined
 
   return (
-    <div className="space-y-4">
+    <Stack spacing={2}>
       {entry.howToGet && (
-        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600 }}>
             {t.detail.howToGet}
-          </div>
-          <p className="mt-1.5 text-sm text-slate-700 dark:text-slate-200">
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 0.75 }}>
             {resolveLocalizedText(entry.howToGet, locale)}
-          </p>
-        </div>
+          </Typography>
+        </Paper>
       )}
 
       {evo && (
-        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <dl className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+            }}
+          >
             {evo.groupName && (
-              <div>
-                <dt className="text-xs text-slate-500 dark:text-slate-400">
+              <Box>
+                <Typography variant="caption" color="text.secondary">
                   {t.detail.evolutionFamily}
-                </dt>
-                <dd className="mt-0.5 font-medium text-slate-800 dark:text-slate-100">
+                </Typography>
+                <Typography variant="body2" sx={{ fontWeight: 600 }}>
                   {resolveLocalizedText(evo.groupName, locale)}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
             {evo.levelNeed !== undefined && (
-              <div>
-                <dt className="text-xs text-slate-500 dark:text-slate-400">
+              <Box>
+                <Typography variant="caption" color="text.secondary">
                   {t.detail.evolutionLevel}
-                </dt>
-                <dd className="mt-0.5 font-mono font-medium text-slate-800 dark:text-slate-100">
+                </Typography>
+                <Typography variant="body2" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
                   Lv.{evo.levelNeed}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
             {evo.fromId && (
-              <div>
-                <dt className="text-xs text-slate-500 dark:text-slate-400">
+              <Box>
+                <Typography variant="caption" color="text.secondary" sx={{ mb: 0.5 , display: 'block' }}>
                   {t.detail.evolvesFrom}
-                </dt>
-                <dd className="mt-1">
-                  {fromKibo ? (
-                    <Link
-                      to={localePath(`kibo/${fromKibo.slug}`)}
-                      className="inline-flex items-center rounded-lg border border-celestial-200/80 bg-celestial-50/70 px-2.5 py-1 text-xs font-semibold text-celestial-700 transition hover:bg-celestial-100 dark:border-celestial-500/30 dark:bg-celestial-500/15 dark:text-celestial-300"
-                    >
-                      {resolveLocalizedText(fromKibo.name, locale)}
-                    </Link>
-                  ) : (
-                    <span className="text-xs text-slate-600 dark:text-slate-300">{evo.fromId}</span>
-                  )}
-                </dd>
-              </div>
+                </Typography>
+                {fromKibo ? (
+                  <Chip
+                    component={RouterLink}
+                    to={localePath(`kibo/${fromKibo.slug}`)}
+                    clickable
+                    size="small"
+                    color="primary"
+                    variant="outlined"
+                    label={resolveLocalizedText(fromKibo.name, locale)}
+                  />
+                ) : (
+                  <Typography variant="caption" color="text.secondary">
+                    {evo.fromId}
+                  </Typography>
+                )}
+              </Box>
             )}
             {nextKibos.length > 0 && (
-              <div>
-                <dt className="text-xs text-slate-500 dark:text-slate-400">
+              <Box>
+                <Typography variant="caption" color="text.secondary" sx={{ mb: 0.5 , display: 'block' }}>
                   {t.detail.evolvesTo}
-                </dt>
-                <dd className="mt-1 flex flex-wrap gap-1.5">
+                </Typography>
+                <Stack direction="row" spacing={0.75} useFlexGap sx={{ flexWrap: 'wrap' }}>
                   {nextKibos.map(({ id, kibo }) =>
                     kibo ? (
-                      <Link
+                      <Chip
                         key={id}
+                        component={RouterLink}
                         to={localePath(`kibo/${kibo.slug}`)}
-                        className="inline-flex items-center rounded-lg border border-celestial-200/80 bg-celestial-50/70 px-2.5 py-1 text-xs font-semibold text-celestial-700 transition hover:bg-celestial-100 dark:border-celestial-500/30 dark:bg-celestial-500/15 dark:text-celestial-300"
-                      >
-                        {resolveLocalizedText(kibo.name, locale)}
-                      </Link>
+                        clickable
+                        size="small"
+                        color="primary"
+                        variant="outlined"
+                        label={resolveLocalizedText(kibo.name, locale)}
+                      />
                     ) : (
-                      <span key={id} className="text-xs text-slate-600 dark:text-slate-300">
+                      <Typography key={id} variant="caption" color="text.secondary">
                         {id}
-                      </span>
+                      </Typography>
                     ),
                   )}
-                </dd>
-              </div>
+                </Stack>
+              </Box>
             )}
-          </dl>
+          </Box>
+
           {evo.items && evo.items.length > 0 && (
-            <div className="mt-3 border-t border-slate-200/70 pt-3 dark:border-slate-800">
-              <div className="mb-1.5 text-xs text-slate-500 dark:text-slate-400">
+            <>
+              <Divider sx={{ my: 1.5 }} />
+              <Typography variant="caption" color="text.secondary" sx={{ mb: 1 , display: 'block' }}>
                 {t.detail.evolutionItems}
-              </div>
+              </Typography>
               <ItemStackList items={evo.items} />
-            </div>
+            </>
           )}
-        </div>
+        </Paper>
       )}
 
       {(starsoulItem ||
         entry.innateDnaIds?.length ||
         entry.specialDnaIds?.length ||
         entry.recommendedDnaIds?.length) && (
-        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <div className="mb-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Typography variant="caption" color="text.secondary" sx={{ mb: 1.5 , fontWeight: 600, display: 'block' }}>
             {t.detail.dnaSummary}
-          </div>
-          <dl className="grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">
+          </Typography>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: 'repeat(2, 1fr)', sm: 'repeat(4, 1fr)' },
+            }}
+          >
             {starsoulItem && (
-              <div>
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.starsoulItem}</dt>
-                <dd className="mt-1">
-                  <Link
-                    to={localePath(`items/${starsoulItem.slug}`)}
-                    className="font-semibold text-celestial-600 hover:underline dark:text-celestial-300"
-                  >
-                    {resolveLocalizedText(starsoulItem.name, locale)}
-                  </Link>
-                </dd>
-              </div>
+              <Box>
+                <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                  {t.detail.starsoulItem}
+                </Typography>
+                <Link
+                  component={RouterLink}
+                  to={localePath(`items/${starsoulItem.slug}`)}
+                  variant="body2"
+                  underline="hover"
+                 sx={{ fontWeight: 600 }}>
+                  {resolveLocalizedText(starsoulItem.name, locale)}
+                </Link>
+              </Box>
             )}
             {entry.innateDnaIds && entry.innateDnaIds.length > 0 && (
-              <div>
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.innateDna}</dt>
-                <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+              <Box>
+                <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                  {t.detail.innateDna}
+                </Typography>
+                <Typography variant="body2" sx={{ fontWeight: 600 }}>
                   {formatMessage(t.detail.dnaCount, { count: entry.innateDnaIds.length })}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
             {entry.specialDnaIds && entry.specialDnaIds.length > 0 && (
-              <div>
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.specialDna}</dt>
-                <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+              <Box>
+                <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                  {t.detail.specialDna}
+                </Typography>
+                <Typography variant="body2" sx={{ fontWeight: 600 }}>
                   {formatMessage(t.detail.dnaCount, { count: entry.specialDnaIds.length })}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
             {entry.recommendedDnaIds && entry.recommendedDnaIds.length > 0 && (
-              <div>
-                <dt className="text-slate-500 dark:text-slate-400">{t.detail.recommendedDna}</dt>
-                <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
+              <Box>
+                <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                  {t.detail.recommendedDna}
+                </Typography>
+                <Typography variant="body2" sx={{ fontWeight: 600 }}>
                   {formatMessage(t.detail.dnaCount, { count: entry.recommendedDnaIds.length })}
-                </dd>
-              </div>
+                </Typography>
+              </Box>
             )}
-          </dl>
-        </div>
+          </Box>
+        </Paper>
       )}
-    </div>
+    </Stack>
   )
 }
 
@@ -302,75 +350,95 @@ function KiboHomesteadSection({ entry }: { entry: KiboEntry }) {
   const { t } = useI18n()
   const hs = entry.homestead
   if (!hs) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   return (
-    <div className="space-y-4">
-      <dl className="grid grid-cols-2 gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 text-xs sm:grid-cols-4 dark:border-slate-800 dark:bg-slate-950/40">
-        {hs.size && (
-          <div>
-            <dt className="text-slate-500 dark:text-slate-400">{t.detail.homesteadSize}</dt>
-            <dd className="mt-1 font-semibold text-slate-800 dark:text-slate-100">
-              {t.homesteadSizes[hs.size]}
-            </dd>
-          </div>
-        )}
-        {hs.satiety !== undefined && (
-          <div>
-            <dt className="text-slate-500 dark:text-slate-400">{t.detail.satiety}</dt>
-            <dd className="mt-1 font-mono font-semibold text-slate-800 dark:text-slate-100">
-              {hs.satiety}
-            </dd>
-          </div>
-        )}
-        {hs.moveSpeed !== undefined && (
-          <div>
-            <dt className="text-slate-500 dark:text-slate-400">{t.detail.moveSpeed}</dt>
-            <dd className="mt-1 font-mono font-semibold text-slate-800 dark:text-slate-100">
-              {hs.moveSpeed}
-            </dd>
-          </div>
-        )}
-        {hs.farmExp !== undefined && (
-          <div>
-            <dt className="text-slate-500 dark:text-slate-400">{t.detail.farmExp}</dt>
-            <dd className="mt-1 font-mono font-semibold text-slate-800 dark:text-slate-100">
-              {hs.farmExp}
-            </dd>
-          </div>
-        )}
-      </dl>
+    <Stack spacing={2}>
+      <Paper variant="outlined" sx={{ p: 2 }}>
+        <Box
+          sx={{
+            display: 'grid',
+            gap: 1.5,
+            gridTemplateColumns: { xs: 'repeat(2, 1fr)', sm: 'repeat(4, 1fr)' },
+          }}
+        >
+          {hs.size && (
+            <Box>
+              <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                {t.detail.homesteadSize}
+              </Typography>
+              <Typography variant="body2" sx={{ fontWeight: 600 }}>
+                {t.homesteadSizes[hs.size]}
+              </Typography>
+            </Box>
+          )}
+          {hs.satiety !== undefined && (
+            <Box>
+              <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                {t.detail.satiety}
+              </Typography>
+              <Typography variant="body2" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
+                {hs.satiety}
+              </Typography>
+            </Box>
+          )}
+          {hs.moveSpeed !== undefined && (
+            <Box>
+              <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                {t.detail.moveSpeed}
+              </Typography>
+              <Typography variant="body2" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
+                {hs.moveSpeed}
+              </Typography>
+            </Box>
+          )}
+          {hs.farmExp !== undefined && (
+            <Box>
+              <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+                {t.detail.farmExp}
+              </Typography>
+              <Typography variant="body2" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
+                {hs.farmExp}
+              </Typography>
+            </Box>
+          )}
+        </Box>
+      </Paper>
 
       {hs.laborDetails && hs.laborDetails.length > 0 && (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 dark:border-slate-800">
-          <table className="w-full text-left text-xs">
-            <thead className="bg-slate-50/90 text-slate-500 dark:bg-slate-900/80 dark:text-slate-400">
-              <tr>
-                <th className="px-4 py-2.5 font-semibold">{t.detail.homesteadRoles}</th>
-                <th className="px-4 py-2.5 font-semibold">{t.detail.laborScore}</th>
-                <th className="px-4 py-2.5 font-semibold">{t.detail.laborUpper}</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-200/70 dark:divide-slate-800">
+        <TableContainer component={Paper} variant="outlined">
+          <Table size="small">
+            <TableHead>
+              <TableRow>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.homesteadRoles}</TableCell>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.laborScore}</TableCell>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.laborUpper}</TableCell>
+              </TableRow>
+            </TableHead>
+            <TableBody>
               {hs.laborDetails.map((detail) => (
-                <tr key={detail.role} className="bg-white/60 dark:bg-slate-950/30">
-                  <td className="px-4 py-2.5 font-medium text-slate-800 dark:text-slate-100">
+                <TableRow key={detail.role}>
+                  <TableCell>
                     <TagPill label={t.homesteadRoles[detail.role]} tone="accent" />
-                  </td>
-                  <td className="px-4 py-2.5 font-mono text-slate-700 dark:text-slate-200">
+                  </TableCell>
+                  <TableCell sx={{ fontFamily: 'monospace' }}>
                     {detail.scoreRange[0]} – {detail.scoreRange[1]}
-                  </td>
-                  <td className="px-4 py-2.5 font-mono text-slate-700 dark:text-slate-200">
+                  </TableCell>
+                  <TableCell sx={{ fontFamily: 'monospace' }}>
                     {detail.upperRange ? `${detail.upperRange[0]} – ${detail.upperRange[1]}` : '—'}
-                  </td>
-                </tr>
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TableBody>
+          </Table>
+        </TableContainer>
       )}
-    </div>
+    </Stack>
   )
 }
 
@@ -379,61 +447,57 @@ function EquipmentProgressionSection({ entry }: { entry: EquipmentEntry }) {
   const levels = entry.upgradeLevels ?? []
 
   return (
-    <div className="space-y-4">
+    <Stack spacing={2}>
       {entry.obtainWay && (
-        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600 }}>
             {t.detail.obtainWay}
-          </div>
-          <p className="mt-1.5 text-sm text-slate-700 dark:text-slate-200">
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 0.75 }}>
             {resolveLocalizedText(entry.obtainWay, locale)}
-          </p>
-        </div>
+          </Typography>
+        </Paper>
       )}
 
       {levels.length > 0 ? (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 dark:border-slate-800">
-          <table className="w-full text-left text-xs">
-            <thead className="bg-slate-50/90 text-slate-500 dark:bg-slate-900/80 dark:text-slate-400">
-              <tr>
-                <th className="px-3.5 py-2.5 font-semibold">{t.detail.level}</th>
-                <th className="px-3.5 py-2.5 font-semibold">{t.detail.substats}</th>
-                <th className="px-3.5 py-2.5 font-semibold">{t.detail.smeltPoint}</th>
-                <th className="px-3.5 py-2.5 font-semibold">{t.detail.cost}</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-200/70 dark:divide-slate-800">
+        <TableContainer component={Paper} variant="outlined">
+          <Table size="small">
+            <TableHead>
+              <TableRow>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.level}</TableCell>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.substats}</TableCell>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.smeltPoint}</TableCell>
+                <TableCell sx={{ fontWeight: 600 }}>{t.detail.cost}</TableCell>
+              </TableRow>
+            </TableHead>
+            <TableBody>
               {levels.map((lvl) => (
-                <tr key={lvl.level} className="bg-white/60 dark:bg-slate-950/30">
-                  <td className="px-3.5 py-2.5 font-mono font-semibold text-slate-800 dark:text-slate-100">
-                    +{lvl.level}
-                  </td>
-                  <td className="px-3.5 py-2.5 font-mono text-slate-700 dark:text-slate-200">
-                    {lvl.entries}
-                  </td>
-                  <td className="px-3.5 py-2.5 font-mono text-slate-700 dark:text-slate-200">
-                    {lvl.smeltPoint}
-                  </td>
-                  <td className="px-3.5 py-2.5">
+                <TableRow key={lvl.level}>
+                  <TableCell sx={{ fontFamily: 'monospace', fontWeight: 600 }}>+{lvl.level}</TableCell>
+                  <TableCell sx={{ fontFamily: 'monospace' }}>{lvl.entries}</TableCell>
+                  <TableCell sx={{ fontFamily: 'monospace' }}>{lvl.smeltPoint}</TableCell>
+                  <TableCell>
                     {lvl.cost && lvl.cost.length > 0 ? <ItemStackList items={lvl.cost} /> : '—'}
-                  </td>
-                </tr>
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
-        </div>
+            </TableBody>
+          </Table>
+        </TableContainer>
       ) : (
-        <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+        <Typography variant="body2" color="text.secondary">
+          {t.detail.noExtraData}
+        </Typography>
       )}
       <DropSourcesBlock refId={entry.id} />
-    </div>
+    </Stack>
   )
 }
 
 function DungeonDropList({ drops }: { drops: DungeonDrop[] }) {
   const { locale, localePath } = useI18n()
   return (
-    <div className="flex flex-wrap gap-1.5">
+    <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap' }}>
       {drops.map((drop) => {
         const linked =
           drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
@@ -444,46 +508,41 @@ function DungeonDropList({ drops }: { drops: DungeonDrop[] }) {
             : drop.amount !== undefined
               ? `×${drop.amount.toLocaleString()}`
               : undefined
-
-        const badge = (
-          <span
-            className={`inline-flex items-center gap-1.5 rounded-lg border px-2 py-0.5 text-xs transition ${
-              drop.isMain
-                ? 'border-celestial-300/90 bg-celestial-50/90 font-medium text-celestial-800 hover:border-celestial-400 dark:border-celestial-500/40 dark:bg-celestial-500/15 dark:text-celestial-200'
-                : 'border-slate-200/90 bg-slate-50/90 text-slate-700 hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300'
-            }`}
-          >
-            {linked?.iconUrl && (
-              <img
-                src={linked.iconUrl}
-                alt={label}
-                loading="lazy"
-                className="h-4 w-4 shrink-0 object-contain"
-              />
-            )}
-            <span>{label}</span>
-            {countLabel && (
-              <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-                {countLabel}
-              </span>
-            )}
-          </span>
-        )
+        const chipLabel = countLabel ? `${label} ${countLabel}` : label
+        const avatar = linked?.iconUrl ? <Avatar src={linked.iconUrl} alt={label} /> : undefined
+        const color = drop.isMain ? 'primary' : 'default'
 
         if (!linked) {
-          return <span key={`${drop.kind}:${drop.refId}`}>{badge}</span>
+          return (
+            <Chip
+              key={`${drop.kind}:${drop.refId}`}
+              size="small"
+              variant="outlined"
+              color={color}
+              avatar={avatar}
+              label={chipLabel}
+            />
+          )
         }
         const target =
           drop.kind === 'item'
             ? localePath(`items/${linked.slug}`)
             : localePath(`equipment/${linked.slug}`)
         return (
-          <Link key={`${drop.kind}:${drop.refId}`} to={target}>
-            {badge}
-          </Link>
+          <Chip
+            key={`${drop.kind}:${drop.refId}`}
+            component={RouterLink}
+            to={target}
+            clickable
+            size="small"
+            variant="outlined"
+            color={color}
+            avatar={avatar}
+            label={chipLabel}
+          />
         )
       })}
-    </div>
+    </Stack>
   )
 }
 
@@ -493,40 +552,34 @@ function GachaSourcesBlock({ targetId }: { targetId: string }) {
   if (!sources || sources.length === 0) return null
 
   return (
-    <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-      <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+    <Paper variant="outlined" sx={{ p: 2 }}>
+      <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600, display: 'block' }}>
         {t.detail.gachaSources}
-      </div>
-      <p className="mt-0.5 text-xs text-slate-400 dark:text-slate-500">
+      </Typography>
+      <Typography variant="caption" color="text.disabled" sx={{ mt: 0.25 , display: 'block' }}>
         {t.detail.gachaSourcesHint}
-      </p>
-      <div className="mt-3 flex flex-wrap gap-2">
+      </Typography>
+      <Stack direction="row" spacing={1} useFlexGap  sx={{ mt: 1.5 , flexWrap: 'wrap' }}>
         {sources.map((gacha) => {
           const typeLabel = resolveLocalizedText(gacha.typeName, locale)
           const bannerName = resolveLocalizedText(gacha.name, locale)
           const displayLabel =
             typeLabel && typeLabel !== bannerName ? `${typeLabel} · ${bannerName}` : bannerName
           return (
-            <Link
+            <Chip
               key={gacha.id}
+              component={RouterLink}
               to={localePath(`gacha/${gacha.slug}`)}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300"
-            >
-              {gacha.iconUrl && (
-                <img
-                  src={gacha.iconUrl}
-                  alt={bannerName}
-                  loading="lazy"
-                  className="h-5 w-5 shrink-0 rounded-md object-cover object-top"
-                />
-              )}
-              <span>{displayLabel}</span>
-              <TagPill label={t.detail.gachaUpBadge} tone="accent" />
-            </Link>
+              clickable
+              variant="outlined"
+              color="primary"
+              avatar={gacha.iconUrl ? <Avatar src={gacha.iconUrl} alt={bannerName} /> : undefined}
+              label={`${displayLabel} · ${t.detail.gachaUpBadge}`}
+            />
           )
         })}
-      </div>
-    </div>
+      </Stack>
+    </Paper>
   )
 }
 
@@ -536,51 +589,49 @@ function DropSourcesBlock({ refId }: { refId: string }) {
   if (!sources || sources.length === 0) return null
 
   return (
-    <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-      <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+    <Paper variant="outlined" sx={{ p: 2 }}>
+      <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600, display: 'block' }}>
         {t.detail.dropSources}
-      </div>
-      <p className="mt-0.5 text-xs text-slate-400 dark:text-slate-500">
+      </Typography>
+      <Typography variant="caption" color="text.disabled" sx={{ mt: 0.25 , display: 'block' }}>
         {t.detail.dropSourcesHint}
-      </p>
-      <div className="mt-3 flex flex-wrap gap-2">
-        {sources.map(({ dungeon, stageCodes }) => (
-          <Link
-            key={dungeon.id}
-            to={localePath(`dungeons/${dungeon.slug}`)}
-            className="inline-flex items-center gap-2 rounded-xl border border-slate-200/90 bg-white/90 px-3 py-1.5 text-xs transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300"
-          >
-            {dungeon.iconUrl && (
-              <img
-                src={dungeon.iconUrl}
-                alt={resolveLocalizedText(dungeon.name, locale)}
-                loading="lazy"
-                className="h-5 w-5 shrink-0 rounded-md object-contain"
-              />
-            )}
-            <span className="font-semibold">{resolveLocalizedText(dungeon.name, locale)}</span>
-            <TagPill label={t.dungeonCategories[dungeon.category]} tone="accent" />
-            {stageCodes.length > 0 && (
-              <span className="font-mono text-[11px] text-slate-400 dark:text-slate-500">
-                {stageCodes.slice(0, 4).join(' / ')}
-                {stageCodes.length > 4 ? ` +${stageCodes.length - 4}` : ''}
-              </span>
-            )}
-          </Link>
-        ))}
-      </div>
-    </div>
+      </Typography>
+      <Stack direction="row" spacing={1} useFlexGap  sx={{ mt: 1.5 , flexWrap: 'wrap' }}>
+        {sources.map(({ dungeon, stageCodes }) => {
+          const name = resolveLocalizedText(dungeon.name, locale)
+          const codes =
+            stageCodes.length > 0
+              ? ` (${stageCodes.slice(0, 4).join(' / ')}${stageCodes.length > 4 ? ` +${stageCodes.length - 4}` : ''})`
+              : ''
+          return (
+            <Chip
+              key={dungeon.id}
+              component={RouterLink}
+              to={localePath(`dungeons/${dungeon.slug}`)}
+              clickable
+              variant="outlined"
+              avatar={dungeon.iconUrl ? <Avatar src={dungeon.iconUrl} alt={name} /> : undefined}
+              label={`${name} · ${t.dungeonCategories[dungeon.category]}${codes}`}
+            />
+          )
+        })}
+      </Stack>
+    </Paper>
   )
 }
 
 function DungeonStagesSection({ entry }: { entry: DungeonEntry }) {
   const { locale, t } = useI18n()
   if (entry.stages.length === 0) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   return (
-    <div className="space-y-3.5">
+    <Stack spacing={2}>
       {entry.stages.map((stage) => {
         const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
         const targetText = stage.target ? resolveLocalizedText(stage.target, locale) : undefined
@@ -588,69 +639,70 @@ function DungeonStagesSection({ entry }: { entry: DungeonEntry }) {
           ? stageName
             ? `${stage.code} · ${stageName}`
             : `${resolveLocalizedText(entry.name, locale)} ${stage.code}`
-          : stageName ?? stage.id
+          : (stageName ?? stage.id)
 
         return (
-          <div
-            key={stage.id}
-            className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-          >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2">
-                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+          <Paper key={stage.id} variant="outlined" sx={{ p: 2 }}>
+            <Stack
+              direction="row"
+              spacing={1.5}
+              useFlexGap
+             sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+              <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+                <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
                   {headerLabel}
-                </h3>
+                </Typography>
                 {stage.isSurprise && <TagPill label={t.detail.surpriseStage} tone="accent" />}
-              </div>
-              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+              </Stack>
+              <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
                 {stage.recommendedLevel !== undefined && (
-                  <span className="font-mono font-semibold text-slate-700 dark:text-slate-200">
+                  <Typography variant="caption" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
                     Lv.{stage.recommendedLevel}
-                  </span>
+                  </Typography>
                 )}
                 {stage.staminaCost && <ItemStackList items={[stage.staminaCost]} />}
-              </div>
-            </div>
+              </Stack>
+            </Stack>
 
             {targetText && (
-              <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+              <Typography variant="caption" color="text.secondary" sx={{ mt: 1 , display: 'block' }}>
                 {t.detail.objective}: {targetText}
-              </p>
+              </Typography>
             )}
 
             {stage.drops.length > 0 && (
-              <div className="mt-3">
-                <div className="mb-1.5 text-[11px] font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+              <Box sx={{ mt: 1.5 }}>
+                <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
                   {t.detail.clearDrops}
-                </div>
+                </Typography>
                 <DungeonDropList drops={stage.drops} />
-              </div>
+              </Box>
             )}
 
             {stage.starRewards && stage.starRewards.length > 0 && (
-              <div className="mt-3 border-t border-slate-200/70 pt-2.5 dark:border-slate-800/80">
-                <div className="mb-1.5 text-[11px] font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+              <>
+                <Divider sx={{ my: 1.5 }} />
+                <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
                   {t.detail.firstClearStars}
-                </div>
-                <div className="flex flex-wrap gap-2">
+                </Typography>
+                <Stack direction="row" spacing={1} useFlexGap sx={{ mt: 0.75 , flexWrap: 'wrap' }}>
                   {stage.starRewards.map((rewards, idx) => (
-                    <div
-                      key={`${stage.id}-star-${idx + 1}`}
-                      className="flex flex-wrap items-center gap-1.5 rounded-xl bg-white/70 px-2.5 py-1 dark:bg-slate-900/60"
-                    >
-                      <span className="font-mono text-[11px] font-semibold text-amber-600 dark:text-amber-400">
-                        {idx + 1}★
-                      </span>
-                      <DungeonDropList drops={rewards} />
-                    </div>
+                    <Paper key={`${stage.id}-star-${idx + 1}`} variant="outlined" sx={{ px: 1.25, py: 0.75 }}>
+                      <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+                        <Typography variant="caption" color="warning.main" sx={{ fontFamily: 'monospace', fontWeight: 700 }}>
+                          {idx + 1}★
+                        </Typography>
+                        <DungeonDropList drops={rewards} />
+                      </Stack>
+                    </Paper>
                   ))}
-                </div>
-              </div>
+                </Stack>
+              </>
             )}
-          </div>
+          </Paper>
         )
       })}
-    </div>
+    </Stack>
   )
 }
 
@@ -658,33 +710,37 @@ function ItemLoreSection({ entry }: { entry: ItemEntry }) {
   const { locale, t } = useI18n()
   const hasDropSources = (DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0
   if (!entry.specialDesc && !entry.obtainWay && !hasDropSources) {
-    return <p className="text-sm text-slate-500 dark:text-slate-400">{t.detail.noExtraData}</p>
+    return (
+      <Typography variant="body2" color="text.secondary">
+        {t.detail.noExtraData}
+      </Typography>
+    )
   }
 
   return (
-    <div className="space-y-4">
+    <Stack spacing={2}>
       {entry.specialDesc && (
-        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600 }}>
             {t.detail.specialDesc}
-          </div>
-          <p className="mt-1.5 text-sm leading-relaxed whitespace-pre-line text-slate-700 dark:text-slate-200">
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 0.75, whiteSpace: 'pre-line' }}>
             {resolveLocalizedText(entry.specialDesc, locale)}
-          </p>
-        </div>
+          </Typography>
+        </Paper>
       )}
       {entry.obtainWay && (
-        <div className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/40">
-          <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <Paper variant="outlined" sx={{ p: 2 }}>
+          <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 600 }}>
             {t.detail.obtainWay}
-          </div>
-          <p className="mt-1.5 text-sm leading-relaxed whitespace-pre-line text-slate-700 dark:text-slate-200">
+          </Typography>
+          <Typography variant="body2" sx={{ mt: 0.75, whiteSpace: 'pre-line' }}>
             {resolveLocalizedText(entry.obtainWay, locale)}
-          </p>
-        </div>
+          </Typography>
+        </Paper>
       )}
       <DropSourcesBlock refId={entry.id} />
-    </div>
+    </Stack>
   )
 }
 
@@ -706,7 +762,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   if (entry.gameId !== undefined) {
     infoboxRows.push({
       label: t.detail.gameId,
-      value: <span className="font-mono text-xs">{entry.gameId}</span>,
+      value: (
+        <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>
+          {entry.gameId}
+        </Typography>
+      ),
     })
   }
 
@@ -718,11 +778,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.elements,
         value: (
-          <div className="flex flex-wrap gap-1">
+          <Stack direction="row" spacing={0.5} useFlexGap sx={{ justifyContent: 'flex-end', flexWrap: 'wrap' }}>
             {entry.elements.map((el) => (
               <ElementBadge key={el} element={el} />
             ))}
-          </div>
+          </Stack>
         ),
       })
     }
@@ -774,9 +834,10 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
         label: t.detail.companionKibo,
         value: kibo ? (
           <Link
+            component={RouterLink}
             to={localePath(`kibo/${kibo.slug}`)}
-            className="font-semibold text-celestial-600 hover:underline dark:text-celestial-300"
-          >
+            underline="hover"
+           sx={{ fontWeight: 600 }}>
             {resolveLocalizedText(kibo.name, locale)}
           </Link>
         ) : (
@@ -836,10 +897,10 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.codexNumber,
         value: (
-          <span className="font-mono font-semibold">
+          <Typography variant="caption" sx={{ fontFamily: 'monospace', fontWeight: 600 }}>
             #{String(entry.codexNumber).padStart(3, '0')}
             {entry.codexSuffix ?? ''}
-          </span>
+          </Typography>
         ),
       })
     }
@@ -847,11 +908,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.elements,
         value: (
-          <div className="flex flex-wrap gap-1">
+          <Stack direction="row" spacing={0.5} useFlexGap sx={{ justifyContent: 'flex-end', flexWrap: 'wrap' }}>
             {entry.elements.map((el) => (
               <ElementBadge key={el} element={el} />
             ))}
-          </div>
+          </Stack>
         ),
       })
     }
@@ -868,11 +929,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.races,
         value: (
-          <div className="flex flex-wrap gap-1">
+          <Stack direction="row" spacing={0.5} useFlexGap sx={{ justifyContent: 'flex-end', flexWrap: 'wrap' }}>
             {entry.races.map((race) => (
               <TagPill key={race} label={t.kiboRaces[race]} />
             ))}
-          </div>
+          </Stack>
         ),
       })
     }
@@ -880,11 +941,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.tags,
         value: (
-          <div className="flex flex-wrap gap-1">
+          <Stack direction="row" spacing={0.5} useFlexGap sx={{ justifyContent: 'flex-end', flexWrap: 'wrap' }}>
             {entry.tags.map((tag) => (
               <TagPill key={tag} label={t.kiboTags[tag]} />
             ))}
-          </div>
+          </Stack>
         ),
       })
     }
@@ -892,11 +953,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.homesteadRoles,
         value: (
-          <div className="flex flex-wrap gap-1">
+          <Stack direction="row" spacing={0.5} useFlexGap sx={{ justifyContent: 'flex-end', flexWrap: 'wrap' }}>
             {entry.homesteadRoles.map((role) => (
               <TagPill key={role} label={t.homesteadRoles[role]} tone="accent" />
             ))}
-          </div>
+          </Stack>
         ),
       })
     }
@@ -956,13 +1017,13 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     if (entry.maxLevel !== undefined) {
       infoboxRows.push({
         label: t.detail.maxLevel,
-        value: <span className="font-mono">+{entry.maxLevel}</span>,
+        value: <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>+{entry.maxLevel}</Typography>,
       })
     }
     if (entry.smeltPoint !== undefined) {
       infoboxRows.push({
         label: t.detail.smeltPoint,
-        value: <span className="font-mono">{entry.smeltPoint}</span>,
+        value: <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>{entry.smeltPoint}</Typography>,
       })
     }
     tabs.push({
@@ -992,13 +1053,21 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     if (entry.stackNum !== undefined) {
       infoboxRows.push({
         label: t.detail.stackNum,
-        value: <span className="font-mono">{entry.stackNum.toLocaleString()}</span>,
+        value: (
+          <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>
+            {entry.stackNum.toLocaleString()}
+          </Typography>
+        ),
       })
     }
     if (entry.maxNum !== undefined) {
       infoboxRows.push({
         label: t.detail.maxNum,
-        value: <span className="font-mono">{entry.maxNum.toLocaleString()}</span>,
+        value: (
+          <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>
+            {entry.maxNum.toLocaleString()}
+          </Typography>
+        ),
       })
     }
     tabs.push({
@@ -1027,7 +1096,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     if (maxAscLevel !== undefined) {
       infoboxRows.push({
         label: t.detail.maxLevel,
-        value: <span className="font-mono">Lv.{maxAscLevel}</span>,
+        value: <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>Lv.{maxAscLevel}</Typography>,
       })
     }
     if (entry.obtainWay) {
@@ -1039,16 +1108,20 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     if (entry.fodderExp !== undefined) {
       infoboxRows.push({
         label: t.detail.soulessenceFodderExp,
-        value: <span className="font-mono">{entry.fodderExp.toLocaleString()}</span>,
+        value: (
+          <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>
+            {entry.fodderExp.toLocaleString()}
+          </Typography>
+        ),
       })
     }
     if (entry.decomposed && entry.decomposed.length > 0) {
       infoboxRows.push({
         label: t.detail.soulessenceDecomposed,
         value: (
-          <div className="flex justify-end">
+          <Box sx={{ display: 'flex', justifyContent: 'flex-end' }}>
             <ItemStackList items={entry.decomposed} />
-          </div>
+          </Box>
         ),
       })
     }
@@ -1087,16 +1160,16 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
           : `Lv.${entry.minLevel}`
       infoboxRows.push({
         label: t.detail.levelRange,
-        value: <span className="font-mono">{levelText}</span>,
+        value: <Typography variant="caption" sx={{ fontFamily: 'monospace' }}>{levelText}</Typography>,
       })
     }
     if (entry.staminaCost) {
       infoboxRows.push({
         label: t.detail.staminaCost,
         value: (
-          <div className="flex justify-end">
+          <Box sx={{ display: 'flex', justifyContent: 'flex-end' }}>
             <ItemStackList items={[entry.staminaCost]} />
-          </div>
+          </Box>
         ),
       })
     }
@@ -1118,9 +1191,9 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       infoboxRows.push({
         label: t.detail.gachaCostItem,
         value: (
-          <div className="flex justify-end">
+          <Box sx={{ display: 'flex', justifyContent: 'flex-end' }}>
             <ItemStackList items={[{ itemId: entry.costItemId, amount: 1 }]} />
-          </div>
+          </Box>
         ),
       })
     }
@@ -1174,119 +1247,154 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
 
   const [portraitIdx, setPortraitIdx] = useState(0)
   const characterPortraits = entry.module === 'characters' ? (entry.portraits ?? []) : []
-  const activePortraitUrl =
-    characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
+  const activePortraitUrl = characterPortraits[portraitIdx]?.iconUrl ?? entry.iconUrl
   const isCharacter = entry.module === 'characters'
   const isSoulessence = entry.module === 'soulessences'
   const isGacha = entry.module === 'gacha'
 
   const overviewContent = (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {(isSoulessence || isGacha) && entry.coverUrl && (
-        <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-950/90 shadow-xs dark:border-slate-800">
-          <img
+        <Box
+          sx={{
+            overflow: 'hidden',
+            borderRadius: 2,
+            border: 1,
+            borderColor: 'divider',
+            bgcolor: 'grey.900',
+          }}
+        >
+          <Box
+            component="img"
             src={entry.coverUrl}
             alt={title}
-            className="max-h-[420px] w-full object-cover object-top"
+            sx={{
+              display: 'block',
+              width: '100%',
+              maxHeight: 420,
+              objectFit: 'cover',
+              objectPosition: 'top',
+            }}
           />
-        </div>
+        </Box>
       )}
-      <div className="flex flex-col gap-6 md:flex-row md:items-start">
+
+      <Stack direction={{ xs: 'column', md: 'row' }} spacing={3} sx={{ alignItems: 'flex-start' }}>
         {activePortraitUrl && (
-          <div className="shrink-0">
-            <div
-              className={`mx-auto flex items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-                isCharacter || isSoulessence
-                  ? 'aspect-square w-44 bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
-                  : 'h-32 w-32 bg-slate-100/80 p-3 dark:bg-slate-800/80'
-              }`}
+          <Stack spacing={1.25} sx={{ flexShrink: 0, mx: { xs: 'auto', md: 0 } , alignItems: 'center' }}>
+            <Box
+              sx={{
+                width: isCharacter || isSoulessence ? 176 : 128,
+                height: isCharacter || isSoulessence ? 176 : 128,
+                overflow: 'hidden',
+                borderRadius: 2,
+                border: 1,
+                borderColor: 'divider',
+                bgcolor: 'action.hover',
+                p: isCharacter || isSoulessence ? 0 : 1.5,
+              }}
             >
-              <img
+              <Box
+                component="img"
                 src={activePortraitUrl}
                 alt={title}
-                className={`h-full w-full ${
-                  isCharacter
-                    ? 'object-cover object-top'
-                    : isSoulessence
-                      ? 'object-cover'
-                      : 'object-contain'
-                }`}
+                sx={{
+                  width: '100%',
+                  height: '100%',
+                  display: 'block',
+                  objectFit: isCharacter || isSoulessence ? 'cover' : 'contain',
+                  objectPosition: isCharacter ? 'top' : 'center',
+                }}
               />
-            </div>
+            </Box>
             {characterPortraits.length > 1 && (
-              <div className="mt-2.5 flex justify-center gap-1.5">
+              <ToggleButtonGroup
+                size="small"
+                exclusive
+                value={portraitIdx}
+                onChange={(_, next: number | null) => {
+                  if (next !== null) setPortraitIdx(next)
+                }}
+              >
                 {characterPortraits.map((portrait, idx) => (
-                  <button
-                    key={portrait.clothingId}
-                    type="button"
-                    onClick={() => setPortraitIdx(idx)}
-                    className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition ${
-                      idx === portraitIdx
-                        ? 'bg-celestial-600 text-white'
-                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
-                    }`}
-                  >
+                  <ToggleButton key={portrait.clothingId} value={idx}>
                     #{idx + 1}
-                  </button>
+                  </ToggleButton>
                 ))}
-              </div>
+              </ToggleButtonGroup>
             )}
-          </div>
+          </Stack>
         )}
-        <div className="min-w-0 flex-1 space-y-5">
+
+        <Stack spacing={2.5} sx={{ minWidth: 0, flex: 1, width: '100%' }}>
           {summary && (
-            <p className="text-sm leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
+            <Typography variant="body2" color="text.secondary" sx={{ whiteSpace: 'pre-line', lineHeight: 1.7 }}>
               {summary}
-            </p>
+            </Typography>
           )}
           {infoboxRows.length > 0 && (
-            <div>
-              <h2 className="text-xs font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
+            <Box>
+              <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
                 {t.detail.infoboxTitle}
-              </h2>
-              <dl className="mt-2.5 grid grid-cols-1 gap-x-8 sm:grid-cols-2">
+              </Typography>
+              <Box
+                component="dl"
+                sx={{
+                  m: 0,
+                  mt: 0.5,
+                  display: 'grid',
+                  columnGap: 4,
+                  gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+                }}
+              >
                 {infoboxRows.map((row) => (
-                  <div
+                  <Stack
                     key={row.label}
-                    className="flex items-start justify-between gap-3 border-b border-slate-100 py-2.5 dark:border-slate-800/80"
+                    direction="row"
+                    spacing={1.5}
+                    sx={{ py: 1, borderBottom: 1, borderColor: 'divider' , justifyContent: 'space-between', alignItems: 'center' }}
                   >
-                    <dt className="shrink-0 text-xs font-medium text-slate-500 dark:text-slate-400">
+                    <Typography component="dt" variant="caption" color="text.secondary" sx={{ flexShrink: 0 }}>
                       {row.label}
-                    </dt>
-                    <dd className="text-right text-xs font-medium text-slate-800 dark:text-slate-100">
+                    </Typography>
+                    <Box component="dd" sx={{ m: 0, textAlign: 'right', fontSize: '0.8125rem', fontWeight: 500 }}>
                       {row.value}
-                    </dd>
-                  </div>
+                    </Box>
+                  </Stack>
                 ))}
-              </dl>
-            </div>
+              </Box>
+            </Box>
           )}
-        </div>
-      </div>
+        </Stack>
+      </Stack>
 
       {(isCharacter || isSoulessence) && <GachaSourcesBlock targetId={entry.id} />}
 
       {entry.module === 'gacha' && (
-        <div className="border-t border-slate-200/80 pt-5 dark:border-slate-800">
+        <>
+          <Divider />
           <GachaOverviewTab entry={entry} />
-        </div>
+        </>
       )}
 
       {'sections' in entry && entry.sections && entry.sections.length > 0 && (
-        <div className="space-y-5 border-t border-slate-200/80 pt-5 dark:border-slate-800">
-          {entry.sections.map((section) => (
-            <section key={section.id}>
-              <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
-                {resolveLocalizedText(section.heading, locale)}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed whitespace-pre-line text-slate-600 dark:text-slate-300">
-                {resolveLocalizedText(section.body, locale)}
-              </p>
-            </section>
-          ))}
-        </div>
+        <>
+          <Divider />
+          <Stack spacing={2.5}>
+            {entry.sections.map((section) => (
+              <Box component="section" key={section.id}>
+                <Typography variant="subtitle1" sx={{ fontWeight: 700 }}>
+                  {resolveLocalizedText(section.heading, locale)}
+                </Typography>
+                <Typography variant="body2" color="text.secondary" sx={{ mt: 1, whiteSpace: 'pre-line', lineHeight: 1.7 }}>
+                  {resolveLocalizedText(section.body, locale)}
+                </Typography>
+              </Box>
+            ))}
+          </Stack>
+        </>
       )}
-    </div>
+    </Stack>
   )
 
   const allTabs: DetailTabSection[] = [
@@ -1301,106 +1409,104 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const currentTab = (tab ? allTabs.find((item) => item.key === tab) : undefined) ?? allTabs[0]
 
   return (
-    <div className="space-y-6">
-      {/* Breadcrumb */}
-      <nav
-        aria-label="Breadcrumb"
-        className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400"
-      >
-        <Link
-          to={localePath()}
-          className="transition hover:text-celestial-600 dark:hover:text-celestial-300"
-        >
+    <Stack spacing={3}>
+      <Breadcrumbs aria-label="Breadcrumb">
+        <Link component={RouterLink} to={localePath()} underline="hover" color="inherit" variant="body2">
           {t.nav.home}
         </Link>
-        <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
-        <Link
-          to={localePath(module)}
-          className="transition hover:text-celestial-600 dark:hover:text-celestial-300"
-        >
+        <Link component={RouterLink} to={localePath(module)} underline="hover" color="inherit" variant="body2">
           {moduleText.title}
         </Link>
-        <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
-        <span className="text-slate-800 dark:text-slate-200">{title}</span>
-      </nav>
+        <Typography variant="body2" color="text.primary">
+          {title}
+        </Typography>
+      </Breadcrumbs>
 
-      {/* Header + Tabs Card */}
-      <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-        <div className="flex items-start gap-4">
-          {entry.iconUrl ? (
-            <div
-              className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-700/80 ${
-                isCharacter || isSoulessence
-                  ? 'bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60'
-                  : 'bg-slate-100/80 p-1.5 dark:bg-slate-800/80'
-              }`}
-            >
-              <img
-                src={entry.iconUrl}
-                alt={title}
-                className={`h-full w-full ${
-                  isCharacter
-                    ? 'object-cover object-top'
-                    : isSoulessence
-                      ? 'object-cover'
-                      : 'object-contain'
-                }`}
-              />
-            </div>
-          ) : (
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-celestial-50 text-celestial-600 dark:bg-celestial-500/15 dark:text-celestial-300">
-              <ModuleIcon module={module} className="h-6 w-6" />
-            </div>
-          )}
-          <div className="min-w-0 flex-1">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-xs font-semibold text-celestial-600 dark:text-celestial-400">
-                {moduleText.category}
-              </span>
-              {'rarity' in entry && entry.rarity !== undefined && (
-                <RarityBadge rarity={entry.rarity} />
-              )}
-              {'elements' in entry &&
-                entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
-            </div>
-            <h1 className="mt-1 text-2xl font-bold text-slate-900 dark:text-slate-50">{title}</h1>
-          </div>
-        </div>
+      <Paper variant="outlined" sx={{ overflow: 'hidden' }}>
+        <Box sx={{ p: 3, pb: 2 }}>
+          <Stack direction="row" spacing={2} sx={{ alignItems: 'flex-start' }}>
+            {entry.iconUrl ? (
+              <Box
+                sx={{
+                  width: 64,
+                  height: 64,
+                  flexShrink: 0,
+                  overflow: 'hidden',
+                  borderRadius: 1.5,
+                  border: 1,
+                  borderColor: 'divider',
+                  bgcolor: 'action.hover',
+                  p: isCharacter || isSoulessence ? 0 : 0.75,
+                }}
+              >
+                <Box
+                  component="img"
+                  src={entry.iconUrl}
+                  alt={title}
+                  sx={{
+                    width: '100%',
+                    height: '100%',
+                    display: 'block',
+                    objectFit: isCharacter || isSoulessence ? 'cover' : 'contain',
+                    objectPosition: isCharacter ? 'top' : 'center',
+                  }}
+                />
+              </Box>
+            ) : (
+              <Avatar variant="rounded" sx={{ width: 48, height: 48, bgcolor: 'primary.main' }}>
+                <ModuleIcon module={module} size={24} />
+              </Avatar>
+            )}
 
-        {/* Tab Bar with URL Slugs */}
-        <nav
+            <Box sx={{ minWidth: 0, flex: 1 }}>
+              <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+                <Typography variant="caption" color="primary.main" sx={{ fontWeight: 600 }}>
+                  {moduleText.category}
+                </Typography>
+                {'rarity' in entry && entry.rarity !== undefined && (
+                  <RarityBadge rarity={entry.rarity} />
+                )}
+                {'elements' in entry &&
+                  entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
+              </Stack>
+              <Typography variant="h4" sx={{ mt: 0.5 , fontWeight: 700 }}>
+                {title}
+              </Typography>
+            </Box>
+          </Stack>
+        </Box>
+
+        <Divider />
+
+        <Tabs
+          value={currentTab.key}
+          variant="scrollable"
+          scrollButtons="auto"
           aria-label="Entry sections"
-          className="mt-5 flex flex-wrap gap-2 border-t border-slate-200/80 pt-4 dark:border-slate-800"
+          sx={{ px: 2 }}
         >
           {allTabs.map((tabItem) => {
             const to =
               tabItem.key === 'overview'
                 ? localePath(`${module}/${entry.slug}`)
                 : localePath(`${module}/${entry.slug}/${tabItem.key}`)
-            const isActive = currentTab.key === tabItem.key
             return (
-              <Link
+              <Tab
                 key={tabItem.key}
+                value={tabItem.key}
+                label={tabItem.label}
+                component={RouterLink}
                 to={to}
-                aria-current={isActive ? 'page' : undefined}
-                className={`rounded-xl px-3.5 py-1.5 text-sm font-medium transition ${
-                  isActive
-                    ? 'bg-celestial-600 text-white shadow-xs'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
-                }`}
-              >
-                {tabItem.label}
-              </Link>
+              />
             )
           })}
-        </nav>
-      </div>
+        </Tabs>
+      </Paper>
 
-      {/* Active Tab Content */}
-      <div className="rounded-3xl border border-slate-200/80 bg-white/80 p-6 shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
+      <Paper variant="outlined" sx={{ p: 3 }}>
         {currentTab.content}
-      </div>
-    </div>
+      </Paper>
+    </Stack>
   )
 }
 
@@ -1409,27 +1515,28 @@ export function DetailPageShell({ module, entry, slug, tab }: DetailPageShellPro
 
   if (!entry) {
     return (
-      <div className="rounded-3xl border border-slate-200/80 bg-white/80 px-6 py-16 text-center shadow-xs backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-900/65">
-        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500">
-          <Layers className="h-7 w-7" />
-        </div>
-        <h1 className="text-xl font-bold text-slate-900 dark:text-slate-100">
-          {t.detail.notFoundTitle}
-        </h1>
-        <p className="mx-auto mt-2 max-w-md text-sm text-slate-500 dark:text-slate-400">
-          {t.detail.notFoundDescription}
-          {slug ? ` (${slug})` : ''}
-        </p>
-        <div className="mt-6">
-          <Link
+      <Paper variant="outlined" sx={{ px: 3, py: 8, textAlign: 'center' }}>
+        <Stack spacing={2} sx={{ alignItems: 'center' }}>
+          <Avatar sx={{ width: 56, height: 56 }}>
+            <Layers size={28} />
+          </Avatar>
+          <Typography variant="h5" sx={{ fontWeight: 700 }}>
+            {t.detail.notFoundTitle}
+          </Typography>
+          <Typography variant="body2" color="text.secondary" sx={{ maxWidth: 440 }}>
+            {t.detail.notFoundDescription}
+            {slug ? ` (${slug})` : ''}
+          </Typography>
+          <Button
+            component={RouterLink}
             to={localePath(module)}
-            className="inline-flex items-center gap-2 rounded-xl bg-celestial-600 px-4 py-2 text-sm font-medium text-white shadow-xs transition hover:bg-celestial-700"
+            variant="contained"
+            startIcon={<ArrowLeft size={16} />}
           >
-            <ArrowLeft className="h-4 w-4" />
             {t.detail.backToList}
-          </Link>
-        </div>
-      </div>
+          </Button>
+        </Stack>
+      </Paper>
     )
   }
 

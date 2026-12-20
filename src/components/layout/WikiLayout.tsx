@@ -1,3 +1,4 @@
+import { Box, Container, Typography } from '@mui/material'
 import { useEffect, useState } from 'react'
 import { Outlet } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
@@ -27,13 +28,13 @@ export function WikiLayout() {
   }, [])
 
   return (
-    <div className="celestial-backdrop flex min-h-screen flex-col">
+    <Box sx={{ display: 'flex', minHeight: '100vh', flexDirection: 'column' }}>
       <Header
         onOpenMobileMenu={() => setMobileMenuOpen(true)}
         onOpenSearch={() => setSearchOpen(true)}
       />
 
-      <div className="mx-auto flex w-full max-w-[1440px] flex-1">
+      <Box sx={{ display: 'flex', flex: 1, width: '100%' }}>
         <Sidebar
           collapsed={sidebarCollapsed}
           onToggleCollapse={() => setSidebarCollapsed((prev) => !prev)}
@@ -41,19 +42,34 @@ export function WikiLayout() {
           onCloseMobile={() => setMobileMenuOpen(false)}
         />
 
-        <div className="flex min-w-0 flex-1 flex-col">
-          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
-            <Outlet context={{ openSearch: () => setSearchOpen(true) } satisfies WikiLayoutOutletContext} />
-          </main>
+        <Box sx={{ display: 'flex', minWidth: 0, flex: 1, flexDirection: 'column' }}>
+          <Container component="main" maxWidth="lg" sx={{ flex: 1, py: { xs: 3, lg: 4 } }}>
+            <Outlet
+              context={{ openSearch: () => setSearchOpen(true) } satisfies WikiLayoutOutletContext}
+            />
+          </Container>
 
-          <footer className="border-t border-slate-200/70 bg-white/40 px-4 py-6 text-center text-xs text-slate-500 sm:px-6 lg:px-8 dark:border-slate-800/80 dark:bg-slate-950/30 dark:text-slate-400">
-            <p>{t.site.footerNotice}</p>
-            <p className="mt-1 text-slate-400 dark:text-slate-500">{t.site.footerRights}</p>
-          </footer>
-        </div>
-      </div>
+          <Box
+            component="footer"
+            sx={{
+              borderTop: 1,
+              borderColor: 'divider',
+              py: 3,
+              px: 2,
+              textAlign: 'center',
+            }}
+          >
+            <Typography variant="caption" color="text.secondary" sx={{ display: 'block' }}>
+              {t.site.footerNotice}
+            </Typography>
+            <Typography variant="caption" color="text.disabled" sx={{ mt: 0.5 , display: 'block' }}>
+              {t.site.footerRights}
+            </Typography>
+          </Box>
+        </Box>
+      </Box>
 
       <SearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
-    </div>
+    </Box>
   )
 }

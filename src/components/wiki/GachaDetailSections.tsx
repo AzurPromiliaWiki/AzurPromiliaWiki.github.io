@@ -1,4 +1,15 @@
-import { Link } from 'react-router-dom'
+import {
+  Avatar,
+  Box,
+  Card,
+  CardActionArea,
+  CardContent,
+  Chip,
+  Paper,
+  Stack,
+  Typography,
+} from '@mui/material'
+import { Link as RouterLink } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTERS, ITEMS_LIST, SOULESSENCES_LIST } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
@@ -17,119 +28,97 @@ interface GachaTargetCardProps {
 function GachaTargetCard({ target, compact = false }: GachaTargetCardProps) {
   const { locale, t, localePath } = useI18n()
 
-  if (target.kind === 'character') {
-    const char = CHARACTER_BY_ID.get(target.id)
-    const name = char ? resolveLocalizedText(char.name, locale) : target.id
-    const href = char ? localePath(`characters/${char.slug}`) : undefined
-    const body = (
-      <div
-        className={`group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/80 transition hover:border-celestial-300 hover:shadow-sm dark:border-slate-700/80 dark:bg-slate-900/70 dark:hover:border-celestial-500/60 ${
-          compact ? 'p-2' : 'p-3'
-        }`}
-      >
-        {char?.iconUrl && (
-          <div
-            className={`shrink-0 overflow-hidden rounded-xl border border-slate-200/80 bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:border-slate-700/80 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60 ${
-              compact ? 'h-11 w-11' : 'h-14 w-14'
-            }`}
-          >
-            <img
-              src={char.iconUrl}
-              alt={name}
-              loading="lazy"
-              className="h-full w-full object-cover object-top"
-            />
-          </div>
-        )}
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="truncate font-semibold text-slate-900 transition group-hover:text-celestial-600 dark:text-white dark:group-hover:text-celestial-300">
-              {name}
-            </span>
-            {target.isUp && <TagPill label={t.detail.gachaUpBadge} tone="accent" />}
-          </div>
-          <div className="mt-1 flex flex-wrap items-center gap-1">
-            <RarityBadge rarity={target.rarity} />
-            <TagPill label={t.detail.gachaKindCharacter} />
-            {!compact && char?.elements?.map((el) => <ElementBadge key={el} element={el} />)}
-            {!compact && char?.profession && (
-              <TagPill label={t.professions[char.profession]} />
-            )}
-          </div>
-        </div>
-      </div>
-    )
-    return href ? <Link to={href}>{body}</Link> : body
-  }
+  const isChar = target.kind === 'character'
+  const char = isChar ? CHARACTER_BY_ID.get(target.id) : undefined
+  const se = !isChar ? SOULESSENCE_BY_ID.get(target.id) : undefined
+  const linked = char ?? se
+  const name = linked ? resolveLocalizedText(linked.name, locale) : target.id
+  const href = char
+    ? localePath(`characters/${char.slug}`)
+    : se
+      ? localePath(`soulessences/${se.slug}`)
+      : undefined
 
-  const se = SOULESSENCE_BY_ID.get(target.id)
-  const name = se ? resolveLocalizedText(se.name, locale) : target.id
-  const href = se ? localePath(`soulessences/${se.slug}`) : undefined
-  const body = (
-    <div
-      className={`group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/80 transition hover:border-celestial-300 hover:shadow-sm dark:border-slate-700/80 dark:bg-slate-900/70 dark:hover:border-celestial-500/60 ${
-        compact ? 'p-2' : 'p-3'
-      }`}
-    >
-      {se?.iconUrl && (
-        <div
-          className={`shrink-0 overflow-hidden rounded-xl border border-slate-200/80 bg-gradient-to-br from-celestial-50 via-white to-astral-50 dark:border-slate-700/80 dark:from-slate-800 dark:via-slate-900 dark:to-celestial-950/60 ${
-            compact ? 'h-11 w-11' : 'h-14 w-14'
-          }`}
-        >
-          <img src={se.iconUrl} alt={name} loading="lazy" className="h-full w-full object-cover" />
-        </div>
-      )}
-      <div className="min-w-0 flex-1">
-        <div className="flex flex-wrap items-center gap-1.5">
-          <span className="truncate font-semibold text-slate-900 transition group-hover:text-celestial-600 dark:text-white dark:group-hover:text-celestial-300">
-            {name}
-          </span>
-          {target.isUp && <TagPill label={t.detail.gachaUpBadge} tone="accent" />}
-        </div>
-        <div className="mt-1 flex flex-wrap items-center gap-1">
-          <RarityBadge rarity={target.rarity} />
-          <TagPill label={t.detail.gachaKindSoulessence} />
-          {!compact && se?.profession && <TagPill label={t.professions[se.profession]} />}
-        </div>
-      </div>
-    </div>
+  const content = (
+    <CardContent sx={{ p: compact ? 1.25 : 1.75, '&:last-child': { pb: compact ? 1.25 : 1.75 } }}>
+      <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
+        {linked?.iconUrl && (
+          <Avatar
+            variant="rounded"
+            src={linked.iconUrl}
+            alt={name}
+            sx={{
+              width: compact ? 44 : 56,
+              height: compact ? 44 : 56,
+              '& img': { objectPosition: isChar ? 'top' : 'center' },
+            }}
+          />
+        )}
+        <Box sx={{ minWidth: 0, flex: 1 }}>
+          <Stack direction="row" spacing={0.75} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+            <Typography variant="subtitle2" noWrap sx={{ fontWeight: 600 }}>
+              {name}
+            </Typography>
+            {target.isUp && <TagPill label={t.detail.gachaUpBadge} tone="accent" />}
+          </Stack>
+          <Stack direction="row" spacing={0.5} useFlexGap sx={{ mt: 0.75 , alignItems: 'center', flexWrap: 'wrap' }}>
+            <RarityBadge rarity={target.rarity} />
+            <TagPill
+              label={isChar ? t.detail.gachaKindCharacter : t.detail.gachaKindSoulessence}
+            />
+            {!compact && char?.elements?.map((el) => <ElementBadge key={el} element={el} />)}
+            {!compact && char?.profession && <TagPill label={t.professions[char.profession]} />}
+            {!compact && se?.profession && <TagPill label={t.professions[se.profession]} />}
+          </Stack>
+        </Box>
+      </Stack>
+    </CardContent>
   )
-  return href ? <Link to={href}>{body}</Link> : body
+
+  return (
+    <Card variant="outlined">
+      {href ? (
+        <CardActionArea component={RouterLink} to={href}>
+          {content}
+        </CardActionArea>
+      ) : (
+        content
+      )}
+    </Card>
+  )
 }
 
 function RewardStackPills({ items }: { items: ItemStack[] }) {
   const { locale, localePath } = useI18n()
   return (
-    <div className="flex flex-wrap gap-1.5">
+    <Stack direction="row" spacing={0.75} useFlexGap  sx={{ flexWrap: 'wrap' }}>
       {items.map((stack) => {
         const linked = ITEM_BY_ID.get(stack.itemId)
         const label = linked ? resolveLocalizedText(linked.name, locale) : stack.itemId
-        const badge = (
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200/90 bg-slate-50/90 px-2 py-0.5 text-xs text-slate-700 transition hover:border-celestial-300 hover:text-celestial-600 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-celestial-500/50 dark:hover:text-celestial-300">
-            {linked?.iconUrl && (
-              <img
-                src={linked.iconUrl}
-                alt={label}
-                loading="lazy"
-                className="h-4 w-4 shrink-0 object-contain"
-              />
-            )}
-            <span>{label}</span>
-            <span className="font-mono text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-              ×{stack.amount.toLocaleString()}
-            </span>
-          </span>
-        )
+        const chipLabel = `${label} ×${stack.amount.toLocaleString()}`
+        const avatar = linked?.iconUrl ? <Avatar src={linked.iconUrl} alt={label} /> : undefined
         return linked ? (
-          <Link key={`${stack.itemId}-${stack.amount}`} to={localePath(`items/${linked.slug}`)}>
-            {badge}
-          </Link>
+          <Chip
+            key={`${stack.itemId}-${stack.amount}`}
+            component={RouterLink}
+            to={localePath(`items/${linked.slug}`)}
+            clickable
+            size="small"
+            variant="outlined"
+            avatar={avatar}
+            label={chipLabel}
+          />
         ) : (
-          <span key={`${stack.itemId}-${stack.amount}`}>{badge}</span>
+          <Chip
+            key={`${stack.itemId}-${stack.amount}`}
+            size="small"
+            variant="outlined"
+            avatar={avatar}
+            label={chipLabel}
+          />
         )
       })}
-    </div>
+    </Stack>
   )
 }
 
@@ -144,36 +133,43 @@ export function GachaOverviewTab({ entry }: GachaDetailTabProps) {
   const upSrRatio = probs?.upSrCharacterRatio ?? probs?.upSrSoulessenceRatio
 
   return (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {entry.featuredTargets.length > 0 && (
-        <section>
-          <h3 className="mb-3 text-sm font-semibold text-slate-900 dark:text-white">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 600 }}>
             {t.detail.gachaFeaturedTitle}
-          </h3>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          </Typography>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+            }}
+          >
             {entry.featuredTargets.map((target) => (
               <GachaTargetCard key={target.id} target={target} />
             ))}
-          </div>
-        </section>
+          </Box>
+        </Box>
       )}
 
       {entry.guarantees.length > 0 && (
-        <section>
-          <h3 className="mb-3 text-sm font-semibold text-slate-900 dark:text-white">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 600 }}>
             {t.detail.gachaGuaranteeTitle}
-          </h3>
-          <div className="space-y-2.5">
+          </Typography>
+          <Stack spacing={1.5}>
             {entry.guarantees.map((rule) => (
-              <div
-                key={rule.id}
-                className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/40"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-sm font-semibold text-slate-900 dark:text-white">
+              <Paper key={rule.id} variant="outlined" sx={{ p: 2 }}>
+                <Stack
+                  direction="row"
+                  spacing={1}
+                  useFlexGap
+                 sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+                  <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
                     {formatMessage(t.detail.gachaPityCount, { count: rule.count })}
-                  </span>
-                  <div className="flex flex-wrap items-center gap-1.5">
+                  </Typography>
+                  <Stack direction="row" spacing={0.75} useFlexGap sx={{ flexWrap: 'wrap' }}>
                     {rule.baseProbability !== undefined && (
                       <TagPill
                         label={formatMessage(t.detail.gachaBaseRate, {
@@ -190,65 +186,71 @@ export function GachaOverviewTab({ entry }: GachaDetailTabProps) {
                     <TagPill
                       label={rule.isRepeatable ? t.detail.gachaRepeatable : t.detail.gachaOneTime}
                     />
-                  </div>
-                </div>
+                  </Stack>
+                </Stack>
                 {rule.description && (
-                  <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+                  <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
                     {resolveLocalizedText(rule.description, locale)}
-                  </p>
+                  </Typography>
                 )}
-              </div>
+              </Paper>
             ))}
-          </div>
-        </section>
+          </Stack>
+        </Box>
       )}
 
       {probs && (
-        <section>
-          <h3 className="mb-3 text-sm font-semibold text-slate-900 dark:text-white">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 600 }}>
             {t.detail.gachaProbTitle}
-          </h3>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-            <div className="rounded-2xl border border-amber-200/80 bg-amber-50/60 p-4 dark:border-amber-500/30 dark:bg-amber-950/20">
-              <div className="text-xs font-medium text-amber-700 dark:text-amber-300">
+          </Typography>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(3, 1fr)' },
+            }}
+          >
+            <Paper variant="outlined" sx={{ p: 2 }}>
+              <Typography variant="caption" color="warning.main" sx={{ fontWeight: 600 }}>
                 {t.detail.gachaSsrRate}
-              </div>
-              <div className="mt-1 font-mono text-2xl font-bold text-amber-600 dark:text-amber-300">
+              </Typography>
+              <Typography variant="h5" color="warning.main" sx={{ mt: 0.5 , fontWeight: 700, fontFamily: 'monospace' }}>
                 {probs.ssr}%
-              </div>
+              </Typography>
               {upSsrRatio !== undefined && (
-                <div className="mt-1 text-xs text-amber-700/80 dark:text-amber-300/80">
+                <Typography variant="caption" color="text.secondary" sx={{ mt: 0.5 , display: 'block' }}>
                   {formatMessage(t.detail.gachaUpRatio, { ratio: upSsrRatio })}
-                </div>
+                </Typography>
               )}
-            </div>
+            </Paper>
 
-            <div className="rounded-2xl border border-purple-200/80 bg-purple-50/60 p-4 dark:border-purple-500/30 dark:bg-purple-950/20">
-              <div className="text-xs font-medium text-purple-700 dark:text-purple-300">
+            <Paper variant="outlined" sx={{ p: 2 }}>
+              <Typography variant="caption" color="secondary.main" sx={{ fontWeight: 600 }}>
                 {t.detail.gachaSrRate}
-              </div>
-              <div className="mt-1 font-mono text-2xl font-bold text-purple-600 dark:text-purple-300">
+              </Typography>
+              <Typography variant="h5" color="secondary.main" sx={{ mt: 0.5 , fontWeight: 700, fontFamily: 'monospace' }}>
                 {probs.sr}%
-              </div>
+              </Typography>
               {upSrRatio !== undefined && (
-                <div className="mt-1 text-xs text-purple-700/80 dark:text-purple-300/80">
+                <Typography variant="caption" color="text.secondary" sx={{ mt: 0.5 , display: 'block' }}>
                   {formatMessage(t.detail.gachaUpRatio, { ratio: upSrRatio })}
-                </div>
+                </Typography>
               )}
-            </div>
+            </Paper>
 
-            <div className="rounded-2xl border border-sky-200/80 bg-sky-50/60 p-4 dark:border-sky-500/30 dark:bg-sky-950/20">
-              <div className="text-xs font-medium text-sky-700 dark:text-sky-300">
+            <Paper variant="outlined" sx={{ p: 2 }}>
+              <Typography variant="caption" color="info.main" sx={{ fontWeight: 600 }}>
                 {t.detail.gachaRRate}
-              </div>
-              <div className="mt-1 font-mono text-2xl font-bold text-sky-600 dark:text-sky-300">
+              </Typography>
+              <Typography variant="h5" color="info.main" sx={{ mt: 0.5 , fontWeight: 700, fontFamily: 'monospace' }}>
                 {probs.r}%
-              </div>
-            </div>
-          </div>
-        </section>
+              </Typography>
+            </Paper>
+          </Box>
+        </Box>
       )}
-    </div>
+    </Stack>
   )
 }
 
@@ -265,23 +267,29 @@ export function GachaPoolTab({ entry }: GachaDetailTabProps) {
   ].filter((g) => g.items.length > 0)
 
   return (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {groups.map((group) => (
-        <section key={group.key}>
-          <div className="mb-3 flex items-center justify-between">
-            <h3 className="text-sm font-semibold text-slate-900 dark:text-white">{group.title}</h3>
-            <span className="text-xs text-slate-500 dark:text-slate-400">
-              {group.items.length}
-            </span>
-          </div>
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+        <Box component="section" key={group.key}>
+          <Stack direction="row" sx={{ mb: 1.5 , justifyContent: 'space-between', alignItems: 'center' }}>
+            <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
+              {group.title}
+            </Typography>
+            <Chip label={group.items.length} size="small" variant="outlined" />
+          </Stack>
+          <Box
+            sx={{
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' },
+            }}
+          >
             {group.items.map((target) => (
               <GachaTargetCard key={target.id} target={target} compact />
             ))}
-          </div>
-        </section>
+          </Box>
+        </Box>
       ))}
-    </div>
+    </Stack>
   )
 }
 
@@ -296,67 +304,86 @@ function MilestoneRewardList({
 }) {
   const { t } = useI18n()
   return (
-    <section>
-      <h3 className="mb-3 text-sm font-semibold text-slate-900 dark:text-white">{title}</h3>
-      <div className="space-y-2">
+    <Box component="section">
+      <Typography variant="subtitle1" sx={{ mb: 1.5 , fontWeight: 600 }}>
+        {title}
+      </Typography>
+      <Stack spacing={1}>
         {items.map((row) => (
-          <div
-            key={`${row.stage}-${row.count}`}
-            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/70 px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-950/40"
-          >
-            <div className="flex items-center gap-2">
-              <span className="font-mono text-xs font-semibold text-slate-800 dark:text-slate-100">
-                {formatMessage(countTemplate, { count: row.count })}
-              </span>
-              {row.isKeyStage && <TagPill label={t.detail.gachaKeyStage} tone="accent" />}
-            </div>
-            <RewardStackPills items={row.rewards} />
-          </div>
+          <Paper key={`${row.stage}-${row.count}`} variant="outlined" sx={{ px: 2, py: 1.5 }}>
+            <Stack
+              direction="row"
+              spacing={1.5}
+              useFlexGap
+             sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+              <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
+                <Typography variant="body2" sx={{ fontWeight: 600, fontFamily: 'monospace' }}>
+                  {formatMessage(countTemplate, { count: row.count })}
+                </Typography>
+                {row.isKeyStage && <TagPill label={t.detail.gachaKeyStage} tone="accent" />}
+              </Stack>
+              <RewardStackPills items={row.rewards} />
+            </Stack>
+          </Paper>
         ))}
-      </div>
-    </section>
+      </Stack>
+    </Box>
   )
 }
 
 export function GachaRewardsTab({ entry }: GachaDetailTabProps) {
   const { t } = useI18n()
   return (
-    <div className="space-y-6">
+    <Stack spacing={3}>
       {entry.selfChooseTargets && entry.selfChooseTargets.length > 0 && (
-        <section>
-          <h3 className="text-sm font-semibold text-slate-900 dark:text-white">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
             {t.detail.gachaSelfChooseTitle}
-          </h3>
+          </Typography>
           {entry.selfChooseThreshold && entry.selfChooseLoop && (
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+            <Typography variant="caption" color="text.secondary" sx={{ mt: 0.5 , display: 'block' }}>
               {formatMessage(t.detail.gachaSelfChooseHint, {
                 threshold: entry.selfChooseThreshold,
                 loop: entry.selfChooseLoop,
               })}
-            </p>
+            </Typography>
           )}
-          <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+          <Box
+            sx={{
+              mt: 1.5,
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' },
+            }}
+          >
             {entry.selfChooseTargets.map((target) => (
               <GachaTargetCard key={target.id} target={target} compact />
             ))}
-          </div>
-        </section>
+          </Box>
+        </Box>
       )}
 
       {entry.selfChooseUpTargets && entry.selfChooseUpTargets.length > 0 && (
-        <section>
-          <h3 className="text-sm font-semibold text-slate-900 dark:text-white">
+        <Box component="section">
+          <Typography variant="subtitle1" sx={{ fontWeight: 600 }}>
             {t.detail.gachaSelfChooseUpTitle}
-          </h3>
-          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+          </Typography>
+          <Typography variant="caption" color="text.secondary" sx={{ mt: 0.5 , display: 'block' }}>
             {t.detail.gachaSelfChooseUpHint}
-          </p>
-          <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+          </Typography>
+          <Box
+            sx={{
+              mt: 1.5,
+              display: 'grid',
+              gap: 1.5,
+              gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' },
+            }}
+          >
             {entry.selfChooseUpTargets.map((target) => (
               <GachaTargetCard key={target.id} target={target} compact />
             ))}
-          </div>
-        </section>
+          </Box>
+        </Box>
       )}
 
       {entry.stepRewards && entry.stepRewards.length > 0 && (
@@ -374,6 +401,6 @@ export function GachaRewardsTab({ entry }: GachaDetailTabProps) {
           countTemplate={t.detail.gachaUpCount}
         />
       )}
-    </div>
+    </Stack>
   )
 }

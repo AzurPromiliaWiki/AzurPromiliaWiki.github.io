@@ -13,16 +13,12 @@
       ;(function () {
         try {
           var saved = localStorage.getItem('ap-wiki-theme')
-          if (saved === 'dark') {
-            document.documentElement.classList.add('dark')
-          } else {
-            document.documentElement.classList.remove('dark')
-          }
+          document.documentElement.style.colorScheme = saved === 'dark' ? 'dark' : 'light'
         } catch (_) {}
       })()
     </script>
   </head>
-  <body class="antialiased selection:bg-sky-200/70 selection:text-slate-900 dark:selection:bg-sky-500/30 dark:selection:text-sky-100">
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
