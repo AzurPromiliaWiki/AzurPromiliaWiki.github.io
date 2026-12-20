@@ -91,7 +91,6 @@ export const en: TranslationSchema = {
     slot: 'Slot',
     category: 'Category',
     totalItems: '{count} entries',
-    loadMore: 'Load more ({remaining} remaining)',
   },
   empty: {
     title: 'No Content Added Yet',

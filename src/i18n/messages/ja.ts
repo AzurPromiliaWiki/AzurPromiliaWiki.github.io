@@ -91,7 +91,6 @@ export const ja: TranslationSchema = {
     slot: '部位',
     category: 'カテゴリ',
     totalItems: '全 {count} 件',
-    loadMore: 'さらに表示（残り {remaining} 件）',
   },
   empty: {
     title: 'コンテンツ未登録',
