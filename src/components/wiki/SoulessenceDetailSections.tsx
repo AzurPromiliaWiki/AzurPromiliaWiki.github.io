@@ -1,37 +1,15 @@
 import { BookOpen, Sparkles } from 'lucide-react'
 import { Chip, Chips, Divider } from 'material/react'
-import { Fragment, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Fragment, useState } from 'react'
 import { useI18n } from '@/contexts/I18nContext'
-import { CHARACTERS } from '@/data'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import type { CharacterEntry, SoulessenceEntry } from '@/types/wiki'
+import type { SoulessenceEntry } from '@/types/wiki'
 import { formatStatValue } from './detailTextUtils'
-import { ElementBadge, RarityThumb, StatIcon, TagPill } from './WikiBadges'
+import { StatIcon, TagPill } from './WikiBadges'
 
 interface SoulessenceSectionProps {
   entry: SoulessenceEntry
 }
-
-interface RecommendedCharacterMatch {
-  character: CharacterEntry
-  isPrimary: boolean
-}
-
-const RECOMMENDED_CHARS_BY_SE: Map<string, RecommendedCharacterMatch[]> = (() => {
-  const map = new Map<string, RecommendedCharacterMatch[]>()
-  for (const ch of CHARACTERS) {
-    for (const rec of ch.recommendedSoulessences ?? []) {
-      const list = map.get(rec.id) ?? []
-      list.push({ character: ch, isPrimary: Boolean(rec.isPrimary) })
-      map.set(rec.id, list)
-    }
-  }
-  for (const list of map.values()) {
-    list.sort((a, b) => Number(b.isPrimary) - Number(a.isPrimary))
-  }
-  return map
-})()
 
 function renderInterpolatedDescription(template: string, params: string[]) {
   return template.split(/(\{\d+\})/g).map((token, idx) => {
@@ -46,15 +24,14 @@ function renderInterpolatedDescription(template: string, params: string[]) {
 }
 
 export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
-  const { locale, localePath, t } = useI18n()
+  const { locale, t } = useI18n()
   const skill = entry.skill
   const ranks = skill?.ranks ?? []
   const [selectedIdx, setSelectedIdx] = useState(0)
 
   const activeRank = ranks[selectedIdx] ?? ranks[0]
-  const recommendedCharacters = useMemo(() => RECOMMENDED_CHARS_BY_SE.get(entry.id) ?? [], [entry.id])
 
-  if (!skill && recommendedCharacters.length === 0) {
+  if (!skill) {
     return <p className="muted">{t.detail.noExtraData}</p>
   }
 
@@ -151,38 +128,6 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
             </div>
           )}
         </section>
-      )}
-
-      {recommendedCharacters.length > 0 && (
-        <>
-          <Divider />
-          <section className="stack-sm">
-            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedCharacters}</h3>
-            <div className="grid-2">
-              {recommendedCharacters.map(({ character, isPrimary }) => {
-                const charName = resolveLocalizedText(character.name, locale)
-                return (
-                  <Link
-                    key={character.id}
-                    to={localePath(`characters/${character.slug}`)}
-                    className="card-link row-between"
-                  >
-                    <div className="row-nowrap" style={{ minWidth: 0 }}>
-                      {character.iconUrl && <RarityThumb entry={character} size={44} />}
-                      <div style={{ minWidth: 0 }}>
-                        <div className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>{charName}</div>
-                        <div className="row" style={{ gap: 6, marginTop: 4 }}>
-                          {character.elements?.map((el) => <ElementBadge key={el} element={el} />)}
-                        </div>
-                      </div>
-                    </div>
-                    {isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
-                  </Link>
-                )
-              })}
-            </div>
-          </section>
-        </>
       )}
     </div>
   )

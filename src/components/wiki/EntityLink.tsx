@@ -186,9 +186,15 @@ function resolveEntity(
     case 'gacha': {
       const entry = GACHA_BY_ID.get(id)
       if (!entry) return undefined
+      const typeLabel = resolveLocalizedText(entry.typeName, locale)
+      const bannerName = resolveLocalizedText(entry.name, locale)
+      const label =
+        typeLabel && bannerName && typeLabel !== bannerName
+          ? `${typeLabel} · ${bannerName}`
+          : (bannerName || typeLabel)
       return {
         route: `gacha/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label,
         iconUrl: entry.iconUrl,
         cover: true,
         alignTop: true,

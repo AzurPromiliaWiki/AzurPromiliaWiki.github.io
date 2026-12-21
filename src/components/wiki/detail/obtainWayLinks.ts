@@ -1,4 +1,6 @@
-import { DUNGEONS_LIST } from '@/data'
+import { CHARACTERS, DUNGEONS_LIST, GACHA_LIST } from '@/data'
+import { resolveLocalizedText, type Locale, type LocalizedText } from '@/i18n'
+import type { EntityLinkKind } from '@/components/wiki/EntityLink'
 import type { DungeonCategoryKey, DungeonEntry, DungeonStage } from '@/types/wiki'
 
 const ROMAN_MAP: ReadonlyArray<readonly [string, string]> = [
@@ -134,4 +136,109 @@ function matchSingleLine(rawLine: string): string | undefined {
  */
 export function resolveObtainWayRoute(line: string, zhLine?: string): string | undefined {
   return matchSingleLine(line) ?? (zhLine && zhLine !== line ? matchSingleLine(zhLine) : undefined)
+}
+
+export interface ObtainWayEntityTarget {
+  kind: EntityLinkKind
+  id: string
+  label?: string
+  suffix?: string
+}
+
+const STANDARD_POOL_ALIASES = new Set(['普通卡池', 'ノーマルガチャ', 'standard banner', 'standard pool'])
+
+const GACHA_BY_LABEL: ReadonlyMap<string, string> = (() => {
+  const map = new Map<string, string>()
+  const add = (raw: string | undefined, id: string) => {
+    const key = normalizeText(raw)
+    if (key && !map.has(key)) map.set(key, id)
+  }
+  for (const gacha of GACHA_LIST) {
+    for (const loc of ['zh', 'ja', 'en'] as const) {
+      const name = gacha.name[loc]
+      const typeName = gacha.typeName[loc]
+      add(name, gacha.id)
+      if (typeName && name) {
+        add(`${typeName} - ${name}`, gacha.id)
+        add(`${typeName} · ${name}`, gacha.id)
+      }
+    }
+  }
+  return map
+})()
+
+const CHARACTER_BY_NAME: ReadonlyMap<string, string> = (() => {
+  const map = new Map<string, string>()
+  for (const ch of CHARACTERS) {
+    for (const loc of ['zh', 'ja', 'en'] as const) {
+      const key = normalizeText(ch.name[loc])
+      if (key && !map.has(key)) map.set(key, ch.id)
+    }
+  }
+  return map
+})()
+
+const BOND_STORY_PATTERNS: ReadonlyArray<RegExp> = [
+  /^(.+?)\s*(牵绊剧情)$/,
+  /^(.+?)の(絆ストーリー)$/,
+  /^(.+?)\s+(bond story)$/i,
+]
+
+const EXPLORATION_REWARD_PATTERNS: ReadonlyArray<RegExp> = [
+  /^(.+?)探索度奖励$/,
+  /^(.+?)の探索度報酬$/,
+  /^(.+?)\s+exploration reward$/i,
+]
+
+/**
+ * Resolve a soulessence `obtainWay` localized text to an `EntityLink` target
+ * (gacha banner, character bond story, or map exploration reward).
+ */
+export function resolveSoulessenceObtainWayLink(
+  obtainWay: LocalizedText,
+  locale: Locale,
+): ObtainWayEntityTarget | undefined {
+  const localized = resolveLocalizedText(obtainWay, locale).trim()
+  const zh = obtainWay.zh?.trim()
+  const candidates = zh && zh !== localized ? [localized, zh] : [localized]
+
+  for (const text of candidates) {
+    const norm = normalizeText(text)
+    if (!norm) continue
+
+    const gachaId = GACHA_BY_LABEL.get(norm)
+    if (gachaId) {
+      return { kind: 'gacha', id: gachaId }
+    }
+
+    if (STANDARD_POOL_ALIASES.has(norm)) {
+      const standardPool = GACHA_LIST.find((g) => g.category === 'standardSoulessence')
+      if (standardPool) {
+        return { kind: 'gacha', id: standardPool.id }
+      }
+    }
+
+    for (const re of BOND_STORY_PATTERNS) {
+      const match = re.exec(text)
+      if (!match) continue
+      const charId = CHARACTER_BY_NAME.get(normalizeText(match[1]))
+      if (charId) {
+        const localMatch = re.exec(localized)
+        return {
+          kind: 'character',
+          id: charId,
+          suffix: localMatch ? `· ${localMatch[2]}` : `· ${match[2]}`,
+        }
+      }
+    }
+
+    for (const re of EXPLORATION_REWARD_PATTERNS) {
+      const match = re.exec(text)
+      if (match) {
+        return { kind: 'map', id: match[1].trim(), label: localized }
+      }
+    }
+  }
+
+  return undefined
 }

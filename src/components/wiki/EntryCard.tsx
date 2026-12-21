@@ -3,6 +3,7 @@ import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
 import { EntityLink } from './EntityLink'
+import { resolveSoulessenceObtainWayLink } from './detail/obtainWayLinks'
 import { ElementBadge, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 interface EntryCardProps {
@@ -60,6 +61,9 @@ export function EntryCard({ entry }: EntryCardProps) {
       const uniqueSubstat = entry.stats?.[entry.stats.length - 1]?.bonuses.find(
         (b) => b.attrId !== 1 && b.attrId !== 3 && b.attrId !== 5,
       )
+      const obtainLink = entry.obtainWay
+        ? resolveSoulessenceObtainWayLink(entry.obtainWay, locale)
+        : undefined
       return (
         <div className="row" style={{ gap: 6 }}>
           <TagPill
@@ -76,6 +80,20 @@ export function EntryCard({ entry }: EntryCardProps) {
                   : uniqueSubstat.value.toLocaleString()}
               </span>
             </span>
+          )}
+          {entry.obtainWay && (
+            obtainLink ? (
+              <EntityLink
+                kind={obtainLink.kind}
+                id={obtainLink.id}
+                label={obtainLink.label}
+                suffix={obtainLink.suffix}
+                link={false}
+                compact
+              />
+            ) : (
+              <TagPill label={resolveLocalizedText(entry.obtainWay, locale)} />
+            )
           )}
         </div>
       )

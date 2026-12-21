@@ -8,7 +8,7 @@ import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
-import { GachaSourcesBlock } from './detail/SourceBlocks'
+import { GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
 import { GachaOverviewTab } from './GachaDetailSections'
 import { ModuleIcon } from './ModuleIcon'
 import { ElementBadge, RarityThumb } from './WikiBadges'
@@ -139,6 +139,10 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       </div>
 
       {(isCharacter || isSoulessence) && <GachaSourcesBlock targetId={entry.id} />}
+
+      {(entry.module === 'soulessences' || entry.module === 'kibo' || entry.module === 'equipment') && (
+        <RecommendedCharactersSection entry={entry} />
+      )}
 
       {entry.module === 'gacha' && (
         <>
