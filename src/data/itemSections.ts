@@ -29,7 +29,6 @@ export const ITEM_SUB_PAGES: readonly ItemSubPageDefinition[] = [
       'resonance',
       'characterExp',
       'ascensionMaterial',
-      'potentialTrainingMaterial',
       'soulMaterial',
       'randomSoulItem',
     ],
@@ -47,6 +46,7 @@ export const ITEM_SUB_PAGES: readonly ItemSubPageDefinition[] = [
       'kiboVeinFruit',
       'mysteryStarSealCard',
       'kiboFruit',
+      'potentialTrainingMaterial',
     ],
   },
   {

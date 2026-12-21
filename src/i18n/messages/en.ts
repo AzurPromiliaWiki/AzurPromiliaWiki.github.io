@@ -26,7 +26,7 @@ export const en: TranslationSchema = {
     closeMenu: 'Close navigation menu',
   },
   header: {
-    searchPlaceholder: 'Search characters, Kibo, equipment...',
+    searchButton: 'Search',
     searchShortcut: 'Ctrl K',
     languageLabel: 'Switch language',
     themeToDark: 'Switch to dark mode',

@@ -1,6 +1,6 @@
 import { Sparkles } from 'lucide-react'
 import { Chip, Chips, Dialog, Divider, TextField } from 'material/react'
-import { useMemo, useState } from 'react'
+import { type ComponentRef, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { usesColorRarity } from '@/components/wiki/rarity'
@@ -30,6 +30,21 @@ function SearchModalContent({ onClose }: { onClose: () => void }) {
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
   const [activeCategory, setActiveCategory] = useState<WikiModuleKey | 'all'>('all')
+  const searchFieldRef = useRef<ComponentRef<typeof TextField>>(null)
+
+  useEffect(() => {
+    let secondFrame = 0
+    const firstFrame = requestAnimationFrame(() => {
+      secondFrame = requestAnimationFrame(() => {
+        const input = searchFieldRef.current?.shadowRoot?.querySelector('input')
+        input?.focus()
+      })
+    })
+    return () => {
+      cancelAnimationFrame(firstFrame)
+      cancelAnimationFrame(secondFrame)
+    }
+  }, [])
 
   const allEntries = useMemo(() => getAllEntries(), [])
 
@@ -47,6 +62,7 @@ function SearchModalContent({ onClose }: { onClose: () => void }) {
   return (
     <div className="stack" style={{ width: '100%', minWidth: 0 }}>
       <TextField
+        ref={searchFieldRef}
         variant="outlined"
         placeholder={t.search.placeholder}
         value={query}
