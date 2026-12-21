@@ -1,12 +1,16 @@
-import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import { ChevronRight } from 'lucide-react'
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { DungeonEntry, DungeonStage, EquipmentEntry, ItemEntry } from '@/types/wiki'
-import { ElementBadge, ItemPill, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { ElementBadge, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { EntityLink } from '@/components/wiki/EntityLink'
 import { CHARACTER_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { resolveObtainWayRoute } from './obtainWayLinks'
 import { DROP_SOURCES_BY_REF, ITEM_USAGES_BY_ID } from './reverseIndexes'
-import { DropSourcesBlock, DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
+import { DropSourcesBlock, DropSourcesList, DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
 
 interface EquipmentProgressionSectionProps {
   entry: EquipmentEntry
@@ -62,11 +66,23 @@ interface DungeonStagesSectionProps {
 
 export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
   const { locale, t } = useI18n()
+  const { hash } = useLocation()
+  const targetStageId = hash.startsWith('#stage-') ? hash.slice('#stage-'.length) : undefined
+
+  useEffect(() => {
+    if (!targetStageId) return
+    const el = document.getElementById(`stage-${targetStageId}`)
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    }
+  }, [targetStageId, entry.id])
+
   if (entry.stages.length === 0) return <p className="muted">{t.detail.noExtraData}</p>
 
   const hasSurprise = entry.stages.some((s) => s.isSurprise)
   const hasMixed = hasSurprise && entry.stages.some((s) => !s.isSurprise)
   const renderStageCard = (stage: DungeonStage) => {
+    const isTargeted = targetStageId === stage.id
     const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
     const targetText = stage.target ? resolveLocalizedText(stage.target, locale) : undefined
     const descText = stage.description ? resolveLocalizedText(stage.description, locale) : undefined
@@ -79,7 +95,15 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
       : (stageName ?? resolveLocalizedText(entry.name, locale))
 
     return (
-      <div key={stage.id} className="surface-sub stack-sm">
+      <div
+        key={stage.id}
+        id={`stage-${stage.id}`}
+        className="surface-sub stack-sm"
+        style={{
+          scrollMarginTop: 72,
+          ...(isTargeted ? { borderColor: 'var(--mtrl-sys-color-primary)', boxShadow: '0 0 0 1px var(--mtrl-sys-color-primary)' } : undefined),
+        }}
+      >
         <div className="row-between">
           <div className="row" style={{ gap: 6 }}>
             <h3 style={{ fontSize: 14 }}>{headerLabel}</h3>
@@ -342,10 +366,33 @@ interface ItemLoreSectionProps {
 
 export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
   const { locale, t, localePath } = useI18n()
-  const hasDropSources = (DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0
+  const dropSources = DROP_SOURCES_BY_REF.get(entry.id) ?? []
+  const hasDropSources = dropSources.length > 0
   const hasUsages = (ITEM_USAGES_BY_ID.get(entry.id)?.length ?? 0) > 0
   const hasRewards = Boolean(entry.giftBagRewards && entry.giftBagRewards.length > 0)
-  if (!entry.specialDesc && !entry.obtainWay && !hasRewards && !hasDropSources && !hasUsages) {
+
+  const dropDungeonSlugs = new Set(dropSources.map((s) => s.dungeon.slug))
+  const obtainEntries = (() => {
+    if (!entry.obtainWay) return []
+    const lines = resolveLocalizedText(entry.obtainWay, locale).split('\n')
+    const zhLines = entry.obtainWay.zh ? entry.obtainWay.zh.split('\n') : []
+    const canAlignZh = zhLines.length === lines.length
+    const result: Array<{ key: string; text: string; route?: string }> = []
+    for (let idx = 0; idx < lines.length; idx++) {
+      const text = lines[idx].trim()
+      if (!text) continue
+      const route = resolveObtainWayRoute(text, canAlignZh ? zhLines[idx] : undefined)
+      if (route) {
+        const slug = route.split('#')[0].replace(/^dungeons\//, '')
+        if (dropDungeonSlugs.has(slug)) continue
+      }
+      result.push({ key: `${idx}-${text}`, text, route })
+    }
+    return result
+  })()
+
+  const hasObtainSection = hasDropSources || obtainEntries.length > 0
+  if (!entry.specialDesc && !hasObtainSection && !hasRewards && !hasUsages) {
     return <p className="muted">{t.detail.noExtraData}</p>
   }
 
@@ -357,10 +404,36 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
           <p className="pre-line" style={{ fontSize: 14 }}>{resolveLocalizedText(entry.specialDesc, locale)}</p>
         </div>
       )}
-      {entry.obtainWay && (
-        <div className="surface-sub stack-sm" style={{ gap: 4 }}>
+      {hasObtainSection && (
+        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.obtainWay}</div>
-          <p className="pre-line" style={{ fontSize: 14 }}>{resolveLocalizedText(entry.obtainWay, locale)}</p>
+          {hasDropSources && <DropSourcesList refId={entry.id} />}
+          {obtainEntries.length > 0 && (
+            <div className="stack-sm" style={{ gap: 4, fontSize: 14 }}>
+              {obtainEntries.map(({ key, text, route }) =>
+                route ? (
+                  <div key={key}>
+                    <Link
+                      to={localePath(route)}
+                      className="row-nowrap"
+                      style={{
+                        display: 'inline-flex',
+                        gap: 4,
+                        color: 'var(--mtrl-sys-color-primary)',
+                        textDecoration: 'underline',
+                        textUnderlineOffset: 3,
+                      }}
+                    >
+                      <span>{text}</span>
+                      <ChevronRight size={14} style={{ flexShrink: 0 }} />
+                    </Link>
+                  </div>
+                ) : (
+                  <div key={key}>{text}</div>
+                ),
+              )}
+            </div>
+          )}
         </div>
       )}
       {hasRewards && entry.giftBagRewards && (
@@ -371,31 +444,14 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
           </div>
           <div className="row" style={{ gap: 6 }}>
             {entry.giftBagRewards.map((reward) => {
-              const item = ITEM_BY_ID.get(reward.itemId)
-              if (item) {
-                return <ItemPill key={reward.itemId} item={item} fallbackLabel={reward.itemId} count={reward.amount} />
+              if (ITEM_BY_ID.has(reward.itemId)) {
+                return <EntityLink key={reward.itemId} kind="item" id={reward.itemId} count={reward.amount} />
               }
-              const soul = SOULESSENCE_BY_ID.get(reward.itemId)
-              if (soul) {
-                const name = resolveLocalizedText(soul.name, locale)
-                return (
-                  <Link key={reward.itemId} to={localePath(`soulessences/${soul.slug}`)} className="md-pill">
-                    {soul.iconUrl && <img src={soul.iconUrl} alt={name} loading="lazy" style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover' }} />}
-                    <span>{name}</span>
-                    <span className="mono muted">×{reward.amount}</span>
-                  </Link>
-                )
+              if (SOULESSENCE_BY_ID.has(reward.itemId)) {
+                return <EntityLink key={reward.itemId} kind="soulessence" id={reward.itemId} count={reward.amount} />
               }
-              const char = CHARACTER_BY_ID.get(reward.itemId)
-              if (char) {
-                const name = resolveLocalizedText(char.name, locale)
-                return (
-                  <Link key={reward.itemId} to={localePath(`characters/${char.slug}`)} className="md-pill accent">
-                    {char.iconUrl && <img src={char.iconUrl} alt={name} loading="lazy" style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover', objectPosition: 'top' }} />}
-                    <span>{name}</span>
-                    <span className="mono muted">×{reward.amount}</span>
-                  </Link>
-                )
+              if (CHARACTER_BY_ID.has(reward.itemId)) {
+                return <EntityLink key={reward.itemId} kind="character" id={reward.itemId} count={reward.amount} />
               }
               return (
                 <span key={reward.itemId} className="md-pill">
@@ -407,7 +463,6 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
           </div>
         </div>
       )}
-      <DropSourcesBlock refId={entry.id} />
       <ItemUsageSourcesBlock itemId={entry.id} />
     </div>
   )

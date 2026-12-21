@@ -1,9 +1,7 @@
-import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { resolveLocalizedText } from '@/i18n'
 import type { DungeonDrop, ItemCount } from '@/types/wiki'
-import { ItemPill } from '@/components/wiki/WikiBadges'
-import { EQUIPMENT_BY_ID, ITEM_BY_ID } from '@/data/indexes'
+import { EntityLink } from '@/components/wiki/EntityLink'
 import {
   DROP_SOURCES_BY_REF,
   GACHA_SOURCES_BY_TARGET,
@@ -20,16 +18,15 @@ export function DungeonDropList({ drops }: DungeonDropListProps) {
   return (
     <div className="row" style={{ gap: 6 }}>
       {drops.map((drop) => {
-        const linked = drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)
         const count: ItemCount | undefined =
           drop.minAmount !== undefined && drop.maxAmount !== undefined
             ? [drop.minAmount, drop.maxAmount]
             : drop.amount
         return (
-          <ItemPill
+          <EntityLink
             key={`${drop.kind}:${drop.refId}`}
-            item={linked}
-            fallbackLabel={drop.refId}
+            kind={drop.kind}
+            id={drop.refId}
             count={count}
             tone={drop.isMain ? 'accent' : 'neutral'}
           />
@@ -44,7 +41,7 @@ interface GachaSourcesBlockProps {
 }
 
 export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
-  const { locale, t, localePath } = useI18n()
+  const { locale, t } = useI18n()
   const sources = GACHA_SOURCES_BY_TARGET.get(targetId)
   if (!sources || sources.length === 0) return null
 
@@ -60,12 +57,13 @@ export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
           const bannerName = resolveLocalizedText(gacha.name, locale)
           const displayLabel = typeLabel && typeLabel !== bannerName ? `${typeLabel} · ${bannerName}` : bannerName
           return (
-            <Link key={gacha.id} to={localePath(`gacha/${gacha.slug}`)} className="md-pill accent">
-              {gacha.iconUrl && (
-                <img src={gacha.iconUrl} alt={bannerName} loading="lazy" style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover', objectPosition: 'top' }} />
-              )}
-              <span>{displayLabel} · {t.detail.gachaUpBadge}</span>
-            </Link>
+            <EntityLink
+              key={gacha.id}
+              kind="gacha"
+              id={gacha.id}
+              label={`${displayLabel} · ${t.detail.gachaUpBadge}`}
+              tone="accent"
+            />
           )
         })}
       </div>
@@ -73,12 +71,12 @@ export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
   )
 }
 
-interface DropSourcesBlockProps {
+interface DropSourcesListProps {
   refId: string
 }
 
-export function DropSourcesBlock({ refId }: DropSourcesBlockProps) {
-  const { locale, t, localePath } = useI18n()
+export function DropSourcesList({ refId }: DropSourcesListProps) {
+  const { t } = useI18n()
   const sources = DROP_SOURCES_BY_REF.get(refId)
   if (!sources || sources.length === 0) return null
 
@@ -98,28 +96,39 @@ export function DropSourcesBlock({ refId }: DropSourcesBlockProps) {
   }
 
   return (
+    <div className="row">
+      {sources.map(({ dungeon, stageCodes, kinds }) => {
+        const codes = stageCodes.length > 0 ? ` (${stageCodes.join(' / ')})` : ''
+        const kindText = kinds.map(kindLabel).join(' / ')
+        return (
+          <EntityLink
+            key={dungeon.id}
+            kind="dungeon"
+            id={dungeon.id}
+            suffix={`${t.dungeonCategories[dungeon.category]} · ${kindText}${codes}`}
+          />
+        )
+      })}
+    </div>
+  )
+}
+
+interface DropSourcesBlockProps {
+  refId: string
+}
+
+export function DropSourcesBlock({ refId }: DropSourcesBlockProps) {
+  const { t } = useI18n()
+  const sources = DROP_SOURCES_BY_REF.get(refId)
+  if (!sources || sources.length === 0) return null
+
+  return (
     <div className="surface-sub stack-sm">
       <div>
         <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>{t.detail.dropSources}</div>
         <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.dropSourcesHint}</div>
       </div>
-      <div className="row">
-        {sources.map(({ dungeon, stageCodes, kinds }) => {
-          const name = resolveLocalizedText(dungeon.name, locale)
-          const codes =
-            stageCodes.length > 0
-              ? ` (${stageCodes.slice(0, 4).join(' / ')}${stageCodes.length > 4 ? ` +${stageCodes.length - 4}` : ''})`
-              : ''
-          const kindText = kinds.map(kindLabel).join(' / ')
-          return (
-            <Link key={dungeon.id} to={localePath(`dungeons/${dungeon.slug}`)} className="md-pill">
-              {dungeon.iconUrl && <img src={dungeon.iconUrl} alt={name} loading="lazy" style={{ width: 18, height: 18, objectFit: 'contain' }} />}
-              <strong>{name}</strong>
-              <span className="muted">{t.dungeonCategories[dungeon.category]} · {kindText}{codes}</span>
-            </Link>
-          )
-        })}
-      </div>
+      <DropSourcesList refId={refId} />
     </div>
   )
 }
@@ -129,7 +138,7 @@ interface ItemUsageSourcesBlockProps {
 }
 
 export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
-  const { locale, t, localePath } = useI18n()
+  const { t } = useI18n()
   const usages = ITEM_USAGES_BY_ID.get(itemId)
   if (!usages || usages.length === 0) return null
 
@@ -182,25 +191,9 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
               {usageLabel(kind)} ({entries.length})
             </div>
             <div className="row" style={{ gap: 6 }}>
-              {entries.slice(0, 24).map((u) => {
-                const name = resolveLocalizedText(u.name, locale)
-                return (
-                  <Link key={`${u.kind}:${u.id}`} to={localePath(u.route)} className="md-pill">
-                    {u.iconUrl && (
-                      <img
-                        src={u.iconUrl}
-                        alt={name}
-                        loading="lazy"
-                        style={{ width: 18, height: 18, borderRadius: 4, objectFit: 'cover', objectPosition: 'top' }}
-                      />
-                    )}
-                    <span>{name}</span>
-                  </Link>
-                )
-              })}
-              {entries.length > 24 && (
-                <span className="md-pill muted mono">+{entries.length - 24}</span>
-              )}
+              {entries.map((u) => (
+                <EntityLink key={`${u.kind}:${u.id}`} kind={u.entityKind} id={u.id} />
+              ))}
             </div>
           </div>
         ))}

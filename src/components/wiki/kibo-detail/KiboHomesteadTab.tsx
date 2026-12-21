@@ -1,8 +1,8 @@
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { resolveLocalizedText } from '@/i18n'
-import { ItemPill, TagPill } from '@/components/wiki/WikiBadges'
-import { ITEM_BY_ID } from '@/data/indexes'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { TagPill } from '@/components/wiki/WikiBadges'
 import { formatDuration, type KiboSectionProps } from './shared'
 
 export function KiboHomesteadTab({ entry }: KiboSectionProps) {
@@ -143,7 +143,6 @@ export function KiboHomesteadTab({ entry }: KiboSectionProps) {
               </thead>
               <tbody>
                 {hs.farmProducts.map((prod) => {
-                  const item = ITEM_BY_ID.get(prod.itemId)
                   const amountText =
                     prod.minAmount !== undefined && prod.maxAmount !== undefined
                       ? prod.minAmount === prod.maxAmount
@@ -152,7 +151,7 @@ export function KiboHomesteadTab({ entry }: KiboSectionProps) {
                       : '—'
                   return (
                     <tr key={prod.dropId}>
-                      <td><ItemPill item={item} fallbackLabel={prod.itemId} /></td>
+                      <td><EntityLink kind="item" id={prod.itemId} /></td>
                       <td className="mono">{amountText}</td>
                       <td className="mono">
                         {prod.dropTimeSec ? formatDuration(prod.dropTimeSec, t) : '—'}

@@ -1,8 +1,8 @@
-import { ChevronDown } from 'lucide-react'
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import { ItemPill, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
 import { ITEM_BY_ID } from '@/data/indexes'
 import { StatBonusPills, type CharacterSectionProps } from './shared'
 
@@ -67,9 +67,8 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.favoriteGifts}</h3>
           <div className="row">
             {favoriteGiftIds.map((giftId) => {
-              const gift = ITEM_BY_ID.get(giftId)
-              if (!gift) return null
-              return <ItemPill key={giftId} item={gift} />
+              if (!ITEM_BY_ID.has(giftId)) return null
+              return <EntityLink key={giftId} kind="item" id={giftId} />
             })}
           </div>
         </section>
@@ -129,18 +128,13 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
         <section className="stack-sm">
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.storiesTitle}</h3>
           {stories.map((story) => (
-            <details key={story.id} className="md-accordion">
-              <summary>
-                <div className="row">
-                  <span>{resolveLocalizedText(story.title, locale)}</span>
-                  {story.unlockCondition && <TagPill label={resolveLocalizedText(story.unlockCondition, locale)} />}
-                </div>
-                <ChevronDown size={16} />
-              </summary>
-              <div className="md-accordion-body muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>
-                {resolveLocalizedText(story.text, locale)}
+            <div key={story.id} className="surface-sub stack-sm">
+              <div className="row">
+                <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(story.title, locale)}</strong>
+                {story.unlockCondition && <TagPill label={resolveLocalizedText(story.unlockCondition, locale)} />}
               </div>
-            </details>
+              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(story.text, locale)}</p>
+            </div>
           ))}
         </section>
       )}

@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
-import { ElementBadge, ItemPill, RarityThumb, StatIcon, TagPill } from './WikiBadges'
+import { EntityLink } from './EntityLink'
+import { ElementBadge, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 interface EntryCardProps {
   entry: AnyWikiEntry
@@ -143,40 +143,33 @@ export function EntryCard({ entry }: EntryCardProps) {
   }
 
   const renderExtraPreview = () => {
-    const maxShown = 4
     if (entry.module === 'dungeons' && entry.featuredDrops?.length) {
-      const shown = entry.featuredDrops.slice(0, maxShown)
-      const extra = entry.featuredDrops.length - shown.length
       return (
         <div className="row" style={{ gap: 6, marginTop: 8 }}>
-          {shown.map((drop) => (
-            <ItemPill
+          {entry.featuredDrops.map((drop) => (
+            <EntityLink
               key={`${drop.kind}:${drop.refId}`}
-              item={drop.kind === 'item' ? ITEM_BY_ID.get(drop.refId) : EQUIPMENT_BY_ID.get(drop.refId)}
-              fallbackLabel={drop.refId}
+              kind={drop.kind}
+              id={drop.refId}
               link={false}
               compact
             />
           ))}
-          {extra > 0 && <span className="muted" style={{ fontSize: 11 }}>+{extra}</span>}
         </div>
       )
     }
     if (entry.module === 'gacha' && entry.featuredTargets.length > 0) {
-      const shown = entry.featuredTargets.slice(0, maxShown)
-      const extra = entry.featuredTargets.length - shown.length
       return (
         <div className="row" style={{ gap: 6, marginTop: 8 }}>
-          {shown.map((target) => (
-            <ItemPill
+          {entry.featuredTargets.map((target) => (
+            <EntityLink
               key={target.id}
-              item={target.kind === 'character' ? CHARACTER_BY_ID.get(target.id) : SOULESSENCE_BY_ID.get(target.id)}
-              fallbackLabel={target.id}
+              kind={target.kind}
+              id={target.id}
               link={false}
               compact
             />
           ))}
-          {extra > 0 && <span className="muted" style={{ fontSize: 11 }}>+{extra}</span>}
         </div>
       )
     }

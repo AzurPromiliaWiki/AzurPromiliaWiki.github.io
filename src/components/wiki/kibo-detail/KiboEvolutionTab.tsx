@@ -1,8 +1,8 @@
 import { Divider } from 'material/react'
-import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import { ItemPill, ItemStackList, RarityPill, TagPill } from '@/components/wiki/WikiBadges'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { ItemStackList, RarityPill } from '@/components/wiki/WikiBadges'
 import { CHARACTER_BY_ID, ITEM_BY_ID, KIBO_BY_ID } from '@/data/indexes'
 import { formatDuration, type KiboSectionProps } from './shared'
 
@@ -34,7 +34,7 @@ function RefreshProbList({ label, list }: RefreshProbListProps) {
 }
 
 export function KiboEvolutionTab({ entry }: KiboSectionProps) {
-  const { locale, t, localePath } = useI18n()
+  const { locale, t } = useI18n()
   const evo = entry.evolution
   const fromKibo = evo?.fromId ? KIBO_BY_ID.get(evo.fromId) : undefined
   const nextKibos = (evo?.nextIds ?? [])
@@ -56,68 +56,137 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
         <div className="surface-sub stack-sm" style={{ gap: 6 }}>
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboBondGiftFrom}</div>
           <div className="row" style={{ gap: 8 }}>
-            {entry.obtainedFromCharacters.map((link) => {
-              const character = CHARACTER_BY_ID.get(link.characterId)
-              const content = (
-                <>
-                  <strong>{resolveLocalizedText(link.characterName, locale)}</strong>
-                  {link.unlockDesc && (
-                    <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
-                      · {resolveLocalizedText(link.unlockDesc, locale)}
-                    </span>
-                  )}
-                </>
-              )
-              return character ? (
-                <Link
-                  key={link.characterId}
-                  to={localePath(`characters/${character.slug}`)}
-                  className="md-pill accent"
-                >
-                  {content}
-                </Link>
-              ) : (
-                <span key={link.characterId} className="md-pill">
-                  {content}
-                </span>
-              )
-            })}
+            {entry.obtainedFromCharacters.map((link) => (
+              <EntityLink
+                key={link.characterId}
+                kind="character"
+                id={link.characterId}
+                fallbackLabel={resolveLocalizedText(link.characterName, locale)}
+                suffix={link.unlockDesc ? `· ${resolveLocalizedText(link.unlockDesc, locale)}` : undefined}
+                link={CHARACTER_BY_ID.has(link.characterId)}
+              />
+            ))}
           </div>
         </div>
       )}
 
-      {entry.sourceSummary && (
-        <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboSourceCounts}</div>
-          <div className="grid-4" style={{ fontSize: 14, lineHeight: '20px' }}>
-            <div>
-              <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboWildSpawns}</div>
-              <strong className="mono">{entry.sourceSummary.wildCount}</strong>
+      {entry.sourceSummary && (() => {
+        const ss = entry.sourceSummary
+        const entryName = resolveLocalizedText(entry.name, locale)
+        const formatArea = (mapName?: { zh?: string; ja?: string; en?: string }, regionName?: { zh?: string; ja?: string; en?: string }) => {
+          const mapText = mapName ? resolveLocalizedText(mapName, locale) : ''
+          const regText = regionName ? resolveLocalizedText(regionName, locale) : ''
+          if (mapText && regText && mapText !== regText) return `${mapText} · ${regText}`
+          return regText || mapText
+        }
+        return (
+          <div className="surface-sub stack-sm" style={{ gap: 10 }}>
+            <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboSourceCounts}</div>
+
+            <div className="stack-sm" style={{ gap: 6 }}>
+              <div className="row" style={{ gap: 6, fontSize: 13 }}>
+                <span className="muted">{t.detail.kiboWildSpawns}</span>
+                <strong className="mono">{ss.wildCount}</strong>
+              </div>
+              {ss.wildRegions && ss.wildRegions.length > 0 && (
+                <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                  {ss.wildRegions.map((reg) => {
+                    const hasRegion = Boolean(reg.mapName && reg.name && resolveLocalizedText(reg.mapName, locale) !== resolveLocalizedText(reg.name, locale))
+                    return (
+                      <EntityLink
+                        key={reg.regionId}
+                        kind={hasRegion ? 'mapRegion' : 'map'}
+                        id={String(reg.regionId)}
+                        label={formatArea(reg.mapName, reg.name)}
+                        count={reg.count}
+                        style={{ fontSize: 12 }}
+                      />
+                    )
+                  })}
+                </div>
+              )}
             </div>
-            <div>
-              <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboBossSpawns}</div>
-              <strong className="mono">{entry.sourceSummary.bossCount}</strong>
-            </div>
-            <div>
-              <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboFightSpawns}</div>
-              <strong className="mono">{entry.sourceSummary.fightCount}</strong>
-            </div>
+
+            {ss.bossCount > 0 && (
+              <div className="stack-sm" style={{ gap: 6 }}>
+                <div className="row" style={{ gap: 6, fontSize: 13 }}>
+                  <span className="muted">{t.detail.kiboBossSpawns}</span>
+                  <strong className="mono">{ss.bossCount}</strong>
+                </div>
+                {ss.bossLocations && ss.bossLocations.length > 0 && (
+                  <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                    {ss.bossLocations.map((boss) => {
+                      const bossName = resolveLocalizedText(boss.name, locale)
+                      const areaName = formatArea(boss.mapName, boss.regionName)
+                      const hasRegion = Boolean(
+                        boss.mapName &&
+                          boss.regionName &&
+                          resolveLocalizedText(boss.mapName, locale) !== resolveLocalizedText(boss.regionName, locale),
+                      )
+                      const label =
+                        areaName && bossName && bossName !== entryName
+                          ? `${bossName} · ${areaName}`
+                          : (areaName || bossName)
+                      return (
+                        <EntityLink
+                          key={boss.bossId}
+                          kind={hasRegion ? 'mapRegion' : 'map'}
+                          id={String(boss.bossId)}
+                          label={label}
+                          tone="accent"
+                          style={{ fontSize: 12 }}
+                        />
+                      )
+                    })}
+                  </div>
+                )}
+              </div>
+            )}
+
+            {ss.fightCount > 0 && (
+              <div className="stack-sm" style={{ gap: 6 }}>
+                <div className="row" style={{ gap: 6, fontSize: 13 }}>
+                  <span className="muted">{t.detail.kiboFightSpawns}</span>
+                  <strong className="mono">{ss.fightCount}</strong>
+                </div>
+                {ss.fightRegions && ss.fightRegions.length > 0 && (
+                  <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                    {ss.fightRegions.map((reg) => {
+                      const hasRegion = Boolean(reg.mapName && reg.name && resolveLocalizedText(reg.mapName, locale) !== resolveLocalizedText(reg.name, locale))
+                      return (
+                        <EntityLink
+                          key={reg.regionId}
+                          kind={hasRegion ? 'mapRegion' : 'map'}
+                          id={String(reg.regionId)}
+                          label={formatArea(reg.mapName, reg.name)}
+                          count={reg.count}
+                          style={{ fontSize: 12 }}
+                        />
+                      )
+                    })}
+                  </div>
+                )}
+              </div>
+            )}
           </div>
-        </div>
-      )}
+        )
+      })()}
 
       {entry.habitats && entry.habitats.length > 0 && (
         <div className="surface-sub stack-sm" style={{ gap: 6 }}>
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboHabitats}</div>
           <div className="row" style={{ gap: 6 }}>
             {entry.habitats.map((spot) => (
-              <TagPill
+              <EntityLink
                 key={spot.id}
+                kind="map"
+                id={String(spot.id)}
                 label={
                   spot.cityId
                     ? `${resolveLocalizedText(spot.name, locale)} (${formatMessage(t.detail.kiboCityId, { id: spot.cityId })})`
                     : resolveLocalizedText(spot.name, locale)
                 }
+                style={{ fontSize: 12 }}
               />
             ))}
           </div>
@@ -142,8 +211,8 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
         <div className="surface-sub stack-sm" style={{ gap: 6 }}>
           <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboCodexDrops}</div>
           <div className="row" style={{ gap: 6 }}>
-            {codexDropItems.map(({ id, item }) => (
-              <ItemPill key={id} item={item} fallbackLabel={id} />
+            {codexDropItems.map(({ id }) => (
+              <EntityLink key={id} kind="item" id={id} />
             ))}
           </div>
         </div>
@@ -219,9 +288,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
               <div>
                 <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.evolvesFrom}</div>
                 {fromKibo ? (
-                  <Link to={localePath(`kibo/${fromKibo.slug}`)} className="md-pill accent">
-                    {resolveLocalizedText(fromKibo.name, locale)}
-                  </Link>
+                  <EntityLink kind="kibo" id={evo.fromId} tone="accent" />
                 ) : (
                   <span className="muted">{evo.fromId}</span>
                 )}
@@ -233,9 +300,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
                 <div className="row" style={{ gap: 6 }}>
                   {nextKibos.map(({ id, kibo }) =>
                     kibo ? (
-                      <Link key={id} to={localePath(`kibo/${kibo.slug}`)} className="md-pill accent">
-                        {resolveLocalizedText(kibo.name, locale)}
-                      </Link>
+                      <EntityLink key={id} kind="kibo" id={id} tone="accent" />
                     ) : (
                       <span key={id} className="muted">{id}</span>
                     ),

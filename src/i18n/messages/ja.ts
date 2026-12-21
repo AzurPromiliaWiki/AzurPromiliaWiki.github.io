@@ -111,6 +111,9 @@ export const ja: TranslationSchema = {
     recommendedSoulessences: 'おすすめ霊子',
     primaryRecommendation: '最優先',
     recommendedKibo: 'おすすめキボ',
+    kiboEggTagLabel: 'タマゴ',
+    kiboEggHatchHint: 'タマゴ孵化',
+    kiboRegionTagLabel: 'エリア',
     skillScaling: 'レベル成長',
     resonanceTitle: '定弦効果',
     resonanceTier: '定弦 {tier}',
@@ -582,9 +585,21 @@ export const ja: TranslationSchema = {
     repeatEvent: 'イベントステージ',
   },
   dungeonSubPages: {
-    domains: {
-      title: '素材・週次',
-      description: '基本素材・ボス挑戦・装備獲得・災厄の残影（週次）などの周回ダンジョン。',
+    'basic-materials': {
+      title: '基本素材',
+      description: 'スタミナを消費して育成用基本素材を獲得するダンジョン。',
+    },
+    'boss-challenges': {
+      title: 'ボス挑戦',
+      description: '突破素材などをドロップするボス挑戦ステージ。',
+    },
+    'equipment-domains': {
+      title: '装備獲得',
+      description: '装備やセットアイテムを周回して獲得する秘境ダンジョン。',
+    },
+    'weekly-bosses': {
+      title: '災厄の残影',
+      description: '週次挑戦回数制限のある災厄の残影（週次ボス）ステージ。',
     },
     commissions: {
       title: 'メインストーリー依頼',

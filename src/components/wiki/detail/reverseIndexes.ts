@@ -5,8 +5,15 @@ import {
   GACHA_LIST,
   SOULESSENCES_LIST,
 } from '@/data'
+import type { EntityLinkKind } from '@/components/wiki/EntityLink'
 import type { LocalizedText } from '@/i18n'
-import type { DungeonDrop, DungeonEntry, GachaEntry } from '@/types/wiki'
+import type {
+  DungeonCategoryKey,
+  DungeonDrop,
+  DungeonEntry,
+  DungeonStage,
+  GachaEntry,
+} from '@/types/wiki'
 
 export type DropSourceKind = 'regular' | 'firstClear' | 'extra' | 'star' | 'milestone'
 
@@ -15,6 +22,48 @@ export interface ReverseDropSource {
   stageCodes: string[]
   kinds: DropSourceKind[]
 }
+
+export interface StageDropSource {
+  key: string
+  dungeon: DungeonEntry
+  stage: DungeonStage
+  kinds: DropSourceKind[]
+}
+
+const SOURCE_LOOKUP_DUNGEON_CATEGORIES: ReadonlySet<DungeonCategoryKey> = new Set([
+  'bossChallenge',
+  'equipmentDomain',
+  'weeklyBoss',
+  'mainCommission',
+  'crisisCrusade',
+])
+
+const ALWAYS_EXCLUDED_DROP_REF_IDS: ReadonlySet<string> = new Set(['currency-10'])
+
+const BASIC_MATERIAL_DROP_REF_IDS: ReadonlySet<string> = (() => {
+  const ids = new Set<string>()
+  const collect = (drops: DungeonDrop[] | undefined) => {
+    if (!drops) return
+    for (const drop of drops) {
+      if (!ALWAYS_EXCLUDED_DROP_REF_IDS.has(drop.refId)) ids.add(drop.refId)
+    }
+  }
+  for (const dungeon of DUNGEONS_LIST) {
+    if (dungeon.category !== 'basicMaterial') continue
+    for (const stage of dungeon.stages) {
+      collect(stage.drops)
+      collect(stage.firstClearDrops)
+      collect(stage.extraDrops)
+      if (stage.starRewards) {
+        for (const starDrops of stage.starRewards) collect(starDrops)
+      }
+    }
+    if (dungeon.milestoneRewards) {
+      for (const ms of dungeon.milestoneRewards) collect(ms.drops)
+    }
+  }
+  return ids
+})()
 
 export const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
   const map = new Map<string, Map<string, ReverseDropSource>>()
@@ -25,8 +74,10 @@ export const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
     kind: DropSourceKind,
   ) => {
     if (!drops || drops.length === 0) return
+    const isBasicMaterialDungeon = dungeon.category === 'basicMaterial'
     for (const drop of drops) {
-      if (drop.refId === 'currency-10') continue
+      if (ALWAYS_EXCLUDED_DROP_REF_IDS.has(drop.refId)) continue
+      if (!isBasicMaterialDungeon && BASIC_MATERIAL_DROP_REF_IDS.has(drop.refId)) continue
       let byDungeon = map.get(drop.refId)
       if (!byDungeon) {
         byDungeon = new Map()
@@ -43,6 +94,12 @@ export const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
   }
 
   for (const dungeon of DUNGEONS_LIST) {
+    if (
+      dungeon.category !== 'basicMaterial' &&
+      !SOURCE_LOOKUP_DUNGEON_CATEGORIES.has(dungeon.category)
+    ) {
+      continue
+    }
     for (const stage of dungeon.stages) {
       const stageLabel =
         stage.code ?? (stage.difficulty ? `Lv.${stage.recommendedLevel ?? stage.difficulty}` : '')
@@ -66,6 +123,56 @@ export const DROP_SOURCES_BY_REF: Map<string, ReverseDropSource[]> = (() => {
   return result
 })()
 
+export const STAGE_DROP_SOURCES_BY_REF: Map<string, StageDropSource[]> = (() => {
+  const map = new Map<string, Map<string, StageDropSource>>()
+  const registerStageDrops = (
+    dungeon: DungeonEntry,
+    stage: DungeonStage,
+    drops: DungeonDrop[] | undefined,
+    kind: DropSourceKind,
+  ) => {
+    if (!drops || drops.length === 0) return
+    const stageKey = `${dungeon.id}::${stage.id}`
+    for (const drop of drops) {
+      if (
+        ALWAYS_EXCLUDED_DROP_REF_IDS.has(drop.refId) ||
+        BASIC_MATERIAL_DROP_REF_IDS.has(drop.refId)
+      ) {
+        continue
+      }
+      let byStage = map.get(drop.refId)
+      if (!byStage) {
+        byStage = new Map()
+        map.set(drop.refId, byStage)
+      }
+      let rec = byStage.get(stageKey)
+      if (!rec) {
+        rec = { key: stageKey, dungeon, stage, kinds: [] }
+        byStage.set(stageKey, rec)
+      }
+      if (!rec.kinds.includes(kind)) rec.kinds.push(kind)
+    }
+  }
+
+  for (const dungeon of DUNGEONS_LIST) {
+    if (!SOURCE_LOOKUP_DUNGEON_CATEGORIES.has(dungeon.category)) continue
+    for (const stage of dungeon.stages) {
+      registerStageDrops(dungeon, stage, stage.drops, 'regular')
+      registerStageDrops(dungeon, stage, stage.firstClearDrops, 'firstClear')
+      registerStageDrops(dungeon, stage, stage.extraDrops, 'extra')
+      if (stage.starRewards) {
+        for (const starDrops of stage.starRewards) {
+          registerStageDrops(dungeon, stage, starDrops, 'star')
+        }
+      }
+    }
+  }
+
+  const result = new Map<string, StageDropSource[]>()
+  for (const [refId, byStage] of map.entries()) result.set(refId, [...byStage.values()])
+  return result
+})()
+
 export type ItemUsageKind =
   | 'characterAscension'
   | 'characterSkill'
@@ -77,6 +184,7 @@ export type ItemUsageKind =
 
 export interface ItemUsageSource {
   kind: ItemUsageKind
+  entityKind: EntityLinkKind
   route: string
   id: string
   name: LocalizedText
@@ -86,6 +194,7 @@ export interface ItemUsageSource {
 export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
   const map = new Map<string, Map<string, ItemUsageSource>>()
   const add = (itemId: string, source: ItemUsageSource) => {
+    if (BASIC_MATERIAL_DROP_REF_IDS.has(itemId)) return
     let bucket = map.get(itemId)
     if (!bucket) {
       bucket = new Map()
@@ -97,6 +206,7 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
 
   for (const char of CHARACTERS) {
     const base = {
+      entityKind: 'character' as const,
       route: `characters/${char.slug}`,
       id: char.id,
       name: char.name,
@@ -127,6 +237,7 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
 
   for (const equip of EQUIPMENT_LIST) {
     const base = {
+      entityKind: 'equipment' as const,
       route: `equipment/${equip.slug}`,
       id: equip.id,
       name: equip.name,
@@ -141,6 +252,7 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
 
   for (const soul of SOULESSENCES_LIST) {
     const base = {
+      entityKind: 'soulessence' as const,
       route: `soulessences/${soul.slug}`,
       id: soul.id,
       name: soul.name,
@@ -155,6 +267,7 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
     if (gacha.costItemId) {
       add(gacha.costItemId, {
         kind: 'gachaCost',
+        entityKind: 'gacha',
         route: `gacha/${gacha.slug}`,
         id: gacha.id,
         name: gacha.name,
@@ -166,6 +279,7 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
   for (const dungeon of DUNGEONS_LIST) {
     const base = {
       kind: 'dungeonStamina' as const,
+      entityKind: 'dungeon' as const,
       route: `dungeons/${dungeon.slug}`,
       id: dungeon.id,
       name: dungeon.name,
