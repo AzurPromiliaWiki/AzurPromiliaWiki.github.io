@@ -24,7 +24,7 @@ export const zh = {
     closeMenu: '关闭导航菜单',
   },
   header: {
-    searchPlaceholder: '搜索词条、图鉴、系统...',
+    searchButton: '搜索',
     searchShortcut: 'Ctrl K',
     languageLabel: '切换语言',
     themeToDark: '切换至深色模式',

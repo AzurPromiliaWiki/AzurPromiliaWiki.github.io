@@ -26,7 +26,7 @@ export const ja: TranslationSchema = {
     closeMenu: 'メニューを閉じる',
   },
   header: {
-    searchPlaceholder: 'キャラクター・キボ・装備を検索...',
+    searchButton: '検索',
     searchShortcut: 'Ctrl K',
     languageLabel: '言語を切り替え',
     themeToDark: 'ダークモードへ切り替え',

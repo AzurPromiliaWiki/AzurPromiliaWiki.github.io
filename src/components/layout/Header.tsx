@@ -53,17 +53,21 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
         <IconButton
           className="show-xs"
           icon={SEARCH_SVG}
-          aria-label={t.header.searchPlaceholder}
+          aria-label={t.header.searchButton}
+          title={t.header.searchButton}
           onClick={onOpenSearch}
         />
 
-        <Button className="hide-xs" variant="outlined" onClick={onOpenSearch}>
-          <span className="row-nowrap" style={{ gap: 8 }}>
+        <Button
+          className="hide-xs"
+          variant="text"
+          aria-label={`${t.header.searchButton} (${t.header.searchShortcut})`}
+          title={`${t.header.searchButton} (${t.header.searchShortcut})`}
+          onClick={onOpenSearch}
+        >
+          <span className="row-nowrap" style={{ gap: 6 }}>
             <Search size={18} />
-            <span>{t.header.searchPlaceholder}</span>
-            <kbd className="mono hide-sm-down" style={{ fontSize: 11, lineHeight: '16px', opacity: 0.7 }}>
-              {t.header.searchShortcut}
-            </kbd>
+            <span>{t.header.searchButton}</span>
           </span>
         </Button>
 
