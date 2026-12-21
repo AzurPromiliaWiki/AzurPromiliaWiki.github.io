@@ -264,6 +264,17 @@ a {
   border-radius: 12px;
   padding: 14px 16px;
 }
+.surface-sub[class*='rarity-'] {
+  background: color-mix(in srgb, var(--rarity-color) 14%, #ffffff);
+  border-color: color-mix(in srgb, var(--rarity-color) 48%, transparent);
+}
+.surface-sub.rarity-1 {
+  background: color-mix(in srgb, var(--rarity-color) 8%, #ffffff);
+}
+:root[data-theme-mode='dark'] .surface-sub[class*='rarity-'] {
+  background: color-mix(in srgb, var(--rarity-color) 16%, transparent);
+  border-color: color-mix(in srgb, var(--rarity-color) 45%, transparent);
+}
 
 .card-link {
   display: block;

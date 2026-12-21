@@ -1,7 +1,10 @@
 import type { DungeonCategoryKey } from '@/types/wiki'
 
 export type DungeonSubPageKey =
-  | 'domains'
+  | 'basic-materials'
+  | 'boss-challenges'
+  | 'equipment-domains'
+  | 'weekly-bosses'
   | 'commissions'
   | 'crisis'
   | 'abyss'
@@ -17,9 +20,24 @@ export interface DungeonSubPageDefinition {
 
 export const DUNGEON_SUB_PAGES: readonly DungeonSubPageDefinition[] = [
   {
-    key: 'domains',
-    path: 'domains',
-    categories: ['basicMaterial', 'bossChallenge', 'equipmentDomain', 'weeklyBoss'],
+    key: 'basic-materials',
+    path: 'basic-materials',
+    categories: ['basicMaterial'],
+  },
+  {
+    key: 'boss-challenges',
+    path: 'boss-challenges',
+    categories: ['bossChallenge'],
+  },
+  {
+    key: 'equipment-domains',
+    path: 'equipment-domains',
+    categories: ['equipmentDomain'],
+  },
+  {
+    key: 'weekly-bosses',
+    path: 'weekly-bosses',
+    categories: ['weeklyBoss'],
   },
   {
     key: 'commissions',

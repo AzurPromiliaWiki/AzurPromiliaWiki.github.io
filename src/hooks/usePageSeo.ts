@@ -20,7 +20,7 @@ export interface PageSeoOptions {
   title?: string
   /** Meta description for search snippets and social cards. */
   description?: string
-  /** Path relative to the locale prefix, e.g. "" | "characters" | "characters/xxx" | "dungeons/domains". */
+  /** Path relative to the locale prefix, e.g. "" | "characters" | "characters/xxx" | "dungeons/basic-materials". */
   path?: string
   /** Absolute or root-relative image URL for Open Graph / Twitter cards. */
   image?: string

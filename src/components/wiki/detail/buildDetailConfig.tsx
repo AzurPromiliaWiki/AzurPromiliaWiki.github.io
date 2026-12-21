@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react'
-import { Link } from 'react-router-dom'
 import type { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
@@ -21,6 +20,7 @@ import {
   SoulessenceSkillTab,
   SoulessenceStatsTab,
 } from '@/components/wiki/SoulessenceDetailSections'
+import { EntityLink } from '@/components/wiki/EntityLink'
 import { ElementBadge, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
 import { KIBO_BY_ID } from '@/data/indexes'
 import { DungeonStagesSection, EquipmentProgressionSection, ItemLoreSection } from './EntryDetailSections'
@@ -40,7 +40,7 @@ type I18nCtx = Pick<ReturnType<typeof useI18n>, 'locale' | 't' | 'localePath'>
 
 export function buildDetailConfig(
   entry: AnyWikiEntry,
-  { locale, t, localePath }: I18nCtx,
+  { locale, t }: I18nCtx,
 ): { infoboxRows: InfoboxRow[]; tabs: DetailTabSection[] } {
   const tabs: DetailTabSection[] = []
   const infoboxRows: InfoboxRow[] = []
@@ -65,13 +65,10 @@ export function buildDetailConfig(
     if (entry.profile?.race) infoboxRows.push({ label: t.detail.race, value: resolveLocalizedText(entry.profile.race, locale) })
     if (entry.profile?.birthday) infoboxRows.push({ label: t.detail.birthday, value: resolveLocalizedText(entry.profile.birthday, locale) })
     if (entry.companionKiboId) {
-      const kibo = KIBO_BY_ID.get(entry.companionKiboId)
       infoboxRows.push({
         label: t.detail.companionKibo,
-        value: kibo ? (
-          <Link to={localePath(`kibo/${kibo.slug}`)} className="primary-text" style={{ fontWeight: 600 }}>
-            {resolveLocalizedText(kibo.name, locale)}
-          </Link>
+        value: KIBO_BY_ID.has(entry.companionKiboId) ? (
+          <EntityLink kind="kibo" id={entry.companionKiboId} />
         ) : (
           entry.companionKiboId
         ),

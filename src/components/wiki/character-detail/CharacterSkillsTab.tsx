@@ -1,4 +1,3 @@
-import { ChevronDown } from 'lucide-react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import { stripUnityRichText } from '@/components/wiki/detailTextUtils'
@@ -57,47 +56,37 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
             )}
 
             {levelsWithData.length > 0 && (
-              <details className="md-accordion">
-                <summary>
-                  <span>
-                    {t.detail.skillScaling} (Lv.1–{levelsWithData[levelsWithData.length - 1]?.level})
-                  </span>
-                  <ChevronDown size={15} />
-                </summary>
-                <div className="md-accordion-body" style={{ padding: 0 }}>
-                  <div className="table-wrap" style={{ border: 'none', borderRadius: 0 }}>
-                    <table className="md-table">
-                      <thead>
-                        <tr>
-                          <th>{t.detail.level}</th>
-                          <th>{t.detail.skillScaling}</th>
-                          <th>{t.detail.cost}</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {levelsWithData.map((lv) => (
-                          <tr key={lv.level}>
-                            <td className="mono" style={{ fontWeight: 600, whiteSpace: 'nowrap' }}>Lv.{lv.level}</td>
-                            <td className="mono" style={{ fontSize: 12 }}>
-                              {lv.values && lv.values.length > 0 ? lv.values.join(' / ') : '—'}
-                            </td>
-                            <td>
-                              <ItemStackList
-                                items={[
-                                  ...(lv.goldCost !== undefined && lv.goldCost > 0
-                                    ? [{ itemId: 'currency-2', amount: lv.goldCost }]
-                                    : []),
-                                  ...(lv.items ?? []),
-                                ]}
-                              />
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </details>
+              <div className="table-wrap">
+                <table className="md-table">
+                  <thead>
+                    <tr>
+                      <th>{t.detail.level}</th>
+                      <th>{t.detail.skillScaling}</th>
+                      <th>{t.detail.cost}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {levelsWithData.map((lv) => (
+                      <tr key={lv.level}>
+                        <td className="mono" style={{ fontWeight: 600, whiteSpace: 'nowrap' }}>Lv.{lv.level}</td>
+                        <td className="mono" style={{ fontSize: 12 }}>
+                          {lv.values && lv.values.length > 0 ? lv.values.join(' / ') : '—'}
+                        </td>
+                        <td>
+                          <ItemStackList
+                            items={[
+                              ...(lv.goldCost !== undefined && lv.goldCost > 0
+                                ? [{ itemId: 'currency-2', amount: lv.goldCost }]
+                                : []),
+                              ...(lv.items ?? []),
+                            ]}
+                          />
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             )}
           </div>
         )

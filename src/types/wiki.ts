@@ -629,10 +629,28 @@ export interface KiboCodexResearch {
   onceRefreshProb?: KiboRefreshProb[]
 }
 
+export interface KiboRegionSpawnCount {
+  regionId: number
+  name: LocalizedText
+  mapName?: LocalizedText
+  count: number
+}
+
+export interface KiboBossSpawnRef {
+  bossId: number
+  name: LocalizedText
+  regionId?: number
+  regionName?: LocalizedText
+  mapName?: LocalizedText
+}
+
 export interface KiboSourceSummary {
   wildCount: number
   bossCount: number
   fightCount: number
+  wildRegions?: KiboRegionSpawnCount[]
+  bossLocations?: KiboBossSpawnRef[]
+  fightRegions?: KiboRegionSpawnCount[]
 }
 
 export interface KiboCharacterRewardLink {

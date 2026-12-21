@@ -1,10 +1,11 @@
-import { ChevronDown } from 'lucide-react'
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { KiboDnaEntry, KiboStarsoulNode } from '@/types/wiki'
 import { formatStatValue, stripUnityRichText } from '@/components/wiki/detailTextUtils'
-import { ElementBadge, ItemPill, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { ElementBadge, ItemStackList, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
+import { getRarityClass } from '@/components/wiki/rarity'
 import { ITEM_BY_ID } from '@/data/indexes'
 import type { KiboSectionProps } from './shared'
 
@@ -33,8 +34,13 @@ function DnaGroupSection({ title, items, dnaNameById }: DnaGroupSectionProps) {
           const desc = dna.description
             ? stripUnityRichText(resolveLocalizedText(dna.description, locale))
             : ''
+          const rarityClass = getRarityClass(dna.rarity)
           return (
-            <div key={dna.id} className="surface-sub stack-sm" style={{ gap: 6 }}>
+            <div
+              key={dna.id}
+              className={`surface-sub stack-sm${rarityClass ? ` ${rarityClass}` : ''}`}
+              style={{ gap: 6 }}
+            >
               <div className="row-between" style={{ gap: 6 }}>
                 <div className="row" style={{ gap: 6, minWidth: 0 }}>
                   {dna.typeIconUrl && (
@@ -50,7 +56,6 @@ function DnaGroupSection({ title, items, dnaNameById }: DnaGroupSectionProps) {
                 </div>
                 <div className="row" style={{ gap: 4, flexShrink: 0 }}>
                   {dna.isRarity && <TagPill label={t.detail.kiboDnaRarityTag} tone="accent" />}
-                  {dna.rarity !== undefined && <RarityPill rarity={dna.rarity} />}
                   {dna.gradeScore !== undefined && (
                     <span className="md-pill mono" style={{ fontSize: 11 }}>
                       {t.detail.kiboGradeScore} {dna.gradeScore}
@@ -71,10 +76,10 @@ function DnaGroupSection({ title, items, dnaNameById }: DnaGroupSectionProps) {
                 )}
               </div>
               {desc && <p className="muted pre-line" style={{ fontSize: 12, lineHeight: 1.55 }}>{desc}</p>}
-              {fruitItem && (
+              {fruitItem && dna.fruitItemId && (
                 <div className="row" style={{ gap: 6 }}>
                   <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.kiboDnaFruit}:</span>
-                  <ItemPill item={fruitItem} />
+                  <EntityLink kind="item" id={dna.fruitItemId} />
                 </div>
               )}
             </div>
@@ -123,10 +128,10 @@ export function KiboDnaStarsoulTab({ entry }: KiboSectionProps) {
                 <TagPill label={`${t.detail.starsoul}: #${entry.starsoulId}`} />
               )}
             </div>
-            {starsoulItem && (
+            {starsoulItem && entry.starsoulItemId && (
               <div className="row" style={{ gap: 6 }}>
                 <span className="muted" style={{ fontSize: 12 }}>{t.detail.starsoulItem}:</span>
-                <ItemPill item={starsoulItem} />
+                <EntityLink kind="item" id={entry.starsoulItemId} />
               </div>
             )}
           </div>
@@ -135,19 +140,15 @@ export function KiboDnaStarsoulTab({ entry }: KiboSectionProps) {
             {[...groups.entries()].map(([groupId, nodes]) => {
               const unlockLv = nodes[0]?.unlockLevel ?? 0
               return (
-                <details key={groupId} className="md-accordion" open={groupId <= 2}>
-                  <summary>
-                    <span className="row" style={{ gap: 8 }}>
-                      <strong>{formatMessage(t.detail.kiboStarsoulStage, { group: groupId })}</strong>
-                      {unlockLv > 0 && (
-                        <TagPill label={formatMessage(t.detail.kiboStarsoulUnlock, { level: unlockLv })} />
-                      )}
-                    </span>
-                    <ChevronDown size={15} />
-                  </summary>
-                  <div className="md-accordion-body" style={{ padding: 0 }}>
-                    <div className="table-wrap" style={{ border: 'none', borderRadius: 0 }}>
-                      <table className="md-table">
+                <div key={groupId} className="stack-sm">
+                  <div className="row" style={{ gap: 8 }}>
+                    <strong style={{ fontSize: 14, lineHeight: '20px' }}>{formatMessage(t.detail.kiboStarsoulStage, { group: groupId })}</strong>
+                    {unlockLv > 0 && (
+                      <TagPill label={formatMessage(t.detail.kiboStarsoulUnlock, { level: unlockLv })} />
+                    )}
+                  </div>
+                  <div className="table-wrap">
+                    <table className="md-table">
                         <thead>
                           <tr>
                             <th>#</th>
@@ -206,7 +207,6 @@ export function KiboDnaStarsoulTab({ entry }: KiboSectionProps) {
                       </table>
                     </div>
                   </div>
-                </details>
               )
             })}
           </div>

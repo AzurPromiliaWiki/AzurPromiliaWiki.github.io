@@ -111,6 +111,9 @@ export const en: TranslationSchema = {
     recommendedSoulessences: 'Recommended Soul Essences',
     primaryRecommendation: 'Top Pick',
     recommendedKibo: 'Recommended Kibo',
+    kiboEggTagLabel: 'Egg',
+    kiboEggHatchHint: 'Egg Hatching',
+    kiboRegionTagLabel: 'Regions',
     skillScaling: 'Level Scaling',
     resonanceTitle: 'Resonance Tiers',
     resonanceTier: 'Tier {tier}',
@@ -582,9 +585,21 @@ export const en: TranslationSchema = {
     repeatEvent: 'Event Stages',
   },
   dungeonSubPages: {
-    domains: {
-      title: 'Domains & Weekly',
-      description: 'Basic material, boss challenge, equipment, and weekly boss farming domains.',
+    'basic-materials': {
+      title: 'Basic Materials',
+      description: 'Stamina-gated domains for farming foundational growth materials.',
+    },
+    'boss-challenges': {
+      title: 'Boss Challenges',
+      description: 'Stamina-gated boss encounters dropping ascension materials.',
+    },
+    'equipment-domains': {
+      title: 'Equipment Domains',
+      description: 'Stamina-gated domains for farming gear and equipment sets.',
+    },
+    'weekly-bosses': {
+      title: 'Weekly Bosses',
+      description: 'Weekly-limited Calamity Echo boss challenges.',
     },
     commissions: {
       title: 'Main Commissions',

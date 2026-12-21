@@ -1,7 +1,8 @@
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import { ItemPill, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
 import { ITEM_BY_ID } from '@/data/indexes'
 import { StatBonusPills, type CharacterSectionProps } from './shared'
 
@@ -75,7 +76,7 @@ export function CharacterAscensionTab({ entry }: CharacterSectionProps) {
                     <div key={`${tr.rank}-${node.runeId}-${idx}`} className="surface stack-sm" style={{ padding: 12 }}>
                       <div className="row-between">
                         {runeItem ? (
-                          <ItemPill item={runeItem} />
+                          <EntityLink kind="item" id={node.runeItemId} />
                         ) : (
                           <strong style={{ fontSize: 12 }}>{runeLabel}</strong>
                         )}

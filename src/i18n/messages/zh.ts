@@ -109,6 +109,9 @@ export const zh = {
     recommendedSoulessences: '推荐灵子',
     primaryRecommendation: '核心推荐',
     recommendedKibo: '推荐奇波',
+    kiboEggTagLabel: '奇波蛋',
+    kiboEggHatchHint: '奇波蛋孵化',
+    kiboRegionTagLabel: '区域',
     skillScaling: '等级成长',
     resonanceTitle: '定弦效果',
     resonanceTier: '定弦 {tier}',
@@ -580,9 +583,21 @@ export const zh = {
     repeatEvent: '活动关卡',
   },
   dungeonSubPages: {
-    domains: {
-      title: '材料与周本',
-      description: '基础材料、首领挑战、装备获取与灾厄残影（周本）等消耗体力的养成副本。',
+    'basic-materials': {
+      title: '基础材料',
+      description: '消耗体力的基础养成材料获取副本。',
+    },
+    'boss-challenges': {
+      title: '首领挑战',
+      description: '消耗体力挑战的首领关卡与突破素材掉落。',
+    },
+    'equipment-domains': {
+      title: '装备获取',
+      description: '消耗体力刷取装备与套装的秘境副本。',
+    },
+    'weekly-bosses': {
+      title: '灾厄残影',
+      description: '每周限制挑战次数的灾厄残影（周本）强敌关卡。',
     },
     commissions: {
       title: '主线委托',

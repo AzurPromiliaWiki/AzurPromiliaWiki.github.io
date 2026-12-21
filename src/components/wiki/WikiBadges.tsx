@@ -1,10 +1,9 @@
 import type { ReactNode } from 'react'
-import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { ITEM_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
-import type { AnyWikiEntry, ElementKey, ItemStack, ItemWithCount } from '@/types/wiki'
-import { clampRarity, formatItemCount, getRarityClass } from './rarity'
+import type { AnyWikiEntry, ElementKey, ItemStack } from '@/types/wiki'
+import { EntityLink } from './EntityLink'
+import { clampRarity, getRarityClass } from './rarity'
 
 const ELEMENT_ICON_URLS: Record<ElementKey, string> = {
   none: '/images/UI/Icon/PetElem/tex_icon_petelem_wu.png',
@@ -185,66 +184,6 @@ export function RarityThumb({
   )
 }
 
-interface ItemPillProps extends ItemWithCount {
-  link?: boolean
-  compact?: boolean
-  tone?: 'neutral' | 'accent'
-}
-
-export function ItemPill({
-  item,
-  fallbackLabel,
-  count,
-  link = true,
-  compact = false,
-  tone = 'neutral',
-}: ItemPillProps) {
-  const { locale, localePath } = useI18n()
-  const label = item ? resolveLocalizedText(item.name, locale) : (fallbackLabel ?? '')
-  const isCharacter = item?.module === 'characters'
-  const rarityClass = getRarityClass(item?.rarity)
-  const cls = rarityClass ? `md-pill ${rarityClass}` : `md-pill${tone === 'accent' ? ' accent' : ''}`
-  const countText = formatItemCount(count)
-  const iconSize = compact ? 14 : 16
-  const style = compact ? { maxWidth: 160 } : undefined
-  const to = link && item ? localePath(`${item.module}/${item.slug}`) : undefined
-
-  const inner = (
-    <>
-      {item?.iconUrl && (
-        <img
-          src={item.iconUrl}
-          alt={label}
-          loading="lazy"
-          style={{
-            width: iconSize,
-            height: iconSize,
-            objectFit: isCharacter ? 'cover' : 'contain',
-            objectPosition: isCharacter ? 'top' : 'center',
-            borderRadius: isCharacter ? 3 : undefined,
-          }}
-        />
-      )}
-      <span className={compact ? 'truncate' : undefined}>{label}</span>
-      {countText && (
-        <span className="mono" style={{ fontSize: 11, opacity: 0.8 }}>
-          {countText}
-        </span>
-      )}
-    </>
-  )
-
-  return to ? (
-    <Link to={to} className={cls} style={style}>
-      {inner}
-    </Link>
-  ) : (
-    <span className={cls} style={style}>
-      {inner}
-    </span>
-  )
-}
-
 interface ItemStackListProps {
   items: ItemStack[]
 }
@@ -253,10 +192,10 @@ export function ItemStackList({ items }: ItemStackListProps) {
   return (
     <div className="row" style={{ gap: 6 }}>
       {items.map((stack) => (
-        <ItemPill
+        <EntityLink
           key={`${stack.itemId}-${stack.amount}`}
-          item={ITEM_BY_ID.get(stack.itemId)}
-          fallbackLabel={stack.itemId}
+          kind="item"
+          id={stack.itemId}
           count={stack.amount}
         />
       ))}

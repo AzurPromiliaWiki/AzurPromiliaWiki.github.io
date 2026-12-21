@@ -1,9 +1,8 @@
-import { ChevronDown } from 'lucide-react'
-import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { KIBO_SYSTEM } from '@/data'
-import { KIBO_BY_ID } from '@/data/indexes'
+import { CHARACTER_BY_ID, KIBO_BY_ID } from '@/data/indexes'
 import { resolveLocalizedText } from '@/i18n'
+import { EntityLink } from './EntityLink'
 import { ItemStackList, StatIcon, TagPill } from './WikiBadges'
 
 function parseRgb(raw?: string): string | undefined {
@@ -14,19 +13,13 @@ function parseRgb(raw?: string): string | undefined {
 }
 
 export function KiboSystemReferencePanel() {
-  const { locale, localePath, t } = useI18n()
+  const { locale, t } = useI18n()
   const sys = KIBO_SYSTEM
 
   return (
-    <details className="md-accordion" style={{ marginTop: 24 }}>
-      <summary>
-        <span className="row" style={{ gap: 8 }}>
-          <strong>{t.detail.kiboSystemRefTitle}</strong>
-          <span className="muted" style={{ fontSize: 12 }}>{t.detail.kiboSystemRefToggle}</span>
-        </span>
-        <ChevronDown size={16} />
-      </summary>
-      <div className="md-accordion-body stack-lg">
+    <section className="surface stack-lg" style={{ marginTop: 24 }}>
+      <h2 style={{ fontSize: 18, lineHeight: '26px', fontWeight: 500 }}>{t.detail.kiboSystemRefTitle}</h2>
+      <div className="stack-lg">
         {/* 1. Favorability */}
         <section className="stack-sm">
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysFavorability}</h3>
@@ -195,12 +188,16 @@ export function KiboSystemReferencePanel() {
                   const kibo = cr.kiboId ? KIBO_BY_ID.get(cr.kiboId) : undefined
                   return (
                     <tr key={cr.characterId}>
-                      <td><strong>{resolveLocalizedText(cr.characterName, locale)}</strong></td>
                       <td>
-                        {kibo ? (
-                          <Link to={localePath(`kibo/${kibo.slug}`)} className="md-pill accent">
-                            {resolveLocalizedText(kibo.name, locale)}
-                          </Link>
+                        {CHARACTER_BY_ID.has(cr.characterId) ? (
+                          <EntityLink kind="character" id={cr.characterId} />
+                        ) : (
+                          <strong>{resolveLocalizedText(cr.characterName, locale)}</strong>
+                        )}
+                      </td>
+                      <td>
+                        {kibo && cr.kiboId ? (
+                          <EntityLink kind="kibo" id={cr.kiboId} tone="accent" />
                         ) : (
                           <span className="muted">—</span>
                         )}
@@ -217,23 +214,18 @@ export function KiboSystemReferencePanel() {
         </section>
 
         {/* 8. Level Curve */}
-        <details className="md-accordion">
-          <summary>
-            <strong>{t.detail.kiboSysLevelCurve}</strong>
-            <ChevronDown size={15} />
-          </summary>
-          <div className="md-accordion-body" style={{ padding: 0 }}>
-            <div className="grid-4" style={{ padding: 12, gap: 6, fontSize: 12 }}>
-              {sys.levelCurve.map((lv) => (
-                <div key={lv.level} className="row-between surface-sub" style={{ padding: '4px 8px' }}>
-                  <TagPill label={`Lv.${lv.level}`} />
-                  <span className="mono muted">{lv.exp.toLocaleString()}</span>
-                </div>
-              ))}
-            </div>
+        <section className="stack-sm">
+          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.kiboSysLevelCurve}</h3>
+          <div className="grid-4" style={{ gap: 6, fontSize: 12 }}>
+            {sys.levelCurve.map((lv) => (
+              <div key={lv.level} className="row-between surface-sub" style={{ padding: '4px 8px' }}>
+                <TagPill label={`Lv.${lv.level}`} />
+                <span className="mono muted">{lv.exp.toLocaleString()}</span>
+              </div>
+            ))}
           </div>
-        </details>
+        </section>
       </div>
-    </details>
+    </section>
   )
 }
