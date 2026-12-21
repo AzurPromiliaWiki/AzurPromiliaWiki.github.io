@@ -1,11 +1,17 @@
+import { Divider } from 'material/react'
+import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { resolveLocalizedText } from '@/i18n'
-import type { DungeonDrop, ItemCount } from '@/types/wiki'
+import type { AnyWikiEntry, DungeonDrop, ItemCount } from '@/types/wiki'
 import { EntityLink } from '@/components/wiki/EntityLink'
+import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
 import {
   DROP_SOURCES_BY_REF,
   GACHA_SOURCES_BY_TARGET,
   ITEM_USAGES_BY_ID,
+  RECOMMENDED_CHARS_BY_EQUIPMENT,
+  RECOMMENDED_CHARS_BY_KIBO,
+  RECOMMENDED_CHARS_BY_SOULESSENCE,
   type DropSourceKind,
   type ItemUsageKind,
 } from './reverseIndexes'
@@ -41,7 +47,7 @@ interface GachaSourcesBlockProps {
 }
 
 export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
-  const { locale, t } = useI18n()
+  const { t } = useI18n()
   const sources = GACHA_SOURCES_BY_TARGET.get(targetId)
   if (!sources || sources.length === 0) return null
 
@@ -52,20 +58,15 @@ export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
         <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.gachaSourcesHint}</div>
       </div>
       <div className="row">
-        {sources.map((gacha) => {
-          const typeLabel = resolveLocalizedText(gacha.typeName, locale)
-          const bannerName = resolveLocalizedText(gacha.name, locale)
-          const displayLabel = typeLabel && typeLabel !== bannerName ? `${typeLabel} · ${bannerName}` : bannerName
-          return (
-            <EntityLink
-              key={gacha.id}
-              kind="gacha"
-              id={gacha.id}
-              label={`${displayLabel} · ${t.detail.gachaUpBadge}`}
-              tone="accent"
-            />
-          )
-        })}
+        {sources.map((gacha) => (
+          <EntityLink
+            key={gacha.id}
+            kind="gacha"
+            id={gacha.id}
+            suffix={`· ${t.detail.gachaUpBadge}`}
+            tone="accent"
+          />
+        ))}
       </div>
     </div>
   )
@@ -199,5 +200,61 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
         ))}
       </div>
     </div>
+  )
+}
+
+interface RecommendedCharactersSectionProps {
+  entry: AnyWikiEntry
+}
+
+export function RecommendedCharactersSection({ entry }: RecommendedCharactersSectionProps) {
+  const { locale, localePath, t } = useI18n()
+  const matches =
+    entry.module === 'soulessences'
+      ? (RECOMMENDED_CHARS_BY_SOULESSENCE.get(entry.id) ?? [])
+      : entry.module === 'kibo'
+        ? (RECOMMENDED_CHARS_BY_KIBO.get(entry.id) ?? [])
+        : entry.module === 'equipment'
+          ? (RECOMMENDED_CHARS_BY_EQUIPMENT.get(entry.id) ?? [])
+          : []
+
+  if (matches.length === 0) return null
+
+  return (
+    <>
+      <Divider />
+      <section className="stack-sm">
+        <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>
+          {t.detail.recommendedCharacters}
+        </h3>
+        <div className="grid-2">
+          {matches.map(({ character, isPrimary }) => {
+            const charName = resolveLocalizedText(character.name, locale)
+            return (
+              <Link
+                key={character.id}
+                to={localePath(`characters/${character.slug}`)}
+                className="card-link"
+              >
+                <div className="row-nowrap" style={{ minWidth: 0 }}>
+                  {character.iconUrl && <RarityThumb entry={character} size={44} />}
+                  <div style={{ minWidth: 0, flex: 1 }}>
+                    <div className="row" style={{ gap: 6 }}>
+                      <span className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>
+                        {charName}
+                      </span>
+                      {isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
+                    </div>
+                    <div className="row" style={{ gap: 6, marginTop: 4 }}>
+                      {character.elements?.map((el) => <ElementBadge key={el} element={el} />)}
+                    </div>
+                  </div>
+                </div>
+              </Link>
+            )
+          })}
+        </div>
+      </section>
+    </>
   )
 }

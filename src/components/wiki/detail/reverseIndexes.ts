@@ -8,6 +8,7 @@ import {
 import type { EntityLinkKind } from '@/components/wiki/EntityLink'
 import type { LocalizedText } from '@/i18n'
 import type {
+  CharacterEntry,
   DungeonCategoryKey,
   DungeonDrop,
   DungeonEntry,
@@ -309,4 +310,74 @@ export const GACHA_SOURCES_BY_TARGET: Map<string, GachaEntry[]> = (() => {
     list.sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || (a.gameId ?? 0) - (b.gameId ?? 0))
   }
   return map
+})()
+
+export interface RecommendedCharacterMatch {
+  character: CharacterEntry
+  isPrimary: boolean
+}
+
+function addCharacterMatch(
+  map: Map<string, Map<string, RecommendedCharacterMatch>>,
+  targetId: string,
+  character: CharacterEntry,
+  isPrimary: boolean,
+) {
+  let byChar = map.get(targetId)
+  if (!byChar) {
+    byChar = new Map()
+    map.set(targetId, byChar)
+  }
+  const existing = byChar.get(character.id)
+  if (!existing || (isPrimary && !existing.isPrimary)) {
+    byChar.set(character.id, { character, isPrimary })
+  }
+}
+
+function finalizeCharacterMap(
+  raw: Map<string, Map<string, RecommendedCharacterMatch>>,
+): Map<string, RecommendedCharacterMatch[]> {
+  const result = new Map<string, RecommendedCharacterMatch[]>()
+  for (const [targetId, byChar] of raw.entries()) {
+    const list = [...byChar.values()].sort(
+      (a, b) => Number(b.isPrimary) - Number(a.isPrimary) || (a.character.gameId ?? 0) - (b.character.gameId ?? 0),
+    )
+    result.set(targetId, list)
+  }
+  return result
+}
+
+export const RECOMMENDED_CHARS_BY_SOULESSENCE: Map<string, RecommendedCharacterMatch[]> = (() => {
+  const raw = new Map<string, Map<string, RecommendedCharacterMatch>>()
+  for (const ch of CHARACTERS) {
+    for (const rec of ch.recommendedSoulessences ?? []) {
+      addCharacterMatch(raw, rec.id, ch, Boolean(rec.isPrimary))
+    }
+  }
+  return finalizeCharacterMap(raw)
+})()
+
+export const RECOMMENDED_CHARS_BY_KIBO: Map<string, RecommendedCharacterMatch[]> = (() => {
+  const raw = new Map<string, Map<string, RecommendedCharacterMatch>>()
+  for (const ch of CHARACTERS) {
+    if (ch.companionKiboId) {
+      addCharacterMatch(raw, ch.companionKiboId, ch, true)
+    }
+    for (const kiboId of ch.recommendedKiboIds ?? []) {
+      addCharacterMatch(raw, kiboId, ch, false)
+    }
+  }
+  return finalizeCharacterMap(raw)
+})()
+
+export const RECOMMENDED_CHARS_BY_EQUIPMENT: Map<string, RecommendedCharacterMatch[]> = (() => {
+  const raw = new Map<string, Map<string, RecommendedCharacterMatch>>()
+  for (const ch of CHARACTERS) {
+    for (const build of ch.recommendedEquipment ?? []) {
+      for (const eqId of build.equipmentIds) {
+        addCharacterMatch(raw, eqId, ch, false)
+      }
+    }
+  }
+  return finalizeCharacterMap(raw)
 })()

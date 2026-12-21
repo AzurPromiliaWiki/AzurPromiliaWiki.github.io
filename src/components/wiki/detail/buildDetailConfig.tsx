@@ -24,6 +24,7 @@ import { EntityLink } from '@/components/wiki/EntityLink'
 import { ElementBadge, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
 import { KIBO_BY_ID } from '@/data/indexes'
 import { DungeonStagesSection, EquipmentProgressionSection, ItemLoreSection } from './EntryDetailSections'
+import { resolveSoulessenceObtainWayLink } from './obtainWayLinks'
 
 export interface InfoboxRow {
   label: string
@@ -224,7 +225,17 @@ export function buildDetailConfig(
     })
     const maxAscLevel = entry.ascensions?.[entry.ascensions.length - 1]?.levelLimit
     if (maxAscLevel !== undefined) infoboxRows.push({ label: t.detail.maxLevel, value: <span className="mono">Lv.{maxAscLevel}</span> })
-    if (entry.obtainWay) infoboxRows.push({ label: t.detail.obtainWay, value: resolveLocalizedText(entry.obtainWay, locale) })
+    if (entry.obtainWay) {
+      const link = resolveSoulessenceObtainWayLink(entry.obtainWay, locale)
+      infoboxRows.push({
+        label: t.detail.obtainWay,
+        value: link ? (
+          <EntityLink kind={link.kind} id={link.id} label={link.label} suffix={link.suffix} />
+        ) : (
+          resolveLocalizedText(entry.obtainWay, locale)
+        ),
+      })
+    }
     if (entry.fodderExp !== undefined) infoboxRows.push({ label: t.detail.soulessenceFodderExp, value: <span className="mono">{entry.fodderExp.toLocaleString()}</span> })
     if (entry.decomposed?.length) infoboxRows.push({ label: t.detail.soulessenceDecomposed, value: <ItemStackList items={entry.decomposed} /> })
     if (entry.inHandbook !== undefined) infoboxRows.push({ label: t.detail.soulessenceHandbook, value: entry.inHandbook ? t.detail.yes : t.detail.no })
