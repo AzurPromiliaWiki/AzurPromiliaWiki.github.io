@@ -1,4 +1,4 @@
-export const SUPPORTED_LOCALES = ['zh', 'ja', 'en'] as const
+export const SUPPORTED_LOCALES = ['zh', 'zh-tw', 'ja', 'en'] as const
 
 export type Locale = (typeof SUPPORTED_LOCALES)[number]
 
@@ -18,7 +18,13 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
     code: 'zh',
     htmlLang: 'zh-CN',
     nativeLabel: '简体中文',
-    shortLabel: '中',
+    shortLabel: '简',
+  },
+  'zh-tw': {
+    code: 'zh-tw',
+    htmlLang: 'zh-TW',
+    nativeLabel: '繁體中文',
+    shortLabel: '繁',
   },
   ja: {
     code: 'ja',
@@ -53,6 +59,14 @@ export function detectPreferredLocale(): Locale {
   const browserLangs = navigator.languages?.length ? navigator.languages : [navigator.language]
   for (const lang of browserLangs) {
     const lower = lang.toLowerCase()
+    if (
+      lower.startsWith('zh-tw') ||
+      lower.startsWith('zh-hk') ||
+      lower.startsWith('zh-mo') ||
+      lower.startsWith('zh-hant')
+    ) {
+      return 'zh-tw'
+    }
     if (lower.startsWith('zh')) return 'zh'
     if (lower.startsWith('ja')) return 'ja'
     if (lower.startsWith('en')) return 'en'

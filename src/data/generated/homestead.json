@@ -10,11 +10,13 @@
     "productionGroupId": 1,
     "name": {
       "zh": "工作台",
+      "zh-tw": "工作台",
       "ja": "作業台",
       "en": "[AI]Workbench"
     },
     "summary": {
       "zh": "一张结实质朴的工作台，能够制造建筑、装饰物、工具和鞍具，可以放置在家园中合适的区域。",
+      "zh-tw": "一張堅固而樸實的工作台，能夠製造建築、裝飾物、工具和鞍具，可放置於家園中適合的區域。",
       "ja": "設備、装飾物、道具、鞍を製造できる素朴で頑丈な作業台。農園内の適切なエリアに設置可能。",
       "en": "[AI]A sturdy, simple workbench capable of crafting buildings, decorations, tools, and saddles. Can be placed in a suitable area of the homestead."
     },
@@ -37,32 +39,32 @@
         "id": 301,
         "name": {
           "zh": "生产",
-          "ja": "生産",
-          "en": "[AI]Production"
+          "zh-tw": "生產",
+          "ja": "生産"
         }
       },
       {
         "id": 303,
         "name": {
           "zh": "装饰",
-          "ja": "装飾",
-          "en": "[AI]Decor"
+          "zh-tw": "裝飾",
+          "ja": "装飾"
         }
       },
       {
         "id": 1008,
         "name": {
           "zh": "商品",
-          "ja": "商品",
-          "en": "[AI]Goods"
+          "zh-tw": "商品",
+          "ja": "商品"
         }
       },
       {
         "id": 1009,
         "name": {
           "zh": "冒险",
-          "ja": "冒険",
-          "en": "[AI]Adventure"
+          "zh-tw": "冒險",
+          "ja": "冒険"
         }
       }
     ],
@@ -78,8 +80,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       },
       {
@@ -93,8 +95,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：2",
-          "ja": "建設可能数：2",
-          "en": "[AI]Buildable Count: 2"
+          "zh-tw": "可建造數量：2",
+          "ja": "建設可能数：2"
         }
       }
     ],
@@ -151,8 +153,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -184,8 +186,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -217,8 +219,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -246,8 +248,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -261,8 +263,8 @@
           "amount": 1,
           "name": {
             "zh": "拉加野猪鞍具",
-            "ja": "ボアラーガの鞍",
-            "en": "[AI]Raga Boar Saddle"
+            "zh-tw": "拉加野豬鞍具",
+            "ja": "ボアラーガの鞍"
           }
         },
         "materials": [
@@ -284,8 +286,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -299,8 +301,8 @@
           "amount": 1,
           "name": {
             "zh": "炎灼角羊鞍具",
-            "ja": "ブレイオスの鞍",
-            "en": "[AI]Blazehorn Ram Saddle"
+            "zh-tw": "炎灼角羊鞍具",
+            "ja": "ブレイオスの鞍"
           }
         },
         "materials": [
@@ -322,8 +324,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -337,8 +339,8 @@
           "amount": 1,
           "name": {
             "zh": "焰翎龙鞍具",
-            "ja": "サラマンドの鞍",
-            "en": "[AI]Flameplume Dragon Saddle"
+            "zh-tw": "焰翎龍鞍具",
+            "ja": "サラマンドの鞍"
           }
         },
         "materials": [
@@ -360,8 +362,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -375,8 +377,8 @@
           "amount": 1,
           "name": {
             "zh": "叶冠驼鞍具",
-            "ja": "カメレウスの鞍",
-            "en": "[AI]Leafcrest Camel Saddle"
+            "zh-tw": "葉冠駝鞍具",
+            "ja": "カメレウスの鞍"
           }
         },
         "materials": [
@@ -398,8 +400,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -413,8 +415,8 @@
           "amount": 1,
           "name": {
             "zh": "哈加鞍具",
-            "ja": "ハーチャの鞍",
-            "en": "[AI]Haga Saddle"
+            "zh-tw": "哈加鞍具",
+            "ja": "ハーチャの鞍"
           }
         },
         "materials": [
@@ -436,8 +438,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -451,8 +453,8 @@
           "amount": 1,
           "name": {
             "zh": "加杜鞍具",
-            "ja": "ガヤックの鞍",
-            "en": "[AI]Gadu Saddle"
+            "zh-tw": "加杜鞍具",
+            "ja": "ガヤックの鞍"
           }
         },
         "materials": [
@@ -474,8 +476,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -489,8 +491,8 @@
           "amount": 1,
           "name": {
             "zh": "火烈鹰鞍具",
-            "ja": "スカーレックの鞍",
-            "en": "[AI]Flaming Eagle Saddle"
+            "zh-tw": "火烈鷹鞍具",
+            "ja": "スカーレックの鞍"
           }
         },
         "materials": [
@@ -512,8 +514,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -527,8 +529,8 @@
           "amount": 1,
           "name": {
             "zh": "霜刃狼鞍具",
-            "ja": "フィンヴォルフの鞍",
-            "en": "[AI]Frostblade Wolf Saddle"
+            "zh-tw": "霜刃狼鞍具",
+            "ja": "フィンヴォルフの鞍"
           }
         },
         "materials": [
@@ -560,8 +562,8 @@
           "amount": 1,
           "name": {
             "zh": "碧羽灵龙鞍具",
-            "ja": "アズドラーンの鞍",
-            "en": "[AI]Jadeplume Spirit Dragon Saddle"
+            "zh-tw": "碧羽靈龍鞍具",
+            "ja": "アズドラーンの鞍"
           }
         },
         "materials": [
@@ -583,8 +585,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -598,8 +600,8 @@
           "amount": 1,
           "name": {
             "zh": "风剪鹰鞍具",
-            "ja": "スカイホークの鞍",
-            "en": "[AI]Windshear Eagle Saddle"
+            "zh-tw": "風剪鷹鞍具",
+            "ja": "スカイホークの鞍"
           }
         },
         "materials": [
@@ -621,8 +623,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -636,8 +638,8 @@
           "amount": 1,
           "name": {
             "zh": "角斗蜥鞍具",
-            "ja": "ギガンシャウラの鞍",
-            "en": "[AI]Gladiator Lizard Saddle"
+            "zh-tw": "角鬥蜥鞍具",
+            "ja": "ギガンシャウラの鞍"
           }
         },
         "materials": [
@@ -659,8 +661,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -674,8 +676,8 @@
           "amount": 1,
           "name": {
             "zh": "烈焰角牛鞍具",
-            "ja": "タウリックの鞍",
-            "en": "[AI]Blazehorn Bull Saddle"
+            "zh-tw": "烈焰角牛鞍具",
+            "ja": "タウリックの鞍"
           }
         },
         "materials": [
@@ -697,8 +699,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -712,8 +714,8 @@
           "amount": 1,
           "name": {
             "zh": "河狸大师鞍具",
-            "ja": "マスティーバの鞍",
-            "en": "[AI]Beaver Master Saddle"
+            "zh-tw": "河狸大師鞍具",
+            "ja": "マスティーバの鞍"
           }
         },
         "materials": [
@@ -735,8 +737,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -750,8 +752,8 @@
           "amount": 1,
           "name": {
             "zh": "萝冠灵狐鞍具",
-            "ja": "クローネックの鞍",
-            "en": "[AI]Rosecrest Spirit Fox Saddle"
+            "zh-tw": "蘿冠靈狐鞍具",
+            "ja": "クローネックの鞍"
           }
         },
         "materials": [
@@ -773,8 +775,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -788,8 +790,8 @@
           "amount": 1,
           "name": {
             "zh": "雾球蛙鞍具",
-            "ja": "フォローグの鞍",
-            "en": "[AI]Mistball Frog Saddle"
+            "zh-tw": "霧球蛙鞍具",
+            "ja": "フォローグの鞍"
           }
         },
         "materials": [
@@ -811,8 +813,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -826,8 +828,8 @@
           "amount": 1,
           "name": {
             "zh": "霜刃狼鞍具",
-            "ja": "フィンヴォルフの鞍",
-            "en": "[AI]Frostblade Wolf Saddle"
+            "zh-tw": "霜刃狼鞍具",
+            "ja": "フィンヴォルフの鞍"
           }
         },
         "materials": [
@@ -859,8 +861,8 @@
           "amount": 1,
           "name": {
             "zh": "星鳐鞍具",
-            "ja": "メテオールの鞍",
-            "en": "[AI]Star Ray Saddle"
+            "zh-tw": "星鰩鞍具",
+            "ja": "メテオールの鞍"
           }
         },
         "materials": [
@@ -882,8 +884,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -897,8 +899,8 @@
           "amount": 1,
           "name": {
             "zh": "驮驮龙鞍具",
-            "ja": "トランゴの鞍",
-            "en": "[AI]Pack Dragon Saddle"
+            "zh-tw": "馱馱龍鞍具",
+            "ja": "トランゴの鞍"
           }
         },
         "materials": [
@@ -920,8 +922,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -935,8 +937,8 @@
           "amount": 1,
           "name": {
             "zh": "帕莫拉鞍具",
-            "ja": "パモーラの鞍",
-            "en": "[AI]Pamola Saddle"
+            "zh-tw": "帕莫拉鞍具",
+            "ja": "パモーラの鞍"
           }
         },
         "materials": [
@@ -958,8 +960,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -973,8 +975,8 @@
           "amount": 1,
           "name": {
             "zh": "森彩灵蝶鞍具",
-            "ja": "モルフォーレの鞍",
-            "en": "[AI]Forest Prism Butterfly Saddle"
+            "zh-tw": "森彩靈蝶鞍具",
+            "ja": "モルフォーレの鞍"
           }
         },
         "materials": [
@@ -996,8 +998,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -1011,8 +1013,8 @@
           "amount": 1,
           "name": {
             "zh": "库库尔克鞍具",
-            "ja": "クックルクの鞍",
-            "en": "[AI]Kukulk Saddle"
+            "zh-tw": "庫庫爾克鞍具",
+            "ja": "クックルクの鞍"
           }
         },
         "materials": [
@@ -1034,8 +1036,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -1049,8 +1051,8 @@
           "amount": 1,
           "name": {
             "zh": "夜猫鸮鞍具",
-            "ja": "ニィトールの鞍",
-            "en": "[AI]Night Owl Saddle"
+            "zh-tw": "夜貓鴞鞍具",
+            "ja": "ニィトールの鞍"
           }
         },
         "materials": [
@@ -1072,8 +1074,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -1087,8 +1089,8 @@
           "amount": 1,
           "name": {
             "zh": "音霸蛙鞍具",
-            "ja": "フログレーミの鞍",
-            "en": "[AI]Soundlord Frog Saddle"
+            "zh-tw": "音霸蛙鞍具",
+            "ja": "フログレーミの鞍"
           }
         },
         "materials": [
@@ -1110,8 +1112,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -1125,8 +1127,8 @@
           "amount": 1,
           "name": {
             "zh": "铁鬃霸主鞍具",
-            "ja": "キングラーガの鞍",
-            "en": "[AI]Ironmane Overlord Saddle"
+            "zh-tw": "鐵鬃霸主鞍具",
+            "ja": "キングラーガの鞍"
           }
         },
         "materials": [
@@ -1148,8 +1150,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -1163,8 +1165,8 @@
           "amount": 1,
           "name": {
             "zh": "森境鹿鞍具",
-            "ja": "ファウンディの鞍",
-            "en": "[AI]Forest Deer Saddle"
+            "zh-tw": "森境鹿鞍具",
+            "ja": "ファウンディの鞍"
           }
         },
         "materials": [
@@ -1186,8 +1188,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -1201,8 +1203,8 @@
           "amount": 1,
           "name": {
             "zh": "钻山蜥鞍具",
-            "ja": "グランザロスの鞍",
-            "en": "[AI]Tunneling Lizard Saddle"
+            "zh-tw": "鑽山蜥鞍具",
+            "ja": "グランザロスの鞍"
           }
         },
         "materials": [
@@ -1224,8 +1226,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -1239,8 +1241,8 @@
           "amount": 1,
           "name": {
             "zh": "风翼狮鹫鞍具",
-            "ja": "ウィングリフの鞍",
-            "en": "[AI]Windwing Gryphon Saddle"
+            "zh-tw": "風翼獅鷲鞍具",
+            "ja": "ウィングリフの鞍"
           }
         },
         "materials": [
@@ -1262,8 +1264,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -1277,8 +1279,8 @@
           "amount": 1,
           "name": {
             "zh": "熔岩犰鞍具",
-            "ja": "マグマロスの鞍",
-            "en": "[AI]Lava Armadillo Saddle"
+            "zh-tw": "熔岩犰鞍具",
+            "ja": "マグマロスの鞍"
           }
         },
         "materials": [
@@ -1300,8 +1302,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -1315,8 +1317,8 @@
           "amount": 1,
           "name": {
             "zh": "洛伊莱鞍具",
-            "ja": "ロイレーの鞍",
-            "en": "[AI]Loilai Saddle"
+            "zh-tw": "洛伊萊鞍具",
+            "ja": "ロイレーの鞍"
           }
         },
         "materials": [
@@ -1338,8 +1340,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -1353,8 +1355,8 @@
           "amount": 1,
           "name": {
             "zh": "怯影之翼鞍具",
-            "ja": "ナイトフォールの鞍",
-            "en": "[AI]Shyshadow Wings Saddle"
+            "zh-tw": "怯影之翼鞍具",
+            "ja": "ナイトフォールの鞍"
           }
         },
         "materials": [
@@ -1376,8 +1378,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -1391,8 +1393,8 @@
           "amount": 1,
           "name": {
             "zh": "盖娅鞍具",
-            "ja": "カエアの鞍",
-            "en": "[AI]Gaia Saddle"
+            "zh-tw": "蓋婭鞍具",
+            "ja": "カエアの鞍"
           }
         },
         "materials": [
@@ -1414,8 +1416,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -1429,8 +1431,8 @@
           "amount": 1,
           "name": {
             "zh": "燎焰炽龙鞍具",
-            "ja": "ドラグブレイズの鞍",
-            "en": "[AI]Blazeflare Dragon Saddle"
+            "zh-tw": "燎焰熾龍鞍具",
+            "ja": "ドラグブレイズの鞍"
           }
         },
         "materials": [
@@ -1452,8 +1454,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -1467,6 +1469,7 @@
           "amount": 1,
           "name": {
             "zh": "火岩卫鞍具",
+            "zh-tw": "火岩衛鞍具",
             "ja": "フィーロックの鞍"
           }
         },
@@ -1489,8 +1492,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -1504,6 +1507,7 @@
           "amount": 1,
           "name": {
             "zh": "雷雷云鞍具",
+            "zh-tw": "雷雷雲鞍具",
             "ja": "ララッポの鞍"
           }
         },
@@ -1526,8 +1530,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -1569,8 +1573,8 @@
           "amount": 1,
           "name": {
             "zh": "奇波餐桌",
-            "ja": "キボの食堂",
-            "en": "[AI]Qibo Dining Table"
+            "zh-tw": "奇波餐桌",
+            "ja": "キボの食堂"
           }
         },
         "materials": [
@@ -1592,8 +1596,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#192"
         }
@@ -1625,8 +1629,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -1658,8 +1662,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -1691,8 +1695,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -1724,8 +1728,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -1757,8 +1761,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -1790,8 +1794,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#191"
         }
@@ -1823,8 +1827,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#179"
         }
@@ -1856,8 +1860,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -1889,8 +1893,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -1904,8 +1908,8 @@
           "amount": 1,
           "name": {
             "zh": "耕作小屋",
-            "ja": "畑小屋",
-            "en": "[AI]Farming Hut"
+            "zh-tw": "耕作小屋",
+            "ja": "畑小屋"
           }
         },
         "materials": [
@@ -1927,8 +1931,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -1960,8 +1964,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -1993,8 +1997,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -2008,8 +2012,8 @@
           "amount": 1,
           "name": {
             "zh": "交易站",
-            "ja": "取引所",
-            "en": "[AI]Trading Post"
+            "zh-tw": "交易站",
+            "ja": "取引所"
           }
         },
         "materials": [
@@ -2031,8 +2035,8 @@
           "questId": 402001,
           "questName": {
             "zh": "成为富翁的第一步！",
-            "ja": "大金持ちへの第一歩！",
-            "en": "[AI]The First Step to Riches!"
+            "zh-tw": "成為富翁的第一步！",
+            "ja": "大金持ちへの第一歩！"
           },
           "raw": "12045#402001#2"
         }
@@ -2046,8 +2050,8 @@
           "amount": 1,
           "name": {
             "zh": "元素星楔",
-            "ja": "元素の星楔",
-            "en": "[AI]Elemental Star Wedge"
+            "zh-tw": "元素星楔",
+            "ja": "元素の星楔"
           }
         },
         "materials": [
@@ -2069,8 +2073,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -2084,8 +2088,8 @@
           "amount": 1,
           "name": {
             "zh": "林果园",
-            "ja": "果樹園",
-            "en": "[AI]Orchard Grove"
+            "zh-tw": "林果園",
+            "ja": "果樹園"
           }
         },
         "materials": [
@@ -2117,8 +2121,8 @@
           "amount": 1,
           "name": {
             "zh": "风铜矿场",
-            "ja": "風銅採鉱場",
-            "en": "[AI]General Mining Site"
+            "zh-tw": "風銅礦場",
+            "ja": "風銅採鉱場"
           }
         },
         "materials": [
@@ -2136,8 +2140,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -2151,8 +2155,8 @@
           "amount": 1,
           "name": {
             "zh": "星辉矿场",
-            "ja": "星輝採鉱場",
-            "en": "[AI]Starglow Mine"
+            "zh-tw": "星輝礦場",
+            "ja": "星輝採鉱場"
           }
         },
         "materials": [
@@ -2184,8 +2188,8 @@
           "amount": 1,
           "name": {
             "zh": "元素祭坛",
-            "ja": "元素祭壇",
-            "en": "[AI]Elemental Altar"
+            "zh-tw": "元素祭壇",
+            "ja": "元素祭壇"
           }
         },
         "materials": [
@@ -2207,8 +2211,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -2222,8 +2226,8 @@
           "amount": 1,
           "name": {
             "zh": "投食点",
-            "ja": "餌やり場",
-            "en": "[AI]Feeding Spot"
+            "zh-tw": "投食點",
+            "ja": "餌やり場"
           }
         },
         "materials": [
@@ -2245,8 +2249,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -2260,6 +2264,7 @@
           "amount": 1,
           "name": {
             "zh": "闪锡矿场",
+            "zh-tw": "閃錫礦場",
             "ja": "閃錫採鉱場"
           }
         },
@@ -2282,8 +2287,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -2297,8 +2302,8 @@
           "amount": 1,
           "name": {
             "zh": "汁石木船",
-            "ja": "チシキの丸木舟",
-            "en": "[AI]Sapstone Canoe"
+            "zh-tw": "汁石木船",
+            "ja": "チシキの丸木舟"
           }
         },
         "materials": [
@@ -2320,8 +2325,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -2335,8 +2340,8 @@
           "amount": 1,
           "name": {
             "zh": "篝火柱",
-            "ja": "かがり火の柱",
-            "en": "[AI]Bonfire Pillar"
+            "zh-tw": "篝火柱",
+            "ja": "かがり火の柱"
           }
         },
         "materials": [
@@ -2358,8 +2363,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -2373,8 +2378,8 @@
           "amount": 1,
           "name": {
             "zh": "火盆",
-            "ja": "火鉢",
-            "en": "[AI]Brazier"
+            "zh-tw": "火盆",
+            "ja": "火鉢"
           }
         },
         "materials": [
@@ -2396,8 +2401,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -2411,8 +2416,8 @@
           "amount": 1,
           "name": {
             "zh": "木板车",
-            "ja": "板台車",
-            "en": "[AI]Wooden Cart"
+            "zh-tw": "木板車",
+            "ja": "板台車"
           }
         },
         "materials": [
@@ -2434,8 +2439,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -2449,8 +2454,8 @@
           "amount": 1,
           "name": {
             "zh": "祭灵之鼓",
-            "ja": "祭霊の神鼓",
-            "en": "[AI]Drum of Spirit Rites"
+            "zh-tw": "祭靈之鼓",
+            "ja": "祭霊の神鼓"
           }
         },
         "materials": [
@@ -2472,8 +2477,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -2487,8 +2492,8 @@
           "amount": 1,
           "name": {
             "zh": "狼神礼赞",
-            "ja": "大狼礼賛",
-            "en": "[AI]Ode to the Wolf God"
+            "zh-tw": "狼神禮贊",
+            "ja": "大狼礼賛"
           }
         },
         "materials": [
@@ -2519,8 +2524,8 @@
           "amount": 1,
           "name": {
             "zh": "「储备粮」",
-            "ja": "『備蓄食糧』",
-            "en": "[AI]「Emergency Rations」"
+            "zh-tw": "「儲備糧」",
+            "ja": "『備蓄食糧』"
           }
         },
         "materials": [
@@ -2542,8 +2547,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -2557,8 +2562,8 @@
           "amount": 1,
           "name": {
             "zh": "小木马",
-            "ja": "木馬",
-            "en": "[AI]Wooden Hobbyhorse"
+            "zh-tw": "小木馬",
+            "ja": "木馬"
           }
         },
         "materials": [
@@ -2580,8 +2585,8 @@
           "techNodeId": 11035,
           "techName": {
             "zh": "中级工业II",
-            "ja": "中級工業Ⅱ",
-            "en": "[AI]Intermediate Industry II"
+            "zh-tw": "中級工業II",
+            "ja": "中級工業Ⅱ"
           },
           "raw": "11012#11035#1"
         }
@@ -2595,8 +2600,8 @@
           "amount": 1,
           "name": {
             "zh": "「笔直」的灯柱",
-            "ja": "『まっすぐ』な灯柱",
-            "en": "[AI]「Straight」Lamp Post"
+            "zh-tw": "「筆直」的燈柱",
+            "ja": "『まっすぐ』な灯柱"
           }
         },
         "materials": [
@@ -2618,8 +2623,8 @@
           "techNodeId": 11035,
           "techName": {
             "zh": "中级工业II",
-            "ja": "中級工業Ⅱ",
-            "en": "[AI]Intermediate Industry II"
+            "zh-tw": "中級工業II",
+            "ja": "中級工業Ⅱ"
           },
           "raw": "11012#11035#1"
         }
@@ -2633,8 +2638,8 @@
           "amount": 1,
           "name": {
             "zh": "「木桩开会」",
-            "ja": "『切り株会合』",
-            "en": "[AI]「Stump Summit」"
+            "zh-tw": "「木樁開會」",
+            "ja": "『切り株会合』"
           }
         },
         "materials": [
@@ -2656,8 +2661,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -2671,8 +2676,8 @@
           "amount": 1,
           "name": {
             "zh": "鸮面图腾",
-            "ja": "梟のトーテム",
-            "en": "[AI]Owl-Faced Totem"
+            "zh-tw": "鴞面圖騰",
+            "ja": "梟のトーテム"
           }
         },
         "materials": [
@@ -2703,8 +2708,8 @@
           "amount": 1,
           "name": {
             "zh": "「紫丁花」盆栽",
-            "ja": "ライラックの鉢植え",
-            "en": "[AI]「Lilac」Potted Plant"
+            "zh-tw": "「紫丁花」盆栽",
+            "ja": "ライラックの鉢植え"
           }
         },
         "materials": [
@@ -2726,8 +2731,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -2741,8 +2746,8 @@
           "amount": 1,
           "name": {
             "zh": "「蜜粉花」盆栽",
-            "ja": "ミーファの鉢植え",
-            "en": "[AI]「Honeybloom」Potted Plant"
+            "zh-tw": "「蜜粉花」盆栽",
+            "ja": "ミーファの鉢植え"
           }
         },
         "materials": [
@@ -2764,8 +2769,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -2779,8 +2784,8 @@
           "amount": 1,
           "name": {
             "zh": "「野山团」盆栽",
-            "ja": "フィルダの鉢植え",
-            "en": "[AI]「Hillside Cluster」Potted Plant"
+            "zh-tw": "「野山團」盆栽",
+            "ja": "フィルダの鉢植え"
           }
         },
         "materials": [
@@ -2802,8 +2807,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -2817,8 +2822,8 @@
           "amount": 1,
           "name": {
             "zh": "「倾斜」的灯柱",
-            "ja": "『傾いた』灯柱",
-            "en": "[AI]「Tilted」Lamp Post"
+            "zh-tw": "「傾斜」的燈柱",
+            "ja": "『傾いた』灯柱"
           }
         },
         "materials": [
@@ -2840,8 +2845,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -2855,8 +2860,8 @@
           "amount": 1,
           "name": {
             "zh": "「弯曲」的灯柱",
-            "ja": "『曲がった』灯柱",
-            "en": "[AI]「Curved」Lamp Post"
+            "zh-tw": "「彎曲」的燈柱",
+            "ja": "『曲がった』灯柱"
           }
         },
         "materials": [
@@ -2878,8 +2883,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -2893,8 +2898,8 @@
           "amount": 1,
           "name": {
             "zh": "蘑菇树桩",
-            "ja": "キノコの切り株",
-            "en": "[AI]Mushroom Stump"
+            "zh-tw": "蘑菇樹樁",
+            "ja": "キノコの切り株"
           }
         },
         "materials": [
@@ -2916,8 +2921,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -2931,8 +2936,8 @@
           "amount": 1,
           "name": {
             "zh": "奇波神龛",
-            "ja": "キボの祠",
-            "en": "[AI]Qibo Shrine"
+            "zh-tw": "奇波神龕",
+            "ja": "キボの祠"
           }
         },
         "materials": [
@@ -2963,8 +2968,8 @@
           "amount": 1,
           "name": {
             "zh": "夏露露风宿舍",
-            "ja": "シャルル風の寮",
-            "en": "[AI]Shalulu-Style Dormitory"
+            "zh-tw": "夏露露風宿舍",
+            "ja": "シャルル風の寮"
           }
         },
         "materials": [
@@ -2986,8 +2991,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -3001,8 +3006,8 @@
           "amount": 1,
           "name": {
             "zh": "奇波展示台",
-            "ja": "キボ展示台",
-            "en": "[AI]Qibo Display Stand"
+            "zh-tw": "奇波展示台",
+            "ja": "キボ展示台"
           }
         },
         "materials": [
@@ -3020,8 +3025,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -3049,8 +3054,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -3078,8 +3083,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -3107,8 +3112,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -3140,8 +3145,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -3169,8 +3174,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -3202,8 +3207,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -3231,8 +3236,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -3360,8 +3365,8 @@
           "questId": 107016,
           "questName": {
             "zh": "稚嫩的羽翼",
-            "ja": "幼き翼",
-            "en": "[AI]Tender Wings"
+            "zh-tw": "稚嫩的羽翼",
+            "ja": "幼き翼"
           },
           "raw": "12045#107016#24"
         }
@@ -3397,8 +3402,8 @@
           "questId": 806005,
           "questName": {
             "zh": "传承意志",
-            "ja": "受け継ぐ意志",
-            "en": "[AI]Inherited Will"
+            "zh-tw": "傳承意志",
+            "ja": "受け継ぐ意志"
           },
           "raw": "12045#806005#11"
         }
@@ -3434,8 +3439,8 @@
           "questId": 806007,
           "questName": {
             "zh": "燃起篝火的准备",
-            "ja": "かがり火の準備",
-            "en": "[AI]Preparations to Light the Bonfire"
+            "zh-tw": "燃起篝火的準備",
+            "ja": "かがり火の準備"
           },
           "raw": "12045#806007#20"
         }
@@ -3467,8 +3472,8 @@
           "questId": 106020,
           "questName": {
             "zh": "圣树的职责",
-            "ja": "聖樹の使命",
-            "en": "[AI]The Sacred Tree's Duty"
+            "zh-tw": "聖樹的職責",
+            "ja": "聖樹の使命"
           },
           "raw": "12045#106020#5"
         }
@@ -3488,11 +3493,13 @@
     "productionGroupId": 4,
     "name": {
       "zh": "熔炉",
+      "zh-tw": "熔爐",
       "ja": "溶鉱炉",
       "en": "[AI]Furnace"
     },
     "summary": {
       "zh": "一座熔炉，能够烧制矿锭、木炭、火核，可以放置在家园中合适的区域。",
+      "zh-tw": "一座熔爐，能夠燒製礦錠、木炭、火核，可放置於家園中適合的區域。",
       "ja": "インゴット、木炭、炎核を焼成できる溶鉱炉。農園内の適切なエリアに設置可能。",
       "en": "[AI]A furnace capable of smelting ingots, charcoal, and fire cores. Can be placed in a suitable area of the homestead."
     },
@@ -3523,8 +3530,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       },
       {
@@ -3538,8 +3545,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：2",
-          "ja": "建設可能数：2",
-          "en": "[AI]Buildable Count: 2"
+          "zh-tw": "可建造數量：2",
+          "ja": "建設可能数：2"
         }
       }
     ],
@@ -3567,8 +3574,8 @@
         "techNodeId": 11010,
         "techName": {
           "zh": "基础工业II",
-          "ja": "基礎工業II",
-          "en": "[AI]Basic Industry II"
+          "zh-tw": "基礎工業II",
+          "ja": "基礎工業II"
         },
         "raw": "11012#11010#1"
       }
@@ -3603,8 +3610,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -3635,8 +3642,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -3671,8 +3678,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -3699,8 +3706,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -3747,11 +3754,13 @@
     "productionGroupId": 6,
     "name": {
       "zh": "制革台",
+      "zh-tw": "製革台",
       "ja": "製革台",
       "en": "[AI]Tanning Rack"
     },
     "summary": {
       "zh": "一张制革台，能够制造皮革，可以放置在家园中合适的区域。",
+      "zh-tw": "一張製革台，能夠製造皮革，可放置於家園中適合的區域。",
       "ja": "皮革を製造できる製革台。農園内の適切なエリアに設置可能。",
       "en": "[AI]A tanning rack capable of producing leather. Can be placed in a suitable area of the homestead."
     },
@@ -3782,8 +3791,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       },
       {
@@ -3797,8 +3806,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：2",
-          "ja": "建設可能数：2",
-          "en": "[AI]Buildable Count: 2"
+          "zh-tw": "可建造數量：2",
+          "ja": "建設可能数：2"
         }
       }
     ],
@@ -3826,8 +3835,8 @@
         "techNodeId": 11020,
         "techName": {
           "zh": "初级工业I",
-          "ja": "初級工業I",
-          "en": "[AI]Novice Industry I"
+          "zh-tw": "初級工業I",
+          "ja": "初級工業I"
         },
         "raw": "11012#11020#1"
       }
@@ -3855,8 +3864,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -3876,11 +3885,13 @@
     "productionGroupId": 5,
     "name": {
       "zh": "纺车",
+      "zh-tw": "紡車",
       "ja": "紡ぎ車",
       "en": "[AI]Spinning Wheel"
     },
     "summary": {
       "zh": "一架纺车，可以制造编织物，可以放置在家园中合适的区域。",
+      "zh-tw": "一架紡車，能夠製造編織物，可放置於家園中適合的區域。",
       "ja": "編み物を製造できる紡ぎ車。農園内の適切なエリアに設置可能。",
       "en": "[AI]A spinning wheel that can produce woven goods. Can be placed in a suitable area of the homestead."
     },
@@ -3911,8 +3922,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       },
       {
@@ -3926,8 +3937,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：2",
-          "ja": "建設可能数：2",
-          "en": "[AI]Buildable Count: 2"
+          "zh-tw": "可建造數量：2",
+          "ja": "建設可能数：2"
         }
       }
     ],
@@ -3955,8 +3966,8 @@
         "techNodeId": 33020,
         "techName": {
           "zh": "御灵巧匠IV·星契",
-          "ja": "御霊の匠IV・星契",
-          "en": "[AI]Beastrider Artisan IV: Starpact"
+          "zh-tw": "御靈巧匠IV·星契",
+          "ja": "御霊の匠IV・星契"
         },
         "raw": "11012#33020#1"
       }
@@ -3984,8 +3995,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -4005,11 +4016,13 @@
     "productionGroupId": 7,
     "name": {
       "zh": "元素石炉",
+      "zh-tw": "元素石爐",
       "ja": "元素石炉",
       "en": "[AI]Elemental Stone Kiln"
     },
     "summary": {
       "zh": "能够合成元素微粒的建筑，可以放置在家园中合适的区域。\n\n这些与星脉能亲近的伙伴们与元素微粒十分亲近，这种小事交给它们来操作就好。",
+      "zh-tw": "能夠合成元素微粒的建築，可以放置在家園中適合的區域。\n\n這些與星脈能親近的夥伴們與元素微粒十分親近，這種小事交給牠們來操作就好。",
       "ja": "元素の微粒子を合成できる設備。農園内の適したエリアに設置可能。\n\n星脈エネルギーと親和性が高い仲間たちは、元素の微粒子とも相性がいい。この作業は彼らに任せよう。",
       "en": "[AI]A building that can synthesize Elemental Crystals. Can be placed in a suitable area of the homestead.\n\nThese companions, so attuned to Star Pulse energy, are close to elemental motes — leave the little task of fusing elemental motes into Elemental Crystals to them."
     },
@@ -4038,8 +4051,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -4067,8 +4080,8 @@
         "techNodeId": 11015,
         "techName": {
           "zh": "基础工业III",
-          "ja": "基礎工業III",
-          "en": "[AI]Basic Industry III"
+          "zh-tw": "基礎工業III",
+          "ja": "基礎工業III"
         },
         "raw": "11012#11015#1"
       }
@@ -4127,8 +4140,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4186,8 +4199,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4245,8 +4258,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4304,8 +4317,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4363,8 +4376,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4422,8 +4435,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4481,8 +4494,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4540,8 +4553,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4599,8 +4612,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4628,8 +4641,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -4697,8 +4710,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -4766,8 +4779,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -4835,8 +4848,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -4904,8 +4917,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -4933,8 +4946,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -4965,8 +4978,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -4986,11 +4999,13 @@
     "productionGroupId": 14,
     "name": {
       "zh": "磨坊",
+      "zh-tw": "磨坊",
       "ja": "製粉所",
       "en": "[AI]Mill"
     },
     "summary": {
       "zh": "一座磨坊，可以放置在家园中合适的区域。能够加工各类食材。\n\n推动石磨旋转的奇波往往会闭上眼睛，用想象赋予自己的行为新的意义。\n也有的奇波会在反复的旋转中放空头脑，接受劳动的现实。",
+      "zh-tw": "一座磨坊，可放置於家園中適合的區域。能夠加工各類食材。\n\n推動石磨旋轉的奇波往往會閉上眼睛，用想像力賦予自己的行為新的意義。\n也有一些奇波會在反覆的旋轉中大腦放空，接受自己在勞動的現實。",
       "ja": "製粉所。農園内の適したエリアに設置可能。さまざまな食材を加工できる。\n石臼を回すキボたちは、よく目を閉じてその動きに新たな意味を見いだそうとする。\nまた、同じ回転を繰り返すうちに頭を空っぽにして、労働という現実を受け入れるキボもいる。",
       "en": "[AI]A mill. Can be placed in a suitable area of the homestead. Can process all kinds of ingredients.\n\nThe Qibo turning the millstone often close their eyes, lending new meaning to their labor through imagination.\nOthers empty their minds amid the endless turning, accepting the reality of toil."
     },
@@ -5012,8 +5027,8 @@
         "id": 201,
         "name": {
           "zh": "全部",
-          "ja": "すべて",
-          "en": "[AI]All"
+          "zh-tw": "全部",
+          "ja": "すべて"
         }
       }
     ],
@@ -5029,8 +5044,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -5058,8 +5073,8 @@
         "techNodeId": 22020,
         "techName": {
           "zh": "初级料理II",
-          "ja": "初級料理II",
-          "en": "[AI]Novice Cuisine II"
+          "zh-tw": "初級料理II",
+          "ja": "初級料理II"
         },
         "raw": "11012#22020#1"
       }
@@ -5090,8 +5105,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -5121,8 +5136,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -5152,8 +5167,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -5183,8 +5198,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -5214,8 +5229,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -5245,8 +5260,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -5274,8 +5289,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -5295,11 +5310,13 @@
     "productionGroupId": 30,
     "name": {
       "zh": "炼金台",
+      "zh-tw": "煉金台",
       "ja": "錬金台",
       "en": "[AI]Alchemy Bench"
     },
     "summary": {
       "zh": "用于探索炼金术、调配药剂的工作台，可以放置在家园中合适的区域。\n\n对真理的探究往往伴随着风险，务必要注意防火防爆。",
+      "zh-tw": "用於探索鍊金術、調配藥劑的工作台，可放置於家園中適合的區域。\n\n對真理的探究往往伴隨著風險，務必注意防火防爆。",
       "ja": "錬金術の研究や薬の調合に使う作業台。農園内の適したエリアに設置可能。\n\n真理の探究には常に危険が伴う。火事や爆発にはくれぐれもご注意を。",
       "en": "[AI]A workbench for exploring alchemy and concocting potions. Can be placed in a suitable area of the homestead.\n\nThe pursuit of truth often comes with risks — be sure to mind fires and explosions."
     },
@@ -5328,8 +5345,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -5357,8 +5374,8 @@
         "techNodeId": 33010,
         "techName": {
           "zh": "御灵巧匠II",
-          "ja": "御霊の匠II",
-          "en": "[AI]Beastrider Artisan II"
+          "zh-tw": "御靈巧匠II",
+          "ja": "御霊の匠II"
         },
         "raw": "11012#33010#1"
       }
@@ -5428,8 +5445,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -5457,8 +5474,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -5494,8 +5511,8 @@
           "questId": 106015,
           "questName": {
             "zh": "迫近的阴影",
-            "ja": "迫り来る影",
-            "en": "[AI]Closing Shadows"
+            "zh-tw": "迫近的陰影",
+            "ja": "迫り来る影"
           },
           "raw": "12045#106015#63"
         }
@@ -5515,11 +5532,13 @@
     "productionGroupId": 8,
     "name": {
       "zh": "共鸣石台",
+      "zh-tw": "共鳴石台",
       "ja": "共鳴の石台",
       "en": "[AI]Resonance Stone Table"
     },
     "summary": {
       "zh": "能够制造星结卡和灵子的石台，可以放置在家园中合适的区域。",
+      "zh-tw": "能夠製造星結卡和靈子的石台，可放置於家園中適合的區域。",
       "ja": "ステラカードとアニマを製造できる石台。農園内の適切なエリアに設置可能。",
       "en": "[AI]A stone table capable of crafting Starbond Cards and Spiritons. Can be placed in a suitable area of the homestead."
     },
@@ -5541,24 +5560,24 @@
         "id": 7001,
         "name": {
           "zh": "全部",
-          "ja": "すべて",
-          "en": "[AI]All"
+          "zh-tw": "全部",
+          "ja": "すべて"
         }
       },
       {
         "id": 7002,
         "name": {
           "zh": "星结",
-          "ja": "スターリンク",
-          "en": "[AI]Star Bond"
+          "zh-tw": "星結",
+          "ja": "スターリンク"
         }
       },
       {
         "id": 7003,
         "name": {
           "zh": "记忆",
-          "ja": "記憶",
-          "en": "[AI]Memory"
+          "zh-tw": "記憶",
+          "ja": "記憶"
         }
       }
     ],
@@ -5574,8 +5593,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -5603,8 +5622,8 @@
         "questId": 106010,
         "questName": {
           "zh": "初见新芽山谷",
-          "ja": "はじめての芽吹の谷",
-          "en": "[AI]First Glimpse of Newbud Valley"
+          "zh-tw": "初見新芽山谷",
+          "ja": "はじめての芽吹の谷"
         },
         "raw": "12045#106010#179"
       }
@@ -5661,8 +5680,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#127"
         }
@@ -5698,8 +5717,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -5735,8 +5754,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -5772,8 +5791,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -5809,8 +5828,8 @@
           "techNodeId": 33035,
           "techName": {
             "zh": "御灵巧匠VII·星契",
-            "ja": "御霊の匠VII・星契",
-            "en": "[AI]Beastrider Artisan VII: Starpact"
+            "zh-tw": "御靈巧匠VII·星契",
+            "ja": "御霊の匠VII・星契"
           },
           "raw": "11012#33035#1"
         }
@@ -5846,8 +5865,8 @@
           "techNodeId": 33045,
           "techName": {
             "zh": "御灵巧匠Ⅸ·星契",
-            "ja": "御霊の匠Ⅸ・星契",
-            "en": "[AI]Beastrider Artisan IX: Starpact"
+            "zh-tw": "御靈巧匠Ⅸ·星契",
+            "ja": "御霊の匠Ⅸ・星契"
           },
           "raw": "11012#33045#1"
         }
@@ -5883,8 +5902,8 @@
           "techNodeId": 33055,
           "techName": {
             "zh": "御灵巧匠XI·星契",
-            "ja": "御霊の匠XI・星契",
-            "en": "[AI]Beastrider Artisan XI: Starpact"
+            "zh-tw": "御靈巧匠XI·星契",
+            "ja": "御霊の匠XI・星契"
           },
           "raw": "11012#33055#1"
         }
@@ -5920,8 +5939,8 @@
           "techNodeId": 39060,
           "techName": {
             "zh": "御灵巧匠XII·星契",
-            "ja": "御霊の匠XII・星契",
-            "en": "[AI]39060"
+            "zh-tw": "御靈巧匠XII·星契",
+            "ja": "御霊の匠XII・星契"
           },
           "raw": "11012#39060#1"
         }
@@ -5957,8 +5976,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -5994,8 +6013,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -6031,8 +6050,8 @@
           "techNodeId": 33045,
           "techName": {
             "zh": "御灵巧匠Ⅸ·星契",
-            "ja": "御霊の匠Ⅸ・星契",
-            "en": "[AI]Beastrider Artisan IX: Starpact"
+            "zh-tw": "御靈巧匠Ⅸ·星契",
+            "ja": "御霊の匠Ⅸ・星契"
           },
           "raw": "11012#33045#1"
         }
@@ -6052,11 +6071,13 @@
     "productionGroupId": 17,
     "name": {
       "zh": "熔炼铺",
+      "zh-tw": "熔煉鋪",
       "ja": "精錬所",
       "en": "[AI]Smeltery"
     },
     "summary": {
       "zh": "一座高炉，能够烧制更高级的矿锭、木炭、火核，可以放置在家园中合适的区域。",
+      "zh-tw": "一座高爐，能夠燒製更高級的礦錠、木炭、火核，可放置於家園中適合的區域。",
       "ja": "より上級の鉱石インゴット、木炭、炎核を焼成できる溶鉱炉。農園内の適切なエリアに設置可能。",
       "en": "[AI]A blast furnace capable of smelting higher-grade ingots, charcoal, and fire cores. Can be placed in a suitable area of the homestead."
     },
@@ -6089,8 +6110,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -6117,8 +6138,8 @@
         "techNodeId": 11030,
         "techName": {
           "zh": "中级工业I",
-          "ja": "中級工業I",
-          "en": "[AI]Intermediate Industry I"
+          "zh-tw": "中級工業I",
+          "ja": "中級工業I"
         },
         "raw": "11012#11030#1"
       }
@@ -6153,8 +6174,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -6185,8 +6206,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -6217,8 +6238,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -6249,8 +6270,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -6285,8 +6306,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -6313,8 +6334,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -6341,8 +6362,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -6362,11 +6383,13 @@
     "productionGroupId": 18,
     "name": {
       "zh": "制革铺",
+      "zh-tw": "製革鋪",
       "ja": "製革所",
       "en": "[AI]Tannery"
     },
     "summary": {
       "zh": "一张鞣革铺，能够制造高级皮革，可以放置在家园中合适的区域。",
+      "zh-tw": "一間鞣革鋪，能夠製造高級皮革，可放置於家園中適合的區域。",
       "ja": "高級皮革を製造できるなめし革工房。農園内の適切なエリアに設置可能。",
       "en": "[AI]A tanning workshop capable of producing high-grade leather. Can be placed in a suitable area of the homestead."
     },
@@ -6399,8 +6422,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -6427,8 +6450,8 @@
         "techNodeId": 11030,
         "techName": {
           "zh": "中级工业I",
-          "ja": "中級工業I",
-          "en": "[AI]Intermediate Industry I"
+          "zh-tw": "中級工業I",
+          "ja": "中級工業I"
         },
         "raw": "11012#11030#1"
       }
@@ -6456,8 +6479,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -6484,8 +6507,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -6505,11 +6528,13 @@
     "productionGroupId": 19,
     "name": {
       "zh": "纺织铺",
+      "zh-tw": "紡織鋪",
       "ja": "織物工房",
       "en": "[AI]Weaving Workshop"
     },
     "summary": {
       "zh": "一架纺织机，可以制造高级编织物，可以放置在家园中合适的区域。",
+      "zh-tw": "一架紡織機，能夠製造高級編織物，可放置於家園中適合的區域。",
       "ja": "高級の織物を製造できる紡績機。農園内の適切なエリアに設置可能。",
       "en": "[AI]A loom that can produce high-grade woven goods. Can be placed in a suitable area of the homestead."
     },
@@ -6542,8 +6567,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -6570,8 +6595,8 @@
         "techNodeId": 33030,
         "techName": {
           "zh": "御灵巧匠VI·星契",
-          "ja": "御霊の匠VI・星契",
-          "en": "[AI]Beastrider Artisan VI: Starpact"
+          "zh-tw": "御靈巧匠VI·星契",
+          "ja": "御霊の匠VI・星契"
         },
         "raw": "11012#33030#1"
       }
@@ -6599,8 +6624,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -6627,8 +6652,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -6648,11 +6673,13 @@
     "productionGroupId": 20,
     "name": {
       "zh": "工作室",
+      "zh-tw": "工作室",
       "ja": "工作工房",
       "en": "[AI]Atelier"
     },
     "summary": {
       "zh": "一张精工操作台，能够制造更高级的建筑、装饰物、工具和鞍具，可以放置在家园中合适的区域。",
+      "zh-tw": "一張精工操作台，能夠製造更高級的建築、裝飾物、工具和鞍具，可放置於家園中適合的區域。",
       "ja": "より高度な設備、装飾物、道具や鞍を製造できる精密作業台。農園内の適切なエリアに設置可能。",
       "en": "[AI]A fine crafting station capable of making higher-grade buildings, decorations, tools, and saddles. Can be placed in a suitable area of the homestead."
     },
@@ -6678,32 +6705,32 @@
         "id": 301,
         "name": {
           "zh": "生产",
-          "ja": "生産",
-          "en": "[AI]Production"
+          "zh-tw": "生產",
+          "ja": "生産"
         }
       },
       {
         "id": 303,
         "name": {
           "zh": "装饰",
-          "ja": "装飾",
-          "en": "[AI]Decor"
+          "zh-tw": "裝飾",
+          "ja": "装飾"
         }
       },
       {
         "id": 1008,
         "name": {
           "zh": "商品",
-          "ja": "商品",
-          "en": "[AI]Goods"
+          "zh-tw": "商品",
+          "ja": "商品"
         }
       },
       {
         "id": 1009,
         "name": {
           "zh": "冒险",
-          "ja": "冒険",
-          "en": "[AI]Adventure"
+          "zh-tw": "冒險",
+          "ja": "冒険"
         }
       }
     ],
@@ -6719,8 +6746,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -6748,8 +6775,8 @@
         "techNodeId": 11030,
         "techName": {
           "zh": "中级工业I",
-          "ja": "中級工業I",
-          "en": "[AI]Intermediate Industry I"
+          "zh-tw": "中級工業I",
+          "ja": "中級工業I"
         },
         "raw": "11012#11030#1"
       }
@@ -6782,8 +6809,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -6815,8 +6842,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -6848,8 +6875,8 @@
           "techNodeId": 33045,
           "techName": {
             "zh": "御灵巧匠Ⅸ·星契",
-            "ja": "御霊の匠Ⅸ・星契",
-            "en": "[AI]Beastrider Artisan IX: Starpact"
+            "zh-tw": "御靈巧匠Ⅸ·星契",
+            "ja": "御霊の匠Ⅸ・星契"
           },
           "raw": "11012#33045#1"
         }
@@ -6881,8 +6908,8 @@
           "techNodeId": 33040,
           "techName": {
             "zh": "御灵巧匠Ⅷ",
-            "ja": "御霊の匠Ⅷ",
-            "en": "[AI]Beastrider Artisan VIII"
+            "zh-tw": "御靈巧匠Ⅷ",
+            "ja": "御霊の匠Ⅷ"
           },
           "raw": "11012#33040#1"
         }
@@ -6914,8 +6941,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -6947,8 +6974,8 @@
           "techNodeId": 33045,
           "techName": {
             "zh": "御灵巧匠Ⅸ·星契",
-            "ja": "御霊の匠Ⅸ・星契",
-            "en": "[AI]Beastrider Artisan IX: Starpact"
+            "zh-tw": "御靈巧匠Ⅸ·星契",
+            "ja": "御霊の匠Ⅸ・星契"
           },
           "raw": "11012#33045#1"
         }
@@ -6976,8 +7003,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -7005,8 +7032,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -7020,8 +7047,8 @@
           "amount": 1,
           "name": {
             "zh": "拉加野猪鞍具",
-            "ja": "ボアラーガの鞍",
-            "en": "[AI]Raga Boar Saddle"
+            "zh-tw": "拉加野豬鞍具",
+            "ja": "ボアラーガの鞍"
           }
         },
         "materials": [
@@ -7043,8 +7070,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -7058,8 +7085,8 @@
           "amount": 1,
           "name": {
             "zh": "炎灼角羊鞍具",
-            "ja": "ブレイオスの鞍",
-            "en": "[AI]Blazehorn Ram Saddle"
+            "zh-tw": "炎灼角羊鞍具",
+            "ja": "ブレイオスの鞍"
           }
         },
         "materials": [
@@ -7081,8 +7108,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -7096,8 +7123,8 @@
           "amount": 1,
           "name": {
             "zh": "焰翎龙鞍具",
-            "ja": "サラマンドの鞍",
-            "en": "[AI]Flameplume Dragon Saddle"
+            "zh-tw": "焰翎龍鞍具",
+            "ja": "サラマンドの鞍"
           }
         },
         "materials": [
@@ -7119,8 +7146,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -7134,8 +7161,8 @@
           "amount": 1,
           "name": {
             "zh": "叶冠驼鞍具",
-            "ja": "カメレウスの鞍",
-            "en": "[AI]Leafcrest Camel Saddle"
+            "zh-tw": "葉冠駝鞍具",
+            "ja": "カメレウスの鞍"
           }
         },
         "materials": [
@@ -7157,8 +7184,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -7172,8 +7199,8 @@
           "amount": 1,
           "name": {
             "zh": "哈加鞍具",
-            "ja": "ハーチャの鞍",
-            "en": "[AI]Haga Saddle"
+            "zh-tw": "哈加鞍具",
+            "ja": "ハーチャの鞍"
           }
         },
         "materials": [
@@ -7195,8 +7222,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -7210,8 +7237,8 @@
           "amount": 1,
           "name": {
             "zh": "加杜鞍具",
-            "ja": "ガヤックの鞍",
-            "en": "[AI]Gadu Saddle"
+            "zh-tw": "加杜鞍具",
+            "ja": "ガヤックの鞍"
           }
         },
         "materials": [
@@ -7233,8 +7260,8 @@
           "techNodeId": 33005,
           "techName": {
             "zh": "御灵巧匠I",
-            "ja": "御霊の匠 I",
-            "en": "[AI]Beastrider Artisan I"
+            "zh-tw": "御靈巧匠I",
+            "ja": "御霊の匠 I"
           },
           "raw": "11012#33005#1"
         }
@@ -7248,8 +7275,8 @@
           "amount": 1,
           "name": {
             "zh": "火烈鹰鞍具",
-            "ja": "スカーレックの鞍",
-            "en": "[AI]Flaming Eagle Saddle"
+            "zh-tw": "火烈鷹鞍具",
+            "ja": "スカーレックの鞍"
           }
         },
         "materials": [
@@ -7271,8 +7298,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -7286,8 +7313,8 @@
           "amount": 1,
           "name": {
             "zh": "霜刃狼鞍具",
-            "ja": "フィンヴォルフの鞍",
-            "en": "[AI]Frostblade Wolf Saddle"
+            "zh-tw": "霜刃狼鞍具",
+            "ja": "フィンヴォルフの鞍"
           }
         },
         "materials": [
@@ -7319,8 +7346,8 @@
           "amount": 1,
           "name": {
             "zh": "碧羽灵龙鞍具",
-            "ja": "アズドラーンの鞍",
-            "en": "[AI]Jadeplume Spirit Dragon Saddle"
+            "zh-tw": "碧羽靈龍鞍具",
+            "ja": "アズドラーンの鞍"
           }
         },
         "materials": [
@@ -7342,8 +7369,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -7357,8 +7384,8 @@
           "amount": 1,
           "name": {
             "zh": "风剪鹰鞍具",
-            "ja": "スカイホークの鞍",
-            "en": "[AI]Windshear Eagle Saddle"
+            "zh-tw": "風剪鷹鞍具",
+            "ja": "スカイホークの鞍"
           }
         },
         "materials": [
@@ -7380,8 +7407,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -7395,8 +7422,8 @@
           "amount": 1,
           "name": {
             "zh": "角斗蜥鞍具",
-            "ja": "ギガンシャウラの鞍",
-            "en": "[AI]Gladiator Lizard Saddle"
+            "zh-tw": "角鬥蜥鞍具",
+            "ja": "ギガンシャウラの鞍"
           }
         },
         "materials": [
@@ -7418,8 +7445,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -7433,8 +7460,8 @@
           "amount": 1,
           "name": {
             "zh": "烈焰角牛鞍具",
-            "ja": "タウリックの鞍",
-            "en": "[AI]Blazehorn Bull Saddle"
+            "zh-tw": "烈焰角牛鞍具",
+            "ja": "タウリックの鞍"
           }
         },
         "materials": [
@@ -7456,8 +7483,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -7471,8 +7498,8 @@
           "amount": 1,
           "name": {
             "zh": "河狸大师鞍具",
-            "ja": "マスティーバの鞍",
-            "en": "[AI]Beaver Master Saddle"
+            "zh-tw": "河狸大師鞍具",
+            "ja": "マスティーバの鞍"
           }
         },
         "materials": [
@@ -7494,8 +7521,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -7509,8 +7536,8 @@
           "amount": 1,
           "name": {
             "zh": "萝冠灵狐鞍具",
-            "ja": "クローネックの鞍",
-            "en": "[AI]Rosecrest Spirit Fox Saddle"
+            "zh-tw": "蘿冠靈狐鞍具",
+            "ja": "クローネックの鞍"
           }
         },
         "materials": [
@@ -7532,8 +7559,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -7547,8 +7574,8 @@
           "amount": 1,
           "name": {
             "zh": "雾球蛙鞍具",
-            "ja": "フォローグの鞍",
-            "en": "[AI]Mistball Frog Saddle"
+            "zh-tw": "霧球蛙鞍具",
+            "ja": "フォローグの鞍"
           }
         },
         "materials": [
@@ -7570,8 +7597,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -7585,8 +7612,8 @@
           "amount": 1,
           "name": {
             "zh": "烈豹鞍具",
-            "ja": "レオバーンドの鞍",
-            "en": "[AI]Fierce Panther Saddle"
+            "zh-tw": "烈豹鞍具",
+            "ja": "レオバーンドの鞍"
           }
         },
         "materials": [
@@ -7608,8 +7635,8 @@
           "techNodeId": 33035,
           "techName": {
             "zh": "御灵巧匠VII·星契",
-            "ja": "御霊の匠VII・星契",
-            "en": "[AI]Beastrider Artisan VII: Starpact"
+            "zh-tw": "御靈巧匠VII·星契",
+            "ja": "御霊の匠VII・星契"
           },
           "raw": "11012#33035#1"
         }
@@ -7623,8 +7650,8 @@
           "amount": 1,
           "name": {
             "zh": "水岩卫鞍具",
-            "ja": "シーロックの鞍",
-            "en": "[AI]Aqua Rock Guard Saddle"
+            "zh-tw": "水岩衛鞍具",
+            "ja": "シーロックの鞍"
           }
         },
         "materials": [
@@ -7650,8 +7677,8 @@
           "techNodeId": 33040,
           "techName": {
             "zh": "御灵巧匠Ⅷ",
-            "ja": "御霊の匠Ⅷ",
-            "en": "[AI]Beastrider Artisan VIII"
+            "zh-tw": "御靈巧匠Ⅷ",
+            "ja": "御霊の匠Ⅷ"
           },
           "raw": "11012#33040#1"
         }
@@ -7665,8 +7692,8 @@
           "amount": 1,
           "name": {
             "zh": "霜刃狼鞍具",
-            "ja": "フィンヴォルフの鞍",
-            "en": "[AI]Frostblade Wolf Saddle"
+            "zh-tw": "霜刃狼鞍具",
+            "ja": "フィンヴォルフの鞍"
           }
         },
         "materials": [
@@ -7698,8 +7725,8 @@
           "amount": 1,
           "name": {
             "zh": "星鳐鞍具",
-            "ja": "メテオールの鞍",
-            "en": "[AI]Star Ray Saddle"
+            "zh-tw": "星鰩鞍具",
+            "ja": "メテオールの鞍"
           }
         },
         "materials": [
@@ -7721,8 +7748,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -7736,8 +7763,8 @@
           "amount": 1,
           "name": {
             "zh": "驮驮龙鞍具",
-            "ja": "トランゴの鞍",
-            "en": "[AI]Pack Dragon Saddle"
+            "zh-tw": "馱馱龍鞍具",
+            "ja": "トランゴの鞍"
           }
         },
         "materials": [
@@ -7759,8 +7786,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -7774,8 +7801,8 @@
           "amount": 1,
           "name": {
             "zh": "帕莫拉鞍具",
-            "ja": "パモーラの鞍",
-            "en": "[AI]Pamola Saddle"
+            "zh-tw": "帕莫拉鞍具",
+            "ja": "パモーラの鞍"
           }
         },
         "materials": [
@@ -7797,8 +7824,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -7812,8 +7839,8 @@
           "amount": 1,
           "name": {
             "zh": "雷冠牦鞍具",
-            "ja": "ライカウモの鞍",
-            "en": "[AI]Thundercrest Yak Saddle"
+            "zh-tw": "雷冠犛鞍具",
+            "ja": "ライカウモの鞍"
           }
         },
         "materials": [
@@ -7835,8 +7862,8 @@
           "techNodeId": 33035,
           "techName": {
             "zh": "御灵巧匠VII·星契",
-            "ja": "御霊の匠VII・星契",
-            "en": "[AI]Beastrider Artisan VII: Starpact"
+            "zh-tw": "御靈巧匠VII·星契",
+            "ja": "御霊の匠VII・星契"
           },
           "raw": "11012#33035#1"
         }
@@ -7850,8 +7877,8 @@
           "amount": 1,
           "name": {
             "zh": "森彩灵蝶鞍具",
-            "ja": "モルフォーレの鞍",
-            "en": "[AI]Forest Prism Butterfly Saddle"
+            "zh-tw": "森彩靈蝶鞍具",
+            "ja": "モルフォーレの鞍"
           }
         },
         "materials": [
@@ -7873,8 +7900,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -7888,8 +7915,8 @@
           "amount": 1,
           "name": {
             "zh": "重岩蹄鞍具",
-            "ja": "ヘヴィーロの鞍",
-            "en": "[AI]Heavyrock Hoof Saddle"
+            "zh-tw": "重岩蹄鞍具",
+            "ja": "ヘヴィーロの鞍"
           }
         },
         "materials": [
@@ -7911,8 +7938,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -7926,8 +7953,8 @@
           "amount": 1,
           "name": {
             "zh": "浮云鞍具",
-            "ja": "クロディーメの鞍",
-            "en": "[AI]Floating Cloud Saddle"
+            "zh-tw": "浮雲鞍具",
+            "ja": "クロディーメの鞍"
           }
         },
         "materials": [
@@ -7949,8 +7976,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -7964,8 +7991,8 @@
           "amount": 1,
           "name": {
             "zh": "库库尔克鞍具",
-            "ja": "クックルクの鞍",
-            "en": "[AI]Kukulk Saddle"
+            "zh-tw": "庫庫爾克鞍具",
+            "ja": "クックルクの鞍"
           }
         },
         "materials": [
@@ -7987,8 +8014,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -8002,8 +8029,8 @@
           "amount": 1,
           "name": {
             "zh": "夜猫鸮鞍具",
-            "ja": "ニィトールの鞍",
-            "en": "[AI]Night Owl Saddle"
+            "zh-tw": "夜貓鴞鞍具",
+            "ja": "ニィトールの鞍"
           }
         },
         "materials": [
@@ -8025,8 +8052,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -8040,8 +8067,8 @@
           "amount": 1,
           "name": {
             "zh": "音霸蛙鞍具",
-            "ja": "フログレーミの鞍",
-            "en": "[AI]Soundlord Frog Saddle"
+            "zh-tw": "音霸蛙鞍具",
+            "ja": "フログレーミの鞍"
           }
         },
         "materials": [
@@ -8063,8 +8090,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -8078,8 +8105,8 @@
           "amount": 1,
           "name": {
             "zh": "飞信雀鞍具",
-            "ja": "ホーミーロウの鞍",
-            "en": "[AI]Letterwing Sparrow Saddle"
+            "zh-tw": "飛信雀鞍具",
+            "ja": "ホーミーロウの鞍"
           }
         },
         "materials": [
@@ -8101,8 +8128,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -8116,8 +8143,8 @@
           "amount": 1,
           "name": {
             "zh": "铁鬃霸主鞍具",
-            "ja": "キングラーガの鞍",
-            "en": "[AI]Ironmane Overlord Saddle"
+            "zh-tw": "鐵鬃霸主鞍具",
+            "ja": "キングラーガの鞍"
           }
         },
         "materials": [
@@ -8139,8 +8166,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -8154,8 +8181,8 @@
           "amount": 1,
           "name": {
             "zh": "环影猴鞍具",
-            "ja": "グルマンクの鞍",
-            "en": "[AI]Ringshadow Monkey Saddle"
+            "zh-tw": "環影猴鞍具",
+            "ja": "グルマンクの鞍"
           }
         },
         "materials": [
@@ -8177,8 +8204,8 @@
           "techNodeId": 33035,
           "techName": {
             "zh": "御灵巧匠VII·星契",
-            "ja": "御霊の匠VII・星契",
-            "en": "[AI]Beastrider Artisan VII: Starpact"
+            "zh-tw": "御靈巧匠VII·星契",
+            "ja": "御霊の匠VII・星契"
           },
           "raw": "11012#33035#1"
         }
@@ -8192,8 +8219,8 @@
           "amount": 1,
           "name": {
             "zh": "森境鹿鞍具",
-            "ja": "ファウンディの鞍",
-            "en": "[AI]Forest Deer Saddle"
+            "zh-tw": "森境鹿鞍具",
+            "ja": "ファウンディの鞍"
           }
         },
         "materials": [
@@ -8215,8 +8242,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -8230,8 +8257,8 @@
           "amount": 1,
           "name": {
             "zh": "钻山蜥鞍具",
-            "ja": "グランザロスの鞍",
-            "en": "[AI]Tunneling Lizard Saddle"
+            "zh-tw": "鑽山蜥鞍具",
+            "ja": "グランザロスの鞍"
           }
         },
         "materials": [
@@ -8253,8 +8280,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -8268,8 +8295,8 @@
           "amount": 1,
           "name": {
             "zh": "风翼狮鹫鞍具",
-            "ja": "ウィングリフの鞍",
-            "en": "[AI]Windwing Gryphon Saddle"
+            "zh-tw": "風翼獅鷲鞍具",
+            "ja": "ウィングリフの鞍"
           }
         },
         "materials": [
@@ -8291,8 +8318,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -8306,8 +8333,8 @@
           "amount": 1,
           "name": {
             "zh": "熔岩犰鞍具",
-            "ja": "マグマロスの鞍",
-            "en": "[AI]Lava Armadillo Saddle"
+            "zh-tw": "熔岩犰鞍具",
+            "ja": "マグマロスの鞍"
           }
         },
         "materials": [
@@ -8329,8 +8356,8 @@
           "techNodeId": 33015,
           "techName": {
             "zh": "御灵巧匠III·星契",
-            "ja": "御霊の匠Ⅲ・星契",
-            "en": "[AI]Beastrider Artisan III: Starpact"
+            "zh-tw": "御靈巧匠III·星契",
+            "ja": "御霊の匠Ⅲ・星契"
           },
           "raw": "11012#33015#1"
         }
@@ -8344,8 +8371,8 @@
           "amount": 1,
           "name": {
             "zh": "霆羽兽鞍具",
-            "ja": "ラディーバの鞍",
-            "en": "[AI]Thunderplume Beast Saddle"
+            "zh-tw": "霆羽獸鞍具",
+            "ja": "ラディーバの鞍"
           }
         },
         "materials": [
@@ -8371,8 +8398,8 @@
           "techNodeId": 33050,
           "techName": {
             "zh": "御灵巧匠X",
-            "ja": "御霊の匠X",
-            "en": "[AI]Beastrider Artisan X"
+            "zh-tw": "御靈巧匠X",
+            "ja": "御霊の匠X"
           },
           "raw": "11012#33050#1"
         }
@@ -8386,8 +8413,8 @@
           "amount": 1,
           "name": {
             "zh": "笑面蝠鞍具",
-            "ja": "チェシャバットの鞍",
-            "en": "[AI]Grinning Bat Saddle"
+            "zh-tw": "笑面蝠鞍具",
+            "ja": "チェシャバットの鞍"
           }
         },
         "materials": [
@@ -8413,8 +8440,8 @@
           "techNodeId": 33040,
           "techName": {
             "zh": "御灵巧匠Ⅷ",
-            "ja": "御霊の匠Ⅷ",
-            "en": "[AI]Beastrider Artisan VIII"
+            "zh-tw": "御靈巧匠Ⅷ",
+            "ja": "御霊の匠Ⅷ"
           },
           "raw": "11012#33040#1"
         }
@@ -8428,8 +8455,8 @@
           "amount": 1,
           "name": {
             "zh": "利牙虎鞍具",
-            "ja": "ガルティガーの鞍",
-            "en": "[AI]Sharptooth Tiger Saddle"
+            "zh-tw": "利牙虎鞍具",
+            "ja": "ガルティガーの鞍"
           }
         },
         "materials": [
@@ -8451,8 +8478,8 @@
           "techNodeId": 33035,
           "techName": {
             "zh": "御灵巧匠VII·星契",
-            "ja": "御霊の匠VII・星契",
-            "en": "[AI]Beastrider Artisan VII: Starpact"
+            "zh-tw": "御靈巧匠VII·星契",
+            "ja": "御霊の匠VII・星契"
           },
           "raw": "11012#33035#1"
         }
@@ -8466,8 +8493,8 @@
           "amount": 1,
           "name": {
             "zh": "猎燃狂鲨鞍具",
-            "ja": "メイルジャークの鞍",
-            "en": "[AI]Blazehunt Shark Saddle"
+            "zh-tw": "獵燃狂鯊鞍具",
+            "ja": "メイルジャークの鞍"
           }
         },
         "materials": [
@@ -8489,8 +8516,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -8504,8 +8531,8 @@
           "amount": 1,
           "name": {
             "zh": "洛伊莱鞍具",
-            "ja": "ロイレーの鞍",
-            "en": "[AI]Loilai Saddle"
+            "zh-tw": "洛伊萊鞍具",
+            "ja": "ロイレーの鞍"
           }
         },
         "materials": [
@@ -8527,8 +8554,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -8542,8 +8569,8 @@
           "amount": 1,
           "name": {
             "zh": "绒绒云鞍具",
-            "ja": "ホワッポの鞍",
-            "en": "[AI]Fluffcloud Saddle"
+            "zh-tw": "絨絨雲鞍具",
+            "ja": "ホワッポの鞍"
           }
         },
         "materials": [
@@ -8565,8 +8592,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -8580,8 +8607,8 @@
           "amount": 1,
           "name": {
             "zh": "怯影之翼鞍具",
-            "ja": "ナイトフォールの鞍",
-            "en": "[AI]Shyshadow Wings Saddle"
+            "zh-tw": "怯影之翼鞍具",
+            "ja": "ナイトフォールの鞍"
           }
         },
         "materials": [
@@ -8603,8 +8630,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -8618,8 +8645,8 @@
           "amount": 1,
           "name": {
             "zh": "盖娅鞍具",
-            "ja": "カエアの鞍",
-            "en": "[AI]Gaia Saddle"
+            "zh-tw": "蓋婭鞍具",
+            "ja": "カエアの鞍"
           }
         },
         "materials": [
@@ -8641,8 +8668,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -8656,8 +8683,8 @@
           "amount": 1,
           "name": {
             "zh": "燎焰炽龙鞍具",
-            "ja": "ドラグブレイズの鞍",
-            "en": "[AI]Blazeflare Dragon Saddle"
+            "zh-tw": "燎焰熾龍鞍具",
+            "ja": "ドラグブレイズの鞍"
           }
         },
         "materials": [
@@ -8679,8 +8706,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -8694,6 +8721,7 @@
           "amount": 1,
           "name": {
             "zh": "火岩卫鞍具",
+            "zh-tw": "火岩衛鞍具",
             "ja": "フィーロックの鞍"
           }
         },
@@ -8716,8 +8744,8 @@
           "techNodeId": 33025,
           "techName": {
             "zh": "御灵巧匠V",
-            "ja": "御霊の匠V",
-            "en": "[AI]Beastrider Artisan V"
+            "zh-tw": "御靈巧匠V",
+            "ja": "御霊の匠V"
           },
           "raw": "11012#33025#1"
         }
@@ -8731,6 +8759,7 @@
           "amount": 1,
           "name": {
             "zh": "雷雷云鞍具",
+            "zh-tw": "雷雷雲鞍具",
             "ja": "ララッポの鞍"
           }
         },
@@ -8753,8 +8782,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -8796,8 +8825,8 @@
           "amount": 1,
           "name": {
             "zh": "奇波餐桌",
-            "ja": "キボの食堂",
-            "en": "[AI]Qibo Dining Table"
+            "zh-tw": "奇波餐桌",
+            "ja": "キボの食堂"
           }
         },
         "materials": [
@@ -8819,8 +8848,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#192"
         }
@@ -8852,8 +8881,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -8885,8 +8914,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -8918,8 +8947,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -8951,8 +8980,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -8984,8 +9013,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -9017,8 +9046,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#191"
         }
@@ -9050,8 +9079,8 @@
           "questId": 106010,
           "questName": {
             "zh": "初见新芽山谷",
-            "ja": "はじめての芽吹の谷",
-            "en": "[AI]First Glimpse of Newbud Valley"
+            "zh-tw": "初見新芽山谷",
+            "ja": "はじめての芽吹の谷"
           },
           "raw": "12045#106010#179"
         }
@@ -9083,8 +9112,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -9116,8 +9145,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -9131,8 +9160,8 @@
           "amount": 1,
           "name": {
             "zh": "耕作小屋",
-            "ja": "畑小屋",
-            "en": "[AI]Farming Hut"
+            "zh-tw": "耕作小屋",
+            "ja": "畑小屋"
           }
         },
         "materials": [
@@ -9154,8 +9183,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -9187,8 +9216,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -9220,8 +9249,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -9253,8 +9282,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -9286,8 +9315,8 @@
           "techNodeId": 33030,
           "techName": {
             "zh": "御灵巧匠VI·星契",
-            "ja": "御霊の匠VI・星契",
-            "en": "[AI]Beastrider Artisan VI: Starpact"
+            "zh-tw": "御靈巧匠VI·星契",
+            "ja": "御霊の匠VI・星契"
           },
           "raw": "11012#33030#1"
         }
@@ -9319,8 +9348,8 @@
           "techNodeId": 22030,
           "techName": {
             "zh": "中级料理I",
-            "ja": "中級料理I",
-            "en": "[AI]Intermediate Cuisine I"
+            "zh-tw": "中級料理I",
+            "ja": "中級料理I"
           },
           "raw": "11012#22030#1"
         }
@@ -9352,8 +9381,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -9367,8 +9396,8 @@
           "amount": 1,
           "name": {
             "zh": "交易站",
-            "ja": "取引所",
-            "en": "[AI]Trading Post"
+            "zh-tw": "交易站",
+            "ja": "取引所"
           }
         },
         "materials": [
@@ -9390,8 +9419,8 @@
           "questId": 402001,
           "questName": {
             "zh": "成为富翁的第一步！",
-            "ja": "大金持ちへの第一歩！",
-            "en": "[AI]The First Step to Riches!"
+            "zh-tw": "成為富翁的第一步！",
+            "ja": "大金持ちへの第一歩！"
           },
           "raw": "12045#402001#2"
         }
@@ -9405,8 +9434,8 @@
           "amount": 1,
           "name": {
             "zh": "元素星楔",
-            "ja": "元素の星楔",
-            "en": "[AI]Elemental Star Wedge"
+            "zh-tw": "元素星楔",
+            "ja": "元素の星楔"
           }
         },
         "materials": [
@@ -9428,8 +9457,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -9443,8 +9472,8 @@
           "amount": 1,
           "name": {
             "zh": "林果园",
-            "ja": "果樹園",
-            "en": "[AI]Orchard Grove"
+            "zh-tw": "林果園",
+            "ja": "果樹園"
           }
         },
         "materials": [
@@ -9476,8 +9505,8 @@
           "amount": 1,
           "name": {
             "zh": "风铜矿场",
-            "ja": "風銅採鉱場",
-            "en": "[AI]General Mining Site"
+            "zh-tw": "風銅礦場",
+            "ja": "風銅採鉱場"
           }
         },
         "materials": [
@@ -9495,8 +9524,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -9510,8 +9539,8 @@
           "amount": 1,
           "name": {
             "zh": "星辉矿场",
-            "ja": "星輝採鉱場",
-            "en": "[AI]Starglow Mine"
+            "zh-tw": "星輝礦場",
+            "ja": "星輝採鉱場"
           }
         },
         "materials": [
@@ -9543,8 +9572,8 @@
           "amount": 1,
           "name": {
             "zh": "元素祭坛",
-            "ja": "元素祭壇",
-            "en": "[AI]Elemental Altar"
+            "zh-tw": "元素祭壇",
+            "ja": "元素祭壇"
           }
         },
         "materials": [
@@ -9566,8 +9595,8 @@
           "techNodeId": 33010,
           "techName": {
             "zh": "御灵巧匠II",
-            "ja": "御霊の匠II",
-            "en": "[AI]Beastrider Artisan II"
+            "zh-tw": "御靈巧匠II",
+            "ja": "御霊の匠II"
           },
           "raw": "11012#33010#1"
         }
@@ -9581,8 +9610,8 @@
           "amount": 1,
           "name": {
             "zh": "投食点",
-            "ja": "餌やり場",
-            "en": "[AI]Feeding Spot"
+            "zh-tw": "投食點",
+            "ja": "餌やり場"
           }
         },
         "materials": [
@@ -9604,8 +9633,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -9619,6 +9648,7 @@
           "amount": 1,
           "name": {
             "zh": "闪锡矿场",
+            "zh-tw": "閃錫礦場",
             "ja": "閃錫採鉱場"
           }
         },
@@ -9641,8 +9671,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -9656,6 +9686,7 @@
           "amount": 1,
           "name": {
             "zh": "镜铁矿场",
+            "zh-tw": "鏡鐵礦場",
             "ja": "鏡鉄採鉱場"
           }
         },
@@ -9678,8 +9709,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -9693,6 +9724,7 @@
           "amount": 1,
           "name": {
             "zh": "空铁矿场",
+            "zh-tw": "空鐵礦場",
             "ja": "空鉄採鉱場"
           }
         },
@@ -9715,8 +9747,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -9730,8 +9762,8 @@
           "amount": 1,
           "name": {
             "zh": "汁石木船",
-            "ja": "チシキの丸木舟",
-            "en": "[AI]Sapstone Canoe"
+            "zh-tw": "汁石木船",
+            "ja": "チシキの丸木舟"
           }
         },
         "materials": [
@@ -9753,8 +9785,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -9768,8 +9800,8 @@
           "amount": 1,
           "name": {
             "zh": "篝火柱",
-            "ja": "かがり火の柱",
-            "en": "[AI]Bonfire Pillar"
+            "zh-tw": "篝火柱",
+            "ja": "かがり火の柱"
           }
         },
         "materials": [
@@ -9791,8 +9823,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -9806,8 +9838,8 @@
           "amount": 1,
           "name": {
             "zh": "火盆",
-            "ja": "火鉢",
-            "en": "[AI]Brazier"
+            "zh-tw": "火盆",
+            "ja": "火鉢"
           }
         },
         "materials": [
@@ -9829,8 +9861,8 @@
           "techNodeId": 11015,
           "techName": {
             "zh": "基础工业III",
-            "ja": "基礎工業III",
-            "en": "[AI]Basic Industry III"
+            "zh-tw": "基礎工業III",
+            "ja": "基礎工業III"
           },
           "raw": "11012#11015#1"
         }
@@ -9844,8 +9876,8 @@
           "amount": 1,
           "name": {
             "zh": "木板车",
-            "ja": "板台車",
-            "en": "[AI]Wooden Cart"
+            "zh-tw": "木板車",
+            "ja": "板台車"
           }
         },
         "materials": [
@@ -9867,8 +9899,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -9882,8 +9914,8 @@
           "amount": 1,
           "name": {
             "zh": "祭灵之鼓",
-            "ja": "祭霊の神鼓",
-            "en": "[AI]Drum of Spirit Rites"
+            "zh-tw": "祭靈之鼓",
+            "ja": "祭霊の神鼓"
           }
         },
         "materials": [
@@ -9905,8 +9937,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -9920,8 +9952,8 @@
           "amount": 1,
           "name": {
             "zh": "狼神礼赞",
-            "ja": "大狼礼賛",
-            "en": "[AI]Ode to the Wolf God"
+            "zh-tw": "狼神禮贊",
+            "ja": "大狼礼賛"
           }
         },
         "materials": [
@@ -9952,8 +9984,8 @@
           "amount": 1,
           "name": {
             "zh": "「储备粮」",
-            "ja": "『備蓄食糧』",
-            "en": "[AI]「Emergency Rations」"
+            "zh-tw": "「儲備糧」",
+            "ja": "『備蓄食糧』"
           }
         },
         "materials": [
@@ -9975,8 +10007,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -9990,8 +10022,8 @@
           "amount": 1,
           "name": {
             "zh": "小木马",
-            "ja": "木馬",
-            "en": "[AI]Wooden Hobbyhorse"
+            "zh-tw": "小木馬",
+            "ja": "木馬"
           }
         },
         "materials": [
@@ -10013,8 +10045,8 @@
           "techNodeId": 11035,
           "techName": {
             "zh": "中级工业II",
-            "ja": "中級工業Ⅱ",
-            "en": "[AI]Intermediate Industry II"
+            "zh-tw": "中級工業II",
+            "ja": "中級工業Ⅱ"
           },
           "raw": "11012#11035#1"
         }
@@ -10028,8 +10060,8 @@
           "amount": 1,
           "name": {
             "zh": "「笔直」的灯柱",
-            "ja": "『まっすぐ』な灯柱",
-            "en": "[AI]「Straight」Lamp Post"
+            "zh-tw": "「筆直」的燈柱",
+            "ja": "『まっすぐ』な灯柱"
           }
         },
         "materials": [
@@ -10051,8 +10083,8 @@
           "techNodeId": 11035,
           "techName": {
             "zh": "中级工业II",
-            "ja": "中級工業Ⅱ",
-            "en": "[AI]Intermediate Industry II"
+            "zh-tw": "中級工業II",
+            "ja": "中級工業Ⅱ"
           },
           "raw": "11012#11035#1"
         }
@@ -10066,8 +10098,8 @@
           "amount": 1,
           "name": {
             "zh": "「木桩开会」",
-            "ja": "『切り株会合』",
-            "en": "[AI]「Stump Summit」"
+            "zh-tw": "「木樁開會」",
+            "ja": "『切り株会合』"
           }
         },
         "materials": [
@@ -10089,8 +10121,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -10104,8 +10136,8 @@
           "amount": 1,
           "name": {
             "zh": "鸮面图腾",
-            "ja": "梟のトーテム",
-            "en": "[AI]Owl-Faced Totem"
+            "zh-tw": "鴞面圖騰",
+            "ja": "梟のトーテム"
           }
         },
         "materials": [
@@ -10136,8 +10168,8 @@
           "amount": 1,
           "name": {
             "zh": "「紫丁花」盆栽",
-            "ja": "ライラックの鉢植え",
-            "en": "[AI]「Lilac」Potted Plant"
+            "zh-tw": "「紫丁花」盆栽",
+            "ja": "ライラックの鉢植え"
           }
         },
         "materials": [
@@ -10159,8 +10191,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -10174,8 +10206,8 @@
           "amount": 1,
           "name": {
             "zh": "「蜜粉花」盆栽",
-            "ja": "ミーファの鉢植え",
-            "en": "[AI]「Honeybloom」Potted Plant"
+            "zh-tw": "「蜜粉花」盆栽",
+            "ja": "ミーファの鉢植え"
           }
         },
         "materials": [
@@ -10197,8 +10229,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -10212,8 +10244,8 @@
           "amount": 1,
           "name": {
             "zh": "「野山团」盆栽",
-            "ja": "フィルダの鉢植え",
-            "en": "[AI]「Hillside Cluster」Potted Plant"
+            "zh-tw": "「野山團」盆栽",
+            "ja": "フィルダの鉢植え"
           }
         },
         "materials": [
@@ -10235,8 +10267,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -10250,8 +10282,8 @@
           "amount": 1,
           "name": {
             "zh": "「倾斜」的灯柱",
-            "ja": "『傾いた』灯柱",
-            "en": "[AI]「Tilted」Lamp Post"
+            "zh-tw": "「傾斜」的燈柱",
+            "ja": "『傾いた』灯柱"
           }
         },
         "materials": [
@@ -10273,8 +10305,8 @@
           "techNodeId": 11040,
           "techName": {
             "zh": "中级工业III",
-            "ja": "中級工業Ⅲ",
-            "en": "[AI]Intermediate Industry III"
+            "zh-tw": "中級工業III",
+            "ja": "中級工業Ⅲ"
           },
           "raw": "11012#11040#1"
         }
@@ -10288,8 +10320,8 @@
           "amount": 1,
           "name": {
             "zh": "「弯曲」的灯柱",
-            "ja": "『曲がった』灯柱",
-            "en": "[AI]「Curved」Lamp Post"
+            "zh-tw": "「彎曲」的燈柱",
+            "ja": "『曲がった』灯柱"
           }
         },
         "materials": [
@@ -10311,8 +10343,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -10326,8 +10358,8 @@
           "amount": 1,
           "name": {
             "zh": "蘑菇树桩",
-            "ja": "キノコの切り株",
-            "en": "[AI]Mushroom Stump"
+            "zh-tw": "蘑菇樹樁",
+            "ja": "キノコの切り株"
           }
         },
         "materials": [
@@ -10349,8 +10381,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -10364,8 +10396,8 @@
           "amount": 1,
           "name": {
             "zh": "奇波神龛",
-            "ja": "キボの祠",
-            "en": "[AI]Qibo Shrine"
+            "zh-tw": "奇波神龕",
+            "ja": "キボの祠"
           }
         },
         "materials": [
@@ -10396,8 +10428,8 @@
           "amount": 1,
           "name": {
             "zh": "夏露露风宿舍",
-            "ja": "シャルル風の寮",
-            "en": "[AI]Shalulu-Style Dormitory"
+            "zh-tw": "夏露露風宿舍",
+            "ja": "シャルル風の寮"
           }
         },
         "materials": [
@@ -10419,8 +10451,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -10434,8 +10466,8 @@
           "amount": 1,
           "name": {
             "zh": "弗利斯风宿舍",
-            "ja": "フリス風の寮",
-            "en": "[AI]Fellis-Style Dormitory"
+            "zh-tw": "弗利斯風宿舍",
+            "ja": "フリス風の寮"
           }
         },
         "materials": [
@@ -10457,8 +10489,8 @@
           "techNodeId": 22035,
           "techName": {
             "zh": "中级料理II",
-            "ja": "中級料理II",
-            "en": "[AI]Intermediate Cuisine II"
+            "zh-tw": "中級料理II",
+            "ja": "中級料理II"
           },
           "raw": "11012#22035#1"
         }
@@ -10472,8 +10504,8 @@
           "amount": 1,
           "name": {
             "zh": "奇波展示台",
-            "ja": "キボ展示台",
-            "en": "[AI]Qibo Display Stand"
+            "zh-tw": "奇波展示台",
+            "ja": "キボ展示台"
           }
         },
         "materials": [
@@ -10491,8 +10523,8 @@
           "techNodeId": 33020,
           "techName": {
             "zh": "御灵巧匠IV·星契",
-            "ja": "御霊の匠IV・星契",
-            "en": "[AI]Beastrider Artisan IV: Starpact"
+            "zh-tw": "御靈巧匠IV·星契",
+            "ja": "御霊の匠IV・星契"
           },
           "raw": "11012#33020#1"
         }
@@ -10520,8 +10552,8 @@
           "techNodeId": 11005,
           "techName": {
             "zh": "基础工业I",
-            "ja": "基礎工業I",
-            "en": "[AI]Basic Industry I"
+            "zh-tw": "基礎工業I",
+            "ja": "基礎工業I"
           },
           "raw": "11012#11005#1"
         }
@@ -10549,8 +10581,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -10578,8 +10610,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -10611,8 +10643,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -10640,8 +10672,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -10669,8 +10701,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -10702,8 +10734,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -10731,8 +10763,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -10760,8 +10792,8 @@
           "techNodeId": 11010,
           "techName": {
             "zh": "基础工业II",
-            "ja": "基礎工業II",
-            "en": "[AI]Basic Industry II"
+            "zh-tw": "基礎工業II",
+            "ja": "基礎工業II"
           },
           "raw": "11012#11010#1"
         }
@@ -10789,8 +10821,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -10818,8 +10850,8 @@
           "techNodeId": 11030,
           "techName": {
             "zh": "中级工业I",
-            "ja": "中級工業I",
-            "en": "[AI]Intermediate Industry I"
+            "zh-tw": "中級工業I",
+            "ja": "中級工業I"
           },
           "raw": "11012#11030#1"
         }
@@ -10851,8 +10883,8 @@
           "techNodeId": 11045,
           "techName": {
             "zh": "高级工业I",
-            "ja": "上級工業 I",
-            "en": "[AI]Advanced Industry I"
+            "zh-tw": "高級工業I",
+            "ja": "上級工業 I"
           },
           "raw": "11012#11045#1"
         }
@@ -10884,8 +10916,8 @@
           "techNodeId": 11025,
           "techName": {
             "zh": "初级工业II",
-            "ja": "初級工業Ⅱ",
-            "en": "[AI]Novice Industry II"
+            "zh-tw": "初級工業II",
+            "ja": "初級工業Ⅱ"
           },
           "raw": "11012#11025#1"
         }
@@ -10913,8 +10945,8 @@
           "techNodeId": 11020,
           "techName": {
             "zh": "初级工业I",
-            "ja": "初級工業I",
-            "en": "[AI]Novice Industry I"
+            "zh-tw": "初級工業I",
+            "ja": "初級工業I"
           },
           "raw": "11012#11020#1"
         }
@@ -11150,8 +11182,8 @@
           "questId": 107016,
           "questName": {
             "zh": "稚嫩的羽翼",
-            "ja": "幼き翼",
-            "en": "[AI]Tender Wings"
+            "zh-tw": "稚嫩的羽翼",
+            "ja": "幼き翼"
           },
           "raw": "12045#107016#24"
         }
@@ -11187,8 +11219,8 @@
           "questId": 806005,
           "questName": {
             "zh": "传承意志",
-            "ja": "受け継ぐ意志",
-            "en": "[AI]Inherited Will"
+            "zh-tw": "傳承意志",
+            "ja": "受け継ぐ意志"
           },
           "raw": "12045#806005#11"
         }
@@ -11224,8 +11256,8 @@
           "questId": 806007,
           "questName": {
             "zh": "燃起篝火的准备",
-            "ja": "かがり火の準備",
-            "en": "[AI]Preparations to Light the Bonfire"
+            "zh-tw": "燃起篝火的準備",
+            "ja": "かがり火の準備"
           },
           "raw": "12045#806007#20"
         }
@@ -11257,8 +11289,8 @@
           "questId": 106020,
           "questName": {
             "zh": "圣树的职责",
-            "ja": "聖樹の使命",
-            "en": "[AI]The Sacred Tree's Duty"
+            "zh-tw": "聖樹的職責",
+            "ja": "聖樹の使命"
           },
           "raw": "12045#106020#5"
         }
@@ -11278,11 +11310,13 @@
     "productionGroupId": 9,
     "name": {
       "zh": "烹饪锅",
+      "zh-tw": "烹飪鍋",
       "ja": "調理鍋",
       "en": "[AI]Cooking Pot"
     },
     "summary": {
       "zh": "一座简单的石质烹饪锅，可制作各类料理，可以放置在家园中合适的区域。",
+      "zh-tw": "一口簡單的石製烹飪鍋，能夠製作各類料理，可放置於家園中適合的區域。",
       "ja": "様々な料理を作れる、石でできたシンプルな調理鍋。農園内の適切なエリアに設置可能。",
       "en": "[AI]A simple stone cooking pot that can prepare all kinds of dishes. Can be placed in a suitable area of the homestead."
     },
@@ -11306,32 +11340,32 @@
         "id": 201,
         "name": {
           "zh": "全部",
-          "ja": "すべて",
-          "en": "[AI]All"
+          "zh-tw": "全部",
+          "ja": "すべて"
         }
       },
       {
         "id": 206,
         "name": {
           "zh": "恢复",
-          "ja": "回復",
-          "en": "[AI]Recovery"
+          "zh-tw": "恢復",
+          "ja": "回復"
         }
       },
       {
         "id": 203,
         "name": {
           "zh": "战斗",
-          "ja": "戦闘",
-          "en": "[AI]Combat"
+          "zh-tw": "戰鬥",
+          "ja": "戦闘"
         }
       },
       {
         "id": 204,
         "name": {
           "zh": "生存",
-          "ja": "生存",
-          "en": "[AI]Survival"
+          "zh-tw": "生存",
+          "ja": "生存"
         }
       }
     ],
@@ -11347,8 +11381,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       },
       {
@@ -11362,8 +11396,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：2",
-          "ja": "建設可能数：2",
-          "en": "[AI]Buildable Count: 2"
+          "zh-tw": "可建造數量：2",
+          "ja": "建設可能数：2"
         }
       }
     ],
@@ -11391,8 +11425,8 @@
         "questId": 106010,
         "questName": {
           "zh": "初见新芽山谷",
-          "ja": "はじめての芽吹の谷",
-          "en": "[AI]First Glimpse of Newbud Valley"
+          "zh-tw": "初見新芽山谷",
+          "ja": "はじめての芽吹の谷"
         },
         "raw": "12045#106010#191"
       }
@@ -11422,8 +11456,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -11452,8 +11486,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -11482,8 +11516,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -11512,8 +11546,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -11542,8 +11576,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -11572,8 +11606,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -11602,8 +11636,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -11632,8 +11666,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -11662,8 +11696,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -11692,8 +11726,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -11722,8 +11756,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -11752,8 +11786,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -11782,8 +11816,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -11812,8 +11846,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -11859,8 +11893,8 @@
           "questId": 106016,
           "questName": {
             "zh": "美食更胜言语",
-            "ja": "美食は言葉に勝る",
-            "en": "[AI]Good Food Speaks Louder Than Words"
+            "zh-tw": "美食更勝言語",
+            "ja": "美食は言葉に勝る"
           },
           "raw": "12045#106016#30"
         }
@@ -11889,8 +11923,8 @@
           "questId": 106013,
           "questName": {
             "zh": "狼的指引",
-            "ja": "狼の導き",
-            "en": "[AI]The Wolf's Guidance"
+            "zh-tw": "狼的指引",
+            "ja": "狼の導き"
           },
           "raw": "12045#106013#17"
         }
@@ -11919,8 +11953,8 @@
           "questId": 106016,
           "questName": {
             "zh": "美食更胜言语",
-            "ja": "美食は言葉に勝る",
-            "en": "[AI]Good Food Speaks Louder Than Words"
+            "zh-tw": "美食更勝言語",
+            "ja": "美食は言葉に勝る"
           },
           "raw": "12045#106016#30"
         }
@@ -11949,8 +11983,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -11979,8 +12013,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -12009,8 +12043,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -12039,8 +12073,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12069,8 +12103,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12099,8 +12133,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12129,8 +12163,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -12159,8 +12193,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12189,8 +12223,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -12235,8 +12269,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12281,8 +12315,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12311,8 +12345,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -12341,8 +12375,8 @@
           "techNodeId": 22005,
           "techName": {
             "zh": "基础料理I",
-            "ja": "基礎料理I",
-            "en": "[AI]Basic Cuisine I"
+            "zh-tw": "基礎料理I",
+            "ja": "基礎料理I"
           },
           "raw": "11012#22005#1"
         }
@@ -12387,8 +12421,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -12417,8 +12451,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12463,8 +12497,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12493,8 +12527,8 @@
           "questId": 340004,
           "questName": {
             "zh": "骑士之宴·一",
-            "ja": "騎士の宴・1",
-            "en": "[AI]The Knight's Banquet"
+            "zh-tw": "騎士之宴·一",
+            "ja": "騎士の宴・1"
           },
           "raw": "12045#340004#9"
         }
@@ -12523,8 +12557,8 @@
           "questId": 102030,
           "questName": {
             "zh": "风起前夕",
-            "ja": "嵐の前夜",
-            "en": "[AI]Eve of the Rising Wind"
+            "zh-tw": "風起前夕",
+            "ja": "嵐の前夜"
           },
           "raw": "12045#102030#31"
         }
@@ -12553,8 +12587,8 @@
           "questId": 102030,
           "questName": {
             "zh": "风起前夕",
-            "ja": "嵐の前夜",
-            "en": "[AI]Eve of the Rising Wind"
+            "zh-tw": "風起前夕",
+            "ja": "嵐の前夜"
           },
           "raw": "12045#102030#6"
         }
@@ -12574,11 +12608,13 @@
     "productionGroupId": 24,
     "name": {
       "zh": "料理铺",
+      "zh-tw": "料理鋪",
       "ja": "調理場",
       "en": "[AI]Cookshop"
     },
     "summary": {
       "zh": "一座料理铺，可制作高级料理，可以放置在家园中合适的区域。",
+      "zh-tw": "一間料理鋪，能夠製作高級料理，可放置於家園中適合的區域。",
       "ja": "高級料理を製作できる調理場。農園内の適切なエリアに設置可能。",
       "en": "[AI]A cookshop that can prepare high-grade dishes. Can be placed in a suitable area of the homestead."
     },
@@ -12604,32 +12640,32 @@
         "id": 201,
         "name": {
           "zh": "全部",
-          "ja": "すべて",
-          "en": "[AI]All"
+          "zh-tw": "全部",
+          "ja": "すべて"
         }
       },
       {
         "id": 206,
         "name": {
           "zh": "恢复",
-          "ja": "回復",
-          "en": "[AI]Recovery"
+          "zh-tw": "恢復",
+          "ja": "回復"
         }
       },
       {
         "id": 203,
         "name": {
           "zh": "战斗",
-          "ja": "戦闘",
-          "en": "[AI]Combat"
+          "zh-tw": "戰鬥",
+          "ja": "戦闘"
         }
       },
       {
         "id": 204,
         "name": {
           "zh": "生存",
-          "ja": "生存",
-          "en": "[AI]Survival"
+          "zh-tw": "生存",
+          "ja": "生存"
         }
       }
     ],
@@ -12645,8 +12681,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -12673,8 +12709,8 @@
         "techNodeId": 22030,
         "techName": {
           "zh": "中级料理I",
-          "ja": "中級料理I",
-          "en": "[AI]Intermediate Cuisine I"
+          "zh-tw": "中級料理I",
+          "ja": "中級料理I"
         },
         "raw": "11012#22030#1"
       }
@@ -12704,8 +12740,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -12734,8 +12770,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -12764,8 +12800,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -12794,8 +12830,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12824,8 +12860,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -12854,8 +12890,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -12884,8 +12920,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -12914,8 +12950,8 @@
           "techNodeId": 22030,
           "techName": {
             "zh": "中级料理I",
-            "ja": "中級料理I",
-            "en": "[AI]Intermediate Cuisine I"
+            "zh-tw": "中級料理I",
+            "ja": "中級料理I"
           },
           "raw": "11012#22030#1"
         }
@@ -12944,8 +12980,8 @@
           "techNodeId": 22030,
           "techName": {
             "zh": "中级料理I",
-            "ja": "中級料理I",
-            "en": "[AI]Intermediate Cuisine I"
+            "zh-tw": "中級料理I",
+            "ja": "中級料理I"
           },
           "raw": "11012#22030#1"
         }
@@ -12974,8 +13010,8 @@
           "techNodeId": 22040,
           "techName": {
             "zh": "高级料理I",
-            "ja": "上級料理I",
-            "en": "[AI]Advanced Cuisine I"
+            "zh-tw": "高級料理I",
+            "ja": "上級料理I"
           },
           "raw": "11012#22040#1"
         }
@@ -13004,8 +13040,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13034,8 +13070,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13064,8 +13100,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13094,8 +13130,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13124,8 +13160,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -13154,8 +13190,8 @@
           "techNodeId": 22030,
           "techName": {
             "zh": "中级料理I",
-            "ja": "中級料理I",
-            "en": "[AI]Intermediate Cuisine I"
+            "zh-tw": "中級料理I",
+            "ja": "中級料理I"
           },
           "raw": "11012#22030#1"
         }
@@ -13184,8 +13220,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -13214,8 +13250,8 @@
           "techNodeId": 22040,
           "techName": {
             "zh": "高级料理I",
-            "ja": "上級料理I",
-            "en": "[AI]Advanced Cuisine I"
+            "zh-tw": "高級料理I",
+            "ja": "上級料理I"
           },
           "raw": "11012#22040#1"
         }
@@ -13244,8 +13280,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13291,8 +13327,8 @@
           "questId": 106016,
           "questName": {
             "zh": "美食更胜言语",
-            "ja": "美食は言葉に勝る",
-            "en": "[AI]Good Food Speaks Louder Than Words"
+            "zh-tw": "美食更勝言語",
+            "ja": "美食は言葉に勝る"
           },
           "raw": "12045#106016#30"
         }
@@ -13321,8 +13357,8 @@
           "questId": 106013,
           "questName": {
             "zh": "狼的指引",
-            "ja": "狼の導き",
-            "en": "[AI]The Wolf's Guidance"
+            "zh-tw": "狼的指引",
+            "ja": "狼の導き"
           },
           "raw": "12045#106013#17"
         }
@@ -13351,8 +13387,8 @@
           "questId": 106016,
           "questName": {
             "zh": "美食更胜言语",
-            "ja": "美食は言葉に勝る",
-            "en": "[AI]Good Food Speaks Louder Than Words"
+            "zh-tw": "美食更勝言語",
+            "ja": "美食は言葉に勝る"
           },
           "raw": "12045#106016#30"
         }
@@ -13381,8 +13417,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13411,8 +13447,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13441,8 +13477,8 @@
           "techNodeId": 22035,
           "techName": {
             "zh": "中级料理II",
-            "ja": "中級料理II",
-            "en": "[AI]Intermediate Cuisine II"
+            "zh-tw": "中級料理II",
+            "ja": "中級料理II"
           },
           "raw": "11012#22035#1"
         }
@@ -13471,8 +13507,8 @@
           "techNodeId": 22030,
           "techName": {
             "zh": "中级料理I",
-            "ja": "中級料理I",
-            "en": "[AI]Intermediate Cuisine I"
+            "zh-tw": "中級料理I",
+            "ja": "中級料理I"
           },
           "raw": "11012#22030#1"
         }
@@ -13501,8 +13537,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13531,8 +13567,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13561,8 +13597,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13591,8 +13627,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13621,8 +13657,8 @@
           "techNodeId": 22010,
           "techName": {
             "zh": "基础料理II",
-            "ja": "基礎料理II",
-            "en": "[AI]Basic Cuisine II"
+            "zh-tw": "基礎料理II",
+            "ja": "基礎料理II"
           },
           "raw": "11012#22010#1"
         }
@@ -13651,8 +13687,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13681,8 +13717,8 @@
           "techNodeId": 22015,
           "techName": {
             "zh": "初级料理I",
-            "ja": "初級料理I",
-            "en": "[AI]Novice Cuisine I"
+            "zh-tw": "初級料理I",
+            "ja": "初級料理I"
           },
           "raw": "11012#22015#1"
         }
@@ -13727,8 +13763,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13773,8 +13809,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13803,8 +13839,8 @@
           "techNodeId": 22035,
           "techName": {
             "zh": "中级料理II",
-            "ja": "中級料理II",
-            "en": "[AI]Intermediate Cuisine II"
+            "zh-tw": "中級料理II",
+            "ja": "中級料理II"
           },
           "raw": "11012#22035#1"
         }
@@ -13833,8 +13869,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13863,8 +13899,8 @@
           "techNodeId": 22005,
           "techName": {
             "zh": "基础料理I",
-            "ja": "基礎料理I",
-            "en": "[AI]Basic Cuisine I"
+            "zh-tw": "基礎料理I",
+            "ja": "基礎料理I"
           },
           "raw": "11012#22005#1"
         }
@@ -13909,8 +13945,8 @@
           "techNodeId": 22020,
           "techName": {
             "zh": "初级料理II",
-            "ja": "初級料理II",
-            "en": "[AI]Novice Cuisine II"
+            "zh-tw": "初級料理II",
+            "ja": "初級料理II"
           },
           "raw": "11012#22020#1"
         }
@@ -13939,8 +13975,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -13985,8 +14021,8 @@
           "techNodeId": 22025,
           "techName": {
             "zh": "初级料理III",
-            "ja": "初級料理III",
-            "en": "[AI]Novice Cuisine III"
+            "zh-tw": "初級料理III",
+            "ja": "初級料理III"
           },
           "raw": "11012#22025#1"
         }
@@ -14015,8 +14051,8 @@
           "questId": 340004,
           "questName": {
             "zh": "骑士之宴·一",
-            "ja": "騎士の宴・1",
-            "en": "[AI]The Knight's Banquet"
+            "zh-tw": "騎士之宴·一",
+            "ja": "騎士の宴・1"
           },
           "raw": "12045#340004#9"
         }
@@ -14045,8 +14081,8 @@
           "questId": 102030,
           "questName": {
             "zh": "风起前夕",
-            "ja": "嵐の前夜",
-            "en": "[AI]Eve of the Rising Wind"
+            "zh-tw": "風起前夕",
+            "ja": "嵐の前夜"
           },
           "raw": "12045#102030#31"
         }
@@ -14075,8 +14111,8 @@
           "questId": 102030,
           "questName": {
             "zh": "风起前夕",
-            "ja": "嵐の前夜",
-            "en": "[AI]Eve of the Rising Wind"
+            "zh-tw": "風起前夕",
+            "ja": "嵐の前夜"
           },
           "raw": "12045#102030#6"
         }
@@ -14096,11 +14132,13 @@
     "productionGroupId": 10,
     "name": {
       "zh": "武器台",
+      "zh-tw": "武器台",
       "ja": "武器製作台",
       "en": "[AI]Weapon Bench"
     },
     "summary": {
       "zh": "一座简单的装备台，足够打造朴素而实用的装备，可以放置在家园中合适的区域。",
+      "zh-tw": "一座簡單的裝備台，足以打造樸實而實用的裝備，可放置於家園中適合的區域。",
       "ja": "シンプルで実用的な装備品を製造できる簡素な装備台。農園内の適切なエリアに設置可能。",
       "en": "[AI]A simple equipment bench, sufficient for crafting plain but practical gear. Can be placed in a suitable area of the homestead."
     },
@@ -14124,24 +14162,24 @@
         "id": 5001,
         "name": {
           "zh": "剑",
-          "ja": "剣",
-          "en": "[AI]Sword"
+          "zh-tw": "劍",
+          "ja": "剣"
         }
       },
       {
         "id": 5002,
         "name": {
           "zh": "弓",
-          "ja": "弓",
-          "en": "[AI]Bow"
+          "zh-tw": "弓",
+          "ja": "弓"
         }
       },
       {
         "id": 5003,
         "name": {
           "zh": "杖",
-          "ja": "杖",
-          "en": "[AI]Staff"
+          "zh-tw": "杖",
+          "ja": "杖"
         }
       }
     ],
@@ -14160,11 +14198,13 @@
     "productionGroupId": 11,
     "name": {
       "zh": "防具台",
+      "zh-tw": "防具台",
       "ja": "防具製作台",
       "en": "[AI]Armor Bench"
     },
     "summary": {
       "zh": "一座简单的防具台，足够打造朴素而实用的装备，可以放置在家园中合适的区域。",
+      "zh-tw": "一座簡單的防具台，足以打造樸實而實用的裝備，可放置於家園中適合的區域。",
       "ja": "シンプルで実用的な装備品を製造できる簡素な防具製作台。農園内の適切なエリアに設置可能。",
       "en": "[AI]A simple armor bench, sufficient for crafting plain but practical gear. Can be placed in a suitable area of the homestead."
     },
@@ -14183,32 +14223,32 @@
         "id": 5004,
         "name": {
           "zh": "上衣",
-          "ja": "トップス",
-          "en": "[AI]Top"
+          "zh-tw": "上衣",
+          "ja": "トップス"
         }
       },
       {
         "id": 5005,
         "name": {
           "zh": "裤子",
-          "ja": "ボトムス",
-          "en": "[AI]Pants"
+          "zh-tw": "褲子",
+          "ja": "ボトムス"
         }
       },
       {
         "id": 5006,
         "name": {
           "zh": "耳环",
-          "ja": "イヤリング",
-          "en": "[AI]Earrings"
+          "zh-tw": "耳環",
+          "ja": "イヤリング"
         }
       },
       {
         "id": 5007,
         "name": {
           "zh": "戒指",
-          "ja": "指輪",
-          "en": "[AI]Ring"
+          "zh-tw": "戒指",
+          "ja": "指輪"
         }
       }
     ],
@@ -14227,11 +14267,13 @@
     "productionGroupId": 21,
     "name": {
       "zh": "锻造铺",
+      "zh-tw": "鍛造鋪",
       "ja": "武器工房",
       "en": "[AI]Forge"
     },
     "summary": {
       "zh": "一座锻造车床，配备了各种研磨和精锻用具，能够制造更高级的武器，可以放置在家园中合适的区域。",
+      "zh-tw": "一座鍛造車床，配備了各種研磨和精鍛用具，能夠製造更高級的武器，可放置於家園中適合的區域。",
       "ja": "研磨・精密鍛造に使うさまざまな道具が備わっており、より上級の武器を製造できる鍛造旋盤。農園内の適切なエリアに設置可能。",
       "en": "[AI]A forging lathe equipped with all manner of grinding and precision-forging tools, capable of crafting higher-grade weapons. Can be placed in a suitable area of the homestead."
     },
@@ -14257,24 +14299,24 @@
         "id": 5001,
         "name": {
           "zh": "剑",
-          "ja": "剣",
-          "en": "[AI]Sword"
+          "zh-tw": "劍",
+          "ja": "剣"
         }
       },
       {
         "id": 5002,
         "name": {
           "zh": "弓",
-          "ja": "弓",
-          "en": "[AI]Bow"
+          "zh-tw": "弓",
+          "ja": "弓"
         }
       },
       {
         "id": 5003,
         "name": {
           "zh": "杖",
-          "ja": "杖",
-          "en": "[AI]Staff"
+          "zh-tw": "杖",
+          "ja": "杖"
         }
       }
     ],
@@ -14290,8 +14332,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       }
     ],
@@ -14319,8 +14361,8 @@
         "techNodeId": 11020,
         "techName": {
           "zh": "初级工业I",
-          "ja": "初級工業I",
-          "en": "[AI]Novice Industry I"
+          "zh-tw": "初級工業I",
+          "ja": "初級工業I"
         },
         "raw": "11012#11020#1"
       }
@@ -14340,11 +14382,13 @@
     "productionGroupId": 22,
     "name": {
       "zh": "防具铺",
+      "zh-tw": "防具鋪",
       "ja": "防具工房",
       "en": "[AI]Armory"
     },
     "summary": {
       "zh": "一座防具铺，在防具台的基础上扩建并加盖了棚屋，能够制造更高级的防具，可以放置在家园中合适的区域。",
+      "zh-tw": "一間防具鋪，基礎防具台經過擴建，並加蓋了棚屋，能夠製造更高級的防具，可放置於家園中適合的區域。",
       "ja": "防具製作台をもとに小屋を増築した設備で、より上級の防具を製造できる防具工房。農園内の適切なエリアに設置可能。",
       "en": "[AI]An armory expanded from an armor bench with an added shed, capable of crafting higher-grade armor. Can be placed in a suitable area of the homestead."
     },
@@ -14365,32 +14409,32 @@
         "id": 5004,
         "name": {
           "zh": "上衣",
-          "ja": "トップス",
-          "en": "[AI]Top"
+          "zh-tw": "上衣",
+          "ja": "トップス"
         }
       },
       {
         "id": 5005,
         "name": {
           "zh": "裤子",
-          "ja": "ボトムス",
-          "en": "[AI]Pants"
+          "zh-tw": "褲子",
+          "ja": "ボトムス"
         }
       },
       {
         "id": 5006,
         "name": {
           "zh": "耳环",
-          "ja": "イヤリング",
-          "en": "[AI]Earrings"
+          "zh-tw": "耳環",
+          "ja": "イヤリング"
         }
       },
       {
         "id": 5007,
         "name": {
           "zh": "戒指",
-          "ja": "指輪",
-          "en": "[AI]Ring"
+          "zh-tw": "戒指",
+          "ja": "指輪"
         }
       }
     ],
@@ -14408,11 +14452,13 @@
     "groupId": 3023,
     "name": {
       "zh": "孵化桩",
+      "zh-tw": "孵化樁",
       "ja": "孵化ポスト",
       "en": "[AI]Hatching Stump"
     },
     "summary": {
       "zh": "能够孵化奇波蛋的建筑，可以放置在家园中合适的区域。\n\n每一颗奇波蛋之中都蕴含着无限的可能。",
+      "zh-tw": "能夠孵化奇波蛋的建築，可以放置在家園中適合的區域。\n\n每一顆奇波蛋之中都蘊含著無限的可能。",
       "ja": "キボのタマゴを孵化できる設備。農園内の適したエリアに設置可能。\n\nすべてのキボのタマゴには、無限の可能性が秘められている。",
       "en": "[AI]A building that can hatch Qibo eggs. Can be placed in a suitable area of the homestead.\n\nThe stump's roots continuously draw Star Pulse energy from underground, providing developing Qibo eggs with the energy they need to hatch. Every Qibo egg holds infinite possibilities."
     },
@@ -14441,8 +14487,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：1",
-          "ja": "建設可能数：1",
-          "en": "[AI]Buildable Count: 1"
+          "zh-tw": "可建造數量：1",
+          "ja": "建設可能数：1"
         }
       },
       {
@@ -14456,8 +14502,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：2",
-          "ja": "建設可能数：2",
-          "en": "[AI]Buildable Count: 2"
+          "zh-tw": "可建造數量：2",
+          "ja": "建設可能数：2"
         }
       },
       {
@@ -14471,8 +14517,8 @@
         },
         "unlockDesc": {
           "zh": "可建造数量：3",
-          "ja": "建設可能数：3",
-          "en": "[AI]Buildable Count: 3"
+          "zh-tw": "可建造數量：3",
+          "ja": "建設可能数：3"
         }
       }
     ],
@@ -14500,8 +14546,8 @@
         "techNodeId": 22015,
         "techName": {
           "zh": "初级料理I",
-          "ja": "初級料理I",
-          "en": "[AI]Novice Cuisine I"
+          "zh-tw": "初級料理I",
+          "ja": "初級料理I"
         },
         "raw": "11012#22015#1"
       }

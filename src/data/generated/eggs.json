@@ -6,11 +6,13 @@
     "module": "eggs",
     "name": {
       "zh": "库库蛋",
+      "zh-tw": "庫庫蛋",
       "ja": "クックのタマゴ",
       "en": "[AI]Kuku Egg"
     },
     "summary": {
       "zh": "可以孵化出库库的蛋",
+      "zh-tw": "可以孵化出庫庫的蛋",
       "ja": "クックを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Kuku."
     },
@@ -19,6 +21,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -63,10 +66,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的冰鳞之蛋",
+      "zh-tw": "恆光的冰鱗之蛋",
       "ja": "恒光の氷鱗のタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得玉鳞玄龙。\n※无法孵化出闪光奇波。",
+      "zh-tw": "必定孵化獲得玉鱗玄龍。\n※無法孵化出閃光奇波。",
       "ja": "孵化すると必ずジェイディオンを獲得できる。\n※輝くキボは孵化しない。"
     },
     "rarity": 4,
@@ -74,6 +79,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "华美如寒霜凝结的奇波蛋，冰鳞参差，强大的生命在其中孕育。",
+      "zh-tw": "華美如寒霜凝結的奇波蛋，冰鱗參差，強大的生命在其中孕育。",
       "ja": "寒霜が凝結したように華やかなキボのタマゴ。氷の鱗が不揃いに並び、その内部で強大な生命が育まれている。"
     },
     "probWeights": [
@@ -117,10 +123,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的金穗之蛋",
+      "zh-tw": "恆光的金穗之蛋",
       "ja": "恒光の金穂のタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得柯瑞夏。\n※无法孵化出闪光奇波。",
+      "zh-tw": "必定孵化獲得柯瑞夏。\n※無法孵化出閃光奇波。",
       "ja": "孵化すると必ずセレーシャを獲得できる。\n※輝くキボは孵化しない。"
     },
     "rarity": 4,
@@ -128,6 +136,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "满溢着金穗芬芳的奇波蛋，黄金闪耀，强大的生命在其中孕育。",
+      "zh-tw": "滿溢著金穗芬芳的奇波蛋，黃金閃耀，強大的生命在其中孕育。",
       "ja": "金穂の芳香が溢れるキボのタマゴ。黄金に輝き、その内部で強大な生命が育まれている。"
     },
     "probWeights": [
@@ -171,10 +180,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的甘霖之蛋",
+      "zh-tw": "恆光的甘霖之蛋",
       "ja": "恒光の甘露のタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得阿玛尔蒂亚。\n※无法孵化出闪光奇波。",
+      "zh-tw": "必定孵化獲得阿瑪爾蒂亞。\n※無法孵化出閃光奇波。",
       "ja": "孵化すると必ずアマルテイアを獲得できる。\n※輝くキボは孵化しない。"
     },
     "rarity": 4,
@@ -182,6 +193,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "流转着晶莹水光的奇波蛋，甘泉迸溅，强大的生命在其中孕育。",
+      "zh-tw": "流轉著晶瑩水光的奇波蛋，甘泉迸濺，強大的生命在其中孕育。",
       "ja": "透き通通った水光が流れるキボのタマゴ。甘泉が迸り、その内部で強大な生命が育まれている。"
     },
     "probWeights": [
@@ -225,16 +237,19 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的星云伊欧蛋",
+      "zh-tw": "恆光的星雲伊歐蛋",
       "ja": "恒光のネビュリオンのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得星云伊欧。",
+      "zh-tw": "必定孵化獲得星雲伊歐。",
       "ja": "孵化すると必ずネビュリオンを獲得できる。"
     },
     "rarity": 4,
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出暗属性奇波的蛋。必定在孵化获得星云伊欧",
+      "zh-tw": "可以孵化出暗屬性奇波的蛋。孵化後必定獲得星雲伊歐",
       "ja": "闇属性のキボが孵化するタマゴ。孵化すると必ずネビュリオンを獲得できる。"
     },
     "probWeights": [
@@ -278,16 +293,19 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的绒心布里尼蛋",
+      "zh-tw": "恆光的絨心布里尼蛋",
       "ja": "恒光のモフリーネのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得绒心布里尼。",
+      "zh-tw": "必定孵化獲得絨心布里尼。",
       "ja": "孵化すると必ずモフリーネを獲得できる。"
     },
     "rarity": 4,
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出光属性奇波的蛋。必定在孵化获得绒心布里尼",
+      "zh-tw": "可以孵化出光屬性奇波的蛋。孵化後必定獲得絨心布里尼",
       "ja": "光属性のキボが孵化するタマゴ。孵化すると必ずモフリーネを獲得できる。"
     },
     "probWeights": [
@@ -331,10 +349,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的青华幼狐蛋",
+      "zh-tw": "恆光的青華幼狐蛋",
       "ja": "恒光の青華の幼狐のタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得青华幼狐。",
+      "zh-tw": "必定孵化獲得青華幼狐。",
       "ja": "孵化すると必ず青華の幼狐を獲得できる。"
     },
     "rarity": 4,
@@ -342,6 +362,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出火属性奇波的蛋。必定在孵化获得青华幼狐。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋。孵化後必定獲得青華幼狐。",
       "ja": "火属性のキボが孵化するタマゴ。孵化すると必ず青華の幼狐を獲得できる。"
     },
     "probWeights": [
@@ -385,10 +406,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的炽龙仔蛋",
+      "zh-tw": "恆光的熾龍仔蛋",
       "ja": "恒光のドラフィのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得炽龙仔。",
+      "zh-tw": "必定孵化獲得熾龍仔。",
       "ja": "孵化すると必ずドラフィを獲得できる。"
     },
     "rarity": 4,
@@ -396,6 +419,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出火属性奇波的蛋。必定在孵化获得炽龙仔。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋。孵化後必定獲得熾龍仔。",
       "ja": "火属性のキボが孵化するタマゴ。孵化すると必ずドラフィを獲得できる。"
     },
     "probWeights": [
@@ -439,10 +463,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的宝蓝雏龙蛋",
+      "zh-tw": "恆光的寶藍雛龍蛋",
       "ja": "恒光のラズリンのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得宝蓝雏龙。",
+      "zh-tw": "必定孵化獲得寶藍雛龍。",
       "ja": "孵化すると必ずラズリンを獲得できる。"
     },
     "rarity": 4,
@@ -450,6 +476,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出水属性奇波的蛋。必定在孵化获得宝蓝雏龙。",
+      "zh-tw": "可以孵化出水屬性奇波的蛋。孵化後必定獲得寶藍雛龍。",
       "ja": "水属性のキボが孵化するタマゴ。孵化すると必ずラズリンを獲得できる。"
     },
     "probWeights": [
@@ -493,10 +520,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的雪球蛋",
+      "zh-tw": "恆光的雪球蛋",
       "ja": "恒光のスノボウのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得雪球。",
+      "zh-tw": "必定孵化獲得雪球。",
       "ja": "孵化すると必ずスノボウを獲得できる。"
     },
     "rarity": 4,
@@ -504,6 +533,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出冰属性奇波的蛋。必定在孵化获得雪球。",
+      "zh-tw": "可以孵化出冰屬性奇波的蛋。孵化後必定獲得雪球。",
       "ja": "氷属性のキボが孵化するタマゴ。孵化すると必ずスノボウを獲得できる。"
     },
     "probWeights": [
@@ -547,10 +577,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的鹰嘴兽蛋",
+      "zh-tw": "恆光的鷹嘴獸蛋",
       "ja": "恒光のグリファのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得鹰嘴兽。",
+      "zh-tw": "必定孵化獲得鷹嘴獸。",
       "ja": "孵化すると必ずグリファを獲得できる。"
     },
     "rarity": 4,
@@ -558,6 +590,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出风属性奇波的蛋。必定在孵化获得鹰嘴兽。",
+      "zh-tw": "可以孵化出風屬性奇波的蛋。孵化後必定獲得鷹嘴獸。",
       "ja": "風属性のキボが孵化するタマゴ。孵化すると必ずグリファを獲得できる。"
     },
     "probWeights": [
@@ -601,10 +634,12 @@
     "module": "eggs",
     "name": {
       "zh": "恒光的导电螳蛋",
+      "zh-tw": "恆光的導電螳蛋",
       "ja": "恒光のエレキリーのタマゴ"
     },
     "summary": {
       "zh": "必定孵化获得导电螳。",
+      "zh-tw": "必定孵化獲得導電螳。",
       "ja": "孵化すると必ずエレキリーを獲得できる。"
     },
     "rarity": 4,
@@ -612,6 +647,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "可以孵化出雷属性奇波的蛋。必定在孵化获得导电螳。",
+      "zh-tw": "可以孵化出雷屬性奇波的蛋。孵化後必定獲得導電螳。",
       "ja": "雷属性のキボが孵化するタマゴ。孵化すると必ずエレキリーを獲得できる。"
     },
     "probWeights": [
@@ -655,11 +691,13 @@
     "module": "eggs",
     "name": {
       "zh": "小浮蝶蛋",
+      "zh-tw": "小浮蝶蛋",
       "ja": "ハルウのタマゴ",
       "en": "[AI]Flutterfly Egg"
     },
     "summary": {
       "zh": "可以孵化出小浮蝶的蛋",
+      "zh-tw": "可以孵化出小浮蝶的蛋",
       "ja": "ハルウを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Flutterfly."
     },
@@ -668,6 +706,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -712,11 +751,13 @@
     "module": "eggs",
     "name": {
       "zh": "岩甲蜥蛋",
+      "zh-tw": "岩甲蜥蛋",
       "ja": "ロッコロのタマゴ",
       "en": "[AI]Rockscale Lizard Egg"
     },
     "summary": {
       "zh": "可以孵化出岩甲蜥的蛋",
+      "zh-tw": "可以孵化出岩甲蜥的蛋",
       "ja": "ロッコロを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Rockscale Lizard."
     },
@@ -725,6 +766,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -769,11 +811,13 @@
     "module": "eggs",
     "name": {
       "zh": "红宝虫蛋",
+      "zh-tw": "紅寶蟲蛋",
       "ja": "ルビッツのタマゴ",
       "en": "[AI]Rubybug Egg"
     },
     "summary": {
       "zh": "可以孵化出红宝虫的蛋",
+      "zh-tw": "可以孵化出紅寶蟲的蛋",
       "ja": "ルビッツを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Rubybug."
     },
@@ -782,6 +826,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -826,11 +871,13 @@
     "module": "eggs",
     "name": {
       "zh": "小雪狼蛋",
+      "zh-tw": "小雪狼蛋",
       "ja": "モフンガのタマゴ",
       "en": "[AI]Snowpup Egg"
     },
     "summary": {
       "zh": "可以孵化出小雪狼的蛋",
+      "zh-tw": "可以孵化出小雪狼的蛋",
       "ja": "モフンガを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Snowpup."
     },
@@ -839,6 +886,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -883,11 +931,13 @@
     "module": "eggs",
     "name": {
       "zh": "柔风鹰蛋",
+      "zh-tw": "柔風鷹蛋",
       "ja": "ホークルのタマゴ",
       "en": "[AI]Breezehawk Egg"
     },
     "summary": {
       "zh": "可以孵化出柔风鹰的蛋",
+      "zh-tw": "可以孵化出柔風鷹的蛋",
       "ja": "ホークルを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Breezehawk."
     },
@@ -896,6 +946,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -940,11 +991,13 @@
     "module": "eggs",
     "name": {
       "zh": "焰羊羊蛋",
+      "zh-tw": "焰羊羊蛋",
       "ja": "フラーメのタマゴ",
       "en": "[AI]Flamelamb Egg"
     },
     "summary": {
       "zh": "可以孵化出焰羊羊的蛋",
+      "zh-tw": "可以孵化出焰羊羊的蛋",
       "ja": "フラーメを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Flamelamb."
     },
@@ -953,6 +1006,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -997,11 +1051,13 @@
     "module": "eggs",
     "name": {
       "zh": "滚地犰蛋",
+      "zh-tw": "滾地犰蛋",
       "ja": "グラゴのタマゴ",
       "en": "[AI]Rolladillo Egg"
     },
     "summary": {
       "zh": "可以孵化出滚地犰的蛋",
+      "zh-tw": "可以孵化出滾地犰的蛋",
       "ja": "グラゴを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Rolladillo."
     },
@@ -1010,6 +1066,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1054,11 +1111,13 @@
     "module": "eggs",
     "name": {
       "zh": "焰翎龙蛋",
+      "zh-tw": "焰翎龍蛋",
       "ja": "サラマンドのタマゴ",
       "en": "[AI]Flameplume Drake Egg"
     },
     "summary": {
       "zh": "可以孵化出焰翎龙的蛋",
+      "zh-tw": "可以孵化出焰翎龍的蛋",
       "ja": "サラマンドを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Flameplume Drake."
     },
@@ -1067,6 +1126,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1111,11 +1171,13 @@
     "module": "eggs",
     "name": {
       "zh": "水岩灵蛋",
+      "zh-tw": "水岩靈蛋",
       "ja": "シードロのタマゴ",
       "en": "[AI]Tidestone Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出水岩灵的蛋",
+      "zh-tw": "可以孵化出水岩靈的蛋",
       "ja": "シードロを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Tidestone Sprite."
     },
@@ -1124,6 +1186,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1168,11 +1231,13 @@
     "module": "eggs",
     "name": {
       "zh": "兔耳鳐蛋",
+      "zh-tw": "兔耳鰩蛋",
       "ja": "ピョンルーのタマゴ",
       "en": "[AI]Bunnyray Egg"
     },
     "summary": {
       "zh": "可以孵化出兔耳鳐的蛋",
+      "zh-tw": "可以孵化出兔耳鰩的蛋",
       "ja": "ピョンルーを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Bunnyray."
     },
@@ -1181,6 +1246,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1225,11 +1291,13 @@
     "module": "eggs",
     "name": {
       "zh": "布鲁达蛋",
+      "zh-tw": "布魯達蛋",
       "ja": "ブルーダのタマゴ",
       "en": "[AI]Bruda Egg"
     },
     "summary": {
       "zh": "可以孵化出布鲁达的蛋",
+      "zh-tw": "可以孵化出布魯達的蛋",
       "ja": "ブルーダを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Bruda."
     },
@@ -1238,6 +1306,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1282,11 +1351,13 @@
     "module": "eggs",
     "name": {
       "zh": "铁球蜥蛋",
+      "zh-tw": "鐵球蜥蛋",
       "ja": "アイロのタマゴ",
       "en": "[AI]Ironball Lizard Egg"
     },
     "summary": {
       "zh": "可以孵化出铁球蜥的蛋",
+      "zh-tw": "可以孵化出鐵球蜥的蛋",
       "ja": "アイロを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into an Ironball Lizard."
     },
@@ -1295,6 +1366,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1339,11 +1411,13 @@
     "module": "eggs",
     "name": {
       "zh": "呼姆猴蛋",
+      "zh-tw": "呼姆猴蛋",
       "ja": "ホーミィのタマゴ",
       "en": "[AI]Hummonkey Egg"
     },
     "summary": {
       "zh": "可以孵化出呼姆猴的蛋",
+      "zh-tw": "可以孵化出呼姆猴的蛋",
       "ja": "ホーミィを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Hummonkey."
     },
@@ -1352,6 +1426,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1396,11 +1471,13 @@
     "module": "eggs",
     "name": {
       "zh": "猪古力蛋",
+      "zh-tw": "豬古力蛋",
       "ja": "チョノコのタマゴ",
       "en": "[AI]Chocopig Egg"
     },
     "summary": {
       "zh": "可以孵化出猪古力的蛋",
+      "zh-tw": "可以孵化出豬古力的蛋",
       "ja": "チョノコを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Chocopig."
     },
@@ -1409,6 +1486,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1453,11 +1531,13 @@
     "module": "eggs",
     "name": {
       "zh": "竖耳蝠蛋",
+      "zh-tw": "豎耳蝠蛋",
       "ja": "チーキィのタマゴ",
       "en": "[AI]Perkear Bat Egg"
     },
     "summary": {
       "zh": "可以孵化出竖耳蝠的蛋",
+      "zh-tw": "可以孵化出豎耳蝠的蛋",
       "ja": "チーキィを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Perkear Bat."
     },
@@ -1466,6 +1546,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1510,11 +1591,13 @@
     "module": "eggs",
     "name": {
       "zh": "小暮鸮蛋",
+      "zh-tw": "小暮鴞蛋",
       "ja": "ニャアホのタマゴ",
       "en": "[AI]Duskowl Egg"
     },
     "summary": {
       "zh": "可以孵化出小暮鸮的蛋",
+      "zh-tw": "可以孵化出小暮鴞的蛋",
       "ja": "ニャアホを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Duskowl."
     },
@@ -1523,6 +1606,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1567,11 +1651,13 @@
     "module": "eggs",
     "name": {
       "zh": "河狸仔蛋",
+      "zh-tw": "河狸仔蛋",
       "ja": "ビリバーのタマゴ",
       "en": "[AI]Beaverkit Egg"
     },
     "summary": {
       "zh": "可以孵化出河狸仔的蛋",
+      "zh-tw": "可以孵化出河狸仔的蛋",
       "ja": "ビリバーが孵化するタマゴ",
       "en": "[AI]An egg that can hatch into a Beaverkit."
     },
@@ -1580,6 +1666,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1624,11 +1711,13 @@
     "module": "eggs",
     "name": {
       "zh": "焰哞哞蛋",
+      "zh-tw": "焰哞哞蛋",
       "ja": "モーモのタマゴ",
       "en": "[AI]Blazemoo Egg"
     },
     "summary": {
       "zh": "可以孵化出焰哞哞的蛋",
+      "zh-tw": "可以孵化出焰哞哞的蛋",
       "ja": "モーモが孵化するタマゴ",
       "en": "[AI]An egg that can hatch into a Blazemoo."
     },
@@ -1637,6 +1726,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1681,11 +1771,13 @@
     "module": "eggs",
     "name": {
       "zh": "小芽狐蛋",
+      "zh-tw": "小芽狐蛋",
       "ja": "リーフォのタマゴ",
       "en": "[AI]Sproutfox Egg"
     },
     "summary": {
       "zh": "可以孵化出小芽狐的蛋",
+      "zh-tw": "可以孵化出小芽狐的蛋",
       "ja": "リーフォが孵化するタマゴ",
       "en": "[AI]An egg that can hatch into a Sproutfox."
     },
@@ -1694,6 +1786,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1738,11 +1831,13 @@
     "module": "eggs",
     "name": {
       "zh": "苗鸡蛋",
+      "zh-tw": "苗雞蛋",
       "ja": "キャベッコのタマゴ",
       "en": "[AI]Sproutchick Egg"
     },
     "summary": {
       "zh": "可以孵化出苗鸡的蛋",
+      "zh-tw": "可以孵化出苗雞的蛋",
       "ja": "キャベッコを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Sproutchick."
     },
@@ -1751,6 +1846,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1795,11 +1891,13 @@
     "module": "eggs",
     "name": {
       "zh": "火花雀蛋",
+      "zh-tw": "火花雀蛋",
       "ja": "ピーチィのタマゴ",
       "en": "[AI]Sparkfinch Egg"
     },
     "summary": {
       "zh": "可以孵化出火花雀的蛋",
+      "zh-tw": "可以孵化出火花雀的蛋",
       "ja": "ピーチィを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Sparkfinch."
     },
@@ -1808,6 +1906,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1852,11 +1951,13 @@
     "module": "eggs",
     "name": {
       "zh": "雾粘蛙蛋",
+      "zh-tw": "霧黏蛙蛋",
       "ja": "ドロゲコのタマゴ",
       "en": "[AI]Mistfrog Egg"
     },
     "summary": {
       "zh": "可以孵化出雾粘蛙的蛋",
+      "zh-tw": "可以孵化出霧黏蛙的蛋",
       "ja": "ドロゲコを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Mistfrog."
     },
@@ -1865,6 +1966,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1909,11 +2011,13 @@
     "module": "eggs",
     "name": {
       "zh": "冰灵仔蛋",
+      "zh-tw": "冰靈仔蛋",
       "ja": "アイシィのタマゴ",
       "en": "[AI]Frost Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出冰灵仔的蛋",
+      "zh-tw": "可以孵化出冰靈仔的蛋",
       "ja": "アイシィを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Frost Sprite."
     },
@@ -1922,6 +2026,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -1966,11 +2071,13 @@
     "module": "eggs",
     "name": {
       "zh": "风灵仔蛋",
+      "zh-tw": "風靈仔蛋",
       "ja": "ウィンディのタマゴ",
       "en": "[AI]Gale Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出风灵仔的蛋",
+      "zh-tw": "可以孵化出風靈仔的蛋",
       "ja": "ウィンディを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Gale Sprite."
     },
@@ -1979,6 +2086,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2023,11 +2131,13 @@
     "module": "eggs",
     "name": {
       "zh": "木灵仔蛋",
+      "zh-tw": "木靈仔蛋",
       "ja": "ウッディのタマゴ",
       "en": "[AI]Leaf Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出木灵仔的蛋",
+      "zh-tw": "可以孵化出木靈仔的蛋",
       "ja": "ウッディを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Leaf Sprite."
     },
@@ -2036,6 +2146,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2080,11 +2191,13 @@
     "module": "eggs",
     "name": {
       "zh": "菇噜噜蛋",
+      "zh-tw": "菇嚕嚕蛋",
       "ja": "グルルのタマゴ",
       "en": "[AI]Shroomlulu Egg"
     },
     "summary": {
       "zh": "可以孵化出菇噜噜的蛋",
+      "zh-tw": "可以孵化出菇嚕嚕的蛋",
       "ja": "グルルを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Shroomlulu."
     },
@@ -2093,6 +2206,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2137,11 +2251,13 @@
     "module": "eggs",
     "name": {
       "zh": "风灵苞蛋",
+      "zh-tw": "風靈苞蛋",
       "ja": "フーモのタマゴ",
       "en": "[AI]Gale Bud Egg"
     },
     "summary": {
       "zh": "可以孵化出风灵苞的蛋",
+      "zh-tw": "可以孵化出風靈苞的蛋",
       "ja": "フーモを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Gale Bud."
     },
@@ -2150,6 +2266,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2194,11 +2311,13 @@
     "module": "eggs",
     "name": {
       "zh": "目绒兔蛋",
+      "zh-tw": "目絨兔蛋",
       "ja": "メロウミーのタマゴ",
       "en": "[AI]Fluffeye Bunny Egg"
     },
     "summary": {
       "zh": "可以孵化出目绒兔的蛋",
+      "zh-tw": "可以孵化出目絨兔的蛋",
       "ja": "メロウミーを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Fluffeye Bunny."
     },
@@ -2207,6 +2326,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2251,11 +2371,13 @@
     "module": "eggs",
     "name": {
       "zh": "火灵仔蛋",
+      "zh-tw": "火靈仔蛋",
       "ja": "フィフィのタマゴ",
       "en": "[AI]Ember Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出火灵仔的蛋",
+      "zh-tw": "可以孵化出火靈仔的蛋",
       "ja": "フィフィを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into an Ember Sprite."
     },
@@ -2264,6 +2386,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2308,11 +2431,13 @@
     "module": "eggs",
     "name": {
       "zh": "雷灵仔蛋",
+      "zh-tw": "雷靈仔蛋",
       "ja": "サンディのタマゴ",
       "en": "[AI]Volt Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出雷灵仔的蛋",
+      "zh-tw": "可以孵化出雷靈仔的蛋",
       "ja": "サンディを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Volt Sprite."
     },
@@ -2321,6 +2446,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2365,11 +2491,13 @@
     "module": "eggs",
     "name": {
       "zh": "雷灵苞蛋",
+      "zh-tw": "雷靈苞蛋",
       "ja": "リーモのタマゴ",
       "en": "[AI]Volt Bud Egg"
     },
     "summary": {
       "zh": "可以孵化出雷灵苞的蛋",
+      "zh-tw": "可以孵化出雷靈苞的蛋",
       "ja": "リーモを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Volt Bud."
     },
@@ -2378,6 +2506,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2422,11 +2551,13 @@
     "module": "eggs",
     "name": {
       "zh": "木灵苞蛋",
+      "zh-tw": "木靈苞蛋",
       "ja": "ツーモのタマゴ",
       "en": "[AI]Leaf Bud Egg"
     },
     "summary": {
       "zh": "可以孵化出木灵苞的蛋",
+      "zh-tw": "可以孵化出木靈苞的蛋",
       "ja": "ツーモを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Leaf Bud."
     },
@@ -2435,6 +2566,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2479,11 +2611,13 @@
     "module": "eggs",
     "name": {
       "zh": "水灵仔蛋",
+      "zh-tw": "水靈仔蛋",
       "ja": "レイニィのタマゴ",
       "en": "[AI]Aqua Sprite Egg"
     },
     "summary": {
       "zh": "可以孵化出水灵仔的蛋",
+      "zh-tw": "可以孵化出水靈仔的蛋",
       "ja": "レイニィを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into an Aqua Sprite."
     },
@@ -2492,6 +2626,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2536,11 +2671,13 @@
     "module": "eggs",
     "name": {
       "zh": "加多利蛋",
+      "zh-tw": "加多利蛋",
       "ja": "ガドリのタマゴ",
       "en": "[AI]Gadori Egg"
     },
     "summary": {
       "zh": "可以孵化出加多利的蛋",
+      "zh-tw": "可以孵化出加多利的蛋",
       "ja": "ガドリを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Gadori."
     },
@@ -2549,6 +2686,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2593,11 +2731,13 @@
     "module": "eggs",
     "name": {
       "zh": "哈加蛋",
+      "zh-tw": "哈加蛋",
       "ja": "ハーチャのタマゴ",
       "en": "[AI]Haga Egg"
     },
     "summary": {
       "zh": "可以孵化出哈加的蛋",
+      "zh-tw": "可以孵化出哈加的蛋",
       "ja": "ハーチャを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Haga."
     },
@@ -2606,6 +2746,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2650,11 +2791,13 @@
     "module": "eggs",
     "name": {
       "zh": "叶冠驼蛋",
+      "zh-tw": "葉冠駝蛋",
       "ja": "カメレウスのタマゴ",
       "en": "[AI]Leafcrest Camel Egg"
     },
     "summary": {
       "zh": "可以孵化出叶冠驼的蛋",
+      "zh-tw": "可以孵化出葉冠駝的蛋",
       "ja": "カメレウスを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Leafcrest Camel."
     },
@@ -2663,6 +2806,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2707,11 +2851,13 @@
     "module": "eggs",
     "name": {
       "zh": "嘟噜蛋",
+      "zh-tw": "嘟嚕蛋",
       "ja": "ドゥルのタマゴ",
       "en": "[AI]Dulu Egg"
     },
     "summary": {
       "zh": "可以孵化出嘟噜的蛋",
+      "zh-tw": "可以孵化出嘟嚕的蛋",
       "ja": "ドゥルを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Dulu."
     },
@@ -2720,6 +2866,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2764,11 +2911,13 @@
     "module": "eggs",
     "name": {
       "zh": "驮驮龙蛋",
+      "zh-tw": "馱馱龍蛋",
       "ja": "トランゴのタマゴ",
       "en": "[AI]Packdrake Egg"
     },
     "summary": {
       "zh": "可以孵化出驮驮龙的蛋",
+      "zh-tw": "可以孵化出馱馱龍的蛋",
       "ja": "トランゴを孵化できるタマゴ",
       "en": "[AI]An egg that can hatch into a Packdrake."
     },
@@ -2777,6 +2926,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出親代所屬種類的奇波。\n誕生於星脈的純潔生命，繼承了親代奇波的力量，正等待著與彼此認可的夥伴星結。",
       "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2821,11 +2971,13 @@
     "module": "eggs",
     "name": {
       "zh": "星彩的恩赞奇波蛋",
+      "zh-tw": "星彩的恩贊奇波蛋",
       "ja": "星彩の恩恵のキボのタマゴ",
       "en": "[AI]Starlit Blessed Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出星彩奇波。",
       "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
     },
@@ -2833,6 +2985,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -2969,11 +3122,13 @@
     "module": "eggs",
     "name": {
       "zh": "星彩的丰壤奇波蛋",
+      "zh-tw": "星彩的豐穰奇波蛋",
       "ja": "星彩の豊穣キボのタマゴ",
       "en": "[AI]Starlit Verdant Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出星彩奇波。",
       "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
     },
@@ -2981,6 +3136,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3057,11 +3213,13 @@
     "module": "eggs",
     "name": {
       "zh": "星彩的恩赞奇波蛋",
+      "zh-tw": "星彩的恩贊奇波蛋",
       "ja": "星彩の恩恵のキボのタマゴ",
       "en": "[AI]Starlit Blessed Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出星彩奇波。",
       "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
     },
@@ -3069,6 +3227,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3249,11 +3408,13 @@
     "module": "eggs",
     "name": {
       "zh": "星彩的丰壤奇波蛋",
+      "zh-tw": "星彩的豐穰奇波蛋",
       "ja": "星彩の豊穣キボのタマゴ",
       "en": "[AI]Starlit Verdant Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出星彩奇波。",
       "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
     },
@@ -3261,6 +3422,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3405,11 +3567,13 @@
     "module": "eggs",
     "name": {
       "zh": "灼华之蛋",
+      "zh-tw": "灼華之蛋",
       "ja": "灼華のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Fire"
     },
     "summary": {
       "zh": "可以孵化出火属性奇波的蛋，有概率孵化出青华幼狐。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋，有概率孵化出青華幼狐。",
       "ja": "火属性のキボが孵化するタマゴ。青華の幼狐が孵化する可能性がある。",
       "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of an Azurebloom Foxkit."
     },
@@ -3418,6 +3582,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了火屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3502,11 +3667,13 @@
     "module": "eggs",
     "name": {
       "zh": "炽炎之蛋",
+      "zh-tw": "熾炎之蛋",
       "ja": "熾炎のタマゴ",
       "en": "[AI]Peculiar Qibo Egg: Fire"
     },
     "summary": {
       "zh": "可以孵化出火属性奇波的蛋，有概率孵化出炽龙仔。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋，有概率孵化出熾龍仔。",
       "ja": "火属性のキボが孵化するタマゴ。ドラフィが孵化する可能性がある。",
       "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of a Blazedrake Whelp."
     },
@@ -3515,6 +3682,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了火屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3599,11 +3767,13 @@
     "module": "eggs",
     "name": {
       "zh": "宝蓝之蛋",
+      "zh-tw": "寶藍之蛋",
       "ja": "宝藍のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Water"
     },
     "summary": {
       "zh": "可以孵化出水属性奇波的蛋，有概率孵化出宝蓝雏龙。",
+      "zh-tw": "可以孵化出水屬性奇波的蛋，有概率孵化出寶藍雛龍。",
       "ja": "水属性のキボが孵化するタマゴ。ラズリンが孵化する可能性がある。",
       "en": "[AI]An egg that can hatch into a Water-attribute Qibo. It seems to carry the aura of a Sapphire Whelp."
     },
@@ -3612,6 +3782,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了水屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3680,11 +3851,13 @@
     "module": "eggs",
     "name": {
       "zh": "绒雪之蛋",
+      "zh-tw": "絨雪之蛋",
       "ja": "綿雪のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Ice"
     },
     "summary": {
       "zh": "可以孵化出冰属性奇波的蛋，有概率孵化出雪球。",
+      "zh-tw": "可以孵化出冰屬性奇波的蛋，有概率孵化出雪球。",
       "ja": "氷属性のキボが孵化するタマゴ。スノボウが孵化する可能性がある。",
       "en": "[AI]An egg that can hatch into an Ice-attribute Qibo. It seems to carry the aura of a Snowball."
     },
@@ -3693,6 +3866,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了冰屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3749,11 +3923,13 @@
     "module": "eggs",
     "name": {
       "zh": "风翼之蛋",
+      "zh-tw": "風翼之蛋",
       "ja": "風翼のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Wind"
     },
     "summary": {
       "zh": "可以孵化出风属性奇波的蛋，有概率孵化出鹰嘴兽。",
+      "zh-tw": "可以孵化出風屬性奇波的蛋，有概率孵化出鷹嘴獸。",
       "ja": "風属性のキボが孵化するタマゴ。グリファが孵化する可能性がある。",
       "en": "[AI]An egg that can hatch into a Wind-attribute Qibo. It seems to carry the aura of an Eaglebill."
     },
@@ -3762,6 +3938,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了風屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3834,11 +4011,13 @@
     "module": "eggs",
     "name": {
       "zh": "雷光之蛋",
+      "zh-tw": "雷光之蛋",
       "ja": "雷光のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Lightning"
     },
     "summary": {
       "zh": "可以孵化出雷属性奇波的蛋，有概率孵化出导电螳。",
+      "zh-tw": "可以孵化出雷屬性奇波的蛋，有概率孵化出導電螳。",
       "ja": "雷属性のキボが孵化するタマゴ。エレキリーが孵化する可能性がある。",
       "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo. It seems to carry the aura of a Conductive Mantis."
     },
@@ -3847,6 +4026,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了雷屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -3915,11 +4095,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的灼华之蛋",
+      "zh-tw": "光滑的灼華之蛋",
       "ja": "つやめく灼華のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Fire"
     },
     "summary": {
       "zh": "可以孵化出火属性奇波的蛋，必定在六次孵化之内获得青华幼狐。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋，必定在六次孵化之內獲得青華幼狐。",
       "ja": "火属性のキボが孵化するタマゴ。6回以内の孵化で、必ず青華の幼狐を獲得できる。",
       "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of an Azurebloom Foxkit."
     },
@@ -3928,6 +4110,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了火屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4012,11 +4195,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的炽炎之蛋",
+      "zh-tw": "光滑的熾炎之蛋",
       "ja": "つやめく熾炎のタマゴ",
       "en": "[AI]Peculiar Qibo Egg: Fire"
     },
     "summary": {
       "zh": "可以孵化出火属性奇波的蛋，必定在六次孵化之内获得炽龙仔。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋，必定在六次孵化之內獲得熾龍仔。",
       "ja": "火属性のキボが孵化するタマゴ。6回以内の孵化で、必ずドラフィを獲得できる。",
       "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of a Blazedrake Whelp."
     },
@@ -4025,6 +4210,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了火屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4109,11 +4295,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的宝蓝之蛋",
+      "zh-tw": "光滑的寶藍之蛋",
       "ja": "つやめく宝藍のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Water"
     },
     "summary": {
       "zh": "可以孵化出水属性奇波的蛋，必定在六次孵化之内获得宝蓝雏龙。",
+      "zh-tw": "可以孵化出水屬性奇波的蛋，必定在六次孵化之內獲得寶藍雛龍。",
       "ja": "水属性のキボが孵化するタマゴ。6回以内の孵化で、必ずラズリンを獲得できる。",
       "en": "[AI]An egg that can hatch into a Water-attribute Qibo. It seems to carry the aura of a Sapphire Whelp."
     },
@@ -4122,6 +4310,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了水屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4190,11 +4379,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的绒雪之蛋",
+      "zh-tw": "光滑的絨雪之蛋",
       "ja": "つやめく綿雪のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Ice"
     },
     "summary": {
       "zh": "可以孵化出冰属性奇波的蛋，必定在六次孵化之内获得雪球。",
+      "zh-tw": "可以孵化出冰屬性奇波的蛋，必定在六次孵化之內獲得雪球。",
       "ja": "氷属性のキボが孵化するタマゴ。6回以内の孵化で、必ずスノボウを獲得できる。",
       "en": "[AI]An egg that can hatch into an Ice-attribute Qibo. It seems to carry the aura of a Snowball."
     },
@@ -4203,6 +4394,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了冰屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4259,11 +4451,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的风翼之蛋",
+      "zh-tw": "光滑的風翼之蛋",
       "ja": "つやめく風翼のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Wind"
     },
     "summary": {
       "zh": "可以孵化出风属性奇波的蛋，必定在六次孵化之内获得鹰嘴兽。",
+      "zh-tw": "可以孵化出風屬性奇波的蛋，必定在六次孵化之內獲得鷹嘴獸。",
       "ja": "風属性のキボが孵化するタマゴ。6回以内の孵化で、必ずグリファを獲得できる。",
       "en": "[AI]An egg that can hatch into a Wind-attribute Qibo. It seems to carry the aura of an Eaglebill."
     },
@@ -4272,6 +4466,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了風屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4344,11 +4539,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的雷光之蛋",
+      "zh-tw": "光滑的雷光之蛋",
       "ja": "つやめく雷光のタマゴ",
       "en": "[AI]Radiant Qibo Egg: Lightning"
     },
     "summary": {
       "zh": "可以孵化出雷属性奇波的蛋，必定在六次孵化之内获得导电螳。",
+      "zh-tw": "可以孵化出雷屬性奇波的蛋，必定在六次孵化之內獲得導電螳。",
       "ja": "雷属性のキボが孵化するタマゴ。6回以内の孵化で、必ずエレキリーを獲得できる。",
       "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo. It seems to carry the aura of a Conductive Mantis."
     },
@@ -4357,6 +4554,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "誕生於星脈的純潔生命，受到了雷屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4425,16 +4623,19 @@
     "module": "eggs",
     "name": {
       "zh": "曦光之蛋",
+      "zh-tw": "曦光之蛋",
       "ja": "曙光のタマゴ"
     },
     "summary": {
       "zh": "可以孵化出青华幼狐、炽龙仔、宝蓝雏龙、雪球、鹰嘴兽、导电螳的蛋。",
+      "zh-tw": "可以孵化出青華幼狐、熾龍仔、寶藍雛龍、雪球、鷹嘴獸、導電螳的蛋。",
       "ja": "青華の幼狐、ドラフィ、ラズリン、スノボウ、グリファ、エレキリーが孵化するタマゴ。"
     },
     "rarity": 4,
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出强力元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，能夠孵化出強力元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。強力な元素属性のキボが孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo with a powerful elemental attribute.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4499,11 +4700,13 @@
     "module": "eggs",
     "name": {
       "zh": "光滑的冰鳞之蛋",
+      "zh-tw": "光滑的冰鱗之蛋",
       "ja": "つやめく氷鱗のタマゴ",
       "en": "[AI]Frostscale Egg"
     },
     "summary": {
       "zh": "一颗神秘的奇波蛋，必定在六次孵化之内获得玉鳞玄龙。",
+      "zh-tw": "一顆神秘的奇波蛋，必定在六次孵化之內獲得玉鱗玄龍。",
       "ja": "謎めいたキボのタマゴ。6回以内の孵化で、必ずジェイディオンを獲得できる。",
       "en": "[AI]A Qibo egg resplendent as frozen frost; an unknown life gestates within."
     },
@@ -4512,6 +4715,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "华美如寒霜凝结的奇波蛋，未知的生命在其中孕育。",
+      "zh-tw": "華美如寒霜凝結的奇波蛋，未知的生命在其中孕育。",
       "ja": "寒霜が凝結したように華やかなキボのタマゴ。その内部で未知の生命が育まれている。",
       "en": "[AI]A Qibo egg resplendent as frozen frost; an unknown life gestates within."
     },
@@ -4596,11 +4800,13 @@
     "module": "eggs",
     "name": {
       "zh": "稀有的恩赞奇波蛋",
+      "zh-tw": "稀有的恩贊奇波蛋",
       "ja": "希少な恩恵のキボのタマゴ",
       "en": "[AI]Peculiar Blessed Qibo Egg"
     },
     "summary": {
       "zh": "可以孵化出未知奇波的蛋。",
+      "zh-tw": "可以孵化出未知奇波的蛋。",
       "ja": "未知のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an unknown Qibo."
     },
@@ -4608,6 +4814,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4788,11 +4995,13 @@
     "module": "eggs",
     "name": {
       "zh": "稀有的恩赞奇波蛋",
+      "zh-tw": "稀有的恩贊奇波蛋",
       "ja": "希少な恩恵のキボのタマゴ",
       "en": "[AI]Peculiar Blessed Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出未知奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出未知奇波。",
       "ja": "リリカが見つけたタマゴ。未知のキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into an unknown Qibo."
     },
@@ -4800,6 +5009,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -4980,11 +5190,13 @@
     "module": "eggs",
     "name": {
       "zh": "健康的恩赞奇波蛋",
+      "zh-tw": "健康的恩贊奇波蛋",
       "ja": "健康な恩恵のキボのタマゴ",
       "en": "[AI]Healthy Blessed Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出拥有更强天赋的奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出擁有更強天賦的奇波。",
       "ja": "リリカが見つけたタマゴ。より優れた才能を持つキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into a Qibo with stronger talents."
     },
@@ -4992,6 +5204,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5172,11 +5385,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·火",
+      "zh-tw": "普通奇波蛋·火",
       "ja": "普通のキボのタマゴ・火",
       "en": "[AI]Common Qibo Egg: Fire"
     },
     "summary": {
       "zh": "可以孵化出火属性奇波的蛋。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋。",
       "ja": "火属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Fire-attribute Qibo."
     },
@@ -5185,6 +5400,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出火属性的奇波。\n诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出火屬性的奇波。\n誕生於星脈的純潔生命，受到了火屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "火属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5261,11 +5477,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·水",
+      "zh-tw": "普通奇波蛋·水",
       "ja": "普通のキボのタマゴ・水",
       "en": "[AI]Common Qibo Egg: Water"
     },
     "summary": {
       "zh": "可以孵化出水属性奇波的蛋。",
+      "zh-tw": "可以孵化出水屬性奇波的蛋。",
       "ja": "水属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Water-attribute Qibo."
     },
@@ -5274,6 +5492,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出水属性的奇波。\n诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出水屬性的奇波。\n誕生於星脈的純潔生命，受到了水屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "水属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5330,11 +5549,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·冰",
+      "zh-tw": "普通奇波蛋·冰",
       "ja": "普通のキボのタマゴ・氷",
       "en": "[AI]Common Qibo Egg: Ice"
     },
     "summary": {
       "zh": "可以孵化出冰属性奇波的蛋。",
+      "zh-tw": "可以孵化出冰屬性奇波的蛋。",
       "ja": "氷属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an Ice-attribute Qibo."
     },
@@ -5343,6 +5564,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出冰属性的奇波。\n诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出冰屬性的奇波。\n誕生於星脈的純潔生命，受到了冰屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "氷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5391,11 +5613,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·风",
+      "zh-tw": "普通奇波蛋·風",
       "ja": "普通のキボのタマゴ・風",
       "en": "[AI]Common Qibo Egg: Wind"
     },
     "summary": {
       "zh": "可以孵化出风属性奇波的蛋。",
+      "zh-tw": "可以孵化出風屬性奇波的蛋。",
       "ja": "風属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Wind-attribute Qibo."
     },
@@ -5404,6 +5628,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出风属性的奇波。\n诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出風屬性的奇波。\n誕生於星脈的純潔生命，受到了風屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "風属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5476,11 +5701,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·木",
+      "zh-tw": "普通奇波蛋·木",
       "ja": "普通のキボのタマゴ・木",
       "en": "[AI]Common Qibo Egg: Wood"
     },
     "summary": {
       "zh": "可以孵化出木属性奇波的蛋。",
+      "zh-tw": "可以孵化出木屬性奇波的蛋。",
       "ja": "木属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Wood-attribute Qibo."
     },
@@ -5489,6 +5716,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出木属性的奇波。\n诞生于星脉的纯洁生命，受到了木属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出木屬性的奇波。\n誕生於星脈的純潔生命，受到了木屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "木属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、木属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Wood-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wood attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5557,11 +5785,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·地",
+      "zh-tw": "普通奇波蛋·地",
       "ja": "普通のキボのタマゴ・地",
       "en": "[AI]Common Qibo Egg: Earth"
     },
     "summary": {
       "zh": "可以孵化出地属性奇波的蛋。",
+      "zh-tw": "可以孵化出地屬性奇波的蛋。",
       "ja": "地属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an Earth-attribute Qibo."
     },
@@ -5570,6 +5800,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出地属性的奇波。\n诞生于星脉的纯洁生命，受到了地属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出地屬性的奇波。\n誕生於星脈的純潔生命，受到了地屬性的眷顧，正等待著與彼此認可的伙伴星結。",
       "ja": "地属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、地属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into an Earth-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Earth attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5642,11 +5873,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·雷",
+      "zh-tw": "普通奇波蛋·雷",
       "ja": "普通のキボのタマゴ・雷",
       "en": "[AI]Common Qibo Egg: Lightning"
     },
     "summary": {
       "zh": "可以孵化出雷属性奇波的蛋。",
+      "zh-tw": "可以孵化出雷屬性奇波的蛋。",
       "ja": "雷属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo."
     },
@@ -5655,6 +5888,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出雷属性的奇波。\n诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出雷屬性的奇波。\n誕生於星脈的純潔生命，受到了雷屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "雷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5719,11 +5953,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·光",
+      "zh-tw": "普通奇波蛋·光",
       "ja": "普通のキボのタマゴ・光",
       "en": "[AI]Common Qibo Egg: Light"
     },
     "summary": {
       "zh": "可以孵化出光属性奇波的蛋。",
+      "zh-tw": "可以孵化出光屬性奇波的蛋。",
       "ja": "光属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Light-attribute Qibo."
     },
@@ -5732,6 +5968,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出光属性的奇波。\n诞生于星脉的纯洁生命，受到了光属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出光屬性的奇波。\n誕生於星脈的純潔生命，受到了光屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "光属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、光属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Light-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Light attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5792,11 +6029,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·暗",
+      "zh-tw": "普通奇波蛋·暗",
       "ja": "普通のキボのタマゴ・闇",
       "en": "[AI]Common Qibo Egg: Dark"
     },
     "summary": {
       "zh": "可以孵化出暗属性奇波的蛋。",
+      "zh-tw": "可以孵化出暗屬性奇波的蛋。",
       "ja": "闇属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Dark-attribute Qibo."
     },
@@ -5805,6 +6044,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出暗属性的奇波。\n诞生于星脉的纯洁生命，受到了暗属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出暗屬性的奇波。\n誕生於星脈的純潔生命，受到了暗屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "闇属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、闇属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Dark-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Dark attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -5869,11 +6109,13 @@
     "module": "eggs",
     "name": {
       "zh": "稀有的丰壤奇波蛋",
+      "zh-tw": "稀有的豐壤奇波蛋",
       "ja": "希少な豊穣キボのタマゴ",
       "en": "[AI]Peculiar Verdant Qibo Egg"
     },
     "summary": {
       "zh": "可以孵化出未知奇波的蛋。",
+      "zh-tw": "可以孵化出未知奇波的蛋。",
       "ja": "未知のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an unknown Qibo."
     },
@@ -5881,6 +6123,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6025,11 +6268,13 @@
     "module": "eggs",
     "name": {
       "zh": "稀有的丰壤奇波蛋",
+      "zh-tw": "稀有的豐壤奇波蛋",
       "ja": "希少な豊穣キボのタマゴ",
       "en": "[AI]Peculiar Verdant Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出未知奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出未知奇波。",
       "ja": "リリカが見つけたタマゴ。未知のキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into an unknown Qibo."
     },
@@ -6037,6 +6282,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6181,11 +6427,13 @@
     "module": "eggs",
     "name": {
       "zh": "健康的丰壤奇波蛋",
+      "zh-tw": "健康的豐穰奇波蛋",
       "ja": "健康な豊穣キボのタマゴ",
       "en": "[AI]Healthy Verdant Qibo Egg"
     },
     "summary": {
       "zh": "栗栗花找到的蛋，能够孵化出拥有更强天赋的奇波。",
+      "zh-tw": "栗栗花找到的蛋，能夠孵化出擁有更強天賦的奇波。",
       "ja": "リリカが見つけたタマゴ。より優れた才能を持つキボが孵化する。",
       "en": "[AI]An egg found by Lilihua that can hatch into a Qibo with stronger talents."
     },
@@ -6193,6 +6441,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6337,11 +6586,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·火",
+      "zh-tw": "普通奇波蛋·火",
       "ja": "普通のキボのタマゴ・火",
       "en": "[AI]Common Qibo Egg: Fire"
     },
     "summary": {
       "zh": "可以孵化出火属性奇波的蛋。",
+      "zh-tw": "可以孵化出火屬性奇波的蛋。",
       "ja": "火属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Fire-attribute Qibo."
     },
@@ -6350,6 +6601,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出火属性的奇波。\n诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出火屬性的奇波。\n誕生於星脈的純潔生命，受到了火屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "火属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6410,11 +6662,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·水",
+      "zh-tw": "普通奇波蛋·水",
       "ja": "普通のキボのタマゴ・水",
       "en": "[AI]Common Qibo Egg: Water"
     },
     "summary": {
       "zh": "可以孵化出水属性奇波的蛋。",
+      "zh-tw": "可以孵化出水屬性奇波的蛋。",
       "ja": "水属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Water-attribute Qibo."
     },
@@ -6423,6 +6677,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出水属性的奇波。\n诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出水屬性的奇波。\n誕生於星脈的純潔生命，受到了水屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "水属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6475,11 +6730,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·冰",
+      "zh-tw": "普通奇波蛋·冰",
       "ja": "普通のキボのタマゴ・氷",
       "en": "[AI]Common Qibo Egg: Ice"
     },
     "summary": {
       "zh": "可以孵化出冰属性奇波的蛋。",
+      "zh-tw": "可以孵化出冰屬性奇波的蛋。",
       "ja": "氷属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an Ice-attribute Qibo."
     },
@@ -6488,6 +6745,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出冰属性的奇波。\n诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出冰屬性的奇波。\n誕生於星脈的純潔生命，受到了冰屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "氷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6536,11 +6794,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·风",
+      "zh-tw": "普通奇波蛋·風",
       "ja": "普通のキボのタマゴ・風",
       "en": "[AI]Common Qibo Egg: Wind"
     },
     "summary": {
       "zh": "可以孵化出风属性奇波的蛋。",
+      "zh-tw": "可以孵化出風屬性奇波的蛋。",
       "ja": "風属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Wind-attribute Qibo."
     },
@@ -6549,6 +6809,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出风属性的奇波。\n诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出風屬性的奇波。\n誕生於星脈的純潔生命，受到了風屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "風属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6609,11 +6870,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·木",
+      "zh-tw": "普通奇波蛋·木",
       "ja": "普通のキボのタマゴ・木",
       "en": "[AI]Common Qibo Egg: Wood"
     },
     "summary": {
       "zh": "可以孵化出木属性奇波的蛋。",
+      "zh-tw": "可以孵化出木屬性奇波的蛋。",
       "ja": "木属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Wood-attribute Qibo."
     },
@@ -6622,6 +6885,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出木属性的奇波。\n诞生于星脉的纯洁生命，受到了木属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出木屬性的奇波。\n誕生於星脈的純潔生命，受到了木屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "木属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、木属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Wood-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wood attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6678,11 +6942,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·地",
+      "zh-tw": "普通奇波蛋·地",
       "ja": "普通のキボのタマゴ・地",
       "en": "[AI]Common Qibo Egg: Earth"
     },
     "summary": {
       "zh": "可以孵化出地属性奇波的蛋。",
+      "zh-tw": "可以孵化出地屬性奇波的蛋。",
       "ja": "地属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an Earth-attribute Qibo."
     },
@@ -6691,6 +6957,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出地属性的奇波。\n诞生于星脉的纯洁生命，受到了地属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出地屬性的奇波。\n誕生於星脈的純潔生命，受到了地屬性的眷顧，正等待著與彼此認可的伙伴星結。",
       "ja": "地属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、地属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into an Earth-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Earth attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6763,11 +7030,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·雷",
+      "zh-tw": "普通奇波蛋·雷",
       "ja": "普通のキボのタマゴ・雷",
       "en": "[AI]Common Qibo Egg: Lightning"
     },
     "summary": {
       "zh": "可以孵化出雷属性奇波的蛋。",
+      "zh-tw": "可以孵化出雷屬性奇波的蛋。",
       "ja": "雷属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo."
     },
@@ -6776,6 +7045,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出雷属性的奇波。\n诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出雷屬性的奇波。\n誕生於星脈的純潔生命，受到了雷屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "雷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6832,11 +7102,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·光",
+      "zh-tw": "普通奇波蛋·光",
       "ja": "普通のキボのタマゴ・光",
       "en": "[AI]Common Qibo Egg: Light"
     },
     "summary": {
       "zh": "可以孵化出光属性奇波的蛋。",
+      "zh-tw": "可以孵化出光屬性奇波的蛋。",
       "ja": "光属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Light-attribute Qibo."
     },
@@ -6845,6 +7117,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出光属性的奇波。\n诞生于星脉的纯洁生命，受到了光属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出光屬性的奇波。\n誕生於星脈的純潔生命，受到了光屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "光属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、光属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Light-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Light attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6897,11 +7170,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通奇波蛋·暗",
+      "zh-tw": "普通奇波蛋·暗",
       "ja": "普通のキボのタマゴ・闇",
       "en": "[AI]Common Qibo Egg: Dark"
     },
     "summary": {
       "zh": "可以孵化出暗属性奇波的蛋。",
+      "zh-tw": "可以孵化出暗屬性奇波的蛋。",
       "ja": "闇属性のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into a Dark-attribute Qibo."
     },
@@ -6910,6 +7185,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗普通的奇波蛋，可孵化出暗属性的奇波。\n诞生于星脉的纯洁生命，受到了暗属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆普通的奇波蛋，可孵化出暗屬性的奇波。\n誕生於星脈的純潔生命，受到了暗屬性的眷顧，正等待著與彼此認可的夥伴星結。",
       "ja": "闇属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、闇属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A common Qibo egg that can hatch into a Dark-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Dark attribute, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -6974,11 +7250,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通的恩赞奇波蛋",
+      "zh-tw": "普通的恩贊奇波蛋",
       "ja": "普通の恩恵のキボのタマゴ",
       "en": "[AI]Common Blessed Qibo Egg"
     },
     "summary": {
       "zh": "可以孵化出未知奇波的蛋。",
+      "zh-tw": "可以孵化出未知奇波的蛋。",
       "ja": "未知のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an unknown Qibo."
     },
@@ -6986,6 +7264,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
@@ -7122,11 +7401,13 @@
     "module": "eggs",
     "name": {
       "zh": "普通的丰壤奇波蛋",
+      "zh-tw": "普通的豐壤奇波蛋",
       "ja": "普通の豊穣のキボのタマゴ",
       "en": "[AI]Common Verdant Qibo Egg"
     },
     "summary": {
       "zh": "可以孵化出未知奇波的蛋。",
+      "zh-tw": "可以孵化出未知奇波的蛋。",
       "ja": "未知のキボが孵化するタマゴ。",
       "en": "[AI]An egg that can hatch into an unknown Qibo."
     },
@@ -7134,6 +7415,7 @@
     "hatchSeconds": 18000,
     "specialDesc": {
       "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "zh-tw": "一顆神秘的奇波蛋，可孵化出所在地區隨機元素屬性的奇波。\n誕生於星脈的純潔生命，攜帶著未知的自然力量，正等待著與彼此認可的夥伴星結。",
       "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
       "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
     },
