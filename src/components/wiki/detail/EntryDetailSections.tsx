@@ -313,13 +313,11 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
   const obtainEntries = (() => {
     if (!entry.obtainWay) return []
     const lines = resolveLocalizedText(entry.obtainWay, locale).split('\n')
-    const zhLines = entry.obtainWay.zh ? entry.obtainWay.zh.split('\n') : []
-    const canAlignZh = zhLines.length === lines.length
     const result: Array<{ key: string; text: string; route?: string }> = []
     for (let idx = 0; idx < lines.length; idx++) {
       const text = lines[idx].trim()
       if (!text) continue
-      const route = resolveObtainWayRoute(text, canAlignZh ? zhLines[idx] : undefined)
+      const route = resolveObtainWayRoute(text, locale)
       if (route) {
         const slug = route.split('#')[0].replace(/^dungeons\//, '')
         if (dropDungeonSlugs.has(slug)) continue

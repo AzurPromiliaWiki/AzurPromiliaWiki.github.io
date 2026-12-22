@@ -370,6 +370,7 @@ export function buildDetailConfig(
                   <img
                     src={entry.laborRoleIcons[role]}
                     alt=""
+                    loading="lazy"
                     style={{ width: 13, height: 13, objectFit: 'contain' }}
                   />
                 )}

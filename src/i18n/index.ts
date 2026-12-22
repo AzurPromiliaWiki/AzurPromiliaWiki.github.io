@@ -3,6 +3,7 @@ import { en } from './messages/en'
 import { ja } from './messages/ja'
 import { zhTw } from './messages/zh-tw'
 import { zh, type TranslationSchema } from './messages/zh'
+import { getStringFromTable } from './stringTable'
 
 export const MESSAGES: Record<Locale, TranslationSchema> = {
   zh,
@@ -13,20 +14,26 @@ export const MESSAGES: Record<Locale, TranslationSchema> = {
 
 /**
  * Multilingual text field used by Wiki content entries.
- * Returns only the exact active locale without cross-locale fallback.
+ * At build/dev time, the Vite string-table plugin replaces each object with a 1-based stringId
+ * resolved against the active locale's string table (`0` represents empty text).
  */
-export type LocalizedText = Partial<Record<Locale, string>> & {
-  zh?: string
-  'zh-tw'?: string
-  ja?: string
-  en?: string
-}
+export type LocalizedText =
+  | number
+  | (Partial<Record<Locale, string>> & {
+      zh?: string
+      'zh-tw'?: string
+      ja?: string
+      en?: string
+    })
 
 export function resolveLocalizedText(
   text: LocalizedText | undefined,
   locale: Locale = DEFAULT_LOCALE,
 ): string {
   if (!text) return ''
+  if (typeof text === 'number') {
+    return getStringFromTable(text, locale)
+  }
   const value = text[locale]
   return value && value.trim().length > 0 ? value : ''
 }

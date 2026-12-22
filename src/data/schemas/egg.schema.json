@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/egg.schema.json",
+  "title": "EggEntry",
+  "description": "Schema for a Kibo egg Wiki entry aligned with pet_egg tables.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "$defs": {
+    "KiboEggProbEntry": {
+      "type": "object",
+      "properties": {
+        "tier": { "type": "integer" },
+        "weight": { "type": "number" }
+      },
+      "required": ["tier", "weight"],
+      "additionalProperties": false
+    },
+    "EggHatchPoolEntry": {
+      "type": "object",
+      "properties": {
+        "kiboId": { "type": "string", "minLength": 1 },
+        "weight": { "type": "number" }
+      },
+      "required": ["kiboId", "weight"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "module": { "const": "eggs" },
+    "rarity": { "$ref": "./common.schema.json#/$defs/Rarity" },
+    "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
+    "hatchSeconds": { "type": "integer", "minimum": 0 },
+    "specialDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "probWeights": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/KiboEggProbEntry" }
+    },
+    "exchange": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+    },
+    "satietyScore": { "type": "number", "minimum": 0 },
+    "hatchPool": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/EggHatchPoolEntry" }
+    }
+  },
+  "required": ["hatchPool"],
+  "unevaluatedProperties": false
+}

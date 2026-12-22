@@ -49,11 +49,8 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
   const hasEggHint =
     eggIdSet.size === 0 &&
     chain.some((m) => {
-      const zh = m.howToGet?.zh ?? ''
-      const zhTw = m.howToGet?.['zh-tw'] ?? ''
-      const ja = m.howToGet?.ja ?? ''
-      const en = m.howToGet?.en ?? ''
-      return zh.includes('奇波蛋') || zhTw.includes('奇波蛋') || ja.includes('タマゴ') || /egg/i.test(en)
+      const how = resolveLocalizedText(m.howToGet, locale)
+      return how.includes('奇波蛋') || how.includes('タマゴ') || /egg/i.test(how)
     })
 
   const regionMap = new Map<string, string>()

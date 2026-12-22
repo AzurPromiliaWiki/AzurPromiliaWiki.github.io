@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-system.schema.json",
+  "title": "KiboSystemReference",
+  "description": "Schema for global Kibo system reference tables (kibo-system.json).",
+  "type": "object",
+  "properties": {
+    "favorability": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": { "type": "integer", "minimum": 0 },
+          "exp": { "type": "integer", "minimum": 0 },
+          "inheritRatio": { "type": "number", "minimum": 0 },
+          "heroBonuses": {
+            "type": "array",
+            "items": { "$ref": "./common.schema.json#/$defs/StatBonus" }
+          },
+          "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+        },
+        "required": ["level", "exp", "inheritRatio", "description"],
+        "additionalProperties": false
+      }
+    },
+    "dnaLinks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "pattern": { "type": "string" },
+          "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+        },
+        "required": ["id", "pattern", "name"],
+        "additionalProperties": false
+      }
+    },
+    "levelCurve": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": { "type": "integer", "minimum": 0 },
+          "exp": { "type": "integer", "minimum": 0 }
+        },
+        "required": ["level", "exp"],
+        "additionalProperties": false
+      }
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "grade": { "type": "string", "minLength": 1 },
+          "minScore": { "type": "number" },
+          "maxScore": { "type": "number" },
+          "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" }
+        },
+        "required": ["grade", "minScore", "maxScore"],
+        "additionalProperties": false
+      }
+    },
+    "trainCosts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "recommendCost": {
+            "type": "array",
+            "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+          },
+          "notRecommendCost": {
+            "type": "array",
+            "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+          }
+        },
+        "required": ["id"],
+        "additionalProperties": false
+      }
+    },
+    "eggSizes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+          "sizeRatio": { "type": "number" }
+        },
+        "required": ["id", "name", "sizeRatio"],
+        "additionalProperties": false
+      }
+    },
+    "catchCards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "integer" },
+          "rarityOrder": { "type": "integer" },
+          "catchModulus": { "type": "number" }
+        },
+        "required": ["type", "rarityOrder", "catchModulus"],
+        "additionalProperties": false
+      }
+    },
+    "starColors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "starcolorId": { "type": "integer" },
+          "colorRgb1": { "type": "string" },
+          "colorRgb2": { "type": "string" }
+        },
+        "required": ["id", "starcolorId"],
+        "additionalProperties": false
+      }
+    },
+    "charRewards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "characterId": { "type": "string", "minLength": 1 },
+          "characterName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+          "kiboId": { "type": "string", "minLength": 1 },
+          "unlockDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+        },
+        "required": ["characterId", "characterName"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "favorability",
+    "dnaLinks",
+    "levelCurve",
+    "grades",
+    "trainCosts",
+    "eggSizes",
+    "catchCards",
+    "starColors",
+    "charRewards"
+  ],
+  "additionalProperties": false
+}

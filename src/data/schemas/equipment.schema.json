@@ -32,9 +32,71 @@
           "items": {
             "$ref": "./common.schema.json#/$defs/ItemStack"
           }
+        },
+        "returnItems": {
+          "type": "array",
+          "items": {
+            "$ref": "./common.schema.json#/$defs/ItemStack"
+          }
         }
       },
       "required": ["level", "entries", "smeltPoint"],
+      "additionalProperties": false
+    },
+    "EquipmentSetBonus": {
+      "type": "object",
+      "properties": {
+        "pieces": { "type": "integer", "minimum": 1 },
+        "skillId": { "type": "integer" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["pieces", "skillId", "description"],
+      "additionalProperties": false
+    },
+    "EquipmentMainStat": {
+      "type": "object",
+      "properties": {
+        "mainAttrId": { "type": "integer" },
+        "attrId": { "type": "integer" },
+        "attrType": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "isRatio": { "type": "boolean" },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "level": { "type": "integer", "minimum": 0 },
+              "value": { "type": "number" }
+            },
+            "required": ["level", "value"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["mainAttrId", "attrId", "attrType", "name", "isRatio", "values"],
+      "additionalProperties": false
+    },
+    "EquipmentSkillEntryUpgrade": {
+      "type": "object",
+      "properties": {
+        "star": { "type": "integer", "minimum": 0 },
+        "skillLv": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["star", "skillLv"],
+      "additionalProperties": false
+    },
+    "EquipmentSkillEntry": {
+      "type": "object",
+      "properties": {
+        "subAttrId": { "type": "integer" },
+        "skillEntryId": { "type": "integer" },
+        "upgrades": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/EquipmentSkillEntryUpgrade" }
+        }
+      },
+      "required": ["subAttrId", "skillEntryId", "upgrades"],
       "additionalProperties": false
     }
   },
@@ -66,6 +128,10 @@
       "$ref": "./common.schema.json#/$defs/LocalizedText",
       "description": "Localized equipment set name from accessory_set."
     },
+    "setBonuses": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/EquipmentSetBonus" }
+    },
     "maxLevel": {
       "type": "integer",
       "minimum": 0,
@@ -81,9 +147,23 @@
       "minimum": 0,
       "description": "Base smelt value from accessory.smelt_point."
     },
+    "smeltReturn": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+    },
     "obtainWay": {
       "$ref": "./common.schema.json#/$defs/LocalizedText",
       "description": "Localized acquisition source description (accessory.wayDesc)."
+    },
+    "uiIconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+    "largeIconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+    "mainStats": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/EquipmentMainStat" }
+    },
+    "skillEntries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/EquipmentSkillEntry" }
     },
     "upgradeLevels": {
       "type": "array",

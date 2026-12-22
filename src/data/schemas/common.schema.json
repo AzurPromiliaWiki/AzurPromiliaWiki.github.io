@@ -6,17 +6,22 @@
   "$defs": {
     "LocaleCode": {
       "type": "string",
-      "enum": ["zh", "ja", "en"],
+      "enum": ["zh", "zh-tw", "ja", "en"],
       "description": "Supported Wiki locale code."
     },
     "LocalizedText": {
       "type": "object",
-      "description": "Multilingual text map supporting zh, ja, and en with at least one non-empty translation.",
+      "description": "Multilingual text map supporting zh, zh-tw, ja, and en with at least one non-empty translation.",
       "properties": {
         "zh": {
           "type": "string",
           "minLength": 1,
           "description": "Simplified Chinese text."
+        },
+        "zh-tw": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Traditional Chinese text."
         },
         "ja": {
           "type": "string",
@@ -30,6 +35,33 @@
         }
       },
       "minProperties": 1,
+      "additionalProperties": false
+    },
+    "OptionalLocalizedText": {
+      "type": "object",
+      "description": "Multilingual text map supporting zh, zh-tw, ja, and en (may be empty object {} when no text exists).",
+      "properties": {
+        "zh": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Simplified Chinese text."
+        },
+        "zh-tw": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Traditional Chinese text."
+        },
+        "ja": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Japanese text."
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "description": "English text."
+        }
+      },
       "additionalProperties": false
     },
     "Slug": {
@@ -168,8 +200,109 @@
     },
     "HomesteadSizeKey": {
       "type": "string",
-      "enum": ["small", "medium", "large"],
-      "description": "Kibo homestead size category mapped from client pet_home_size (1=small, 2=medium, 3=large)."
+      "enum": ["small", "medium", "large", "extraLarge"],
+      "description": "Kibo homestead size category mapped from client pet_home_size (1=small, 2=medium, 3=large, 4=extraLarge)."
+    },
+    "HomesteadSubPageKey": {
+      "type": "string",
+      "enum": ["production", "home-gathering", "world-gathering"],
+      "description": "Homestead sub-page navigation category."
+    },
+    "HomesteadBuildingTypeKey": {
+      "type": "string",
+      "enum": ["processing", "equipment", "cooking", "hatching", "homeGathering", "worldGathering"],
+      "description": "Homestead building functional type."
+    },
+    "DungeonCategoryKey": {
+      "type": "string",
+      "enum": [
+        "basicMaterial",
+        "bossChallenge",
+        "equipmentDomain",
+        "weeklyBoss",
+        "mainCommission",
+        "crisisCrusade",
+        "abyss",
+        "training",
+        "repeatEvent"
+      ],
+      "description": "Dungeon category identifier."
+    },
+    "DungeonSourceTable": {
+      "type": "string",
+      "enum": [
+        "dungeon_material",
+        "dungeon_weekly",
+        "dungeon_entrust",
+        "dungeon_crisiscrusade",
+        "abbys_level",
+        "train_task",
+        "repeat_event_level"
+      ],
+      "description": "Origin game table for a dungeon entry."
+    },
+    "GachaCategoryKey": {
+      "type": "string",
+      "enum": [
+        "limitedCharacter",
+        "limitedSoulessence",
+        "beginner",
+        "standardCharacter",
+        "standardSoulessence"
+      ],
+      "description": "Gacha banner category identifier."
+    },
+    "StatBonus": {
+      "type": "object",
+      "description": "Attribute bonus entry shared by characters, kibo, soulessences, and equipment.",
+      "properties": {
+        "attrId": { "type": "integer", "minimum": 1 },
+        "attrKey": { "type": "string", "minLength": 1 },
+        "name": { "$ref": "#/$defs/LocalizedText" },
+        "value": { "type": "number" },
+        "isRatio": { "type": "boolean" }
+      },
+      "required": ["attrId", "attrKey", "name", "value"],
+      "additionalProperties": false
+    },
+    "HomesteadMaterialOption": {
+      "type": "object",
+      "description": "Alternative material choice group for crafting/forging recipes.",
+      "properties": {
+        "groupId": { "type": "integer" },
+        "options": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ItemStack" }
+        }
+      },
+      "required": ["groupId", "options"],
+      "additionalProperties": false
+    },
+    "KiboHomesteadTalentLevel": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "description": { "$ref": "#/$defs/LocalizedText" }
+      },
+      "required": ["level", "description"],
+      "additionalProperties": false
+    },
+    "KiboHomesteadTalent": {
+      "type": "object",
+      "properties": {
+        "groupId": { "type": "integer", "minimum": 1 },
+        "name": { "$ref": "#/$defs/LocalizedText" },
+        "iconUrl": { "type": "string" },
+        "tagIconUrl": { "type": "string" },
+        "minLevel": { "type": "integer", "minimum": 1 },
+        "maxLevel": { "type": "integer", "minimum": 1 },
+        "levels": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/KiboHomesteadTalentLevel" }
+        }
+      },
+      "required": ["groupId", "name", "minLevel", "maxLevel", "levels"],
+      "additionalProperties": false
     },
     "EquipmentSlotKey": {
       "type": "string",
@@ -299,8 +432,13 @@
       "enum": [
         "characters",
         "kibo",
+        "eggs",
+        "soulessences",
         "equipment",
-        "items"
+        "items",
+        "dungeons",
+        "gacha",
+        "homestead"
       ],
       "description": "Identifier of a top-level Wiki module."
     },
@@ -333,8 +471,8 @@
           "description": "Localized display name of the entry."
         },
         "summary": {
-          "$ref": "#/$defs/LocalizedText",
-          "description": "Short localized summary shown in list cards and page headers."
+          "$ref": "#/$defs/OptionalLocalizedText",
+          "description": "Short localized summary shown in list cards and page headers (may be {} when absent)."
         },
         "tags": {
           "type": "array",

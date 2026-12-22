@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/homestead.schema.json",
+  "title": "HomesteadEntry",
+  "description": "Schema for a Homestead building or gathering site Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "$defs": {
+    "HomesteadUnlockCondition": {
+      "type": "object",
+      "properties": {
+        "conditionId": { "type": "integer" },
+        "kind": { "enum": ["playerLevel", "homeLevel", "technology", "quest", "dungeonStage", "other"] },
+        "level": { "type": "integer", "minimum": 0 },
+        "techNodeId": { "type": "integer" },
+        "techName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "questId": { "type": "integer" },
+        "questName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "dungeonId": { "type": "string", "minLength": 1 },
+        "dungeonStageId": { "type": "string", "minLength": 1 },
+        "dungeonName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "difficulty": { "type": "integer", "minimum": 0 },
+        "stars": { "type": "integer", "minimum": 0 },
+        "raw": { "type": "string" }
+      },
+      "required": ["conditionId", "kind", "raw"],
+      "additionalProperties": false
+    },
+    "HomesteadBuildLimit": {
+      "type": "object",
+      "properties": {
+        "addNum": { "type": "integer", "minimum": 0 },
+        "totalCap": { "type": "integer", "minimum": 0 },
+        "unlockCondition": { "$ref": "#/$defs/HomesteadUnlockCondition" },
+        "unlockDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["addNum", "totalCap"],
+      "additionalProperties": false
+    },
+    "HomesteadBuildingTab": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    },
+    "HomesteadBuildingCraftRecipe": {
+      "type": "object",
+      "properties": {
+        "productId": { "type": "integer" },
+        "stationIds": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "materials": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "craftSeconds": { "type": "number", "minimum": 0 },
+        "satietyScore": { "type": "number", "minimum": 0 },
+        "unlockCondition": { "$ref": "#/$defs/HomesteadUnlockCondition" }
+      },
+      "required": ["productId", "stationIds", "materials", "craftSeconds"],
+      "additionalProperties": false
+    },
+    "HomesteadForgeOutputItem": {
+      "type": "object",
+      "properties": {
+        "equipmentId": { "type": "string", "minLength": 1 },
+        "rate": { "type": "number", "minimum": 0 }
+      },
+      "required": ["equipmentId", "rate"],
+      "additionalProperties": false
+    },
+    "HomesteadRecipeOutput": {
+      "type": "object",
+      "properties": {
+        "kind": { "enum": ["item", "homestead", "building", "mountSaddle", "equipmentPool"] },
+        "id": { "type": "string", "minLength": 1 },
+        "amount": { "type": "integer", "minimum": 0 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+        "dungeonId": { "type": "string", "minLength": 1 },
+        "dungeonStageId": { "type": "string", "minLength": 1 },
+        "difficulty": { "type": "integer", "minimum": 0 },
+        "pool": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/HomesteadForgeOutputItem" }
+        }
+      },
+      "required": ["kind", "id", "amount"],
+      "additionalProperties": false
+    },
+    "HomesteadProductionRecipe": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "productIds": {
+          "type": "array",
+          "items": { "type": "integer" }
+        },
+        "qualityCount": { "type": "integer", "minimum": 0 },
+        "tabId": { "type": "integer" },
+        "output": { "$ref": "#/$defs/HomesteadRecipeOutput" },
+        "materials": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "materialSelects": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/HomesteadMaterialOption" }
+        },
+        "locateCost": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "craftSeconds": { "type": "number", "minimum": 0 },
+        "satietyScore": { "type": "number", "minimum": 0 },
+        "numberLimit": { "type": "integer", "minimum": 0 },
+        "isNeedPet": { "type": "boolean" },
+        "unlockCondition": { "$ref": "#/$defs/HomesteadUnlockCondition" }
+      },
+      "required": ["id", "output", "craftSeconds"],
+      "additionalProperties": false
+    },
+    "HomesteadGatheringDrop": {
+      "type": "object",
+      "properties": {
+        "productCollectionId": { "type": "integer" },
+        "kind": { "enum": ["item", "kiboEgg"] },
+        "id": { "type": "string", "minLength": 1 },
+        "minAmount": { "type": "integer", "minimum": 0 },
+        "maxAmount": { "type": "integer", "minimum": 0 },
+        "dropTimeSeconds": { "type": "number", "minimum": 0 },
+        "rate": { "type": "number", "minimum": 0 },
+        "dropType": { "type": "integer" },
+        "dropTypeName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "isUnlock": { "type": "boolean" }
+      },
+      "required": ["productCollectionId", "kind", "id", "minAmount", "maxAmount", "dropTimeSeconds", "rate"],
+      "additionalProperties": false
+    },
+    "HomesteadWorldBuffEffect": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "buffId": { "type": "integer" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "targetBuildingIds": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "drop": { "$ref": "#/$defs/HomesteadGatheringDrop" }
+      },
+      "required": ["id", "buffId"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "module": { "const": "homestead" },
+    "subPage": { "$ref": "./common.schema.json#/$defs/HomesteadSubPageKey" },
+    "buildingType": { "$ref": "./common.schema.json#/$defs/HomesteadBuildingTypeKey" },
+    "groupId": { "type": "integer" },
+    "productionGroupId": { "type": "integer" },
+    "level": { "type": "integer", "minimum": 0 },
+    "queueNum": { "type": "integer", "minimum": 0 },
+    "laborRoles": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/HomesteadRoleKey" }
+    },
+    "laborRoleIcons": {
+      "type": "object",
+      "additionalProperties": { "$ref": "./common.schema.json#/$defs/AssetUrl" }
+    },
+    "petSizes": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/HomesteadSizeKey" }
+    },
+    "buildExp": { "type": "integer", "minimum": 0 },
+    "prosperity": { "type": "integer", "minimum": 0 },
+    "tierCounterpartId": { "type": "string", "minLength": 1 },
+    "tierLabel": { "enum": ["basic", "advanced"] },
+    "tabs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/HomesteadBuildingTab" }
+    },
+    "buildLimits": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/HomesteadBuildLimit" }
+    },
+    "craftRecipe": { "$ref": "#/$defs/HomesteadBuildingCraftRecipe" },
+    "recipes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/HomesteadProductionRecipe" }
+    },
+    "talents": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/KiboHomesteadTalent" }
+    },
+    "gatheringLocation": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "gatheringSiteType": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "repairMaterials": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+    },
+    "gatheringDrops": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/HomesteadGatheringDrop" }
+    },
+    "worldBuffs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/HomesteadWorldBuffEffect" }
+    },
+    "targetBuildingIds": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "linkedWorldBuildingIds": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  },
+  "required": ["subPage", "buildingType", "groupId", "level", "queueNum", "laborRoles", "petSizes", "recipes"],
+  "unevaluatedProperties": false
+}

@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/generate-seo.mjs",
+    "validate:schemas": "node scripts/validate-schemas.mjs",
+    "build": "npm run validate:schemas && tsc -b && vite build && node scripts/generate-seo.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },
