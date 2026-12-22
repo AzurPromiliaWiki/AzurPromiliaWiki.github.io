@@ -25,7 +25,7 @@ import {
   matchesItemSubPage,
   type ItemSubPageKey,
 } from '@/data/itemSections'
-import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, ITEM_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { CHARACTER_BY_ID, EGG_BY_ID, EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, ITEM_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type {
@@ -366,6 +366,8 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
         'cooking',
         'equipment',
         'hatching',
+        'homeGathering',
+        'worldGathering',
       ]
       const types = new Set<HomesteadBuildingTypeKey>()
       const roles = new Set<HomesteadRoleKey>()
@@ -375,24 +377,28 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
         e.laborRoles.forEach((r) => roles.add(r))
       }
 
-      controls.push({
-        id: 'category',
-        label: t.filters.category,
-        value: categoryFilter,
-        options: buildingTypeOrder
-          .filter((bt) => types.has(bt))
-          .map((bt) => ({ value: bt, label: t.homesteadBuildingTypes[bt] })),
-        onChange: (v) => setCategoryFilter(v),
-      })
-      controls.push({
-        id: 'homesteadRole',
-        label: t.filters.homesteadRole,
-        value: homesteadFilter,
-        options: [...roles]
-          .map((r) => ({ value: r, label: t.homesteadRoles[r] }))
-          .sort((a, b) => a.label.localeCompare(b.label, locale)),
-        onChange: (v) => setHomesteadFilter(v),
-      })
+      if (types.size > 1) {
+        controls.push({
+          id: 'category',
+          label: t.filters.category,
+          value: categoryFilter,
+          options: buildingTypeOrder
+            .filter((bt) => types.has(bt))
+            .map((bt) => ({ value: bt, label: t.homesteadBuildingTypes[bt] })),
+          onChange: (v) => setCategoryFilter(v),
+        })
+      }
+      if (roles.size > 1) {
+        controls.push({
+          id: 'homesteadRole',
+          label: t.filters.homesteadRole,
+          value: homesteadFilter,
+          options: [...roles]
+            .map((r) => ({ value: r, label: t.homesteadRoles[r] }))
+            .sort((a, b) => a.label.localeCompare(b.label, locale)),
+          onChange: (v) => setHomesteadFilter(v),
+        })
+      }
     }
 
     return controls
@@ -480,7 +486,37 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
         if (!matched && entry.module === 'homestead') {
           if (t.homesteadBuildingTypes[entry.buildingType].toLowerCase().includes(trimmed)) {
             matched = true
+          } else if (
+            entry.gatheringLocation &&
+            resolveLocalizedText(entry.gatheringLocation, locale).toLowerCase().includes(trimmed)
+          ) {
+            matched = true
+          } else if (
+            entry.gatheringSiteType &&
+            resolveLocalizedText(entry.gatheringSiteType, locale).toLowerCase().includes(trimmed)
+          ) {
+            matched = true
           } else if (entry.laborRoles.some((r) => t.homesteadRoles[r].toLowerCase().includes(trimmed))) {
+            matched = true
+          } else if (
+            entry.gatheringDrops?.some((d) => {
+              const target = d.kind === 'kiboEgg' ? EGG_BY_ID.get(d.id) : ITEM_BY_ID.get(d.id)
+              return target ? resolveLocalizedText(target.name, locale).toLowerCase().includes(trimmed) : false
+            })
+          ) {
+            matched = true
+          } else if (
+            entry.worldBuffs?.some((b) => {
+              if (b.description && resolveLocalizedText(b.description, locale).toLowerCase().includes(trimmed)) {
+                return true
+              }
+              if (b.drop) {
+                const target = b.drop.kind === 'kiboEgg' ? EGG_BY_ID.get(b.drop.id) : ITEM_BY_ID.get(b.drop.id)
+                return target ? resolveLocalizedText(target.name, locale).toLowerCase().includes(trimmed) : false
+              }
+              return false
+            })
+          ) {
             matched = true
           } else {
             matched = entry.recipes.some((recipe) => {
@@ -491,6 +527,22 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
               if (recipe.output.kind === 'homestead') {
                 const bld = HOMESTEAD_BY_ID.get(recipe.output.id)
                 return bld ? resolveLocalizedText(bld.name, locale).toLowerCase().includes(trimmed) : false
+              }
+              if (recipe.output.kind === 'equipmentPool') {
+                if (
+                  recipe.output.name &&
+                  resolveLocalizedText(recipe.output.name, locale).toLowerCase().includes(trimmed)
+                ) {
+                  return true
+                }
+                return (
+                  recipe.output.pool?.some((poolItem) => {
+                    const equip = EQUIPMENT_BY_ID.get(poolItem.equipmentId)
+                    return equip
+                      ? resolveLocalizedText(equip.name, locale).toLowerCase().includes(trimmed)
+                      : false
+                  }) ?? false
+                )
               }
               return recipe.output.name
                 ? resolveLocalizedText(recipe.output.name, locale).toLowerCase().includes(trimmed)

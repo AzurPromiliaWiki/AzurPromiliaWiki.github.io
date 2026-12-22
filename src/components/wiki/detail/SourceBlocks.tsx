@@ -1,10 +1,11 @@
 import { Divider } from 'material/react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
-import { resolveLocalizedText } from '@/i18n'
+import { resolveLocalizedText, type LocalizedText } from '@/i18n'
 import type { AnyWikiEntry, DungeonDrop, ItemCount } from '@/types/wiki'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
+import { resolveHomesteadObtainWayIds } from './obtainWayLinks'
 import {
   DROP_SOURCES_BY_REF,
   GACHA_SOURCES_BY_TARGET,
@@ -74,12 +75,13 @@ export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
 
 interface DropSourcesListProps {
   refId: string
+  homesteadIds?: string[]
 }
 
-export function DropSourcesList({ refId }: DropSourcesListProps) {
+export function DropSourcesList({ refId, homesteadIds = [] }: DropSourcesListProps) {
   const { t } = useI18n()
-  const sources = DROP_SOURCES_BY_REF.get(refId)
-  if (!sources || sources.length === 0) return null
+  const sources = DROP_SOURCES_BY_REF.get(refId) ?? []
+  if (sources.length === 0 && homesteadIds.length === 0) return null
 
   const kindLabel = (kind: DropSourceKind) => {
     switch (kind) {
@@ -110,26 +112,42 @@ export function DropSourcesList({ refId }: DropSourcesListProps) {
           />
         )
       })}
+      {homesteadIds.map((homesteadId) => (
+        <EntityLink
+          key={homesteadId}
+          kind="homestead"
+          id={homesteadId}
+          suffix={t.detail.homesteadCraftSource}
+        />
+      ))}
     </div>
   )
 }
 
 interface DropSourcesBlockProps {
   refId: string
+  obtainWay?: LocalizedText
 }
 
-export function DropSourcesBlock({ refId }: DropSourcesBlockProps) {
+export function DropSourcesBlock({ refId, obtainWay }: DropSourcesBlockProps) {
   const { t } = useI18n()
-  const sources = DROP_SOURCES_BY_REF.get(refId)
-  if (!sources || sources.length === 0) return null
+  const sources = DROP_SOURCES_BY_REF.get(refId) ?? []
+  const homesteadIds = resolveHomesteadObtainWayIds(obtainWay)
+  if (sources.length === 0 && homesteadIds.length === 0) return null
+
+  const hasHomestead = homesteadIds.length > 0
 
   return (
     <div className="surface-sub stack-sm">
       <div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>{t.detail.dropSources}</div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.dropSourcesHint}</div>
+        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>
+          {hasHomestead ? t.detail.obtainWay : t.detail.dropSources}
+        </div>
+        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
+          {hasHomestead ? t.detail.dropAndCraftSourcesHint : t.detail.dropSourcesHint}
+        </div>
       </div>
-      <DropSourcesList refId={refId} />
+      <DropSourcesList refId={refId} homesteadIds={homesteadIds} />
     </div>
   )
 }

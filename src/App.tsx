@@ -8,6 +8,8 @@ import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
 import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
 import { DungeonsHubPage } from '@/pages/DungeonsHubPage'
+import { EquipmentPerkDetailPage } from '@/pages/EquipmentPerkDetailPage'
+import { EquipmentPerksPage } from '@/pages/EquipmentPerksPage'
 import { HomePage } from '@/pages/HomePage'
 import { HomesteadHubPage } from '@/pages/HomesteadHubPage'
 import { ItemsHubPage } from '@/pages/ItemsHubPage'
@@ -77,6 +79,12 @@ export function App() {
                         element={<ModuleListPage module="homestead" homesteadSubPage={section.key} />}
                       />
                     ))}
+                  </>
+                ) : mod.key === 'equipment' ? (
+                  <>
+                    <Route index element={<ModuleListPage module="equipment" />} />
+                    <Route path="perks" element={<EquipmentPerksPage />} />
+                    <Route path="perks/:perkId" element={<EquipmentPerkDetailPage />} />
                   </>
                 ) : (
                   <Route index element={<ModuleListPage module={mod.key} />} />

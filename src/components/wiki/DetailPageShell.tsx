@@ -9,7 +9,8 @@ import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
-import { GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
+import { DropSourcesBlock, GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
+import { EquipmentOverviewBlocks } from './EquipmentDetailSections'
 import { GachaOverviewTab } from './GachaDetailSections'
 import { HomesteadOverviewBlocks } from './HomesteadDetailSections'
 import { ModuleIcon } from './ModuleIcon'
@@ -67,7 +68,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const activePortraitUrl =
     characterPortraits[portraitIdx]?.iconUrl ??
     kiboPortraits[portraitIdx]?.iconUrl ??
-    entry.iconUrl
+    (entry.module === 'equipment' ? (entry.largeIconUrl ?? entry.iconUrl) : entry.iconUrl)
   const isCharacter = entry.module === 'characters'
   const isSoulessence = entry.module === 'soulessences'
   const isGacha = entry.module === 'gacha'
@@ -141,6 +142,10 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
       </div>
 
       {(isCharacter || isSoulessence) && <GachaSourcesBlock targetId={entry.id} />}
+
+      {entry.module === 'equipment' && <EquipmentOverviewBlocks entry={entry} />}
+
+      {entry.module === 'equipment' && <DropSourcesBlock refId={entry.id} obtainWay={entry.obtainWay} />}
 
       {(entry.module === 'soulessences' || entry.module === 'kibo' || entry.module === 'equipment') && (
         <RecommendedCharactersSection entry={entry} />

@@ -9,8 +9,17 @@ import { CharacterProfileBondTab } from '@/components/wiki/character-detail/Char
 import { CharacterResonanceTab } from '@/components/wiki/character-detail/CharacterResonanceTab'
 import { CharacterSkillsTab } from '@/components/wiki/character-detail/CharacterSkillsTab'
 import { EggHatchTab } from '@/components/wiki/EggDetailSections'
+import {
+  EquipmentForgeTab,
+  EquipmentProgressionTab,
+  HomesteadForgeRecipesTab,
+} from '@/components/wiki/EquipmentDetailSections'
 import { GachaPoolTab, GachaRewardsTab } from '@/components/wiki/GachaDetailSections'
-import { HomesteadRecipesTab, HomesteadWorkersTab } from '@/components/wiki/HomesteadDetailSections'
+import {
+  HomesteadGatheringDropsTab,
+  HomesteadRecipesTab,
+  HomesteadWorkersTab,
+} from '@/components/wiki/HomesteadDetailSections'
 import { KiboAppearanceTab } from '@/components/wiki/kibo-detail/KiboAppearanceTab'
 import { KiboCodexTab } from '@/components/wiki/kibo-detail/KiboCodexTab'
 import { KiboDnaStarsoulTab } from '@/components/wiki/kibo-detail/KiboDnaStarsoulTab'
@@ -25,8 +34,9 @@ import {
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { formatDuration } from '@/components/wiki/kibo-detail/shared'
 import { ElementBadge, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
+import { EQUIPMENT_SYSTEM } from '@/data'
 import { KIBO_BY_ID } from '@/data/indexes'
-import { DungeonStagesSection, EquipmentProgressionSection, ItemLoreSection } from './EntryDetailSections'
+import { DungeonStagesSection, ItemLoreSection } from './EntryDetailSections'
 import { resolveSoulessenceObtainWayLink } from './obtainWayLinks'
 
 export interface InfoboxRow {
@@ -219,7 +229,10 @@ export function buildDetailConfig(
     if (entry.setName) infoboxRows.push({ label: t.detail.set, value: resolveLocalizedText(entry.setName, locale) })
     if (entry.maxLevel !== undefined) infoboxRows.push({ label: t.detail.maxLevel, value: <span className="mono">+{entry.maxLevel}</span> })
     if (entry.smeltPoint !== undefined) infoboxRows.push({ label: t.detail.smeltPoint, value: <span className="mono">{entry.smeltPoint}</span> })
-    tabs.push({ key: 'progression', label: t.detail.progressionTab, content: <EquipmentProgressionSection entry={entry} /> })
+    tabs.push({ key: 'progression', label: t.detail.equipmentUpgradeTab, content: <EquipmentProgressionTab entry={entry} /> })
+    if (EQUIPMENT_SYSTEM.forgeRecipes.some((r) => r.outputs.some((o) => o.equipmentId === entry.id))) {
+      tabs.push({ key: 'forge', label: t.detail.equipmentForgeTab, content: <EquipmentForgeTab entry={entry} /> })
+    }
   } else if (entry.module === 'items') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.category) infoboxRows.push({ label: t.detail.category, value: <TagPill label={t.itemCategories[entry.category]} tone="accent" /> })
@@ -294,6 +307,30 @@ export function buildDetailConfig(
       label: t.detail.homesteadBuildingType,
       value: <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />,
     })
+    if (entry.gatheringLocation) {
+      infoboxRows.push({
+        label: t.detail.homesteadGatheringLocation,
+        value: resolveLocalizedText(entry.gatheringLocation, locale),
+      })
+    }
+    if (entry.gatheringSiteType) {
+      infoboxRows.push({
+        label: t.detail.homesteadGatheringSiteType,
+        value: <TagPill label={resolveLocalizedText(entry.gatheringSiteType, locale)} />,
+      })
+    }
+    if (entry.targetBuildingIds?.length) {
+      infoboxRows.push({
+        label: t.detail.homesteadTargetBuilding,
+        value: (
+          <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>
+            {entry.targetBuildingIds.map((tid) => (
+              <EntityLink key={tid} kind="homestead" id={tid} compact />
+            ))}
+          </div>
+        ),
+      })
+    }
     if (entry.tierLabel) {
       infoboxRows.push({
         label: t.detail.homesteadTier,
@@ -358,6 +395,7 @@ export function buildDetailConfig(
         value: <span className="mono">{entry.buildExp.toLocaleString()}</span>,
       })
     }
+    const forgeRecipeCount = EQUIPMENT_SYSTEM.forgeRecipes.filter((r) => r.buildingId === entry.id).length
     if (entry.recipes.length > 0) {
       infoboxRows.push({
         label: t.detail.homesteadRecipeTotal,
@@ -368,8 +406,35 @@ export function buildDetailConfig(
         label: t.detail.homesteadRecipesTab,
         content: <HomesteadRecipesTab entry={entry} />,
       })
+    } else if (forgeRecipeCount > 0) {
+      infoboxRows.push({
+        label: t.detail.homesteadRecipeTotal,
+        value: <span className="mono">{forgeRecipeCount}</span>,
+      })
+      tabs.push({
+        key: 'recipes',
+        label: t.detail.homesteadRecipesTab,
+        content: <HomesteadForgeRecipesTab buildingId={entry.id} />,
+      })
     }
-    if (entry.laborRoles.length > 0) {
+    if (entry.gatheringDrops?.length) {
+      infoboxRows.push({
+        label: t.detail.homesteadGatheringDropTotal,
+        value: <span className="mono">{entry.gatheringDrops.length}</span>,
+      })
+      tabs.push({
+        key: 'drops',
+        label: t.detail.homesteadGatheringDropsTab,
+        content: <HomesteadGatheringDropsTab entry={entry} />,
+      })
+    }
+    if (entry.linkedWorldBuildingIds?.length) {
+      infoboxRows.push({
+        label: t.detail.homesteadLinkedWorldBuildings,
+        value: <span className="mono">{entry.linkedWorldBuildingIds.length}</span>,
+      })
+    }
+    if (entry.laborRoles.length > 0 && entry.buildingType !== 'worldGathering') {
       tabs.push({
         key: 'workers',
         label: t.detail.homesteadWorkersTab,
