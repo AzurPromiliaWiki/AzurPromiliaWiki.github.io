@@ -10,8 +10,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 10
         },
@@ -20,8 +20,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 2
         },
@@ -30,8 +30,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 40
         },
@@ -40,16 +40,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 5
         }
       ],
       "description": {
         "zh": "继承携带者 9% 属性",
-        "ja": "同行者のステータスを9%継承",
-        "en": "[AI]Inherits 9% of its carrier's stats"
+        "zh-tw": "繼承攜帶者9% 屬性",
+        "ja": "同行者のステータスを9%継承"
       }
     },
     {
@@ -62,8 +62,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 20
         },
@@ -72,8 +72,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 4
         },
@@ -82,8 +82,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 80
         },
@@ -92,16 +92,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 10
         }
       ],
       "description": {
         "zh": "继承携带者 10% 属性",
-        "ja": "同行者のステータスを10%継承",
-        "en": "[AI]Inherits 10% of its carrier's stats"
+        "zh-tw": "繼承攜帶者10% 屬性",
+        "ja": "同行者のステータスを10%継承"
       }
     },
     {
@@ -114,8 +114,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 30
         },
@@ -124,8 +124,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 6
         },
@@ -134,8 +134,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 120
         },
@@ -144,16 +144,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 15
         }
       ],
       "description": {
         "zh": "继承携带者 11% 属性",
-        "ja": "同行者のステータスを11%継承",
-        "en": "[AI]Inherits 11% of its carrier's stats"
+        "zh-tw": "繼承攜帶者11% 屬性",
+        "ja": "同行者のステータスを11%継承"
       }
     },
     {
@@ -166,8 +166,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 40
         },
@@ -176,8 +176,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 8
         },
@@ -186,8 +186,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 160
         },
@@ -196,16 +196,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 20
         }
       ],
       "description": {
         "zh": "继承携带者 12% 属性",
-        "ja": "同行者のステータスを12%継承",
-        "en": "[AI]Inherits 12% of its carrier's stats"
+        "zh-tw": "繼承攜帶者 12% 屬性",
+        "ja": "同行者のステータスを12%継承"
       }
     },
     {
@@ -218,8 +218,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 50
         },
@@ -228,8 +228,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 10
         },
@@ -238,8 +238,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 200
         },
@@ -248,16 +248,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 25
         }
       ],
       "description": {
         "zh": "继承携带者 13% 属性",
-        "ja": "同行者のステータスを13%継承",
-        "en": "[AI]Inherits 13% of its carrier's stats"
+        "zh-tw": "繼承攜帶者13% 屬性",
+        "ja": "同行者のステータスを13%継承"
       }
     },
     {
@@ -270,8 +270,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 60
         },
@@ -280,8 +280,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 12
         },
@@ -290,8 +290,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 240
         },
@@ -300,16 +300,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 30
         }
       ],
       "description": {
         "zh": "继承携带者 14% 属性",
-        "ja": "同行者のステータスを14%継承",
-        "en": "[AI]Inherits 14% of its carrier's stats"
+        "zh-tw": "繼承攜帶者 14% 屬性",
+        "ja": "同行者のステータスを14%継承"
       }
     },
     {
@@ -322,8 +322,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 70
         },
@@ -332,8 +332,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 14
         },
@@ -342,8 +342,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 280
         },
@@ -352,16 +352,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 35
         }
       ],
       "description": {
         "zh": "继承携带者 15% 属性",
-        "ja": "同行者のステータスを15%継承",
-        "en": "[AI]Inherits 15% of its carrier's stats"
+        "zh-tw": "繼承攜帶者15% 屬性",
+        "ja": "同行者のステータスを15%継承"
       }
     },
     {
@@ -374,8 +374,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 80
         },
@@ -384,8 +384,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 16
         },
@@ -394,8 +394,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 320
         },
@@ -404,16 +404,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 40
         }
       ],
       "description": {
         "zh": "继承携带者 16% 属性",
-        "ja": "同行者のステータスを16%継承",
-        "en": "[AI]Inherits 16% of its carrier's stats"
+        "zh-tw": "繼承攜帶者 16% 屬性",
+        "ja": "同行者のステータスを16%継承"
       }
     },
     {
@@ -426,8 +426,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 90
         },
@@ -436,8 +436,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 18
         },
@@ -446,8 +446,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 360
         },
@@ -456,16 +456,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 45
         }
       ],
       "description": {
         "zh": "继承携带者 17% 属性",
-        "ja": "同行者のステータスを17%継承",
-        "en": "[AI]Inherits 17% of its carrier's stats"
+        "zh-tw": "繼承攜帶者17% 屬性",
+        "ja": "同行者のステータスを17%継承"
       }
     },
     {
@@ -478,8 +478,8 @@
           "attrKey": "EXTRA_ATK",
           "name": {
             "zh": "攻击",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
+            "zh-tw": "攻擊",
+            "ja": "攻撃"
           },
           "value": 100
         },
@@ -488,8 +488,8 @@
           "attrKey": "EXTRA_DEF",
           "name": {
             "zh": "防御",
-            "ja": "防御",
-            "en": "[AI]DEF"
+            "zh-tw": "防禦",
+            "ja": "防御"
           },
           "value": 20
         },
@@ -498,8 +498,8 @@
           "attrKey": "EXTRA_MAXHP",
           "name": {
             "zh": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
+            "zh-tw": "生命",
+            "ja": "HP"
           },
           "value": 400
         },
@@ -508,16 +508,16 @@
           "attrKey": "EXTRA_MASTERY",
           "name": {
             "zh": "超限强度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
+            "zh-tw": "超限強度",
+            "ja": "EX強度"
           },
           "value": 50
         }
       ],
       "description": {
         "zh": "继承携带者 18% 属性",
-        "ja": "同行者のステータスを18%継承",
-        "en": "[AI]Inherits 18% of its carrier's stats"
+        "zh-tw": "繼承攜帶者 18% 屬性",
+        "ja": "同行者のステータスを18%継承"
       }
     }
   ],
@@ -527,8 +527,8 @@
       "pattern": "1|1|1",
       "name": {
         "zh": "攻击力连锁",
-        "ja": "攻撃力チェイン",
-        "en": "[AI]ATK Chain"
+        "zh-tw": "攻擊力連鎖",
+        "ja": "攻撃力チェイン"
       }
     },
     {
@@ -536,8 +536,8 @@
       "pattern": "2|2|2",
       "name": {
         "zh": "生命值连锁",
-        "ja": "HPチェイン",
-        "en": "[AI]HP Chain"
+        "zh-tw": "生命值連鎖",
+        "ja": "HPチェイン"
       }
     },
     {
@@ -545,8 +545,8 @@
       "pattern": "3|3|3",
       "name": {
         "zh": "暴击率连锁",
-        "ja": "会心率チェイン",
-        "en": "[AI]CRIT Rate Chain"
+        "zh-tw": "暴擊率連鎖",
+        "ja": "会心率チェイン"
       }
     },
     {
@@ -554,8 +554,8 @@
       "pattern": "4|4|4",
       "name": {
         "zh": "防御力连锁",
-        "ja": "防御力チェイン",
-        "en": "[AI]DEF Chain"
+        "zh-tw": "防禦力連鎖",
+        "ja": "防御力チェイン"
       }
     },
     {
@@ -563,8 +563,8 @@
       "pattern": "1|1",
       "name": {
         "zh": "攻击力连锁",
-        "ja": "攻撃力チェイン",
-        "en": "[AI]ATK Chain"
+        "zh-tw": "攻擊力連鎖",
+        "ja": "攻撃力チェイン"
       }
     },
     {
@@ -572,8 +572,8 @@
       "pattern": "2|2",
       "name": {
         "zh": "生命值连锁",
-        "ja": "HPチェイン",
-        "en": "[AI]HP Chain"
+        "zh-tw": "生命值連鎖",
+        "ja": "HPチェイン"
       }
     },
     {
@@ -581,8 +581,8 @@
       "pattern": "3|3",
       "name": {
         "zh": "暴击率连锁",
-        "ja": "会心率チェイン",
-        "en": "[AI]CRIT Rate Chain"
+        "zh-tw": "暴擊率連鎖",
+        "ja": "会心率チェイン"
       }
     },
     {
@@ -590,8 +590,8 @@
       "pattern": "4|4",
       "name": {
         "zh": "防御力连锁",
-        "ja": "防御力チェイン",
-        "en": "[AI]DEF Chain"
+        "zh-tw": "防禦力連鎖",
+        "ja": "防御力チェイン"
       }
     }
   ],
@@ -1186,8 +1186,8 @@
       "id": 1,
       "name": {
         "zh": "巨大的",
-        "ja": "巨大な",
-        "en": "[AI]Enormous"
+        "zh-tw": "巨大的",
+        "ja": "巨大な"
       },
       "sizeRatio": 12000
     },
@@ -1195,8 +1195,8 @@
       "id": 2,
       "name": {
         "zh": "很大的",
-        "ja": "とても大きな",
-        "en": "[AI]Very Large"
+        "zh-tw": "很大的",
+        "ja": "とても大きな"
       },
       "sizeRatio": 11000
     },
@@ -1204,8 +1204,8 @@
       "id": 3,
       "name": {
         "zh": "中等大小的",
-        "ja": "普通のサイズの",
-        "en": "[AI]Medium-Sized"
+        "zh-tw": "中等大小的",
+        "ja": "普通のサイズの"
       },
       "sizeRatio": 10000
     },
@@ -1213,8 +1213,8 @@
       "id": 4,
       "name": {
         "zh": "较小的",
-        "ja": "小さな",
-        "en": "[AI]Smallish"
+        "zh-tw": "較小的",
+        "ja": "小さな"
       },
       "sizeRatio": 9000
     },
@@ -1222,8 +1222,8 @@
       "id": 5,
       "name": {
         "zh": "迷你的",
-        "ja": "とても小さな",
-        "en": "[AI]Miniature"
+        "zh-tw": "迷你的",
+        "ja": "とても小さな"
       },
       "sizeRatio": 8000
     }
@@ -1377,209 +1377,209 @@
       "characterId": "hero-101007",
       "characterName": {
         "zh": "芃芃",
-        "ja": "ポンポン",
-        "en": "[AI]Pengpeng"
+        "zh-tw": "芃芃",
+        "ja": "ポンポン"
       },
       "kiboId": "kibo-500748",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-101014",
       "characterName": {
         "zh": "兰香子",
-        "ja": "蘭香子",
-        "en": "[AI]Lanxiangzi"
+        "zh-tw": "蘭香子",
+        "ja": "蘭香子"
       },
       "kiboId": "kibo-500750",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-102001",
       "characterName": {
         "zh": "莉莉",
-        "ja": "リリィ",
-        "en": "[AI]Lily"
+        "zh-tw": "莉莉",
+        "ja": "リリィ"
       },
       "kiboId": "kibo-500544",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-103002",
       "characterName": {
         "zh": "红宝石",
-        "ja": "ルビーナ",
-        "en": "[AI]Ruby"
+        "zh-tw": "紅寶石",
+        "ja": "ルビーナ"
       },
       "kiboId": "kibo-500753",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-104001",
       "characterName": {
         "zh": "源千代",
-        "ja": "源千代",
-        "en": "[AI]Minamoto Chiyo"
+        "zh-tw": "源千代",
+        "ja": "源千代"
       },
       "kiboId": "kibo-500639",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-107002",
       "characterName": {
         "zh": "米砂",
-        "ja": "メーツァ",
-        "en": "[AI]Misha"
+        "zh-tw": "米砂",
+        "ja": "メーツァ"
       },
       "kiboId": "kibo-500751",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-108001",
       "characterName": {
         "zh": "忒拉拉",
-        "ja": "テララ",
-        "en": "[AI]Telala"
+        "zh-tw": "忒拉拉",
+        "ja": "テララ"
       },
       "unlockDesc": {
         "zh": "主线任务获得",
-        "ja": "メインクエストで獲得",
-        "en": "[AI]Obtained from Main Quest"
+        "zh-tw": "主線任務獲得",
+        "ja": "メインクエストで獲得"
       }
     },
     {
       "characterId": "hero-108003",
       "characterName": {
         "zh": "米蒂",
-        "ja": "ミィティ",
-        "en": "[AI]Midi"
+        "zh-tw": "米蒂",
+        "ja": "ミィティ"
       },
       "kiboId": "kibo-500747",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-108005",
       "characterName": {
         "zh": "卡塔露",
-        "ja": "カタル",
-        "en": "[AI]Katalu"
+        "zh-tw": "卡塔露",
+        "ja": "カタル"
       },
       "kiboId": "kibo-500754",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-109001",
       "characterName": {
         "zh": "末音·聆剑之心·哈库茵",
-        "ja": "“剣魂の奏者” モーレン・ハクオン",
-        "en": "[AI]Moyin · Blade-Listening Heart · Hakuyin"
+        "zh-tw": "末音·聆劍之心·哈庫茵",
+        "ja": "“剣魂の奏者” モーレン・ハクオン"
       },
       "kiboId": "kibo-500490",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-109002",
       "characterName": {
         "zh": "夏儿·伴羽者·恩希丝",
-        "ja": "“ツインフェザー” シャル・エンシス",
-        "en": "[AI]Xiaer · Wingmate · Encis"
+        "zh-tw": "夏兒·伴羽者·恩希絲",
+        "ja": "“ツインフェザー” シャル・エンシス"
       },
       "kiboId": "kibo-500309",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-111001",
       "characterName": {
         "zh": "法兰塔",
-        "ja": "ファランタ",
-        "en": "[AI]Falanta"
+        "zh-tw": "法蘭塔",
+        "ja": "ファランタ"
       },
       "kiboId": "kibo-500296",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-112002",
       "characterName": {
         "zh": "艾妮丝",
-        "ja": "アニス",
-        "en": "[AI]Ines"
+        "zh-tw": "艾妮絲",
+        "ja": "アニス"
       },
       "kiboId": "kibo-500752",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-199003",
       "characterName": {
         "zh": "诺诺",
-        "ja": "ノノ",
-        "en": "[AI]Nono"
+        "zh-tw": "諾諾",
+        "ja": "ノノ"
       },
       "kiboId": "kibo-500091",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     },
     {
       "characterId": "hero-199008",
       "characterName": {
         "zh": "枫糖",
-        "ja": "メイプル",
-        "en": "[AI]Maple"
+        "zh-tw": "楓糖",
+        "ja": "メイプル"
       },
       "kiboId": "kibo-500755",
       "unlockDesc": {
         "zh": "牵绊等级6级领取",
-        "ja": "絆レベル6で受取可能",
-        "en": "[AI]Claim at Bond Lv. 6"
+        "zh-tw": "牽絆6級時領取",
+        "ja": "絆レベル6で受取可能"
       }
     }
   ]

@@ -6,6 +6,7 @@ export const SITE_ORIGIN = 'https://azurpromiliawiki.github.io'
 
 const OG_LOCALE_MAP: Record<Locale, string> = {
   zh: 'zh_CN',
+  'zh-tw': 'zh_TW',
   ja: 'ja_JP',
   en: 'en_US',
 }

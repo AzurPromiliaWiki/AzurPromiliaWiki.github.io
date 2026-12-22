@@ -6,6 +6,7 @@
     "module": "gacha",
     "name": {
       "zh": "桃笺为契",
+      "zh-tw": "桃箋為契",
       "ja": "桃花の契り",
       "en": "[AI]Pact of the Peach Letter"
     },
@@ -17,6 +18,7 @@
     "gachaTypeId": 1,
     "typeName": {
       "zh": "弦定观测",
+      "zh-tw": "弦定觀測",
       "ja": "星弦の観測",
       "en": "[AI]Chordbound Observation"
     },
@@ -46,6 +48,7 @@
         "baseProbability": 0.8,
         "description": {
           "zh": "90 次观测必定获得",
+          "zh-tw": "90次觀測必定獲得",
           "ja": "90回の観測で必ず獲得",
           "en": "[AI]Guaranteed to obtain within 90 observations"
         }
@@ -63,6 +66,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
@@ -574,6 +578,7 @@
     "module": "gacha",
     "name": {
       "zh": "胧月绮影",
+      "zh-tw": "朧月綺影",
       "ja": "焔心を秘めし刀"
     },
     "summary": {
@@ -584,6 +589,7 @@
     "gachaTypeId": 1,
     "typeName": {
       "zh": "弦定观测",
+      "zh-tw": "弦定觀測",
       "ja": "星弦の観測",
       "en": "[AI]Chordbound Observation"
     },
@@ -613,6 +619,7 @@
         "baseProbability": 0.8,
         "description": {
           "zh": "90 次观测必定获得",
+          "zh-tw": "90次觀測必定獲得",
           "ja": "90回の観測で必ず獲得",
           "en": "[AI]Guaranteed to obtain within 90 observations"
         }
@@ -630,6 +637,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
@@ -1141,6 +1149,7 @@
     "module": "gacha",
     "name": {
       "zh": "绯影入怀",
+      "zh-tw": "緋影入懷",
       "ja": "花霞を胸に",
       "en": "[AI]Crimson Shadow in My Arms"
     },
@@ -1152,6 +1161,7 @@
     "gachaTypeId": 2,
     "typeName": {
       "zh": "羁点观测",
+      "zh-tw": "羈點觀測",
       "ja": "絆心の観測",
       "en": "[AI]Bondpoint Observation"
     },
@@ -1181,6 +1191,7 @@
         "baseProbability": 1.2,
         "description": {
           "zh": "80 次观测必定获得",
+          "zh-tw": "80次觀測必定獲得",
           "ja": "80回の観測で必ず獲得",
           "en": "[AI]Guaranteed to obtain within 80 observations"
         }
@@ -1198,6 +1209,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
@@ -1580,6 +1592,7 @@
     "module": "gacha",
     "name": {
       "zh": "一刃入鞘",
+      "zh-tw": "一刃入鞘",
       "ja": "孤剣は鞘へ"
     },
     "summary": {
@@ -1590,6 +1603,7 @@
     "gachaTypeId": 2,
     "typeName": {
       "zh": "羁点观测",
+      "zh-tw": "羈點觀測",
       "ja": "絆心の観測",
       "en": "[AI]Bondpoint Observation"
     },
@@ -1619,6 +1633,7 @@
         "baseProbability": 1.2,
         "description": {
           "zh": "80 次观测必定获得",
+          "zh-tw": "80次觀測必定獲得",
           "ja": "80回の観測で必ず獲得",
           "en": "[AI]Guaranteed to obtain within 80 observations"
         }
@@ -1636,6 +1651,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
@@ -2018,6 +2034,7 @@
     "module": "gacha",
     "name": {
       "zh": "始源观测",
+      "zh-tw": "始源觀測",
       "ja": "始源の観測",
       "en": "[AI]Origin Observation"
     },
@@ -2029,6 +2046,7 @@
     "gachaTypeId": 8,
     "typeName": {
       "zh": "新手观测",
+      "zh-tw": "新手觀測",
       "ja": "始源の観測",
       "en": "[AI]Beginner Observation"
     },
@@ -2058,6 +2076,7 @@
         ],
         "description": {
           "zh": "30 次观测必定获得五星角色",
+          "zh-tw": "30次觀測必定獲得5星角色",
           "ja": "30回の観測で★5キャラクターを必ず獲得",
           "en": "[AI]Guaranteed to obtain a 5-star character within 30 observations"
         }
@@ -2074,6 +2093,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
@@ -2465,6 +2485,7 @@
     "module": "gacha",
     "name": {
       "zh": "恒常观测",
+      "zh-tw": "恆常觀測",
       "ja": "恒常観測",
       "en": "[AI]Eternal Observation"
     },
@@ -2476,6 +2497,7 @@
     "gachaTypeId": 9,
     "typeName": {
       "zh": "角色常驻",
+      "zh-tw": "角色常駐",
       "ja": "恒常観測",
       "en": "[AI]Permanent Character"
     },
@@ -2581,6 +2603,7 @@
         "baseProbability": 0.8,
         "description": {
           "zh": "90 次观测必定获得五星角色",
+          "zh-tw": "90次觀測必定獲得5星角色",
           "ja": "90回の観測で★5キャラクターを必ず獲得",
           "en": "[AI]Guaranteed to obtain a 5-star character within 90 observations"
         }
@@ -2597,6 +2620,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
@@ -2994,6 +3018,7 @@
     "module": "gacha",
     "name": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Order Observation"
     },
@@ -3005,6 +3030,7 @@
     "gachaTypeId": 10,
     "typeName": {
       "zh": "灵子常驻",
+      "zh-tw": "靈子常駐",
       "ja": "恒序観測",
       "en": "[AI]Permanent Spirit"
     },
@@ -3096,6 +3122,7 @@
         "baseProbability": 1.2,
         "description": {
           "zh": "80 次观测必定获得选定五星灵子",
+          "zh-tw": "80次觀測必定獲得指定5星靈子",
           "ja": "80回の観測で選択した★5アニマを必ず獲得",
           "en": "[AI]Guaranteed to obtain the selected 5-star Spirit within 80 observations"
         }
@@ -3112,6 +3139,7 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
+          "zh-tw": "10次觀測必定獲得4星及以上內容",
           "ja": "10回の観測で★4以上を必ず獲得",
           "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }

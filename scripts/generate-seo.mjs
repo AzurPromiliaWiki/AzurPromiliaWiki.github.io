@@ -4,6 +4,7 @@ import path from 'node:path'
 const SITE_ORIGIN = 'https://azurpromiliawiki.github.io'
 const LOCALES = [
   { code: 'zh', hreflang: 'zh-CN' },
+  { code: 'zh-tw', hreflang: 'zh-TW' },
   { code: 'ja', hreflang: 'ja-JP' },
   { code: 'en', hreflang: 'en-US' },
 ]

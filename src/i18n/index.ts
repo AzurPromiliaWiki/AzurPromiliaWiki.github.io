@@ -1,10 +1,12 @@
 import { DEFAULT_LOCALE, type Locale } from './config'
 import { en } from './messages/en'
 import { ja } from './messages/ja'
+import { zhTw } from './messages/zh-tw'
 import { zh, type TranslationSchema } from './messages/zh'
 
 export const MESSAGES: Record<Locale, TranslationSchema> = {
   zh,
+  'zh-tw': zhTw,
   ja,
   en,
 }
@@ -15,6 +17,7 @@ export const MESSAGES: Record<Locale, TranslationSchema> = {
  */
 export type LocalizedText = Partial<Record<Locale, string>> & {
   zh?: string
+  'zh-tw'?: string
   ja?: string
   en?: string
 }

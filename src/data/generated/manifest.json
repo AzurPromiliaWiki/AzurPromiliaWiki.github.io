@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-22T00:38:22.848Z",
+      "syncedAt": "2026-12-22T01:24:30.525Z",
       "tableVersion": "35620693",
       "assetVersion": "35620693"
     }
@@ -19,66 +19,66 @@
     "characters": {
       "count": 24,
       "added": 0,
-      "updated": 0,
+      "updated": 24,
       "removed": 0,
-      "unchanged": 24,
-      "sha256": "3f7ff44724fd62ab980bbe0304f7049ca5ab0210b617df37664e3caec556179f"
+      "unchanged": 0,
+      "sha256": "f7ec19c96fdb5d449b54c517b686433305f251ab0fd74d1b079d4f611ec88a17"
     },
     "soulessences": {
       "count": 80,
       "added": 0,
-      "updated": 0,
+      "updated": 80,
       "removed": 0,
-      "unchanged": 80,
-      "sha256": "b5d687bd1ef9fd56869317b4c31f09b6b4f90071607d215a8ecc37b6f00c7d08"
+      "unchanged": 0,
+      "sha256": "88a9ce71beead0c2d4340e4957b122f4c8e0af4a0ee48ef60b69f84263c9eeb3"
     },
     "gacha": {
       "count": 7,
       "added": 0,
-      "updated": 0,
+      "updated": 7,
       "removed": 0,
-      "unchanged": 7,
-      "sha256": "26551d3b0aba03ff8356010710270d412aa3f99c95541cd40e468191e70b4f6e"
+      "unchanged": 0,
+      "sha256": "c5b52ac1cfb5796208d1b3d4fa0c6411d42f9e5fc2d758eb1a41bd65a8f7affd"
     },
     "kibo": {
       "count": 216,
       "added": 0,
-      "updated": 83,
+      "updated": 216,
       "removed": 0,
-      "unchanged": 133,
-      "sha256": "26b7f68d3f4909890064982e78309df578dff69210f5ce9b7a5bb3d9029ac0df"
+      "unchanged": 0,
+      "sha256": "9fdebb88cf7c0dbc398940199d1e7b3344797eaa25f9045609bc65a2e15f6dca"
     },
     "dungeons": {
       "count": 76,
       "added": 0,
-      "updated": 0,
+      "updated": 76,
       "removed": 0,
-      "unchanged": 76,
-      "sha256": "0bf737120d3d98eb898d0f2869d3f8d2a9b91623b3cc7abc5e990b1b684afe6f"
+      "unchanged": 0,
+      "sha256": "5489b2edc8eebe5fa865b4b9a4d0bf7121d907c6d89dc2fa2bf647a71957992f"
     },
     "items": {
       "count": 1024,
       "added": 0,
-      "updated": 0,
+      "updated": 1024,
       "removed": 0,
-      "unchanged": 1024,
-      "sha256": "a5a1ae5f41dd025089f3a94dd90afae0adc9fce43dd53ba5ffa21c388e448b1b"
+      "unchanged": 0,
+      "sha256": "7f51fab793becea3ed6e167c78d79d8852cae15a5e591370d40bae2d1d2ab05e"
     },
     "equipment": {
       "count": 147,
       "added": 0,
-      "updated": 0,
+      "updated": 147,
       "removed": 0,
-      "unchanged": 147,
-      "sha256": "f7f01cf6a9ba1ee2ae1af91afdd085b053c88c7331c813477b407e03a61536ca"
+      "unchanged": 0,
+      "sha256": "4a17e11a4147220b1820346a6602498963432b64985e25f0f0f99333f8b886bd"
     },
     "eggs": {
       "count": 94,
-      "added": 94,
-      "updated": 0,
+      "added": 0,
+      "updated": 94,
       "removed": 0,
       "unchanged": 0,
-      "sha256": "fa37b2d46efb311c3a083eadcf0479e981d2d4db54d2f11568f2438b7c8b865a"
+      "sha256": "115780d2f19a5997a654209f85dbccb19dd5355f61be490302a14631d3ac443c"
     },
     "homestead": {
       "count": 19,
@@ -86,7 +86,7 @@
       "updated": 19,
       "removed": 0,
       "unchanged": 0,
-      "sha256": "4dd0c1d9da2f7da1bbc36e2cedf6eb5f7bb1edd373eaf2333c93429ebadd74ff"
+      "sha256": "5d9c9ecfc2d79e1d7e273462a54b288a19d92b2b0e367f4bc95632c561759a43"
     }
   }
 }

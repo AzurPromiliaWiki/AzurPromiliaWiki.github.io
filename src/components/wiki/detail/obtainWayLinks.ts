@@ -81,6 +81,7 @@ const DUNGEONS_BY_NAME: ReadonlyMap<string, DungeonEntry[]> = (() => {
   }
   for (const dungeon of DUNGEONS_LIST) {
     add(dungeon.name.zh, dungeon)
+    add(dungeon.name['zh-tw'], dungeon)
     add(dungeon.name.ja, dungeon)
     add(dungeon.name.en, dungeon)
   }
@@ -154,7 +155,7 @@ const GACHA_BY_LABEL: ReadonlyMap<string, string> = (() => {
     if (key && !map.has(key)) map.set(key, id)
   }
   for (const gacha of GACHA_LIST) {
-    for (const loc of ['zh', 'ja', 'en'] as const) {
+    for (const loc of ['zh', 'zh-tw', 'ja', 'en'] as const) {
       const name = gacha.name[loc]
       const typeName = gacha.typeName[loc]
       add(name, gacha.id)
@@ -170,7 +171,7 @@ const GACHA_BY_LABEL: ReadonlyMap<string, string> = (() => {
 const CHARACTER_BY_NAME: ReadonlyMap<string, string> = (() => {
   const map = new Map<string, string>()
   for (const ch of CHARACTERS) {
-    for (const loc of ['zh', 'ja', 'en'] as const) {
+    for (const loc of ['zh', 'zh-tw', 'ja', 'en'] as const) {
       const key = normalizeText(ch.name[loc])
       if (key && !map.has(key)) map.set(key, ch.id)
     }
@@ -180,12 +181,14 @@ const CHARACTER_BY_NAME: ReadonlyMap<string, string> = (() => {
 
 const BOND_STORY_PATTERNS: ReadonlyArray<RegExp> = [
   /^(.+?)\s*(牵绊剧情)$/,
+  /^(.+?)\s*(牽絆劇情)$/,
   /^(.+?)の(絆ストーリー)$/,
   /^(.+?)\s+(bond story)$/i,
 ]
 
 const EXPLORATION_REWARD_PATTERNS: ReadonlyArray<RegExp> = [
   /^(.+?)探索度奖励$/,
+  /^(.+?)探索度獎勵$/,
   /^(.+?)の探索度報酬$/,
   /^(.+?)\s+exploration reward$/i,
 ]
