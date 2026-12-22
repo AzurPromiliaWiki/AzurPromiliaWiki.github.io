@@ -1,7 +1,7 @@
 import { ChevronRight, Hammer, Sparkles } from 'lucide-react'
 import { Chip, Chips, Divider, TextField } from 'material/react'
-import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useMemo, useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { formatDuration } from '@/components/wiki/kibo-detail/shared'
 import { ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
@@ -428,9 +428,11 @@ export function EquipmentProgressionTab({ entry }: EquipmentProgressionTabProps)
 function ForgeRecipeCard({
   recipe,
   highlightEquipmentId,
+  isTargeted,
 }: {
   recipe: EquipmentForgeRecipe
   highlightEquipmentId?: string
+  isTargeted?: boolean
 }) {
   const { locale, t } = useI18n()
   const recipeName = resolveLocalizedText(recipe.name, locale)
@@ -440,7 +442,20 @@ function ForgeRecipeCard({
     : undefined
 
   return (
-    <div className="surface-sub stack-sm" style={{ gap: 10 }}>
+    <div
+      id={`forge-recipe-${recipe.id}`}
+      className="surface-sub stack-sm"
+      style={{
+        gap: 10,
+        scrollMarginTop: 72,
+        ...(isTargeted
+          ? {
+              borderColor: 'var(--mtrl-sys-color-primary)',
+              boxShadow: '0 0 0 1px var(--mtrl-sys-color-primary)',
+            }
+          : undefined),
+      }}
+    >
       <div className="row-between" style={{ gap: 8 }}>
         <div className="row-nowrap" style={{ gap: 10 }}>
           {(recipe.bgUrl ?? recipe.iconUrl) && (
@@ -654,6 +669,11 @@ interface EquipmentForgeTabProps {
 
 export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
   const { t } = useI18n()
+  const { hash } = useLocation()
+  const targetRecipeId = hash.startsWith('#forge-recipe-')
+    ? hash.slice('#forge-recipe-'.length)
+    : undefined
+
   const matchingRecipes = useMemo(
     () =>
       EQUIPMENT_SYSTEM.forgeRecipes.filter((r) =>
@@ -661,6 +681,14 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
       ),
     [entry.id],
   )
+
+  useEffect(() => {
+    if (!targetRecipeId) return
+    const el = document.getElementById(`forge-recipe-${targetRecipeId}`)
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    }
+  }, [targetRecipeId, entry.id])
 
   if (matchingRecipes.length === 0) {
     return <p className="muted">{t.detail.noExtraData}</p>
@@ -674,7 +702,12 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
       </div>
       <div className="stack">
         {matchingRecipes.map((recipe) => (
-          <ForgeRecipeCard key={recipe.id} recipe={recipe} highlightEquipmentId={entry.id} />
+          <ForgeRecipeCard
+            key={recipe.id}
+            recipe={recipe}
+            highlightEquipmentId={entry.id}
+            isTargeted={targetRecipeId === String(recipe.id)}
+          />
         ))}
       </div>
       <Divider />

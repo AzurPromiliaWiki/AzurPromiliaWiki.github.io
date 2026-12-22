@@ -2,6 +2,7 @@ import {
   CHARACTERS,
   DUNGEONS_LIST,
   EQUIPMENT_LIST,
+  EQUIPMENT_SYSTEM,
   GACHA_LIST,
   SOULESSENCES_LIST,
 } from '@/data'
@@ -13,6 +14,7 @@ import type {
   DungeonDrop,
   DungeonEntry,
   DungeonStage,
+  EquipmentForgeRecipe,
   GachaEntry,
 } from '@/types/wiki'
 
@@ -380,4 +382,26 @@ export const RECOMMENDED_CHARS_BY_EQUIPMENT: Map<string, RecommendedCharacterMat
     }
   }
   return finalizeCharacterMap(raw)
+})()
+
+export interface EquipmentForgeRecipeSource {
+  recipe: EquipmentForgeRecipe
+  outputWeight: number
+  totalWeight: number
+}
+
+export const FORGE_RECIPES_BY_EQUIPMENT: Map<string, EquipmentForgeRecipeSource[]> = (() => {
+  const map = new Map<string, EquipmentForgeRecipeSource[]>()
+  for (const recipe of EQUIPMENT_SYSTEM.forgeRecipes) {
+    const totalWeight = recipe.outputs.reduce((sum, out) => sum + out.weight, 0)
+    for (const out of recipe.outputs) {
+      let list = map.get(out.equipmentId)
+      if (!list) {
+        list = []
+        map.set(out.equipmentId, list)
+      }
+      list.push({ recipe, outputWeight: out.weight, totalWeight })
+    }
+  }
+  return map
 })()
