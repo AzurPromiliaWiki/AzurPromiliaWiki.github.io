@@ -5,8 +5,13 @@ import { formatMessage, resolveLocalizedText, type Locale } from '@/i18n'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
-import { STAGE_DROP_SOURCES_BY_REF, type StageDropSource } from '@/components/wiki/detail/reverseIndexes'
-import { EQUIPMENT_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import {
+  FORGE_RECIPES_BY_EQUIPMENT,
+  STAGE_DROP_SOURCES_BY_REF,
+  type EquipmentForgeRecipeSource,
+  type StageDropSource,
+} from '@/components/wiki/detail/reverseIndexes'
+import { EGG_BY_ID, EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import type { CharacterRecommendedEquipmentBuild, DungeonCategoryKey, KiboEntry } from '@/types/wiki'
 import type { CharacterSectionProps } from './shared'
 
@@ -22,8 +27,13 @@ const DUNGEON_CATEGORY_ORDER: Record<DungeonCategoryKey, number> = {
   repeatEvent: 8,
 }
 
+interface KiboEggSource {
+  id: string
+  probability?: number
+}
+
 interface KiboSourceTags {
-  eggIds: string[]
+  eggs: KiboEggSource[]
   hasEggHint: boolean
   regions: Array<{ key: string; label: string }>
 }
@@ -39,6 +49,7 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
     cur = prevId ? KIBO_BY_ID.get(prevId) : undefined
   }
 
+  const chainIds = new Set(chain.map((m) => m.id))
   const eggIdSet = new Set<string>()
   for (const m of chain) {
     for (const eggId of m.eggIds ?? []) {
@@ -46,8 +57,24 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
     }
   }
 
+  const eggs: KiboEggSource[] = [...eggIdSet].map((eggId) => {
+    const egg = EGG_BY_ID.get(eggId)
+    if (!egg || egg.hatchPool.length === 0) return { id: eggId }
+    const totalWeight = egg.hatchPool.reduce((sum, item) => sum + item.weight, 0)
+    const matchedWeight = egg.hatchPool.reduce(
+      (sum, item) => (chainIds.has(item.kiboId) ? sum + item.weight : sum),
+      0,
+    )
+    const probability =
+      totalWeight > 0 && matchedWeight > 0
+        ? Number(((matchedWeight / totalWeight) * 100).toFixed(2))
+        : undefined
+    return { id: eggId, probability }
+  })
+  eggs.sort((a, b) => (b.probability ?? -1) - (a.probability ?? -1))
+
   const hasEggHint =
-    eggIdSet.size === 0 &&
+    eggs.length === 0 &&
     chain.some((m) => {
       const how = resolveLocalizedText(m.howToGet, locale)
       return how.includes('奇波蛋') || how.includes('タマゴ') || /egg/i.test(how)
@@ -64,7 +91,7 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
   }
 
   return {
-    eggIds: [...eggIdSet],
+    eggs,
     hasEggHint,
     regions: [...regionMap.entries()].map(([key, label]) => ({ key, label })),
   }
@@ -132,6 +159,17 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
     }
   }
 
+  const forgeSources = FORGE_RECIPES_BY_EQUIPMENT.get(eqId) ?? []
+  const groupedForgeRecipes: Array<{ buildingId: string; recipes: EquipmentForgeRecipeSource[] }> = []
+  for (const src of forgeSources) {
+    const existing = groupedForgeRecipes.find((g) => g.buildingId === src.recipe.buildingId)
+    if (existing) {
+      existing.recipes.push(src)
+    } else {
+      groupedForgeRecipes.push({ buildingId: src.recipe.buildingId, recipes: [src] })
+    }
+  }
+
   return (
     <div
       className="stack-sm"
@@ -157,7 +195,7 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
         </span>
       </Link>
 
-      {groupedStages.length > 0 && (
+      {(groupedStages.length > 0 || groupedForgeRecipes.length > 0) && (
         <div className="stack-sm" style={{ gap: 6, paddingLeft: 4 }}>
           {groupedStages.map((group) => (
             <div key={group.category} className="stack-sm" style={{ gap: 4 }}>
@@ -178,6 +216,43 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
               </div>
             </div>
           ))}
+          {groupedForgeRecipes.map((group) => {
+            const building = HOMESTEAD_BY_ID.get(group.buildingId)
+            const buildingName = building ? resolveLocalizedText(building.name, locale) : ''
+            const groupLabel = buildingName
+              ? `${t.detail.equipmentForgeTab} · ${buildingName}`
+              : t.detail.equipmentForgeTab
+            return (
+              <div key={group.buildingId} className="stack-sm" style={{ gap: 4 }}>
+                <span className="muted" style={{ fontSize: 11, lineHeight: '16px' }}>
+                  {groupLabel}
+                </span>
+                <div className="row" style={{ gap: 6 }}>
+                  {group.recipes.map((src) => {
+                    const recipeName = resolveLocalizedText(src.recipe.name, locale)
+                    const diffLabel = formatMessage(t.detail.equipmentForgeDifficulty, {
+                      level: src.recipe.difficulty,
+                    })
+                    const pct =
+                      src.totalWeight > 0
+                        ? `${Number(((src.outputWeight / src.totalWeight) * 100).toFixed(1))}%`
+                        : undefined
+                    return (
+                      <EntityLink
+                        key={src.recipe.id}
+                        kind="homestead"
+                        id={src.recipe.buildingId}
+                        route={`equipment/${eq.slug}/forge#forge-recipe-${src.recipe.id}`}
+                        label={`${recipeName} · ${diffLabel}`}
+                        suffix={pct}
+                        style={{ fontSize: 12 }}
+                      />
+                    )
+                  })}
+                </div>
+              </div>
+            )
+          })}
         </div>
       )}
     </div>
@@ -325,18 +400,23 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                     </div>
                   </Link>
 
-                  {(sourceTags.eggIds.length > 0 || sourceTags.hasEggHint) && (
+                  {(sourceTags.eggs.length > 0 || sourceTags.hasEggHint) && (
                     <div className="row" style={{ gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
                       <span className="muted" style={{ fontSize: 11 }}>{t.detail.kiboEggTagLabel}</span>
-                      {sourceTags.eggIds.map((eggId) => (
+                      {sourceTags.eggs.map((egg) => (
                         <EntityLink
-                          key={eggId}
+                          key={egg.id}
                           kind="kiboEgg"
-                          id={eggId}
+                          id={egg.id}
+                          suffix={
+                            egg.probability !== undefined ? (
+                              <span className="mono">{egg.probability}%</span>
+                            ) : undefined
+                          }
                           style={{ fontSize: 12 }}
                         />
                       ))}
-                      {sourceTags.eggIds.length === 0 && sourceTags.hasEggHint && (
+                      {sourceTags.eggs.length === 0 && sourceTags.hasEggHint && (
                         <TagPill label={t.detail.kiboEggHatchHint} tone="accent" />
                       )}
                     </div>
