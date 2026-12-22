@@ -4,10 +4,12 @@ import { I18nProvider } from '@/contexts/I18nContext'
 import { ThemeProvider } from '@/contexts/ThemeContext'
 import { WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
 import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
 import { DungeonsHubPage } from '@/pages/DungeonsHubPage'
 import { HomePage } from '@/pages/HomePage'
+import { HomesteadHubPage } from '@/pages/HomesteadHubPage'
 import { ItemsHubPage } from '@/pages/ItemsHubPage'
 import { ModuleDetailPage } from '@/pages/ModuleDetailPage'
 import { ModuleListPage } from '@/pages/ModuleListPage'
@@ -62,6 +64,17 @@ export function App() {
                         key={section.key}
                         path={section.path}
                         element={<ModuleListPage module="items" itemSubPage={section.key} />}
+                      />
+                    ))}
+                  </>
+                ) : mod.key === 'homestead' ? (
+                  <>
+                    <Route index element={<HomesteadHubPage />} />
+                    {HOMESTEAD_SUB_PAGES.map((section) => (
+                      <Route
+                        key={section.key}
+                        path={section.path}
+                        element={<ModuleListPage module="homestead" homesteadSubPage={section.key} />}
                       />
                     ))}
                   </>

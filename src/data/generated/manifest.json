@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-21T23:43:52.328Z",
+      "syncedAt": "2026-12-22T00:38:22.848Z",
       "tableVersion": "35620693",
       "assetVersion": "35620693"
     }
@@ -79,6 +79,14 @@
       "removed": 0,
       "unchanged": 0,
       "sha256": "fa37b2d46efb311c3a083eadcf0479e981d2d4db54d2f11568f2438b7c8b865a"
+    },
+    "homestead": {
+      "count": 19,
+      "added": 19,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 0,
+      "sha256": "09af90ab0a5fab216f3bb325781b744d4ebae1fcab97e86ce896ff0aecac9c72"
     }
   }
 }

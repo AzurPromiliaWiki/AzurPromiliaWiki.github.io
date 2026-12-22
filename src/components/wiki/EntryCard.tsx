@@ -177,6 +177,32 @@ export function EntryCard({ entry }: EntryCardProps) {
       )
     }
 
+    if (entry.module === 'homestead') {
+      return (
+        <div className="row" style={{ gap: 6 }}>
+          <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />
+          {entry.tierLabel && (
+            <TagPill label={t.detail[entry.tierLabel === 'advanced' ? 'homesteadTierAdvanced' : 'homesteadTierBasic']} />
+          )}
+          {entry.laborRoles.map((role) => (
+            <span key={role} className="md-pill">
+              {entry.laborRoleIcons?.[role] && (
+                <img
+                  src={entry.laborRoleIcons[role]}
+                  alt=""
+                  style={{ width: 13, height: 13, objectFit: 'contain' }}
+                />
+              )}
+              <span>{t.homesteadRoles[role]}</span>
+            </span>
+          ))}
+          {entry.recipes.length > 0 && (
+            <TagPill label={formatMessage(t.detail.homesteadRecipeCount, { count: entry.recipes.length })} />
+          )}
+        </div>
+      )
+    }
+
     return null
   }
 
@@ -226,6 +252,7 @@ export function EntryCard({ entry }: EntryCardProps) {
         </div>
       )
     }
+
     return null
   }
 

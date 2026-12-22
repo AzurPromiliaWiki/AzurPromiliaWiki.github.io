@@ -8,7 +8,7 @@ const LOCALES = [
   { code: 'en', hreflang: 'en-US' },
 ]
 const DEFAULT_LOCALE = 'zh'
-const MODULES = ['characters', 'kibo', 'eggs', 'soulessences', 'equipment', 'items', 'dungeons', 'gacha']
+const MODULES = ['characters', 'kibo', 'eggs', 'soulessences', 'equipment', 'items', 'dungeons', 'gacha', 'homestead']
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 const DIST_DIR = path.join(ROOT, 'dist')
@@ -47,6 +47,10 @@ function main() {
 
   for (const subPath of extractSectionPaths('src/data/itemSections.ts')) {
     routeEntries.push({ path: `items/${subPath}`, priority: '0.8' })
+  }
+
+  for (const subPath of extractSectionPaths('src/data/homesteadSections.ts')) {
+    routeEntries.push({ path: `homestead/${subPath}`, priority: '0.8' })
   }
 
   for (const mod of MODULES) {

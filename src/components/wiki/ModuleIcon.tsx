@@ -7,6 +7,7 @@ import {
   Sparkles,
   Star,
   Swords,
+  Trees,
   Users,
   type LucideProps,
 } from 'lucide-react'
@@ -37,6 +38,8 @@ const MODULE_ICON_PATHS: Record<ModuleIconKey, string> = {
     '<path d="M22 20v-9H2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z"/><path d="M18 11V4H6v7"/><path d="M15 22v-4a3 3 0 0 0-3-3a3 3 0 0 0-3 3v4"/><path d="M22 11V9"/><path d="M2 11V9"/><path d="M6 4V2"/><path d="M18 4V2"/><path d="M10 4V2"/><path d="M14 4V2"/>',
   gacha:
     '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+  homestead:
+    '<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"/>',
 }
 
 export function getModuleIconSvg(module: ModuleIconKey): string {
@@ -63,5 +66,7 @@ export function ModuleIcon({ module, ...props }: ModuleIconProps) {
       return <Castle {...props} />
     case 'gacha':
       return <Star {...props} />
+    case 'homestead':
+      return <Trees {...props} />
   }
 }

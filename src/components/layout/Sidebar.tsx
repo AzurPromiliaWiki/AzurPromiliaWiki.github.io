@@ -3,8 +3,9 @@ import { Button, Divider, IconButton, NavigationDrawer, NavigationDrawerItem } f
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
-import { DUNGEONS_LIST, ITEMS_LIST, WIKI_MODULES } from '@/data'
+import { DUNGEONS_LIST, HOMESTEAD_LIST, ITEMS_LIST, WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { HOMESTEAD_SUB_PAGES, matchesHomesteadSubPage } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES, matchesItemSubPage } from '@/data/itemSections'
 
 const EXPAND_SVG =
@@ -34,6 +35,8 @@ export function Sidebar({
     if (dungeonSub) return `dungeons/${dungeonSub.path}`
     const itemSub = ITEM_SUB_PAGES.find((s) => pathname.includes(`/items/${s.path}`))
     if (itemSub) return `items/${itemSub.path}`
+    const homesteadSub = HOMESTEAD_SUB_PAGES.find((s) => pathname.includes(`/homestead/${s.path}`))
+    if (homesteadSub) return `homestead/${homesteadSub.path}`
     return WIKI_MODULES.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
   })()
 
@@ -124,6 +127,33 @@ export function Sidebar({
                   </div>
                 )
               }
+              if (mod.key === 'homestead') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        {HOMESTEAD_SUB_PAGES.map((section) => {
+                          const count = HOMESTEAD_LIST.filter((e) => matchesHomesteadSubPage(e, section)).length
+                          return (
+                            <NavLink
+                              key={section.key}
+                              to={localePath(`homestead/${section.path}`)}
+                              className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                              style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                            >
+                              <span className="truncate" style={{ flex: 1 }}>
+                                {t.homesteadSubPages[section.key].title}
+                              </span>
+                              <span className="md-pill" style={{ fontSize: 11 }}>{count}</span>
+                            </NavLink>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
               return renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length)
             })}
           </div>
@@ -203,6 +233,28 @@ export function Sidebar({
                     key={`${mod.key}-${section.key}`}
                     value={`items/${section.path}`}
                     label={`  ${t.itemSubPages[section.key].title}`}
+                    badge={String(count)}
+                  />
+                )
+              }),
+            ]
+          }
+          if (mod.key === 'homestead') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+                badge={String(mod.entries.length)}
+              />,
+              ...HOMESTEAD_SUB_PAGES.map((section) => {
+                const count = HOMESTEAD_LIST.filter((e) => matchesHomesteadSubPage(e, section)).length
+                return (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`homestead/${section.path}`}
+                    label={`  ${t.homesteadSubPages[section.key].title}`}
                     badge={String(count)}
                   />
                 )

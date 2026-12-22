@@ -73,7 +73,11 @@ export type KiboRaceKey =
   | 'flora'
   | 'special'
 
-export type HomesteadSizeKey = 'small' | 'medium' | 'large'
+export type HomesteadSizeKey = 'small' | 'medium' | 'large' | 'extraLarge'
+
+export type HomesteadSubPageKey = 'production'
+
+export type HomesteadBuildingTypeKey = 'processing' | 'equipment' | 'cooking' | 'hatching'
 
 export type EquipmentSlotKey = 'weapon' | 'top' | 'bottom' | 'headwear' | 'handwear'
 
@@ -250,6 +254,7 @@ export type WikiModuleKey =
   | 'items'
   | 'dungeons'
   | 'gacha'
+  | 'homestead'
 
 export type WikiNavGroup = 'overview' | 'database'
 
@@ -944,6 +949,86 @@ export interface GachaEntry extends BaseWikiEntry {
   upRewards?: GachaMilestoneReward[]
 }
 
+export interface HomesteadUnlockCondition {
+  conditionId: number
+  kind: 'playerLevel' | 'homeLevel' | 'technology' | 'quest' | 'other'
+  level?: number
+  techNodeId?: number
+  techName?: LocalizedText
+  questId?: number
+  questName?: LocalizedText
+  raw: string
+}
+
+export interface HomesteadBuildLimit {
+  addNum: number
+  totalCap: number
+  unlockCondition?: HomesteadUnlockCondition
+  unlockDesc?: LocalizedText
+}
+
+export interface HomesteadBuildingTab {
+  id: number
+  name: LocalizedText
+}
+
+export interface HomesteadBuildingCraftRecipe {
+  productId: number
+  stationIds: string[]
+  materials: ItemStack[]
+  craftSeconds: number
+  satietyScore?: number
+  unlockCondition?: HomesteadUnlockCondition
+}
+
+export interface HomesteadRecipeOutput {
+  kind: 'item' | 'homestead' | 'building' | 'mountSaddle'
+  id: string
+  amount: number
+  name?: LocalizedText
+}
+
+export interface HomesteadMaterialOption {
+  groupId: number
+  options: ItemStack[]
+}
+
+export interface HomesteadProductionRecipe {
+  id: number
+  productIds?: number[]
+  qualityCount?: number
+  tabId?: number
+  output: HomesteadRecipeOutput
+  materials?: ItemStack[]
+  materialSelect?: HomesteadMaterialOption
+  craftSeconds: number
+  satietyScore?: number
+  numberLimit?: number
+  isNeedPet?: boolean
+  unlockCondition?: HomesteadUnlockCondition
+}
+
+export interface HomesteadEntry extends BaseWikiEntry {
+  module: 'homestead'
+  subPage: HomesteadSubPageKey
+  buildingType: HomesteadBuildingTypeKey
+  groupId: number
+  productionGroupId?: number
+  level: number
+  queueNum: number
+  laborRoles: HomesteadRoleKey[]
+  laborRoleIcons?: Partial<Record<HomesteadRoleKey, string>>
+  petSizes: HomesteadSizeKey[]
+  buildExp?: number
+  prosperity?: number
+  tierCounterpartId?: string
+  tierLabel?: 'basic' | 'advanced'
+  tabs?: HomesteadBuildingTab[]
+  buildLimits?: HomesteadBuildLimit[]
+  craftRecipe?: HomesteadBuildingCraftRecipe
+  recipes: HomesteadProductionRecipe[]
+}
+
 export type AnyWikiEntry =
   | CharacterEntry
   | KiboEntry
@@ -953,3 +1038,4 @@ export type AnyWikiEntry =
   | ItemEntry
   | DungeonEntry
   | GachaEntry
+  | HomesteadEntry
