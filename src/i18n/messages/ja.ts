@@ -91,7 +91,6 @@ export const ja: TranslationSchema = {
     },
   },
   filters: {
-    searchInSection: 'このカテゴリ内を絞り込み...',
     filterAll: 'すべて',
     resetFilters: 'リセット',
     element: '属性',
@@ -269,7 +268,6 @@ export const ja: TranslationSchema = {
     homesteadBuildLimits: '建設上限',
     homesteadBuildLimitCap: '建設上限：{count}',
     homesteadHatchingLinkHint: '孵化可能な全キボのタマゴと孵化プールを確認',
-    homesteadRecipeSearchPlaceholder: '成果物・素材・テクノロジー名で検索...',
     homesteadOutputSaddle: 'ライドサドル',
     homesteadOutputBuilding: '農園施設',
     homesteadMultiQuality: '{count} 段階品質',
@@ -426,7 +424,6 @@ export const ja: TranslationSchema = {
     equipmentSkillEffect: '効果',
     equipmentPerksTitle: '装備スキル',
     equipmentPerksDescription: 'すべての装備スキルと全レベル効果を収録。異なる部位の同名スキルレベルは合算して発動します。',
-    equipmentPerksSearchPlaceholder: 'スキル名・効果で検索...',
     equipmentPerksEquipmentCount: '{count} 件の装備',
     equipmentPerksStackingHint: '異なる部位の装備が同名スキルを持つ場合、レベルは合算されます（例：トップス Lv.2 + ボトムス Lv.3 = 合計 Lv.5）。合計レベルに応じた効果が発動します。',
     equipmentPerksSourcesTitle: 'このスキルを持つ装備',

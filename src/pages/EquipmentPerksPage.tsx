@@ -1,6 +1,6 @@
 import { ChevronRight } from 'lucide-react'
-import { Divider, TextField } from 'material/react'
-import { useMemo, useState } from 'react'
+import { Divider } from 'material/react'
+import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { TagPill } from '@/components/wiki/WikiBadges'
@@ -31,7 +31,6 @@ const EQUIPMENT_COUNT_BY_PERK_ID: ReadonlyMap<number, number> = (() => {
 
 export function EquipmentPerksPage() {
   const { locale, t, localePath } = useI18n()
-  const [query, setQuery] = useState('')
 
   const perks = EQUIPMENT_SYSTEM.skillEntryDefinitions
 
@@ -51,22 +50,6 @@ export function EquipmentPerksPage() {
     breadcrumbs,
   })
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    if (!q) return perks
-    return perks.filter((perk) => {
-      const name = resolveLocalizedText(perk.name, locale).toLowerCase()
-      const common = perk.commonDesc
-        ? resolveLocalizedText(perk.commonDesc, locale).toLowerCase()
-        : ''
-      const firstLv = perk.levels[0]
-      const firstDesc = firstLv
-        ? interpolateParams(resolveLocalizedText(firstLv.description, locale), firstLv.params).toLowerCase()
-        : ''
-      return name.includes(q) || common.includes(q) || firstDesc.includes(q)
-    })
-  }, [locale, perks, query])
-
   return (
     <div className="stack-lg">
       <nav aria-label="Breadcrumb" className="breadcrumbs">
@@ -84,19 +67,10 @@ export function EquipmentPerksPage() {
         module="equipment"
       />
 
-      <div style={{ maxWidth: 360 }}>
-        <TextField
-          variant="outlined"
-          label={t.detail.equipmentPerksSearchPlaceholder}
-          value={query}
-          onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-        />
-      </div>
-
       <Divider />
 
       <div className="grid-2" style={{ gap: 12 }}>
-        {filtered.map((perk) => {
+        {perks.map((perk) => {
           const name = resolveLocalizedText(perk.name, locale)
           const commonDesc = perk.commonDesc
             ? resolveLocalizedText(perk.commonDesc, locale)

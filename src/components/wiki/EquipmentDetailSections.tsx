@@ -1,5 +1,5 @@
 import { ChevronRight, Hammer, Sparkles } from 'lucide-react'
-import { Chip, Chips, Divider, TextField } from 'material/react'
+import { Chip, Chips, Divider } from 'material/react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { EntityLink } from '@/components/wiki/EntityLink'
@@ -721,37 +721,18 @@ interface HomesteadForgeRecipesTabProps {
 }
 
 export function HomesteadForgeRecipesTab({ buildingId }: HomesteadForgeRecipesTabProps) {
-  const { locale, t } = useI18n()
-  const [query, setQuery] = useState('')
+  const { t } = useI18n()
   const recipes = useMemo(
     () => EQUIPMENT_SYSTEM.forgeRecipes.filter((r) => r.buildingId === buildingId),
     [buildingId],
   )
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    if (!q) return recipes
-    return recipes.filter((r) => {
-      const name = resolveLocalizedText(r.name, locale).toLowerCase()
-      return name.includes(q)
-    })
-  }, [locale, query, recipes])
-
   if (recipes.length === 0) return <p className="muted">{t.detail.noExtraData}</p>
 
   return (
     <div className="stack-lg">
-      <div style={{ maxWidth: 320 }}>
-        <TextField
-          variant="outlined"
-          label={t.detail.homesteadRecipeSearchPlaceholder}
-          value={query}
-          onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-        />
-      </div>
-
       <div className="stack">
-        {filtered.map((recipe) => (
+        {recipes.map((recipe) => (
           <ForgeRecipeCard key={recipe.id} recipe={recipe} />
         ))}
       </div>
