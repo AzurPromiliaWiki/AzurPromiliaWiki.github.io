@@ -6,6 +6,7 @@ export const ja: TranslationSchema = {
     subtitle: '星原アーカイブ',
     footerNotice: '本サイトは非公式ファン向け Wiki であり、閲覧専用です。',
     footerRights: 'ゲームに関する著作権および商標は権利所有者に帰属します。',
+    enDataNotice: 'お知らせ：データは開発中のゲームクライアントから抽出されており、多くの内容が欠落または機械翻訳されています。',
   },
   nav: {
     groups: {
@@ -307,7 +308,6 @@ export const ja: TranslationSchema = {
     kiboMoveTypes: '移動タイプ',
     kiboBodyType: '体格区分',
     kiboBattleTag: '戦闘タグ',
-    kiboPuzzleType: 'ギミック種別',
     kiboDuelUnitType: 'デュエル種別',
     kiboCityId: 'エリア #{id}',
     kiboShinyTalkIcon: '異彩会話アイコン',
@@ -621,6 +621,11 @@ export const ja: TranslationSchema = {
     growing: '成長期',
     mature: '成熟期',
     overlimit: '超限体',
+  },
+  kiboMoveTypes: {
+    land: '陸上',
+    flying: '飛行',
+    swimming: '水上',
   },
   kiboTags: {
     juvenile: '幼年期',

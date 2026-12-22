@@ -6,6 +6,7 @@ export const en: TranslationSchema = {
     subtitle: 'Starlight Archive',
     footerNotice: 'An unofficial fan-made read-only Wiki for browsing game information.',
     footerRights: 'All game assets and trademarks belong to their respective owners.',
+    enDataNotice: 'Notice: Data is extracted from an in-development game client. Much of the English content is missing or machine-translated.',
   },
   nav: {
     groups: {
@@ -307,7 +308,6 @@ export const en: TranslationSchema = {
     kiboMoveTypes: 'Move Types',
     kiboBodyType: 'Body Type',
     kiboBattleTag: 'Battle Tag',
-    kiboPuzzleType: 'Puzzle Type',
     kiboDuelUnitType: 'Duel Unit Type',
     kiboCityId: 'Region #{id}',
     kiboShinyTalkIcon: 'Shiny Talk Icon',
@@ -621,6 +621,11 @@ export const en: TranslationSchema = {
     growing: 'Growing',
     mature: 'Mature',
     overlimit: 'Overlimit',
+  },
+  kiboMoveTypes: {
+    land: 'Land',
+    flying: 'Flying',
+    swimming: 'Swimming',
   },
   kiboTags: {
     juvenile: 'Juvenile',

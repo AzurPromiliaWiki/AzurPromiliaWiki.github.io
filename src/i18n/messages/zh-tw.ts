@@ -6,6 +6,7 @@ export const zhTw: TranslationSchema = {
     subtitle: '旅謠資料檔案庫',
     footerNotice: '本站為非官方粉絲向資料 Wiki，僅供瀏覽與查閱。',
     footerRights: '遊戲相關素材與版權歸原作者及發行方所有。',
+    enDataNotice: '提示：資料來源於正在開發的遊戲用戶端，大量內容缺失或為機翻。',
   },
   nav: {
     groups: {
@@ -307,7 +308,6 @@ export const zhTw: TranslationSchema = {
     kiboMoveTypes: '移動方式',
     kiboBodyType: '體型分類',
     kiboBattleTag: '戰鬥標籤',
-    kiboPuzzleType: '解謎類型',
     kiboDuelUnitType: '對決單位類型',
     kiboCityId: '區域 #{id}',
     kiboShinyTalkIcon: '異色對話頭像',
@@ -621,6 +621,11 @@ export const zhTw: TranslationSchema = {
     growing: '成長期',
     mature: '成熟期',
     overlimit: '超限體',
+  },
+  kiboMoveTypes: {
+    land: '陸行',
+    flying: '飛行',
+    swimming: '游泳',
   },
   kiboTags: {
     juvenile: '幼年期',
