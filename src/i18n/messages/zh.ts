@@ -4,6 +4,7 @@ export const zh = {
     subtitle: '旅谣资料档案库',
     footerNotice: '本站为非官方粉丝向资料 Wiki，仅供浏览与查阅。',
     footerRights: '游戏相关素材与版权归原作者及发行方所有。',
+    enDataNotice: '提示：数据来源于正在开发的游戏客户端，大量内容缺失或为机翻。',
   },
   nav: {
     groups: {
@@ -305,7 +306,6 @@ export const zh = {
     kiboMoveTypes: '移动方式',
     kiboBodyType: '体型分类',
     kiboBattleTag: '战斗标签',
-    kiboPuzzleType: '解谜类型',
     kiboDuelUnitType: '对决单位类型',
     kiboCityId: '区域 #{id}',
     kiboShinyTalkIcon: '异色对话头像',
@@ -619,6 +619,11 @@ export const zh = {
     growing: '成长期',
     mature: '成熟期',
     overlimit: '超限体',
+  },
+  kiboMoveTypes: {
+    land: '陆行',
+    flying: '飞行',
+    swimming: '游泳',
   },
   kiboTags: {
     juvenile: '幼年期',

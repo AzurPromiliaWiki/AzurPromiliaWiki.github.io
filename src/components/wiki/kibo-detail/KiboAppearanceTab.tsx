@@ -38,9 +38,6 @@ export function KiboAppearanceTab({ entry }: KiboSectionProps) {
   if (entry.variant?.shinyBoxCardIconUrl) {
     assets.push({ label: t.detail.kiboShinyBoxCard, url: entry.variant.shinyBoxCardIconUrl })
   }
-  if (entry.puzzleIconUrl) {
-    assets.push({ label: `${t.detail.kiboPuzzleType} #${entry.puzzleType ?? ''}`, url: entry.puzzleIconUrl })
-  }
 
   if (skins.length === 0 && assets.length === 0) {
     return <p className="muted">{t.detail.noExtraData}</p>

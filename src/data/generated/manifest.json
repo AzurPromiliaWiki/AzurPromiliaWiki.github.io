@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-22T09:12:08.137Z",
+      "syncedAt": "2026-12-22T10:58:39.625Z",
       "tableVersion": "35620693",
       "assetVersion": "35620693"
     }
@@ -46,7 +46,7 @@
       "updated": 216,
       "removed": 0,
       "unchanged": 0,
-      "sha256": "9fdebb88cf7c0dbc398940199d1e7b3344797eaa25f9045609bc65a2e15f6dca"
+      "sha256": "aa540b8227fa629e369c080e34b509aedd0bf5de90a4faa7c34e955dbdf20bae"
     },
     "dungeons": {
       "count": 76,

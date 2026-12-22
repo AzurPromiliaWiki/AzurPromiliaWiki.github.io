@@ -165,22 +165,19 @@ export function buildDetailConfig(
         value: <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>{entry.duel.tags.map((tg) => <TagPill key={tg.id} label={resolveLocalizedText(tg.name, locale)} />)}</div>,
       })
     }
-    if (entry.puzzleType !== undefined) {
+    if (entry.bodyType !== undefined) infoboxRows.push({ label: t.detail.kiboBodyType, value: <span className="mono">#{entry.bodyType}</span> })
+    if (entry.battleTag) {
       infoboxRows.push({
-        label: t.detail.kiboPuzzleType,
-        value: (
-          <div className="row" style={{ justifyContent: 'flex-end', gap: 6 }}>
-            {entry.puzzleIconUrl && (
-              <img src={entry.puzzleIconUrl} alt="" loading="lazy" style={{ width: 18, height: 18, objectFit: 'contain' }} />
-            )}
-            <span className="mono">#{entry.puzzleType}</span>
-          </div>
-        ),
+        label: t.detail.kiboBattleTag,
+        value: <TagPill label={resolveLocalizedText(entry.battleTag, locale)} />,
       })
     }
-    if (entry.bodyType !== undefined) infoboxRows.push({ label: t.detail.kiboBodyType, value: <span className="mono">#{entry.bodyType}</span> })
-    if (entry.battleTag !== undefined) infoboxRows.push({ label: t.detail.kiboBattleTag, value: <span className="mono">#{entry.battleTag}</span> })
-    if (entry.moveTypes?.length) infoboxRows.push({ label: t.detail.kiboMoveTypes, value: <span className="mono">{entry.moveTypes.join(' / ')}</span> })
+    if (entry.moveTypes?.length) {
+      infoboxRows.push({
+        label: t.detail.kiboMoveTypes,
+        value: <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>{entry.moveTypes.map((m) => <TagPill key={m} label={t.kiboMoveTypes[m]} />)}</div>,
+      })
+    }
     if (entry.isBattle !== undefined || entry.isRename !== undefined || entry.isRelease !== undefined) {
       infoboxRows.push({
         label: t.detail.kiboFlags,
@@ -310,7 +307,13 @@ export function buildDetailConfig(
     if (entry.gatheringLocation) {
       infoboxRows.push({
         label: t.detail.homesteadGatheringLocation,
-        value: resolveLocalizedText(entry.gatheringLocation, locale),
+        value: (
+          <EntityLink
+            kind="map"
+            id={resolveLocalizedText(entry.gatheringLocation, locale)}
+            compact
+          />
+        ),
       })
     }
     if (entry.gatheringSiteType) {

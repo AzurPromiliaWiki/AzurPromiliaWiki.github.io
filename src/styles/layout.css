@@ -165,6 +165,25 @@ a {
   min-width: 0;
 }
 
+.en-notice-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: color-mix(in srgb, #f59e0b 14%, var(--mtrl-sys-color-surface-container));
+  border-bottom: 1px solid color-mix(in srgb, #d97706 38%, var(--mtrl-sys-color-outline-variant));
+  color: #92400e;
+  font-size: var(--mtrl-sys-typescale-body-small-font-size);
+  line-height: var(--mtrl-sys-typescale-body-small-line-height);
+}
+
+:root[data-theme-mode='dark'] .en-notice-banner {
+  background: color-mix(in srgb, #f59e0b 18%, var(--mtrl-sys-color-surface-container));
+  border-bottom-color: color-mix(in srgb, #fbbf24 35%, var(--mtrl-sys-color-outline-variant));
+  color: #fde68a;
+}
+
 .app-main {
   width: 100%;
   max-width: 1180px;

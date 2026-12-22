@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { AlertTriangle } from 'lucide-react'
 import { Outlet } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { Header } from './Header'
@@ -10,7 +11,7 @@ export interface WikiLayoutOutletContext {
 }
 
 export function WikiLayout() {
-  const { t } = useI18n()
+  const { locale, t } = useI18n()
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
@@ -42,6 +43,13 @@ export function WikiLayout() {
         />
 
         <div className="app-main-col">
+          {locale === 'en' && (
+            <div className="en-notice-banner" role="note">
+              <AlertTriangle size={16} aria-hidden="true" style={{ flexShrink: 0 }} />
+              <span>{t.site.enDataNotice}</span>
+            </div>
+          )}
+
           <main className="app-main">
             <Outlet
               context={{ openSearch: () => setSearchOpen(true) } satisfies WikiLayoutOutletContext}

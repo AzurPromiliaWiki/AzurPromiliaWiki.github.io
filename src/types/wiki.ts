@@ -48,6 +48,7 @@ export type HomesteadRoleKey =
   | 'logging'
 
 export type KiboStageKey = 'juvenile' | 'growing' | 'mature' | 'overlimit'
+export type KiboMoveTypeKey = 'land' | 'flying' | 'swimming'
 
 export type KiboTagKey =
   | KiboStageKey
@@ -689,10 +690,8 @@ export interface KiboEntry extends BaseWikiEntry {
   isRelease?: boolean
   bodySize?: number
   bodyType?: number
-  moveTypes?: number[]
-  battleTag?: number
-  puzzleType?: number
-  puzzleIconUrl?: string
+  moveTypes?: KiboMoveTypeKey[]
+  battleTag?: LocalizedText
   talkIconUrl?: string
   pixelIconUrl?: string
   duelCardIconUrl?: string

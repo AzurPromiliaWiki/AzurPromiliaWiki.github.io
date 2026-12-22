@@ -126,6 +126,11 @@
       "enum": ["juvenile", "growing", "mature", "overlimit"],
       "description": "Kibo growth stage mapped from client pet.petStage (1=juvenile 幼年期, 2=growing 成长期, 3=mature 成熟期, 4=overlimit 超限体)."
     },
+    "KiboMoveTypeKey": {
+      "type": "string",
+      "enum": ["land", "flying", "swimming"],
+      "description": "Kibo movement type mapped from client pet.moveType / mount.moveType (1=land 陆行, 2=flying 飞行, 3=swimming 游泳)."
+    },
     "KiboTagKey": {
       "type": "string",
       "enum": [
