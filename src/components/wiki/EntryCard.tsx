@@ -182,11 +182,9 @@ export function EntryCard({ entry }: EntryCardProps) {
 
   const renderExtraPreview = () => {
     if (entry.module === 'eggs' && entry.hatchPool.length > 0) {
-      const visible = entry.hatchPool.slice(0, 6)
-      const rest = entry.hatchPool.length - visible.length
       return (
         <div className="row" style={{ gap: 6, marginTop: 8 }}>
-          {visible.map((item) => (
+          {entry.hatchPool.map((item) => (
             <EntityLink
               key={item.kiboId}
               kind="kibo"
@@ -195,11 +193,6 @@ export function EntryCard({ entry }: EntryCardProps) {
               compact
             />
           ))}
-          {rest > 0 && (
-            <span className="md-pill mono muted" style={{ fontSize: 11 }}>
-              +{rest}
-            </span>
-          )}
         </div>
       )
     }
