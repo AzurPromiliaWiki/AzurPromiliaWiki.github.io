@@ -11,7 +11,7 @@ export const MESSAGES: Record<Locale, TranslationSchema> = {
 
 /**
  * Multilingual text field used by Wiki content entries.
- * Supports partial translations with automatic fallback.
+ * Returns only the exact active locale without cross-locale fallback.
  */
 export type LocalizedText = Partial<Record<Locale, string>> & {
   zh?: string
@@ -19,24 +19,13 @@ export type LocalizedText = Partial<Record<Locale, string>> & {
   en?: string
 }
 
-const FALLBACK_ORDER: Record<Locale, Locale[]> = {
-  zh: ['zh', 'en', 'ja'],
-  ja: ['ja', 'en', 'zh'],
-  en: ['en', 'zh', 'ja'],
-}
-
 export function resolveLocalizedText(
   text: LocalizedText | undefined,
   locale: Locale = DEFAULT_LOCALE,
 ): string {
   if (!text) return ''
-  for (const candidate of FALLBACK_ORDER[locale]) {
-    const value = text[candidate]
-    if (value && value.trim().length > 0) {
-      return value
-    }
-  }
-  return ''
+  const value = text[locale]
+  return value && value.trim().length > 0 ? value : ''
 }
 
 export function formatMessage(template: string, params: Record<string, string | number>): string {

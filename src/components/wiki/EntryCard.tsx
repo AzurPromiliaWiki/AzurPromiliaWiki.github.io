@@ -4,6 +4,7 @@ import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
 import { EntityLink } from './EntityLink'
 import { resolveSoulessenceObtainWayLink } from './detail/obtainWayLinks'
+import { formatDuration } from './kibo-detail/shared'
 import { ElementBadge, RarityThumb, StatIcon, TagPill } from './WikiBadges'
 
 interface EntryCardProps {
@@ -53,6 +54,25 @@ export function EntryCard({ entry }: EntryCardProps) {
           {entry.homesteadRoles?.slice(0, 2).map((role) => (
             <TagPill key={role} label={t.homesteadRoles[role]} />
           ))}
+        </div>
+      )
+    }
+
+    if (entry.module === 'eggs') {
+      const isDedicated = entry.hatchPool.length === 1
+      return (
+        <div className="row" style={{ gap: 6 }}>
+          {entry.element && <ElementBadge element={entry.element} />}
+          <TagPill
+            label={isDedicated ? t.detail.eggDedicatedBadge : t.detail.eggPoolBadge}
+            tone={isDedicated ? 'accent' : 'neutral'}
+          />
+          {entry.hatchSeconds !== undefined && (
+            <TagPill label={formatDuration(entry.hatchSeconds, t)} />
+          )}
+          {!isDedicated && entry.hatchPool.length > 0 && (
+            <TagPill label={formatMessage(t.detail.eggHatchCount, { count: entry.hatchPool.length })} />
+          )}
         </div>
       )
     }
@@ -161,6 +181,28 @@ export function EntryCard({ entry }: EntryCardProps) {
   }
 
   const renderExtraPreview = () => {
+    if (entry.module === 'eggs' && entry.hatchPool.length > 0) {
+      const visible = entry.hatchPool.slice(0, 6)
+      const rest = entry.hatchPool.length - visible.length
+      return (
+        <div className="row" style={{ gap: 6, marginTop: 8 }}>
+          {visible.map((item) => (
+            <EntityLink
+              key={item.kiboId}
+              kind="kibo"
+              id={item.kiboId}
+              link={false}
+              compact
+            />
+          ))}
+          {rest > 0 && (
+            <span className="md-pill mono muted" style={{ fontSize: 11 }}>
+              +{rest}
+            </span>
+          )}
+        </div>
+      )
+    }
     if (entry.module === 'dungeons' && entry.featuredDrops?.length) {
       return (
         <div className="row" style={{ gap: 6, marginTop: 8 }}>

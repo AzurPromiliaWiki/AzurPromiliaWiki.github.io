@@ -134,7 +134,6 @@ export type DungeonCategoryKey =
   | 'mainCommission'
   | 'crisisCrusade'
   | 'abyss'
-  | 'worldBoss'
   | 'training'
   | 'repeatEvent'
 
@@ -144,7 +143,6 @@ export type DungeonSourceTable =
   | 'dungeon_entrust'
   | 'dungeon_crisiscrusade'
   | 'abbys_level'
-  | 'world_bosses'
   | 'train_task'
   | 'repeat_event_level'
 
@@ -194,11 +192,6 @@ export interface DungeonMilestoneReward {
   drops: DungeonDrop[]
 }
 
-export interface DungeonWorldLevel {
-  worldLevel: number
-  level: number
-}
-
 export interface DungeonStage {
   id: string
   gameId?: number
@@ -238,8 +231,8 @@ export interface ItemStack {
 /** Exact item quantity or [min, max] drop range. */
 export type ItemCount = number | readonly [min: number, max: number]
 
-/** Any Wiki entry with a rarity tier (item, equipment, soulessence, or character). */
-export type RarityEntry = ItemEntry | EquipmentEntry | SoulessenceEntry | CharacterEntry
+/** Any Wiki entry with a rarity tier (item, equipment, soulessence, character, or egg). */
+export type RarityEntry = ItemEntry | EquipmentEntry | SoulessenceEntry | CharacterEntry | EggEntry
 
 /** Item (or equipment / soulessence / character) paired with an optional quantity. */
 export interface ItemWithCount {
@@ -251,6 +244,7 @@ export interface ItemWithCount {
 export type WikiModuleKey =
   | 'characters'
   | 'kibo'
+  | 'eggs'
   | 'soulessences'
   | 'equipment'
   | 'items'
@@ -590,15 +584,21 @@ export interface KiboEggProbEntry {
   weight: number
 }
 
-export interface KiboEggRef {
-  id: string
-  gameId: number
-  name: LocalizedText
-  specialDesc?: LocalizedText
+export interface EggHatchPoolEntry {
+  kiboId: string
+  weight: number
+}
+
+export interface EggEntry extends BaseWikiEntry {
+  module: 'eggs'
   rarity?: number
+  element?: ElementKey
   hatchSeconds?: number
-  iconUrl?: string
+  specialDesc?: LocalizedText
   probWeights?: KiboEggProbEntry[]
+  exchange?: ItemStack[]
+  satietyScore?: number
+  hatchPool: EggHatchPoolEntry[]
 }
 
 export interface KiboCodexLevel {
@@ -627,30 +627,6 @@ export interface KiboCodexResearch {
   reportRewards?: ItemStack[]
   dailyRefreshProb?: KiboRefreshProb[]
   onceRefreshProb?: KiboRefreshProb[]
-}
-
-export interface KiboRegionSpawnCount {
-  regionId: number
-  name: LocalizedText
-  mapName?: LocalizedText
-  count: number
-}
-
-export interface KiboBossSpawnRef {
-  bossId: number
-  name: LocalizedText
-  regionId?: number
-  regionName?: LocalizedText
-  mapName?: LocalizedText
-}
-
-export interface KiboSourceSummary {
-  wildCount: number
-  bossCount: number
-  fightCount: number
-  wildRegions?: KiboRegionSpawnCount[]
-  bossLocations?: KiboBossSpawnRef[]
-  fightRegions?: KiboRegionSpawnCount[]
 }
 
 export interface KiboCharacterRewardLink {
@@ -717,9 +693,8 @@ export interface KiboEntry extends BaseWikiEntry {
   howToGet?: LocalizedText
   codexDrops?: string[]
   codexResearch?: KiboCodexResearch
-  sourceSummary?: KiboSourceSummary
   obtainedFromCharacters?: KiboCharacterRewardLink[]
-  eggs?: KiboEggRef[]
+  eggIds?: string[]
   skins?: KiboSkin[]
   growthStats?: CharacterStatBonus[]
   recommendedStats?: KiboRecommendedStat[]
@@ -845,11 +820,8 @@ export interface DungeonEntry extends BaseWikiEntry {
   minLevel?: number
   maxLevel?: number
   recommendedElements?: ElementKey[]
-  catchHp?: number
-  rebornText?: string
   schedules?: DungeonScheduleWindow[]
   milestoneRewards?: DungeonMilestoneReward[]
-  worldLevels?: DungeonWorldLevel[]
   featuredDrops?: DungeonDrop[]
   stages: DungeonStage[]
 }
@@ -975,6 +947,7 @@ export interface GachaEntry extends BaseWikiEntry {
 export type AnyWikiEntry =
   | CharacterEntry
   | KiboEntry
+  | EggEntry
   | SoulessenceEntry
   | EquipmentEntry
   | ItemEntry

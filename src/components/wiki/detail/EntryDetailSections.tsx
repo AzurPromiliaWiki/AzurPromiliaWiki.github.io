@@ -282,7 +282,7 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
     )
   }
 
-  const extrasBlock = (entry.schedules?.length || entry.milestoneRewards?.length || entry.worldLevels?.length) ? (
+  const extrasBlock = (entry.schedules?.length || entry.milestoneRewards?.length) ? (
     <div className="stack">
       {entry.schedules?.map((sc) => (
         <div key={sc.id} className="surface-sub stack-sm">
@@ -298,20 +298,6 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
           )}
         </div>
       ))}
-
-      {entry.worldLevels && entry.worldLevels.length > 0 && (
-        <div className="surface-sub stack-sm">
-          <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.worldLevelScaling}</div>
-          <div className="row" style={{ gap: 6 }}>
-            {entry.worldLevels.map((wl) => (
-              <span key={wl.worldLevel} className="md-pill" style={{ fontSize: 12 }}>
-                <span>{formatMessage(t.detail.worldLevelLabel, { level: wl.worldLevel })}</span>
-                <span className="mono" style={{ fontWeight: 600 }}>Lv.{wl.level}</span>
-              </span>
-            ))}
-          </div>
-        </div>
-      )}
 
       {entry.milestoneRewards && entry.milestoneRewards.length > 0 && (
         <div className="surface-sub stack-sm">

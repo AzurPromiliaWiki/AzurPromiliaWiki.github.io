@@ -1,0 +1,7206 @@
+[
+  {
+    "id": "egg-40004001",
+    "gameId": 40004001,
+    "slug": "egg-40004001",
+    "module": "eggs",
+    "name": {
+      "zh": "库库蛋",
+      "ja": "クックのタマゴ",
+      "en": "[AI]Kuku Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出库库的蛋",
+      "ja": "クックを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Kuku."
+    },
+    "rarity": 4,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500304",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001001",
+    "gameId": 50001001,
+    "slug": "egg-50001001",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的冰鳞之蛋",
+      "ja": "恒光の氷鱗のタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得玉鳞玄龙。\n※无法孵化出闪光奇波。",
+      "ja": "孵化すると必ずジェイディオンを獲得できる。\n※輝くキボは孵化しない。"
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "华美如寒霜凝结的奇波蛋，冰鳞参差，强大的生命在其中孕育。",
+      "ja": "寒霜が凝結したように華やかなキボのタマゴ。氷の鱗が不揃いに並び、その内部で強大な生命が育まれている。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500871",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_yulinxuanlong02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001002",
+    "gameId": 50001002,
+    "slug": "egg-50001002",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的金穗之蛋",
+      "ja": "恒光の金穂のタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得柯瑞夏。\n※无法孵化出闪光奇波。",
+      "ja": "孵化すると必ずセレーシャを獲得できる。\n※輝くキボは孵化しない。"
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "满溢着金穗芬芳的奇波蛋，黄金闪耀，强大的生命在其中孕育。",
+      "ja": "金穂の芳香が溢れるキボのタマゴ。黄金に輝き、その内部で強大な生命が育まれている。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500537",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_keruixia02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001003",
+    "gameId": 50001003,
+    "slug": "egg-50001003",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的甘霖之蛋",
+      "ja": "恒光の甘露のタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得阿玛尔蒂亚。\n※无法孵化出闪光奇波。",
+      "ja": "孵化すると必ずアマルテイアを獲得できる。\n※輝くキボは孵化しない。"
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "流转着晶莹水光的奇波蛋，甘泉迸溅，强大的生命在其中孕育。",
+      "ja": "透き通通った水光が流れるキボのタマゴ。甘泉が迸り、その内部で強大な生命が育まれている。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500364",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_amaerdiya02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001004",
+    "gameId": 50001004,
+    "slug": "egg-50001004",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的星云伊欧蛋",
+      "ja": "恒光のネビュリオンのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得星云伊欧。",
+      "ja": "孵化すると必ずネビュリオンを獲得できる。"
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出暗属性奇波的蛋。必定在孵化获得星云伊欧",
+      "ja": "闇属性のキボが孵化するタマゴ。孵化すると必ずネビュリオンを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500220",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001005",
+    "gameId": 50001005,
+    "slug": "egg-50001005",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的绒心布里尼蛋",
+      "ja": "恒光のモフリーネのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得绒心布里尼。",
+      "ja": "孵化すると必ずモフリーネを獲得できる。"
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出光属性奇波的蛋。必定在孵化获得绒心布里尼",
+      "ja": "光属性のキボが孵化するタマゴ。孵化すると必ずモフリーネを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500313",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_guang03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001006",
+    "gameId": 50001006,
+    "slug": "egg-50001006",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的青华幼狐蛋",
+      "ja": "恒光の青華の幼狐のタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得青华幼狐。",
+      "ja": "孵化すると必ず青華の幼狐を獲得できる。"
+    },
+    "rarity": 4,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出火属性奇波的蛋。必定在孵化获得青华幼狐。",
+      "ja": "火属性のキボが孵化するタマゴ。孵化すると必ず青華の幼狐を獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500609",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001007",
+    "gameId": 50001007,
+    "slug": "egg-50001007",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的炽龙仔蛋",
+      "ja": "恒光のドラフィのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得炽龙仔。",
+      "ja": "孵化すると必ずドラフィを獲得できる。"
+    },
+    "rarity": 4,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出火属性奇波的蛋。必定在孵化获得炽龙仔。",
+      "ja": "火属性のキボが孵化するタマゴ。孵化すると必ずドラフィを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500764",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001008",
+    "gameId": 50001008,
+    "slug": "egg-50001008",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的宝蓝雏龙蛋",
+      "ja": "恒光のラズリンのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得宝蓝雏龙。",
+      "ja": "孵化すると必ずラズリンを獲得できる。"
+    },
+    "rarity": 4,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出水属性奇波的蛋。必定在孵化获得宝蓝雏龙。",
+      "ja": "水属性のキボが孵化するタマゴ。孵化すると必ずラズリンを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500110",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001009",
+    "gameId": 50001009,
+    "slug": "egg-50001009",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的雪球蛋",
+      "ja": "恒光のスノボウのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得雪球。",
+      "ja": "孵化すると必ずスノボウを獲得できる。"
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出冰属性奇波的蛋。必定在孵化获得雪球。",
+      "ja": "氷属性のキボが孵化するタマゴ。孵化すると必ずスノボウを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500079",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001010",
+    "gameId": 50001010,
+    "slug": "egg-50001010",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的鹰嘴兽蛋",
+      "ja": "恒光のグリファのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得鹰嘴兽。",
+      "ja": "孵化すると必ずグリファを獲得できる。"
+    },
+    "rarity": 4,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出风属性奇波的蛋。必定在孵化获得鹰嘴兽。",
+      "ja": "風属性のキボが孵化するタマゴ。孵化すると必ずグリファを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500054",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001011",
+    "gameId": 50001011,
+    "slug": "egg-50001011",
+    "module": "eggs",
+    "name": {
+      "zh": "恒光的导电螳蛋",
+      "ja": "恒光のエレキリーのタマゴ"
+    },
+    "summary": {
+      "zh": "必定孵化获得导电螳。",
+      "ja": "孵化すると必ずエレキリーを獲得できる。"
+    },
+    "rarity": 4,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "可以孵化出雷属性奇波的蛋。必定在孵化获得导电螳。",
+      "ja": "雷属性のキボが孵化するタマゴ。孵化すると必ずエレキリーを獲得できる。"
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500069",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004001",
+    "gameId": 30004001,
+    "slug": "egg-30004001",
+    "module": "eggs",
+    "name": {
+      "zh": "小浮蝶蛋",
+      "ja": "ハルウのタマゴ",
+      "en": "[AI]Flutterfly Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出小浮蝶的蛋",
+      "ja": "ハルウを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Flutterfly."
+    },
+    "rarity": 3,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500043",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004002",
+    "gameId": 30004002,
+    "slug": "egg-30004002",
+    "module": "eggs",
+    "name": {
+      "zh": "岩甲蜥蛋",
+      "ja": "ロッコロのタマゴ",
+      "en": "[AI]Rockscale Lizard Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出岩甲蜥的蛋",
+      "ja": "ロッコロを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Rockscale Lizard."
+    },
+    "rarity": 3,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500051",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004003",
+    "gameId": 30004003,
+    "slug": "egg-30004003",
+    "module": "eggs",
+    "name": {
+      "zh": "红宝虫蛋",
+      "ja": "ルビッツのタマゴ",
+      "en": "[AI]Rubybug Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出红宝虫的蛋",
+      "ja": "ルビッツを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Rubybug."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500138",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004004",
+    "gameId": 30004004,
+    "slug": "egg-30004004",
+    "module": "eggs",
+    "name": {
+      "zh": "小雪狼蛋",
+      "ja": "モフンガのタマゴ",
+      "en": "[AI]Snowpup Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出小雪狼的蛋",
+      "ja": "モフンガを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Snowpup."
+    },
+    "rarity": 3,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500020",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004005",
+    "gameId": 30004005,
+    "slug": "egg-30004005",
+    "module": "eggs",
+    "name": {
+      "zh": "柔风鹰蛋",
+      "ja": "ホークルのタマゴ",
+      "en": "[AI]Breezehawk Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出柔风鹰的蛋",
+      "ja": "ホークルを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Breezehawk."
+    },
+    "rarity": 3,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500064",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004006",
+    "gameId": 30004006,
+    "slug": "egg-30004006",
+    "module": "eggs",
+    "name": {
+      "zh": "焰羊羊蛋",
+      "ja": "フラーメのタマゴ",
+      "en": "[AI]Flamelamb Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出焰羊羊的蛋",
+      "ja": "フラーメを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Flamelamb."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500037",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004007",
+    "gameId": 30004007,
+    "slug": "egg-30004007",
+    "module": "eggs",
+    "name": {
+      "zh": "滚地犰蛋",
+      "ja": "グラゴのタマゴ",
+      "en": "[AI]Rolladillo Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出滚地犰的蛋",
+      "ja": "グラゴを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Rolladillo."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500083",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004008",
+    "gameId": 30004008,
+    "slug": "egg-30004008",
+    "module": "eggs",
+    "name": {
+      "zh": "焰翎龙蛋",
+      "ja": "サラマンドのタマゴ",
+      "en": "[AI]Flameplume Drake Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出焰翎龙的蛋",
+      "ja": "サラマンドを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Flameplume Drake."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500058",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004009",
+    "gameId": 30004009,
+    "slug": "egg-30004009",
+    "module": "eggs",
+    "name": {
+      "zh": "水岩灵蛋",
+      "ja": "シードロのタマゴ",
+      "en": "[AI]Tidestone Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出水岩灵的蛋",
+      "ja": "シードロを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Tidestone Sprite."
+    },
+    "rarity": 3,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500097",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004010",
+    "gameId": 30004010,
+    "slug": "egg-30004010",
+    "module": "eggs",
+    "name": {
+      "zh": "兔耳鳐蛋",
+      "ja": "ピョンルーのタマゴ",
+      "en": "[AI]Bunnyray Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出兔耳鳐的蛋",
+      "ja": "ピョンルーを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Bunnyray."
+    },
+    "rarity": 3,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500066",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004011",
+    "gameId": 30004011,
+    "slug": "egg-30004011",
+    "module": "eggs",
+    "name": {
+      "zh": "布鲁达蛋",
+      "ja": "ブルーダのタマゴ",
+      "en": "[AI]Bruda Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出布鲁达的蛋",
+      "ja": "ブルーダを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Bruda."
+    },
+    "rarity": 3,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500186",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004012",
+    "gameId": 30004012,
+    "slug": "egg-30004012",
+    "module": "eggs",
+    "name": {
+      "zh": "铁球蜥蛋",
+      "ja": "アイロのタマゴ",
+      "en": "[AI]Ironball Lizard Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出铁球蜥的蛋",
+      "ja": "アイロを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into an Ironball Lizard."
+    },
+    "rarity": 3,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500040",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004013",
+    "gameId": 30004013,
+    "slug": "egg-30004013",
+    "module": "eggs",
+    "name": {
+      "zh": "呼姆猴蛋",
+      "ja": "ホーミィのタマゴ",
+      "en": "[AI]Hummonkey Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出呼姆猴的蛋",
+      "ja": "ホーミィを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Hummonkey."
+    },
+    "rarity": 3,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500129",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004014",
+    "gameId": 30004014,
+    "slug": "egg-30004014",
+    "module": "eggs",
+    "name": {
+      "zh": "猪古力蛋",
+      "ja": "チョノコのタマゴ",
+      "en": "[AI]Chocopig Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出猪古力的蛋",
+      "ja": "チョノコを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Chocopig."
+    },
+    "rarity": 3,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500057",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004015",
+    "gameId": 30004015,
+    "slug": "egg-30004015",
+    "module": "eggs",
+    "name": {
+      "zh": "竖耳蝠蛋",
+      "ja": "チーキィのタマゴ",
+      "en": "[AI]Perkear Bat Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出竖耳蝠的蛋",
+      "ja": "チーキィを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Perkear Bat."
+    },
+    "rarity": 3,
+    "element": "dark",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500179",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004016",
+    "gameId": 30004016,
+    "slug": "egg-30004016",
+    "module": "eggs",
+    "name": {
+      "zh": "小暮鸮蛋",
+      "ja": "ニャアホのタマゴ",
+      "en": "[AI]Duskowl Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出小暮鸮的蛋",
+      "ja": "ニャアホを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Duskowl."
+    },
+    "rarity": 3,
+    "element": "dark",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500354",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004017",
+    "gameId": 30004017,
+    "slug": "egg-30004017",
+    "module": "eggs",
+    "name": {
+      "zh": "河狸仔蛋",
+      "ja": "ビリバーのタマゴ",
+      "en": "[AI]Beaverkit Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出河狸仔的蛋",
+      "ja": "ビリバーが孵化するタマゴ",
+      "en": "[AI]An egg that can hatch into a Beaverkit."
+    },
+    "rarity": 3,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500261",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004018",
+    "gameId": 30004018,
+    "slug": "egg-30004018",
+    "module": "eggs",
+    "name": {
+      "zh": "焰哞哞蛋",
+      "ja": "モーモのタマゴ",
+      "en": "[AI]Blazemoo Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出焰哞哞的蛋",
+      "ja": "モーモが孵化するタマゴ",
+      "en": "[AI]An egg that can hatch into a Blazemoo."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500244",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30004019",
+    "gameId": 30004019,
+    "slug": "egg-30004019",
+    "module": "eggs",
+    "name": {
+      "zh": "小芽狐蛋",
+      "ja": "リーフォのタマゴ",
+      "en": "[AI]Sproutfox Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出小芽狐的蛋",
+      "ja": "リーフォが孵化するタマゴ",
+      "en": "[AI]An egg that can hatch into a Sproutfox."
+    },
+    "rarity": 3,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500258",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004001",
+    "gameId": 20004001,
+    "slug": "egg-20004001",
+    "module": "eggs",
+    "name": {
+      "zh": "苗鸡蛋",
+      "ja": "キャベッコのタマゴ",
+      "en": "[AI]Sproutchick Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出苗鸡的蛋",
+      "ja": "キャベッコを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Sproutchick."
+    },
+    "rarity": 2,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500023",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004002",
+    "gameId": 20004002,
+    "slug": "egg-20004002",
+    "module": "eggs",
+    "name": {
+      "zh": "火花雀蛋",
+      "ja": "ピーチィのタマゴ",
+      "en": "[AI]Sparkfinch Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出火花雀的蛋",
+      "ja": "ピーチィを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Sparkfinch."
+    },
+    "rarity": 2,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500156",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004003",
+    "gameId": 20004003,
+    "slug": "egg-20004003",
+    "module": "eggs",
+    "name": {
+      "zh": "雾粘蛙蛋",
+      "ja": "ドロゲコのタマゴ",
+      "en": "[AI]Mistfrog Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出雾粘蛙的蛋",
+      "ja": "ドロゲコを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Mistfrog."
+    },
+    "rarity": 2,
+    "element": "dark",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500095",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004004",
+    "gameId": 20004004,
+    "slug": "egg-20004004",
+    "module": "eggs",
+    "name": {
+      "zh": "冰灵仔蛋",
+      "ja": "アイシィのタマゴ",
+      "en": "[AI]Frost Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出冰灵仔的蛋",
+      "ja": "アイシィを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Frost Sprite."
+    },
+    "rarity": 2,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500114",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004005",
+    "gameId": 20004005,
+    "slug": "egg-20004005",
+    "module": "eggs",
+    "name": {
+      "zh": "风灵仔蛋",
+      "ja": "ウィンディのタマゴ",
+      "en": "[AI]Gale Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出风灵仔的蛋",
+      "ja": "ウィンディを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Gale Sprite."
+    },
+    "rarity": 2,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500126",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004006",
+    "gameId": 20004006,
+    "slug": "egg-20004006",
+    "module": "eggs",
+    "name": {
+      "zh": "木灵仔蛋",
+      "ja": "ウッディのタマゴ",
+      "en": "[AI]Leaf Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出木灵仔的蛋",
+      "ja": "ウッディを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Leaf Sprite."
+    },
+    "rarity": 2,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500147",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004007",
+    "gameId": 20004007,
+    "slug": "egg-20004007",
+    "module": "eggs",
+    "name": {
+      "zh": "菇噜噜蛋",
+      "ja": "グルルのタマゴ",
+      "en": "[AI]Shroomlulu Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出菇噜噜的蛋",
+      "ja": "グルルを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Shroomlulu."
+    },
+    "rarity": 2,
+    "element": "dark",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500213",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004008",
+    "gameId": 20004008,
+    "slug": "egg-20004008",
+    "module": "eggs",
+    "name": {
+      "zh": "风灵苞蛋",
+      "ja": "フーモのタマゴ",
+      "en": "[AI]Gale Bud Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出风灵苞的蛋",
+      "ja": "フーモを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Gale Bud."
+    },
+    "rarity": 2,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500123",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004009",
+    "gameId": 20004009,
+    "slug": "egg-20004009",
+    "module": "eggs",
+    "name": {
+      "zh": "目绒兔蛋",
+      "ja": "メロウミーのタマゴ",
+      "en": "[AI]Fluffeye Bunny Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出目绒兔的蛋",
+      "ja": "メロウミーを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Fluffeye Bunny."
+    },
+    "rarity": 2,
+    "element": "light",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500093",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_guang02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004010",
+    "gameId": 20004010,
+    "slug": "egg-20004010",
+    "module": "eggs",
+    "name": {
+      "zh": "火灵仔蛋",
+      "ja": "フィフィのタマゴ",
+      "en": "[AI]Ember Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出火灵仔的蛋",
+      "ja": "フィフィを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into an Ember Sprite."
+    },
+    "rarity": 2,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500005",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004011",
+    "gameId": 20004011,
+    "slug": "egg-20004011",
+    "module": "eggs",
+    "name": {
+      "zh": "雷灵仔蛋",
+      "ja": "サンディのタマゴ",
+      "en": "[AI]Volt Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出雷灵仔的蛋",
+      "ja": "サンディを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Volt Sprite."
+    },
+    "rarity": 2,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500173",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004012",
+    "gameId": 20004012,
+    "slug": "egg-20004012",
+    "module": "eggs",
+    "name": {
+      "zh": "雷灵苞蛋",
+      "ja": "リーモのタマゴ",
+      "en": "[AI]Volt Bud Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出雷灵苞的蛋",
+      "ja": "リーモを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Volt Bud."
+    },
+    "rarity": 2,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500164",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004013",
+    "gameId": 20004013,
+    "slug": "egg-20004013",
+    "module": "eggs",
+    "name": {
+      "zh": "木灵苞蛋",
+      "ja": "ツーモのタマゴ",
+      "en": "[AI]Leaf Bud Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出木灵苞的蛋",
+      "ja": "ツーモを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Leaf Bud."
+    },
+    "rarity": 2,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500046",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004014",
+    "gameId": 20004014,
+    "slug": "egg-20004014",
+    "module": "eggs",
+    "name": {
+      "zh": "水灵仔蛋",
+      "ja": "レイニィのタマゴ",
+      "en": "[AI]Aqua Sprite Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出水灵仔的蛋",
+      "ja": "レイニィを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into an Aqua Sprite."
+    },
+    "rarity": 2,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500002",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004015",
+    "gameId": 20004015,
+    "slug": "egg-20004015",
+    "module": "eggs",
+    "name": {
+      "zh": "加多利蛋",
+      "ja": "ガドリのタマゴ",
+      "en": "[AI]Gadori Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出加多利的蛋",
+      "ja": "ガドリを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Gadori."
+    },
+    "rarity": 2,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500133",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004016",
+    "gameId": 20004016,
+    "slug": "egg-20004016",
+    "module": "eggs",
+    "name": {
+      "zh": "哈加蛋",
+      "ja": "ハーチャのタマゴ",
+      "en": "[AI]Haga Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出哈加的蛋",
+      "ja": "ハーチャを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Haga."
+    },
+    "rarity": 2,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500120",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004017",
+    "gameId": 20004017,
+    "slug": "egg-20004017",
+    "module": "eggs",
+    "name": {
+      "zh": "叶冠驼蛋",
+      "ja": "カメレウスのタマゴ",
+      "en": "[AI]Leafcrest Camel Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出叶冠驼的蛋",
+      "ja": "カメレウスを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Leafcrest Camel."
+    },
+    "rarity": 2,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500035",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004018",
+    "gameId": 20004018,
+    "slug": "egg-20004018",
+    "module": "eggs",
+    "name": {
+      "zh": "嘟噜蛋",
+      "ja": "ドゥルのタマゴ",
+      "en": "[AI]Dulu Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出嘟噜的蛋",
+      "ja": "ドゥルを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Dulu."
+    },
+    "rarity": 2,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500132",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20004019",
+    "gameId": 20004019,
+    "slug": "egg-20004019",
+    "module": "eggs",
+    "name": {
+      "zh": "驮驮龙蛋",
+      "ja": "トランゴのタマゴ",
+      "en": "[AI]Packdrake Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出驮驮龙的蛋",
+      "ja": "トランゴを孵化できるタマゴ",
+      "en": "[AI]An egg that can hatch into a Packdrake."
+    },
+    "rarity": 2,
+    "element": "light",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出亲代所属种类的奇波。\n诞生于星脉的纯洁生命，继承了亲代奇波的力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。\n星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Qibo of its parent's species.\nA pure life born of the Star Veins that has inherited its parent Qibo's power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500206",
+        "weight": 10000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_guang02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20101002",
+    "gameId": 20101002,
+    "slug": "egg-20101002",
+    "module": "eggs",
+    "name": {
+      "zh": "星彩的恩赞奇波蛋",
+      "ja": "星彩の恩恵のキボのタマゴ",
+      "en": "[AI]Starlit Blessed Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500365",
+        "weight": 712
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 712
+      },
+      {
+        "kiboId": "kibo-500819",
+        "weight": 548
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 475
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 475
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 475
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500035",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500046",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500120",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500123",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500164",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500002",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500005",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500114",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500126",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500132",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500147",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500173",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500213",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 356
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_13.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20201002",
+    "gameId": 20201002,
+    "slug": "egg-20201002",
+    "module": "eggs",
+    "name": {
+      "zh": "星彩的丰壤奇波蛋",
+      "ja": "星彩の豊穣キボのタマゴ",
+      "en": "[AI]Starlit Verdant Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500365",
+        "weight": 614
+      },
+      {
+        "kiboId": "kibo-500371",
+        "weight": 614
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 614
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 473
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 410
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 410
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 384
+      },
+      {
+        "kiboId": "kibo-500120",
+        "weight": 341
+      },
+      {
+        "kiboId": "kibo-500213",
+        "weight": 307
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_13.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30101004",
+    "gameId": 30101004,
+    "slug": "egg-30101004",
+    "module": "eggs",
+    "name": {
+      "zh": "星彩的恩赞奇波蛋",
+      "ja": "星彩の恩恵のキボのタマゴ",
+      "en": "[AI]Starlit Blessed Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500207",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500365",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500135",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500819",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500020",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500040",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500051",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500066",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500258",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500354",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500932",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 383
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_13.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30201004",
+    "gameId": 30201004,
+    "slug": "egg-30201004",
+    "module": "eggs",
+    "name": {
+      "zh": "星彩的丰壤奇波蛋",
+      "ja": "星彩の豊穣キボのタマゴ",
+      "en": "[AI]Starlit Verdant Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出星彩奇波。",
+      "ja": "リリカが見つけたタマゴ。星彩のキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into a Starlit Qibo."
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500214",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500247",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500371",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500516",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500117",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500419",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500557",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500599",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500179",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500467",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500469",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500815",
+        "weight": 329
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_13.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003001",
+    "gameId": 40003001,
+    "slug": "egg-40003001",
+    "module": "eggs",
+    "name": {
+      "zh": "灼华之蛋",
+      "ja": "灼華のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Fire"
+    },
+    "summary": {
+      "zh": "可以孵化出火属性奇波的蛋，有概率孵化出青华幼狐。",
+      "ja": "火属性のキボが孵化するタマゴ。青華の幼狐が孵化する可能性がある。",
+      "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of an Azurebloom Foxkit."
+    },
+    "rarity": 4,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500609",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500214",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 985
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003002",
+    "gameId": 40003002,
+    "slug": "egg-40003002",
+    "module": "eggs",
+    "name": {
+      "zh": "炽炎之蛋",
+      "ja": "熾炎のタマゴ",
+      "en": "[AI]Peculiar Qibo Egg: Fire"
+    },
+    "summary": {
+      "zh": "可以孵化出火属性奇波的蛋，有概率孵化出炽龙仔。",
+      "ja": "火属性のキボが孵化するタマゴ。ドラフィが孵化する可能性がある。",
+      "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of a Blazedrake Whelp."
+    },
+    "rarity": 4,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500764",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500214",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 985
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003003",
+    "gameId": 40003003,
+    "slug": "egg-40003003",
+    "module": "eggs",
+    "name": {
+      "zh": "宝蓝之蛋",
+      "ja": "宝藍のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Water"
+    },
+    "summary": {
+      "zh": "可以孵化出水属性奇波的蛋，有概率孵化出宝蓝雏龙。",
+      "ja": "水属性のキボが孵化するタマゴ。ラズリンが孵化する可能性がある。",
+      "en": "[AI]An egg that can hatch into a Water-attribute Qibo. It seems to carry the aura of a Sapphire Whelp."
+    },
+    "rarity": 4,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500110",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 2353
+      },
+      {
+        "kiboId": "kibo-500066",
+        "weight": 1569
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 1569
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 1569
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 1471
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 1471
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003004",
+    "gameId": 40003004,
+    "slug": "egg-40003004",
+    "module": "eggs",
+    "name": {
+      "zh": "绒雪之蛋",
+      "ja": "綿雪のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Ice"
+    },
+    "summary": {
+      "zh": "可以孵化出冰属性奇波的蛋，有概率孵化出雪球。",
+      "ja": "氷属性のキボが孵化するタマゴ。スノボウが孵化する可能性がある。",
+      "en": "[AI]An egg that can hatch into an Ice-attribute Qibo. It seems to carry the aura of a Snowball."
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500079",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 4000
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 3333
+      },
+      {
+        "kiboId": "kibo-500020",
+        "weight": 2667
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003005",
+    "gameId": 40003005,
+    "slug": "egg-40003005",
+    "module": "eggs",
+    "name": {
+      "zh": "风翼之蛋",
+      "ja": "風翼のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Wind"
+    },
+    "summary": {
+      "zh": "可以孵化出风属性奇波的蛋，有概率孵化出鹰嘴兽。",
+      "ja": "風属性のキボが孵化するタマゴ。グリファが孵化する可能性がある。",
+      "en": "[AI]An egg that can hatch into a Wind-attribute Qibo. It seems to carry the aura of an Eaglebill."
+    },
+    "rarity": 4,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500054",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 1905
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 1905
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 1270
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 1270
+      },
+      {
+        "kiboId": "kibo-500304",
+        "weight": 1270
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 1190
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 1190
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003006",
+    "gameId": 40003006,
+    "slug": "egg-40003006",
+    "module": "eggs",
+    "name": {
+      "zh": "雷光之蛋",
+      "ja": "雷光のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Lightning"
+    },
+    "summary": {
+      "zh": "可以孵化出雷属性奇波的蛋，有概率孵化出导电螳。",
+      "ja": "雷属性のキボが孵化するタマゴ。エレキリーが孵化する可能性がある。",
+      "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo. It seems to carry the aura of a Conductive Mantis."
+    },
+    "rarity": 4,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500069",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500247",
+        "weight": 2105
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 2105
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 1754
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 1404
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 1316
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 1316
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003007",
+    "gameId": 40003007,
+    "slug": "egg-40003007",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的灼华之蛋",
+      "ja": "つやめく灼華のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Fire"
+    },
+    "summary": {
+      "zh": "可以孵化出火属性奇波的蛋，必定在六次孵化之内获得青华幼狐。",
+      "ja": "火属性のキボが孵化するタマゴ。6回以内の孵化で、必ず青華の幼狐を獲得できる。",
+      "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of an Azurebloom Foxkit."
+    },
+    "rarity": 4,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500609",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500214",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 985
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003008",
+    "gameId": 40003008,
+    "slug": "egg-40003008",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的炽炎之蛋",
+      "ja": "つやめく熾炎のタマゴ",
+      "en": "[AI]Peculiar Qibo Egg: Fire"
+    },
+    "summary": {
+      "zh": "可以孵化出火属性奇波的蛋，必定在六次孵化之内获得炽龙仔。",
+      "ja": "火属性のキボが孵化するタマゴ。6回以内の孵化で、必ずドラフィを獲得できる。",
+      "en": "[AI]An egg that can hatch into a Fire-attribute Qibo. It seems to carry the aura of a Blazedrake Whelp."
+    },
+    "rarity": 4,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500764",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500214",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 1477
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 1136
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 985
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 985
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003009",
+    "gameId": 40003009,
+    "slug": "egg-40003009",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的宝蓝之蛋",
+      "ja": "つやめく宝藍のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Water"
+    },
+    "summary": {
+      "zh": "可以孵化出水属性奇波的蛋，必定在六次孵化之内获得宝蓝雏龙。",
+      "ja": "水属性のキボが孵化するタマゴ。6回以内の孵化で、必ずラズリンを獲得できる。",
+      "en": "[AI]An egg that can hatch into a Water-attribute Qibo. It seems to carry the aura of a Sapphire Whelp."
+    },
+    "rarity": 4,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500110",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 2353
+      },
+      {
+        "kiboId": "kibo-500066",
+        "weight": 1569
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 1569
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 1569
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 1471
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 1471
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003010",
+    "gameId": 40003010,
+    "slug": "egg-40003010",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的绒雪之蛋",
+      "ja": "つやめく綿雪のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Ice"
+    },
+    "summary": {
+      "zh": "可以孵化出冰属性奇波的蛋，必定在六次孵化之内获得雪球。",
+      "ja": "氷属性のキボが孵化するタマゴ。6回以内の孵化で、必ずスノボウを獲得できる。",
+      "en": "[AI]An egg that can hatch into an Ice-attribute Qibo. It seems to carry the aura of a Snowball."
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500079",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 4000
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 3333
+      },
+      {
+        "kiboId": "kibo-500020",
+        "weight": 2667
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003011",
+    "gameId": 40003011,
+    "slug": "egg-40003011",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的风翼之蛋",
+      "ja": "つやめく風翼のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Wind"
+    },
+    "summary": {
+      "zh": "可以孵化出风属性奇波的蛋，必定在六次孵化之内获得鹰嘴兽。",
+      "ja": "風属性のキボが孵化するタマゴ。6回以内の孵化で、必ずグリファを獲得できる。",
+      "en": "[AI]An egg that can hatch into a Wind-attribute Qibo. It seems to carry the aura of an Eaglebill."
+    },
+    "rarity": 4,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500054",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 1905
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 1905
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 1270
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 1270
+      },
+      {
+        "kiboId": "kibo-500304",
+        "weight": 1270
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 1190
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 1190
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-40003012",
+    "gameId": 40003012,
+    "slug": "egg-40003012",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的雷光之蛋",
+      "ja": "つやめく雷光のタマゴ",
+      "en": "[AI]Radiant Qibo Egg: Lightning"
+    },
+    "summary": {
+      "zh": "可以孵化出雷属性奇波的蛋，必定在六次孵化之内获得导电螳。",
+      "ja": "雷属性のキボが孵化するタマゴ。6回以内の孵化で、必ずエレキリーを獲得できる。",
+      "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo. It seems to carry the aura of a Conductive Mantis."
+    },
+    "rarity": 4,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500069",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500247",
+        "weight": 2105
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 2105
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 1754
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 1404
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 1316
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 1316
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei03.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50001201",
+    "gameId": 50001201,
+    "slug": "egg-50001201",
+    "module": "eggs",
+    "name": {
+      "zh": "曦光之蛋",
+      "ja": "曙光のタマゴ"
+    },
+    "summary": {
+      "zh": "可以孵化出青华幼狐、炽龙仔、宝蓝雏龙、雪球、鹰嘴兽、导电螳的蛋。",
+      "ja": "青華の幼狐、ドラフィ、ラズリン、スノボウ、グリファ、エレキリーが孵化するタマゴ。"
+    },
+    "rarity": 4,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出强力元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。強力な元素属性のキボが孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo with a powerful elemental attribute.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500054",
+        "weight": 1
+      },
+      {
+        "kiboId": "kibo-500069",
+        "weight": 1
+      },
+      {
+        "kiboId": "kibo-500079",
+        "weight": 1
+      },
+      {
+        "kiboId": "kibo-500110",
+        "weight": 1
+      },
+      {
+        "kiboId": "kibo-500609",
+        "weight": 1
+      },
+      {
+        "kiboId": "kibo-500764",
+        "weight": 1
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_12.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-50003001",
+    "gameId": 50003001,
+    "slug": "egg-50003001",
+    "module": "eggs",
+    "name": {
+      "zh": "光滑的冰鳞之蛋",
+      "ja": "つやめく氷鱗のタマゴ",
+      "en": "[AI]Frostscale Egg"
+    },
+    "summary": {
+      "zh": "一颗神秘的奇波蛋，必定在六次孵化之内获得玉鳞玄龙。",
+      "ja": "謎めいたキボのタマゴ。6回以内の孵化で、必ずジェイディオンを獲得できる。",
+      "en": "[AI]A Qibo egg resplendent as frozen frost; an unknown life gestates within."
+    },
+    "rarity": 4,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "华美如寒霜凝结的奇波蛋，未知的生命在其中孕育。",
+      "ja": "寒霜が凝結したように華やかなキボのタマゴ。その内部で未知の生命が育まれている。",
+      "en": "[AI]A Qibo egg resplendent as frozen frost; an unknown life gestates within."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500871",
+        "weight": 10000
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500258",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500304",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 1000
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 1000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_yulinxuanlong01.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30101001",
+    "gameId": 30101001,
+    "slug": "egg-30101001",
+    "module": "eggs",
+    "name": {
+      "zh": "稀有的恩赞奇波蛋",
+      "ja": "希少な恩恵のキボのタマゴ",
+      "en": "[AI]Peculiar Blessed Qibo Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出未知奇波的蛋。",
+      "ja": "未知のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an unknown Qibo."
+    },
+    "rarity": 3,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500207",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500365",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500135",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500819",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500020",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500040",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500051",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500066",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500258",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500354",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500932",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 383
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30101002",
+    "gameId": 30101002,
+    "slug": "egg-30101002",
+    "module": "eggs",
+    "name": {
+      "zh": "稀有的恩赞奇波蛋",
+      "ja": "希少な恩恵のキボのタマゴ",
+      "en": "[AI]Peculiar Blessed Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出未知奇波。",
+      "ja": "リリカが見つけたタマゴ。未知のキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into an unknown Qibo."
+    },
+    "rarity": 3,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500207",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500365",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500135",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500819",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500020",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500040",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500051",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500066",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500258",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500354",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500932",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 383
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30101003",
+    "gameId": 30101003,
+    "slug": "egg-30101003",
+    "module": "eggs",
+    "name": {
+      "zh": "健康的恩赞奇波蛋",
+      "ja": "健康な恩恵のキボのタマゴ",
+      "en": "[AI]Healthy Blessed Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出拥有更强天赋的奇波。",
+      "ja": "リリカが見つけたタマゴ。より優れた才能を持つキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into a Qibo with stronger talents."
+    },
+    "rarity": 3,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500207",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500365",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 612
+      },
+      {
+        "kiboId": "kibo-500135",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500819",
+        "weight": 471
+      },
+      {
+        "kiboId": "kibo-500020",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500037",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500040",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500051",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500066",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500258",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500354",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500932",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 383
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 383
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102001",
+    "gameId": 30102001,
+    "slug": "egg-30102001",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·火",
+      "ja": "普通のキボのタマゴ・火",
+      "en": "[AI]Common Qibo Egg: Fire"
+    },
+    "summary": {
+      "zh": "可以孵化出火属性奇波的蛋。",
+      "ja": "火属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Fire-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出火属性的奇波。\n诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "火属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500037",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500058",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500211",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500244",
+        "weight": 1290
+      },
+      {
+        "kiboId": "kibo-500005",
+        "weight": 968
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 968
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102002",
+    "gameId": 30102002,
+    "slug": "egg-30102002",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·水",
+      "ja": "普通のキボのタマゴ・水",
+      "en": "[AI]Common Qibo Egg: Water"
+    },
+    "summary": {
+      "zh": "可以孵化出水属性奇波的蛋。",
+      "ja": "水属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Water-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出水属性的奇波。\n诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "水属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500066",
+        "weight": 2667
+      },
+      {
+        "kiboId": "kibo-500186",
+        "weight": 2667
+      },
+      {
+        "kiboId": "kibo-500261",
+        "weight": 2667
+      },
+      {
+        "kiboId": "kibo-500002",
+        "weight": 2000
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102003",
+    "gameId": 30102003,
+    "slug": "egg-30102003",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·冰",
+      "ja": "普通のキボのタマゴ・氷",
+      "en": "[AI]Common Qibo Egg: Ice"
+    },
+    "summary": {
+      "zh": "可以孵化出冰属性奇波的蛋。",
+      "ja": "氷属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an Ice-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出冰属性的奇波。\n诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "氷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500020",
+        "weight": 5714
+      },
+      {
+        "kiboId": "kibo-500114",
+        "weight": 4286
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102004",
+    "gameId": 30102004,
+    "slug": "egg-30102004",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·风",
+      "ja": "普通のキボのタマゴ・風",
+      "en": "[AI]Common Qibo Egg: Wind"
+    },
+    "summary": {
+      "zh": "可以孵化出风属性奇波的蛋。",
+      "ja": "風属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Wind-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出风属性的奇波。\n诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "風属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500573",
+        "weight": 1910
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 1273
+      },
+      {
+        "kiboId": "kibo-500064",
+        "weight": 1273
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 1273
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 1194
+      },
+      {
+        "kiboId": "kibo-500120",
+        "weight": 1061
+      },
+      {
+        "kiboId": "kibo-500123",
+        "weight": 1061
+      },
+      {
+        "kiboId": "kibo-500126",
+        "weight": 955
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102005",
+    "gameId": 30102005,
+    "slug": "egg-30102005",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·木",
+      "ja": "普通のキボのタマゴ・木",
+      "en": "[AI]Common Qibo Egg: Wood"
+    },
+    "summary": {
+      "zh": "可以孵化出木属性奇波的蛋。",
+      "ja": "木属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Wood-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出木属性的奇波。\n诞生于星脉的纯洁生命，受到了木属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "木属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、木属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Wood-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wood attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500207",
+        "weight": 2562
+      },
+      {
+        "kiboId": "kibo-500258",
+        "weight": 1708
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 1601
+      },
+      {
+        "kiboId": "kibo-500035",
+        "weight": 1423
+      },
+      {
+        "kiboId": "kibo-500046",
+        "weight": 1423
+      },
+      {
+        "kiboId": "kibo-500147",
+        "weight": 1281
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 1281
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102006",
+    "gameId": 30102006,
+    "slug": "egg-30102006",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·地",
+      "ja": "普通のキボのタマゴ・地",
+      "en": "[AI]Common Qibo Egg: Earth"
+    },
+    "summary": {
+      "zh": "可以孵化出地属性奇波的蛋。",
+      "ja": "地属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an Earth-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出地属性的奇波。\n诞生于星脉的纯洁生命，受到了地属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "地属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、地属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into an Earth-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Earth attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500135",
+        "weight": 1471
+      },
+      {
+        "kiboId": "kibo-500040",
+        "weight": 1275
+      },
+      {
+        "kiboId": "kibo-500051",
+        "weight": 1275
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 1275
+      },
+      {
+        "kiboId": "kibo-500083",
+        "weight": 1275
+      },
+      {
+        "kiboId": "kibo-500138",
+        "weight": 1275
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 1196
+      },
+      {
+        "kiboId": "kibo-500132",
+        "weight": 956
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102007",
+    "gameId": 30102007,
+    "slug": "egg-30102007",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·雷",
+      "ja": "普通のキボのタマゴ・雷",
+      "en": "[AI]Common Qibo Egg: Lightning"
+    },
+    "summary": {
+      "zh": "可以孵化出雷属性奇波的蛋。",
+      "ja": "雷属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出雷属性的奇波。\n诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "雷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500819",
+        "weight": 2468
+      },
+      {
+        "kiboId": "kibo-500057",
+        "weight": 2139
+      },
+      {
+        "kiboId": "kibo-500368",
+        "weight": 2005
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 2000
+      },
+      {
+        "kiboId": "kibo-500164",
+        "weight": 1783
+      },
+      {
+        "kiboId": "kibo-500173",
+        "weight": 1604
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102008",
+    "gameId": 30102008,
+    "slug": "egg-30102008",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·光",
+      "ja": "普通のキボのタマゴ・光",
+      "en": "[AI]Common Qibo Egg: Light"
+    },
+    "summary": {
+      "zh": "可以孵化出光属性奇波的蛋。",
+      "ja": "光属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Light-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "light",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出光属性的奇波。\n诞生于星脉的纯洁生命，受到了光属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "光属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、光属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Light-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Light attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500365",
+        "weight": 3380
+      },
+      {
+        "kiboId": "kibo-500043",
+        "weight": 2254
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 2254
+      },
+      {
+        "kiboId": "kibo-500932",
+        "weight": 2254
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 2113
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_guang02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30102009",
+    "gameId": 30102009,
+    "slug": "egg-30102009",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·暗",
+      "ja": "普通のキボのタマゴ・闇",
+      "en": "[AI]Common Qibo Egg: Dark"
+    },
+    "summary": {
+      "zh": "可以孵化出暗属性奇波的蛋。",
+      "ja": "闇属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Dark-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "dark",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出暗属性的奇波。\n诞生于星脉的纯洁生命，受到了暗属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "闇属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、闇属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Dark-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Dark attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500319",
+        "weight": 2637
+      },
+      {
+        "kiboId": "kibo-500573",
+        "weight": 2637
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 2637
+      },
+      {
+        "kiboId": "kibo-500354",
+        "weight": 1758
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 1648
+      },
+      {
+        "kiboId": "kibo-500213",
+        "weight": 1319
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30201001",
+    "gameId": 30201001,
+    "slug": "egg-30201001",
+    "module": "eggs",
+    "name": {
+      "zh": "稀有的丰壤奇波蛋",
+      "ja": "希少な豊穣キボのタマゴ",
+      "en": "[AI]Peculiar Verdant Qibo Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出未知奇波的蛋。",
+      "ja": "未知のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an unknown Qibo."
+    },
+    "rarity": 3,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500214",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500247",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500371",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500516",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500117",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500419",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500557",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500599",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500179",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500467",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500469",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500815",
+        "weight": 329
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30201002",
+    "gameId": 30201002,
+    "slug": "egg-30201002",
+    "module": "eggs",
+    "name": {
+      "zh": "稀有的丰壤奇波蛋",
+      "ja": "希少な豊穣キボのタマゴ",
+      "en": "[AI]Peculiar Verdant Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出未知奇波。",
+      "ja": "リリカが見つけたタマゴ。未知のキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into an unknown Qibo."
+    },
+    "rarity": 3,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500214",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500247",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500371",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500516",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500117",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500419",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500557",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500599",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500179",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500467",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500469",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500815",
+        "weight": 329
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30201003",
+    "gameId": 30201003,
+    "slug": "egg-30201003",
+    "module": "eggs",
+    "name": {
+      "zh": "健康的丰壤奇波蛋",
+      "ja": "健康な豊穣キボのタマゴ",
+      "en": "[AI]Healthy Verdant Qibo Egg"
+    },
+    "summary": {
+      "zh": "栗栗花找到的蛋，能够孵化出拥有更强天赋的奇波。",
+      "ja": "リリカが見つけたタマゴ。より優れた才能を持つキボが孵化する。",
+      "en": "[AI]An egg found by Lilihua that can hatch into a Qibo with stronger talents."
+    },
+    "rarity": 3,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500214",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500247",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500371",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500516",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 526
+      },
+      {
+        "kiboId": "kibo-500117",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500419",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500557",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500599",
+        "weight": 438
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 408
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 404
+      },
+      {
+        "kiboId": "kibo-500179",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500467",
+        "weight": 351
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500469",
+        "weight": 329
+      },
+      {
+        "kiboId": "kibo-500815",
+        "weight": 329
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202001",
+    "gameId": 30202001,
+    "slug": "egg-30202001",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·火",
+      "ja": "普通のキボのタマゴ・火",
+      "en": "[AI]Common Qibo Egg: Fire"
+    },
+    "summary": {
+      "zh": "可以孵化出火属性奇波的蛋。",
+      "ja": "火属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Fire-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "fire",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出火属性的奇波。\n诞生于星脉的纯洁生命，受到了火属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "火属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、火属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Fire-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Fire attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500214",
+        "weight": 2826
+      },
+      {
+        "kiboId": "kibo-500293",
+        "weight": 2826
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 2174
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 2174
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 2174
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_huo02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202002",
+    "gameId": 30202002,
+    "slug": "egg-30202002",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·水",
+      "ja": "普通のキボのタマゴ・水",
+      "en": "[AI]Common Qibo Egg: Water"
+    },
+    "summary": {
+      "zh": "可以孵化出水属性奇波的蛋。",
+      "ja": "水属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Water-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "water",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出水属性的奇波。\n诞生于星脉的纯洁生命，受到了水属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "水属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、水属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Water-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Water attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500293",
+        "weight": 4444
+      },
+      {
+        "kiboId": "kibo-500097",
+        "weight": 2778
+      },
+      {
+        "kiboId": "kibo-500399",
+        "weight": 2778
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_shui02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202003",
+    "gameId": 30202003,
+    "slug": "egg-30202003",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·冰",
+      "ja": "普通のキボのタマゴ・氷",
+      "en": "[AI]Common Qibo Egg: Ice"
+    },
+    "summary": {
+      "zh": "可以孵化出冰属性奇波的蛋。",
+      "ja": "氷属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an Ice-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "ice",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出冰属性的奇波。\n诞生于星脉的纯洁生命，受到了冰属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "氷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、氷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into an Ice-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Ice attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500713",
+        "weight": 5455
+      },
+      {
+        "kiboId": "kibo-500254",
+        "weight": 4545
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_bing02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202004",
+    "gameId": 30202004,
+    "slug": "egg-30202004",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·风",
+      "ja": "普通のキボのタマゴ・風",
+      "en": "[AI]Common Qibo Egg: Wind"
+    },
+    "summary": {
+      "zh": "可以孵化出风属性奇波的蛋。",
+      "ja": "風属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Wind-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "wind",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出风属性的奇波。\n诞生于星脉的纯洁生命，受到了风属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "風属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、風属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Wind-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wind attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500371",
+        "weight": 2599
+      },
+      {
+        "kiboId": "kibo-500605",
+        "weight": 2599
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 1733
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 1625
+      },
+      {
+        "kiboId": "kibo-500120",
+        "weight": 1444
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_feng02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202005",
+    "gameId": 30202005,
+    "slug": "egg-30202005",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·木",
+      "ja": "普通のキボのタマゴ・木",
+      "en": "[AI]Common Qibo Egg: Wood"
+    },
+    "summary": {
+      "zh": "可以孵化出木属性奇波的蛋。",
+      "ja": "木属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Wood-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "wood",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出木属性的奇波。\n诞生于星脉的纯洁生命，受到了木属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "木属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、木属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Wood-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Wood attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500516",
+        "weight": 3243
+      },
+      {
+        "kiboId": "kibo-500419",
+        "weight": 2703
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 2027
+      },
+      {
+        "kiboId": "kibo-500357",
+        "weight": 2027
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_mu02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202006",
+    "gameId": 30202006,
+    "slug": "egg-30202006",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·地",
+      "ja": "普通のキボのタマゴ・地",
+      "en": "[AI]Common Qibo Egg: Earth"
+    },
+    "summary": {
+      "zh": "可以孵化出地属性奇波的蛋。",
+      "ja": "地属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an Earth-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "earth",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出地属性的奇波。\n诞生于星脉的纯洁生命，受到了地属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "地属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、地属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into an Earth-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Earth attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500576",
+        "weight": 1574
+      },
+      {
+        "kiboId": "kibo-500713",
+        "weight": 1574
+      },
+      {
+        "kiboId": "kibo-500419",
+        "weight": 1312
+      },
+      {
+        "kiboId": "kibo-500599",
+        "weight": 1312
+      },
+      {
+        "kiboId": "kibo-500812",
+        "weight": 1211
+      },
+      {
+        "kiboId": "kibo-500467",
+        "weight": 1049
+      },
+      {
+        "kiboId": "kibo-500469",
+        "weight": 984
+      },
+      {
+        "kiboId": "kibo-500815",
+        "weight": 984
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_di02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202007",
+    "gameId": 30202007,
+    "slug": "egg-30202007",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·雷",
+      "ja": "普通のキボのタマゴ・雷",
+      "en": "[AI]Common Qibo Egg: Lightning"
+    },
+    "summary": {
+      "zh": "可以孵化出雷属性奇波的蛋。",
+      "ja": "雷属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Lightning-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "thunder",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出雷属性的奇波。\n诞生于星脉的纯洁生命，受到了雷属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "雷属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、雷属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Lightning-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Lightning attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500247",
+        "weight": 3810
+      },
+      {
+        "kiboId": "kibo-500576",
+        "weight": 3810
+      },
+      {
+        "kiboId": "kibo-500129",
+        "weight": 2381
+      },
+      {
+        "kiboId": "kibo-500167",
+        "weight": 2380
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_lei02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202008",
+    "gameId": 30202008,
+    "slug": "egg-30202008",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·光",
+      "ja": "普通のキボのタマゴ・光",
+      "en": "[AI]Common Qibo Egg: Light"
+    },
+    "summary": {
+      "zh": "可以孵化出光属性奇波的蛋。",
+      "ja": "光属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Light-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "light",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出光属性的奇波。\n诞生于星脉的纯洁生命，受到了光属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "光属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、光属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Light-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Light attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500365",
+        "weight": 4000
+      },
+      {
+        "kiboId": "kibo-500117",
+        "weight": 3333
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 2667
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_guang02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-30202009",
+    "gameId": 30202009,
+    "slug": "egg-30202009",
+    "module": "eggs",
+    "name": {
+      "zh": "普通奇波蛋·暗",
+      "ja": "普通のキボのタマゴ・闇",
+      "en": "[AI]Common Qibo Egg: Dark"
+    },
+    "summary": {
+      "zh": "可以孵化出暗属性奇波的蛋。",
+      "ja": "闇属性のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into a Dark-attribute Qibo."
+    },
+    "rarity": 3,
+    "element": "dark",
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗普通的奇波蛋，可孵化出暗属性的奇波。\n诞生于星脉的纯洁生命，受到了暗属性的眷顾，正等待着与彼此认可的伙伴星结。",
+      "ja": "闇属性のキボが孵化する普通のキボのタマゴ。\n星脈から生まれた純粋な生命は、闇属性の加護を受け、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A common Qibo egg that can hatch into a Dark-attribute Qibo.\nA pure life born of the Star Veins, blessed by the Dark attribute, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500602",
+        "weight": 2759
+      },
+      {
+        "kiboId": "kibo-500557",
+        "weight": 2299
+      },
+      {
+        "kiboId": "kibo-500179",
+        "weight": 1839
+      },
+      {
+        "kiboId": "kibo-500319",
+        "weight": 1724
+      },
+      {
+        "kiboId": "kibo-500815",
+        "weight": 1724
+      },
+      {
+        "kiboId": "kibo-500213",
+        "weight": 1379
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_an02.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20101001",
+    "gameId": 20101001,
+    "slug": "egg-20101001",
+    "module": "eggs",
+    "name": {
+      "zh": "普通的恩赞奇波蛋",
+      "ja": "普通の恩恵のキボのタマゴ",
+      "en": "[AI]Common Blessed Qibo Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出未知奇波的蛋。",
+      "ja": "未知のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an unknown Qibo."
+    },
+    "rarity": 2,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500365",
+        "weight": 712
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 712
+      },
+      {
+        "kiboId": "kibo-500819",
+        "weight": 548
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 475
+      },
+      {
+        "kiboId": "kibo-500156",
+        "weight": 475
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 475
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500093",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500095",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500133",
+        "weight": 445
+      },
+      {
+        "kiboId": "kibo-500035",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500046",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500120",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500123",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500164",
+        "weight": 395
+      },
+      {
+        "kiboId": "kibo-500002",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500005",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500114",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500126",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500132",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500147",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500173",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500213",
+        "weight": 356
+      },
+      {
+        "kiboId": "kibo-500896",
+        "weight": 356
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  },
+  {
+    "id": "egg-20201001",
+    "gameId": 20201001,
+    "slug": "egg-20201001",
+    "module": "eggs",
+    "name": {
+      "zh": "普通的丰壤奇波蛋",
+      "ja": "普通の豊穣のキボのタマゴ",
+      "en": "[AI]Common Verdant Qibo Egg"
+    },
+    "summary": {
+      "zh": "可以孵化出未知奇波的蛋。",
+      "ja": "未知のキボが孵化するタマゴ。",
+      "en": "[AI]An egg that can hatch into an unknown Qibo."
+    },
+    "rarity": 2,
+    "hatchSeconds": 18000,
+    "specialDesc": {
+      "zh": "一颗神秘的奇波蛋，可孵化出所在地区随机元素属性的奇波。\n诞生于星脉的纯洁生命，携带着未知的自然力量，正等待着与彼此认可的伙伴星结。",
+      "ja": "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。\n星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。",
+      "en": "[AI]A mysterious Qibo egg that can hatch into a Qibo of a random elemental attribute native to the area.\nA pure life born of the Star Veins, carrying unknown natural power, awaiting a partner it acknowledges to form a Star Bond."
+    },
+    "probWeights": [
+      {
+        "tier": 0,
+        "weight": 9919
+      },
+      {
+        "tier": 1,
+        "weight": 31
+      },
+      {
+        "tier": 2,
+        "weight": 45
+      },
+      {
+        "tier": 3,
+        "weight": 5
+      }
+    ],
+    "exchange": [
+      {
+        "itemId": "currency-2",
+        "amount": 100
+      }
+    ],
+    "satietyScore": 50,
+    "hatchPool": [
+      {
+        "kiboId": "kibo-500365",
+        "weight": 614
+      },
+      {
+        "kiboId": "kibo-500371",
+        "weight": 614
+      },
+      {
+        "kiboId": "kibo-500602",
+        "weight": 614
+      },
+      {
+        "kiboId": "kibo-500817",
+        "weight": 473
+      },
+      {
+        "kiboId": "kibo-500092",
+        "weight": 410
+      },
+      {
+        "kiboId": "kibo-500206",
+        "weight": 410
+      },
+      {
+        "kiboId": "kibo-500023",
+        "weight": 384
+      },
+      {
+        "kiboId": "kibo-500120",
+        "weight": 341
+      },
+      {
+        "kiboId": "kibo-500213",
+        "weight": 307
+      }
+    ],
+    "iconUrl": "/images/UI/Icon/PetEgg/tex_icon_petegg_11.png",
+    "updatedAt": "game-client-r35620693"
+  }
+]

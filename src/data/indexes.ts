@@ -1,6 +1,7 @@
 import {
   CHARACTERS,
   DUNGEONS_LIST,
+  EGGS_LIST,
   EQUIPMENT_LIST,
   GACHA_LIST,
   ITEMS_LIST,
@@ -16,6 +17,7 @@ export interface DungeonStageRef {
 
 export const CHARACTER_BY_ID = new Map(CHARACTERS.map((entry) => [entry.id, entry]))
 export const KIBO_BY_ID = new Map(KIBO_LIST.map((entry) => [entry.id, entry]))
+export const EGG_BY_ID = new Map(EGGS_LIST.map((entry) => [entry.id, entry]))
 export const SOULESSENCE_BY_ID = new Map(SOULESSENCES_LIST.map((entry) => [entry.id, entry]))
 export const ITEM_BY_ID = new Map(ITEMS_LIST.map((entry) => [entry.id, entry]))
 export const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((entry) => [entry.id, entry]))

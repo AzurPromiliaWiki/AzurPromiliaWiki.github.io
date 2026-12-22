@@ -8,7 +8,7 @@ const LOCALES = [
   { code: 'en', hreflang: 'en-US' },
 ]
 const DEFAULT_LOCALE = 'zh'
-const MODULES = ['characters', 'kibo', 'soulessences', 'equipment', 'items', 'dungeons', 'gacha']
+const MODULES = ['characters', 'kibo', 'eggs', 'soulessences', 'equipment', 'items', 'dungeons', 'gacha']
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 const DIST_DIR = path.join(ROOT, 'dist')

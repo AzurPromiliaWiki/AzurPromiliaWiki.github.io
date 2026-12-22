@@ -8,6 +8,7 @@ import { CharacterOutfitsTab } from '@/components/wiki/character-detail/Characte
 import { CharacterProfileBondTab } from '@/components/wiki/character-detail/CharacterProfileBondTab'
 import { CharacterResonanceTab } from '@/components/wiki/character-detail/CharacterResonanceTab'
 import { CharacterSkillsTab } from '@/components/wiki/character-detail/CharacterSkillsTab'
+import { EggHatchTab } from '@/components/wiki/EggDetailSections'
 import { GachaPoolTab, GachaRewardsTab } from '@/components/wiki/GachaDetailSections'
 import { KiboAppearanceTab } from '@/components/wiki/kibo-detail/KiboAppearanceTab'
 import { KiboCodexTab } from '@/components/wiki/kibo-detail/KiboCodexTab'
@@ -21,6 +22,7 @@ import {
   SoulessenceStatsTab,
 } from '@/components/wiki/SoulessenceDetailSections'
 import { EntityLink } from '@/components/wiki/EntityLink'
+import { formatDuration } from '@/components/wiki/kibo-detail/shared'
 import { ElementBadge, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
 import { KIBO_BY_ID } from '@/data/indexes'
 import { DungeonStagesSection, EquipmentProgressionSection, ItemLoreSection } from './EntryDetailSections'
@@ -195,6 +197,19 @@ export function buildDetailConfig(
     if (entry.skins?.length || entry.variant?.shinyIconUrl || entry.talkIconUrl || entry.pixelIconUrl || entry.duelCardIconUrl || entry.boxCardIconUrl) {
       tabs.push({ key: 'appearance', label: t.detail.kiboAppearanceTab, content: <KiboAppearanceTab entry={entry} /> })
     }
+  } else if (entry.module === 'eggs') {
+    if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
+    if (entry.element) infoboxRows.push({ label: t.detail.elements, value: <ElementBadge element={entry.element} /> })
+    if (entry.hatchSeconds !== undefined) {
+      infoboxRows.push({ label: t.detail.kiboHatchTime, value: <span className="mono">{formatDuration(entry.hatchSeconds, t)}</span> })
+    }
+    if (entry.satietyScore !== undefined) {
+      infoboxRows.push({ label: t.detail.eggSatietyScore, value: <span className="mono">{entry.satietyScore}</span> })
+    }
+    if (entry.exchange?.length) {
+      infoboxRows.push({ label: t.detail.eggExchangeReward, value: <ItemStackList items={entry.exchange} /> })
+    }
+    tabs.push({ key: 'hatch', label: t.detail.eggHatchTab, content: <EggHatchTab entry={entry} /> })
   } else if (entry.module === 'equipment') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     if (entry.quality) infoboxRows.push({ label: t.detail.quality, value: t.equipmentQualities[entry.quality] })
@@ -256,8 +271,6 @@ export function buildDetailConfig(
       infoboxRows.push({ label: t.detail.levelRange, value: <span className="mono">{levelText}</span> })
     }
     if (entry.staminaCost) infoboxRows.push({ label: t.detail.staminaCost, value: <ItemStackList items={[entry.staminaCost]} /> })
-    if (entry.catchHp !== undefined) infoboxRows.push({ label: t.detail.catchHpThreshold, value: <span className="mono">{entry.catchHp.toLocaleString()}</span> })
-    if (entry.rebornText) infoboxRows.push({ label: t.detail.rebornInterval, value: <span className="mono">{entry.rebornText}</span> })
     if (entry.schedules?.length) {
       const sc = entry.schedules[0]
       infoboxRows.push({ label: t.detail.scheduleWindow, value: <span className="mono" style={{ fontSize: 12 }}>{sc.startTime} ~ {sc.endTime}</span> })
