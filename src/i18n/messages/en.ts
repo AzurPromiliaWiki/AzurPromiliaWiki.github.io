@@ -41,7 +41,6 @@ export const en: TranslationSchema = {
       'A read-only multilingual game reference database supporting Chinese, Japanese, and English, populated with extracted client data for characters, Kibo, equipment, and items.',
     searchCta: 'Search Archive',
     browseCta: 'Browse Database',
-    entryCountLabel: 'Entries',
     statusReady: 'Indexed',
   },
   modules: {

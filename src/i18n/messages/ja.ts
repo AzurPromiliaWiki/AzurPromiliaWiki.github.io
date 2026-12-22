@@ -41,7 +41,6 @@ export const ja: TranslationSchema = {
       '日本語・中国語・英語に対応した閲覧専用のゲーム資料データベース。キャラクター、キボ、装備、アイテムのクライアント抽出データを収録し、高速検索と詳細フィルターを提供します。',
     searchCta: 'アーカイブ検索',
     browseCta: 'データベースを見る',
-    entryCountLabel: '登録数',
     statusReady: '収録済み',
   },
   modules: {

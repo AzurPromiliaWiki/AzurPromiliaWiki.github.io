@@ -1,48 +1,67 @@
-import { useEffect, useState } from 'react'
+import { lazy, useEffect, type ReactNode } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom'
+import { DataReadyGate } from '@/components/layout/DataReadyGate'
 import { WikiLayout } from '@/components/layout/WikiLayout'
 import { I18nProvider } from '@/contexts/I18nContext'
 import { ThemeProvider } from '@/contexts/ThemeContext'
-import { WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
 import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
-import { detectPreferredLocale, isSupportedLocale, type Locale } from '@/i18n'
-import { isStringTableLoaded, loadStringTable } from '@/i18n/stringTable'
-import { DungeonsHubPage } from '@/pages/DungeonsHubPage'
-import { EquipmentPerkDetailPage } from '@/pages/EquipmentPerkDetailPage'
-import { EquipmentPerksPage } from '@/pages/EquipmentPerksPage'
+import { WIKI_MODULE_METAS } from '@/data/modulesMeta'
+import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
+import { loadStringTable } from '@/i18n/stringTable'
 import { HomePage } from '@/pages/HomePage'
-import { HomesteadHubPage } from '@/pages/HomesteadHubPage'
-import { ItemsHubPage } from '@/pages/ItemsHubPage'
-import { ModuleDetailPage } from '@/pages/ModuleDetailPage'
-import { ModuleListPage } from '@/pages/ModuleListPage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
+
+const DungeonsHubPage = lazy(() =>
+  import('@/pages/DungeonsHubPage').then((m) => ({ default: m.DungeonsHubPage })),
+)
+const EquipmentPerkDetailPage = lazy(() =>
+  import('@/pages/EquipmentPerkDetailPage').then((m) => ({ default: m.EquipmentPerkDetailPage })),
+)
+const EquipmentPerksPage = lazy(() =>
+  import('@/pages/EquipmentPerksPage').then((m) => ({ default: m.EquipmentPerksPage })),
+)
+const HomesteadHubPage = lazy(() =>
+  import('@/pages/HomesteadHubPage').then((m) => ({ default: m.HomesteadHubPage })),
+)
+const ItemsHubPage = lazy(() =>
+  import('@/pages/ItemsHubPage').then((m) => ({ default: m.ItemsHubPage })),
+)
+const ModuleDetailPage = lazy(() =>
+  import('@/pages/ModuleDetailPage').then((m) => ({ default: m.ModuleDetailPage })),
+)
+const ModuleListPage = lazy(() =>
+  import('@/pages/ModuleListPage').then((m) => ({ default: m.ModuleListPage })),
+)
+
+function withDataGate(node: ReactNode) {
+  return <DataReadyGate>{node}</DataReadyGate>
+}
 
 function LocaleGate() {
   const { locale } = useParams<{ locale: string }>()
-  const [loadedLocale, setLoadedLocale] = useState<Locale | null>(() =>
-    isSupportedLocale(locale) && isStringTableLoaded(locale) ? locale : null,
-  )
 
   useEffect(() => {
     if (!isSupportedLocale(locale)) return
-    let cancelled = false
-    void loadStringTable(locale).then(() => {
-      if (!cancelled) setLoadedLocale(locale)
-    })
-    return () => {
-      cancelled = true
+
+    // Preload the active locale's string table and game data in the background
+    // after the initial shell/homepage has painted.
+    const preload = () => {
+      void loadStringTable(locale)
+      void import('@/data')
     }
+
+    if (typeof window.requestIdleCallback === 'function') {
+      const handle = window.requestIdleCallback(preload, { timeout: 1000 })
+      return () => window.cancelIdleCallback(handle)
+    }
+    const timer = window.setTimeout(preload, 0)
+    return () => window.clearTimeout(timer)
   }, [locale])
 
   if (!isSupportedLocale(locale)) {
     return <Navigate to={`/${detectPreferredLocale()}`} replace />
-  }
-
-  const ready = isStringTableLoaded(locale) || loadedLocale === locale
-  if (!ready) {
-    return null
   }
 
   return (
@@ -66,54 +85,54 @@ export function App() {
           <Route path="/:locale" element={<LocaleGate />}>
             <Route index element={<HomePage />} />
 
-            {WIKI_MODULES.map((mod) => (
+            {WIKI_MODULE_METAS.map((mod) => (
               <Route key={mod.key} path={mod.path}>
                 {mod.key === 'dungeons' ? (
                   <>
-                    <Route index element={<DungeonsHubPage />} />
+                    <Route index element={withDataGate(<DungeonsHubPage />)} />
                     {DUNGEON_SUB_PAGES.map((section) => (
                       <Route
                         key={section.key}
                         path={section.path}
-                        element={<ModuleListPage module="dungeons" dungeonSubPage={section.key} />}
+                        element={withDataGate(<ModuleListPage module="dungeons" dungeonSubPage={section.key} />)}
                       />
                     ))}
                   </>
                 ) : mod.key === 'items' ? (
                   <>
-                    <Route index element={<ItemsHubPage />} />
+                    <Route index element={withDataGate(<ItemsHubPage />)} />
                     {ITEM_SUB_PAGES.map((section) => (
                       <Route
                         key={section.key}
                         path={section.path}
-                        element={<ModuleListPage module="items" itemSubPage={section.key} />}
+                        element={withDataGate(<ModuleListPage module="items" itemSubPage={section.key} />)}
                       />
                     ))}
                   </>
                 ) : mod.key === 'homestead' ? (
                   <>
-                    <Route index element={<HomesteadHubPage />} />
+                    <Route index element={withDataGate(<HomesteadHubPage />)} />
                     {HOMESTEAD_SUB_PAGES.map((section) => (
                       <Route
                         key={section.key}
                         path={section.path}
-                        element={<ModuleListPage module="homestead" homesteadSubPage={section.key} />}
+                        element={withDataGate(<ModuleListPage module="homestead" homesteadSubPage={section.key} />)}
                       />
                     ))}
                   </>
                 ) : mod.key === 'equipment' ? (
                   <>
-                    <Route index element={<ModuleListPage module="equipment" />} />
-                    <Route path="perks" element={<EquipmentPerksPage />} />
-                    <Route path="perks/:perkId" element={<EquipmentPerkDetailPage />} />
+                    <Route index element={withDataGate(<ModuleListPage module="equipment" />)} />
+                    <Route path="perks" element={withDataGate(<EquipmentPerksPage />)} />
+                    <Route path="perks/:perkId" element={withDataGate(<EquipmentPerkDetailPage />)} />
                   </>
                 ) : (
-                  <Route index element={<ModuleListPage module={mod.key} />} />
+                  <Route index element={withDataGate(<ModuleListPage module={mod.key} />)} />
                 )}
                 {mod.supportsDetail && (
                   <>
-                    <Route path=":slug" element={<ModuleDetailPage module={mod.key} />} />
-                    <Route path=":slug/:tab" element={<ModuleDetailPage module={mod.key} />} />
+                    <Route path=":slug" element={withDataGate(<ModuleDetailPage module={mod.key} />)} />
+                    <Route path=":slug/:tab" element={withDataGate(<ModuleDetailPage module={mod.key} />)} />
                   </>
                 )}
               </Route>

@@ -41,7 +41,6 @@ export const zhTw: TranslationSchema = {
       '支援簡體中文、繁體中文、日文與英文的唯讀遊戲資料庫，收錄角色、奇波、裝備與道具的用戶端解包資料，提供快速檢索與多維篩選。',
     searchCta: '檢索資料庫',
     browseCta: '瀏覽圖鑑目錄',
-    entryCountLabel: '條目數',
     statusReady: '已收錄',
   },
   modules: {

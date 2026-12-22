@@ -1,10 +1,10 @@
 import { ArrowRight, Search } from 'lucide-react'
-import { Button, Divider } from 'material/react'
+import { Button } from 'material/react'
 import { Link, useNavigate, useOutletContext } from 'react-router-dom'
 import type { WikiLayoutOutletContext } from '@/components/layout/WikiLayout'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
-import { WIKI_MODULES } from '@/data'
+import { WIKI_MODULE_METAS } from '@/data/modulesMeta'
 import { usePageSeo } from '@/hooks/usePageSeo'
 
 export function HomePage() {
@@ -45,7 +45,7 @@ export function HomePage() {
 
       <section className="stack">
         <div className="grid-3">
-          {WIKI_MODULES.map((mod) => {
+          {WIKI_MODULE_METAS.map((mod) => {
             const copy = t.modules[mod.key]
             return (
               <Link
@@ -66,13 +66,6 @@ export function HomePage() {
                   </div>
                   <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500, letterSpacing: '0.15px' }}>{copy.title}</h3>
                   <p className="muted" style={{ fontSize: 14, lineHeight: '20px', letterSpacing: '0.25px' }}>{copy.description}</p>
-                </div>
-                <div className="stack-sm">
-                  <Divider />
-                  <div className="row-between muted" style={{ fontSize: 12 }}>
-                    <span>{t.home.entryCountLabel}</span>
-                    <strong className="mono">{mod.entries.length}</strong>
-                  </div>
                 </div>
               </Link>
             )

@@ -39,7 +39,6 @@ export const zh = {
       '支持中文、日文、英文的只读游戏资料库，收录角色、奇波、装备与道具的客户端解包数据，提供快速检索与多维筛选。',
     searchCta: '检索资料库',
     browseCta: '浏览图鉴目录',
-    entryCountLabel: '条目数',
     statusReady: '已收录',
   },
   modules: {
