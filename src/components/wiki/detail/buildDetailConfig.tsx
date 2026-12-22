@@ -10,6 +10,7 @@ import { CharacterResonanceTab } from '@/components/wiki/character-detail/Charac
 import { CharacterSkillsTab } from '@/components/wiki/character-detail/CharacterSkillsTab'
 import { EggHatchTab } from '@/components/wiki/EggDetailSections'
 import { GachaPoolTab, GachaRewardsTab } from '@/components/wiki/GachaDetailSections'
+import { HomesteadRecipesTab, HomesteadWorkersTab } from '@/components/wiki/HomesteadDetailSections'
 import { KiboAppearanceTab } from '@/components/wiki/kibo-detail/KiboAppearanceTab'
 import { KiboCodexTab } from '@/components/wiki/kibo-detail/KiboCodexTab'
 import { KiboDnaStarsoulTab } from '@/components/wiki/kibo-detail/KiboDnaStarsoulTab'
@@ -287,6 +288,93 @@ export function buildDetailConfig(
     tabs.push({ key: 'pool', label: t.detail.gachaPoolTab, content: <GachaPoolTab entry={entry} /> })
     if (entry.selfChooseTargets?.length || entry.selfChooseUpTargets?.length || entry.stepRewards?.length || entry.upRewards?.length) {
       tabs.push({ key: 'rewards', label: t.detail.gachaRewardsTab, content: <GachaRewardsTab entry={entry} /> })
+    }
+  } else if (entry.module === 'homestead') {
+    infoboxRows.push({
+      label: t.detail.homesteadBuildingType,
+      value: <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />,
+    })
+    if (entry.tierLabel) {
+      infoboxRows.push({
+        label: t.detail.homesteadTier,
+        value: (
+          <TagPill
+            label={t.detail[entry.tierLabel === 'advanced' ? 'homesteadTierAdvanced' : 'homesteadTierBasic']}
+          />
+        ),
+      })
+    }
+    if (entry.tierCounterpartId) {
+      infoboxRows.push({
+        label:
+          entry.tierLabel === 'basic'
+            ? t.detail.homesteadUpgradesTo
+            : t.detail.homesteadUpgradesFrom,
+        value: <EntityLink kind="homestead" id={entry.tierCounterpartId} />,
+      })
+    }
+    if (entry.queueNum > 0) {
+      infoboxRows.push({
+        label: t.detail.homesteadQueueNum,
+        value: <span className="mono">{entry.queueNum}</span>,
+      })
+    }
+    if (entry.laborRoles.length > 0) {
+      infoboxRows.push({
+        label: t.detail.homesteadRoles,
+        value: (
+          <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>
+            {entry.laborRoles.map((role) => (
+              <span key={role} className="md-pill accent">
+                {entry.laborRoleIcons?.[role] && (
+                  <img
+                    src={entry.laborRoleIcons[role]}
+                    alt=""
+                    style={{ width: 13, height: 13, objectFit: 'contain' }}
+                  />
+                )}
+                <span>{t.homesteadRoles[role]}</span>
+              </span>
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.petSizes.length > 0) {
+      infoboxRows.push({
+        label: t.detail.homesteadSupportedSizes,
+        value: (
+          <div className="row" style={{ justifyContent: 'flex-end', gap: 4 }}>
+            {entry.petSizes.map((sz) => (
+              <TagPill key={sz} label={t.homesteadSizes[sz]} />
+            ))}
+          </div>
+        ),
+      })
+    }
+    if (entry.buildExp !== undefined) {
+      infoboxRows.push({
+        label: t.detail.homesteadBuildExp,
+        value: <span className="mono">{entry.buildExp.toLocaleString()}</span>,
+      })
+    }
+    if (entry.recipes.length > 0) {
+      infoboxRows.push({
+        label: t.detail.homesteadRecipeTotal,
+        value: <span className="mono">{entry.recipes.length}</span>,
+      })
+      tabs.push({
+        key: 'recipes',
+        label: t.detail.homesteadRecipesTab,
+        content: <HomesteadRecipesTab entry={entry} />,
+      })
+    }
+    if (entry.laborRoles.length > 0) {
+      tabs.push({
+        key: 'workers',
+        label: t.detail.homesteadWorkersTab,
+        content: <HomesteadWorkersTab entry={entry} />,
+      })
     }
   }
 

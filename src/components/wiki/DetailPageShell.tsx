@@ -4,12 +4,14 @@ import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { getDungeonSubPageForCategory } from '@/data/dungeonSections'
+import { getHomesteadSubPageForEntry } from '@/data/homesteadSections'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
 import { GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
 import { GachaOverviewTab } from './GachaDetailSections'
+import { HomesteadOverviewBlocks } from './HomesteadDetailSections'
 import { ModuleIcon } from './ModuleIcon'
 import { ElementBadge, RarityThumb } from './WikiBadges'
 
@@ -150,6 +152,13 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
           <GachaOverviewTab entry={entry} />
         </>
       )}
+
+      {entry.module === 'homestead' && (
+        <>
+          <Divider />
+          <HomesteadOverviewBlocks entry={entry} />
+        </>
+      )}
     </div>
   )
 
@@ -160,6 +169,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const currentTab = (tab ? allTabs.find((item) => item.key === tab) : undefined) ?? allTabs[0]
 
   const dungeonSubPage = entry.module === 'dungeons' ? getDungeonSubPageForCategory(entry.category) : undefined
+  const homesteadSubPage = entry.module === 'homestead' ? getHomesteadSubPageForEntry(entry) : undefined
 
   return (
     <div className="stack-lg">
@@ -172,6 +182,14 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
             <ChevronRight size={14} />
             <Link to={localePath(`dungeons/${dungeonSubPage.path}`)}>
               {t.dungeonSubPages[dungeonSubPage.key].title}
+            </Link>
+          </>
+        )}
+        {homesteadSubPage && (
+          <>
+            <ChevronRight size={14} />
+            <Link to={localePath(`homestead/${homesteadSubPage.path}`)}>
+              {t.homesteadSubPages[homesteadSubPage.key].title}
             </Link>
           </>
         )}

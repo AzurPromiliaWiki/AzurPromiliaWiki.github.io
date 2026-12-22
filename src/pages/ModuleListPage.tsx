@@ -14,12 +14,18 @@ import {
   type DungeonSubPageKey,
 } from '@/data/dungeonSections'
 import {
+  HOMESTEAD_SUB_PAGES,
+  getHomesteadSubPage,
+  matchesHomesteadSubPage,
+  type HomesteadSubPageKey,
+} from '@/data/homesteadSections'
+import {
   ITEM_SUB_PAGES,
   getItemSubPage,
   matchesItemSubPage,
   type ItemSubPageKey,
 } from '@/data/itemSections'
-import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, ITEM_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type {
@@ -27,6 +33,7 @@ import type {
   ElementKey,
   EquipmentSlotKey,
   GachaCategoryKey,
+  HomesteadBuildingTypeKey,
   HomesteadRoleKey,
   ItemCategoryKey,
   KiboStageKey,
@@ -38,9 +45,10 @@ interface ModuleListPageProps {
   module: WikiModuleKey
   dungeonSubPage?: DungeonSubPageKey
   itemSubPage?: ItemSubPageKey
+  homesteadSubPage?: HomesteadSubPageKey
 }
 
-function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPageProps) {
+function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPage }: ModuleListPageProps) {
   const { locale, t, localePath } = useI18n()
   const [query, setQuery] = useState('')
 
@@ -59,6 +67,8 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
     module === 'dungeons' && dungeonSubPage ? getDungeonSubPage(dungeonSubPage) : undefined
   const activeItemSection =
     module === 'items' && itemSubPage ? getItemSubPage(itemSubPage) : undefined
+  const activeHomesteadSection =
+    module === 'homestead' && homesteadSubPage ? getHomesteadSubPage(homesteadSubPage) : undefined
   const scopedEntries = useMemo(() => {
     if (activeDungeonSection) {
       return definition.entries.filter(
@@ -70,24 +80,35 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         (entry) => entry.module === 'items' && matchesItemSubPage(entry, activeItemSection),
       )
     }
+    if (activeHomesteadSection) {
+      return definition.entries.filter(
+        (entry) => entry.module === 'homestead' && matchesHomesteadSubPage(entry, activeHomesteadSection),
+      )
+    }
     return definition.entries
-  }, [activeDungeonSection, activeItemSection, definition.entries])
+  }, [activeDungeonSection, activeHomesteadSection, activeItemSection, definition.entries])
   const headerTitle = activeDungeonSection
     ? t.dungeonSubPages[activeDungeonSection.key].title
     : activeItemSection
       ? t.itemSubPages[activeItemSection.key].title
-      : copy.title
+      : activeHomesteadSection
+        ? t.homesteadSubPages[activeHomesteadSection.key].title
+        : copy.title
   const headerDescription = activeDungeonSection
     ? t.dungeonSubPages[activeDungeonSection.key].description
     : activeItemSection
       ? t.itemSubPages[activeItemSection.key].description
-      : copy.description
+      : activeHomesteadSection
+        ? t.homesteadSubPages[activeHomesteadSection.key].description
+        : copy.description
   const seoPath = activeDungeonSection
     ? `${definition.path}/${activeDungeonSection.path}`
     : activeItemSection
       ? `${definition.path}/${activeItemSection.path}`
-      : definition.path
-  const seoTitle = activeDungeonSection || activeItemSection
+      : activeHomesteadSection
+        ? `${definition.path}/${activeHomesteadSection.path}`
+        : definition.path
+  const seoTitle = activeDungeonSection || activeItemSection || activeHomesteadSection
     ? `${headerTitle} · ${copy.title}`
     : copy.title
   const breadcrumbs = useMemo(() => {
@@ -95,11 +116,11 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
       { name: t.site.name, path: '' },
       { name: copy.title, path: definition.path },
     ]
-    if (activeDungeonSection || activeItemSection) {
+    if (activeDungeonSection || activeItemSection || activeHomesteadSection) {
       items.push({ name: headerTitle, path: seoPath })
     }
     return items
-  }, [activeDungeonSection, activeItemSection, copy.title, definition.path, headerTitle, seoPath, t.site.name])
+  }, [activeDungeonSection, activeHomesteadSection, activeItemSection, copy.title, definition.path, headerTitle, seoPath, t.site.name])
 
   usePageSeo({
     title: seoTitle,
@@ -339,6 +360,39 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
           .map((c) => ({ value: c, label: t.gachaCategories[c] })),
         onChange: (v) => setCategoryFilter(v),
       })
+    } else if (module === 'homestead') {
+      const buildingTypeOrder: HomesteadBuildingTypeKey[] = [
+        'processing',
+        'cooking',
+        'equipment',
+        'hatching',
+      ]
+      const types = new Set<HomesteadBuildingTypeKey>()
+      const roles = new Set<HomesteadRoleKey>()
+      for (const e of entries) {
+        if (e.module !== 'homestead') continue
+        types.add(e.buildingType)
+        e.laborRoles.forEach((r) => roles.add(r))
+      }
+
+      controls.push({
+        id: 'category',
+        label: t.filters.category,
+        value: categoryFilter,
+        options: buildingTypeOrder
+          .filter((bt) => types.has(bt))
+          .map((bt) => ({ value: bt, label: t.homesteadBuildingTypes[bt] })),
+        onChange: (v) => setCategoryFilter(v),
+      })
+      controls.push({
+        id: 'homesteadRole',
+        label: t.filters.homesteadRole,
+        value: homesteadFilter,
+        options: [...roles]
+          .map((r) => ({ value: r, label: t.homesteadRoles[r] }))
+          .sort((a, b) => a.label.localeCompare(b.label, locale)),
+        onChange: (v) => setHomesteadFilter(v),
+      })
     }
 
     return controls
@@ -423,6 +477,27 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
             })
           }
         }
+        if (!matched && entry.module === 'homestead') {
+          if (t.homesteadBuildingTypes[entry.buildingType].toLowerCase().includes(trimmed)) {
+            matched = true
+          } else if (entry.laborRoles.some((r) => t.homesteadRoles[r].toLowerCase().includes(trimmed))) {
+            matched = true
+          } else {
+            matched = entry.recipes.some((recipe) => {
+              if (recipe.output.kind === 'item') {
+                const item = ITEM_BY_ID.get(recipe.output.id)
+                return item ? resolveLocalizedText(item.name, locale).toLowerCase().includes(trimmed) : false
+              }
+              if (recipe.output.kind === 'homestead') {
+                const bld = HOMESTEAD_BY_ID.get(recipe.output.id)
+                return bld ? resolveLocalizedText(bld.name, locale).toLowerCase().includes(trimmed) : false
+              }
+              return recipe.output.name
+                ? resolveLocalizedText(recipe.output.name, locale).toLowerCase().includes(trimmed)
+                : false
+            })
+          }
+        }
         if (!matched) {
           return false
         }
@@ -458,6 +533,11 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         if (categoryFilter && entry.category !== categoryFilter) return false
       } else if (entry.module === 'gacha') {
         if (categoryFilter && entry.category !== categoryFilter) return false
+      } else if (entry.module === 'homestead') {
+        if (categoryFilter && entry.buildingType !== categoryFilter) return false
+        if (homesteadFilter && !entry.laborRoles.includes(homesteadFilter as HomesteadRoleKey)) {
+          return false
+        }
       }
 
       return true
@@ -473,6 +553,8 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
     rarityFilter,
     slotFilter,
     stageFilter,
+    t.homesteadBuildingTypes,
+    t.homesteadRoles,
   ])
 
   return (
@@ -526,6 +608,27 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         </div>
       )}
 
+      {module === 'homestead' && (
+        <div className="row" style={{ gap: 6, marginBottom: 12 }}>
+          {HOMESTEAD_SUB_PAGES.map((section) => {
+            const count = definition.entries.filter(
+              (e) => e.module === 'homestead' && matchesHomesteadSubPage(e, section),
+            ).length
+            return (
+              <NavLink
+                key={section.key}
+                to={localePath(`homestead/${section.path}`)}
+                className={({ isActive }) => (isActive ? 'md-pill accent' : 'md-pill')}
+                style={{ textDecoration: 'none' }}
+              >
+                <span>{t.homesteadSubPages[section.key].title}</span>
+                <span className="mono muted" style={{ fontSize: 11 }}>{count}</span>
+              </NavLink>
+            )
+          })}
+        </div>
+      )}
+
       <FilterBar
         query={query}
         onQueryChange={setQuery}
@@ -550,13 +653,14 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
   )
 }
 
-export function ModuleListPage({ module, dungeonSubPage, itemSubPage }: ModuleListPageProps) {
+export function ModuleListPage({ module, dungeonSubPage, itemSubPage, homesteadSubPage }: ModuleListPageProps) {
   return (
     <ModuleListContent
-      key={`${module}:${dungeonSubPage ?? itemSubPage ?? 'all'}`}
+      key={`${module}:${dungeonSubPage ?? itemSubPage ?? homesteadSubPage ?? 'all'}`}
       module={module}
       dungeonSubPage={dungeonSubPage}
       itemSubPage={itemSubPage}
+      homesteadSubPage={homesteadSubPage}
     />
   )
 }

@@ -4,6 +4,7 @@ import {
   EGGS_LIST,
   EQUIPMENT_LIST,
   GACHA_LIST,
+  HOMESTEAD_LIST,
   ITEMS_LIST,
   KIBO_LIST,
   SOULESSENCES_LIST,
@@ -23,6 +24,7 @@ export const ITEM_BY_ID = new Map(ITEMS_LIST.map((entry) => [entry.id, entry]))
 export const EQUIPMENT_BY_ID = new Map(EQUIPMENT_LIST.map((entry) => [entry.id, entry]))
 export const DUNGEON_BY_ID = new Map(DUNGEONS_LIST.map((entry) => [entry.id, entry]))
 export const GACHA_BY_ID = new Map(GACHA_LIST.map((entry) => [entry.id, entry]))
+export const HOMESTEAD_BY_ID = new Map(HOMESTEAD_LIST.map((entry) => [entry.id, entry]))
 
 export const DUNGEON_STAGE_BY_ID: Map<string, DungeonStageRef> = (() => {
   const map = new Map<string, DungeonStageRef>()
