@@ -91,7 +91,6 @@ export const zhTw: TranslationSchema = {
     },
   },
   filters: {
-    searchInSection: '在目前分類中篩選...',
     filterAll: '全部',
     resetFilters: '重設篩選',
     element: '屬性',
@@ -269,7 +268,6 @@ export const zhTw: TranslationSchema = {
     homesteadBuildLimits: '建造數量上限',
     homesteadBuildLimitCap: '可建造上限：{count}',
     homesteadHatchingLinkHint: '查看全部可孵化的奇波蛋及其孵化池機率',
-    homesteadRecipeSearchPlaceholder: '搜尋產物、材料或科技節點...',
     homesteadOutputSaddle: '奇波鞍具',
     homesteadOutputBuilding: '家園建築',
     homesteadMultiQuality: '{count} 檔品質',
@@ -426,7 +424,6 @@ export const zhTw: TranslationSchema = {
     equipmentSkillEffect: '效果',
     equipmentPerksTitle: '裝備詞條',
     equipmentPerksDescription: '收錄全部裝備詞條及各等級完整效果。不同部位裝備的同名詞條等級可疊加生效。',
-    equipmentPerksSearchPlaceholder: '搜尋詞條名稱或效果...',
     equipmentPerksEquipmentCount: '{count} 件裝備',
     equipmentPerksStackingHint: '不同部位裝備提供同名詞條時等級疊加計算（例如上裝 Lv.2 + 下裝 Lv.3 = 總計 Lv.5），依疊加後的總等級觸發對應效果。',
     equipmentPerksSourcesTitle: '提供該詞條的裝備',

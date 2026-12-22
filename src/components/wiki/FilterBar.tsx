@@ -1,7 +1,9 @@
 import { RotateCcw } from 'lucide-react'
-import { Button, Select, SelectOption, TextField } from 'material/react'
+import { Button, Chip, Chips } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage } from '@/i18n'
+
+const ALL_FILTER_VALUE = '__all__'
 
 export interface FilterOption {
   value: string
@@ -17,8 +19,6 @@ export interface FilterControl {
 }
 
 interface FilterBarProps {
-  query: string
-  onQueryChange: (value: string) => void
   totalCount: number
   filters?: FilterControl[]
   hasActiveFilters?: boolean
@@ -26,8 +26,6 @@ interface FilterBarProps {
 }
 
 export function FilterBar({
-  query,
-  onQueryChange,
   totalCount,
   filters = [],
   hasActiveFilters = false,
@@ -36,46 +34,49 @@ export function FilterBar({
   const { t } = useI18n()
 
   return (
-    <div className="row-between" style={{ marginBottom: 16 }}>
-      <div className="row" style={{ flex: 1, gap: 10 }}>
-        <TextField
-          className="filter-search"
-          variant="outlined"
-          placeholder={t.filters.searchInSection}
-          aria-label={t.filters.searchInSection}
-          value={query}
-          onInput={(e) => onQueryChange(e.detail.value)}
-        />
+    <div className="filter-bar" style={{ marginBottom: 16 }}>
+      {filters.length > 0 && (
+        <div className="filter-groups">
+          {filters.map((filter) => (
+            <div key={filter.id} className="filter-group">
+              <span className="filter-label">{filter.label}</span>
+              <Chips
+                className="filter-chips"
+                selection="single"
+                selectionRequired
+                aria-label={filter.label}
+                value={filter.value || ALL_FILTER_VALUE}
+                onChange={(e) => {
+                  const next = e.detail.value
+                  if (typeof next === 'string') {
+                    filter.onChange(next === ALL_FILTER_VALUE ? '' : next)
+                  }
+                }}
+              >
+                <Chip variant="filter" value={ALL_FILTER_VALUE} label={t.filters.filterAll} />
+                {filter.options.map((opt) => (
+                  <Chip key={opt.value} variant="filter" value={opt.value} label={opt.label} />
+                ))}
+              </Chips>
+            </div>
+          ))}
+        </div>
+      )}
 
-        {filters.map((filter) => (
-          <Select
-            key={filter.id}
-            className="filter-select"
-            variant="outlined"
-            label={filter.label}
-            value={filter.value}
-            onChange={(e) => filter.onChange(e.detail.value ?? '')}
-          >
-            <SelectOption value="" label={t.filters.filterAll} />
-            {filter.options.map((opt) => (
-              <SelectOption key={opt.value} value={opt.value} label={opt.label} />
-            ))}
-          </Select>
-        ))}
+      <div className="row-between" style={{ gap: 10 }}>
+        <span className="muted" style={{ fontSize: 14, lineHeight: '20px', whiteSpace: 'nowrap' }}>
+          {formatMessage(t.filters.totalItems, { count: totalCount })}
+        </span>
 
         {hasActiveFilters && onResetFilters && (
           <Button variant="outlined" onClick={onResetFilters}>
             <span className="row-nowrap" style={{ gap: 6 }}>
-              <RotateCcw size={18} />
+              <RotateCcw size={16} />
               <span>{t.filters.resetFilters}</span>
             </span>
           </Button>
         )}
       </div>
-
-      <span className="muted" style={{ fontSize: 14, lineHeight: '20px', whiteSpace: 'nowrap' }}>
-        {formatMessage(t.filters.totalItems, { count: totalCount })}
-      </span>
     </div>
   )
 }

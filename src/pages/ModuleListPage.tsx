@@ -25,9 +25,7 @@ import {
   matchesItemSubPage,
   type ItemSubPageKey,
 } from '@/data/itemSections'
-import { CHARACTER_BY_ID, EGG_BY_ID, EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, ITEM_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { usePageSeo } from '@/hooks/usePageSeo'
-import { resolveLocalizedText } from '@/i18n'
 import type {
   DungeonCategoryKey,
   ElementKey,
@@ -50,7 +48,6 @@ interface ModuleListPageProps {
 
 function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPage }: ModuleListPageProps) {
   const { locale, t, localePath } = useI18n()
-  const [query, setQuery] = useState('')
 
   // Module-specific filter states
   const [elementFilter, setElementFilter] = useState('')
@@ -130,7 +127,6 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
   })
 
   const resetFilters = () => {
-    setQuery('')
     setElementFilter('')
     setProfessionFilter('')
     setRarityFilter('')
@@ -141,8 +137,7 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
   }
 
   const hasActiveFilters = Boolean(
-    query.trim() ||
-      elementFilter ||
+    elementFilter ||
       professionFilter ||
       rarityFilter ||
       stageFilter ||
@@ -418,143 +413,7 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
   ])
 
   const filteredEntries = useMemo(() => {
-    const trimmed = query.trim().toLowerCase()
     return scopedEntries.filter((entry) => {
-      if (trimmed) {
-        const name = resolveLocalizedText(entry.name, locale).toLowerCase()
-        const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
-        let matched = name.includes(trimmed) || summary.includes(trimmed)
-        if (!matched && entry.module === 'eggs') {
-          if (entry.specialDesc && resolveLocalizedText(entry.specialDesc, locale).toLowerCase().includes(trimmed)) {
-            matched = true
-          } else {
-            matched = entry.hatchPool.some((item) => {
-              const kibo = KIBO_BY_ID.get(item.kiboId)
-              return kibo ? resolveLocalizedText(kibo.name, locale).toLowerCase().includes(trimmed) : false
-            })
-          }
-        }
-        if (!matched && entry.module === 'soulessences' && entry.skill) {
-          const skillName = resolveLocalizedText(entry.skill.name, locale).toLowerCase()
-          const skillDesc = resolveLocalizedText(entry.skill.description, locale).toLowerCase()
-          matched = skillName.includes(trimmed) || skillDesc.includes(trimmed)
-        }
-        if (!matched && entry.module === 'dungeons') {
-          if (entry.groupName && resolveLocalizedText(entry.groupName, locale).toLowerCase().includes(trimmed)) {
-            matched = true
-          } else {
-            matched = entry.stages.some((stage) => {
-              if (stage.code && stage.code.toLowerCase().includes(trimmed)) return true
-              if (stage.name && resolveLocalizedText(stage.name, locale).toLowerCase().includes(trimmed)) {
-                return true
-              }
-              if (stage.entrustNpc && resolveLocalizedText(stage.entrustNpc, locale).toLowerCase().includes(trimmed)) {
-                return true
-              }
-              if (stage.enemies?.some((en) => resolveLocalizedText(en.name, locale).toLowerCase().includes(trimmed))) {
-                return true
-              }
-              return stage.drops.some((drop) => {
-                if (drop.kind === 'item') {
-                  const item = ITEM_BY_ID.get(drop.refId)
-                  return item ? resolveLocalizedText(item.name, locale).toLowerCase().includes(trimmed) : false
-                }
-                const eq = EQUIPMENT_BY_ID.get(drop.refId)
-                if (!eq) return false
-                if (resolveLocalizedText(eq.name, locale).toLowerCase().includes(trimmed)) return true
-                return eq.setName ? resolveLocalizedText(eq.setName, locale).toLowerCase().includes(trimmed) : false
-              })
-            })
-          }
-        }
-        if (!matched && entry.module === 'gacha') {
-          const typeName = resolveLocalizedText(entry.typeName, locale).toLowerCase()
-          if (typeName.includes(trimmed)) {
-            matched = true
-          } else {
-            matched = entry.poolTargets.some((target) => {
-              const linked =
-                target.kind === 'character'
-                  ? CHARACTER_BY_ID.get(target.id)
-                  : SOULESSENCE_BY_ID.get(target.id)
-              return linked
-                ? resolveLocalizedText(linked.name, locale).toLowerCase().includes(trimmed)
-                : false
-            })
-          }
-        }
-        if (!matched && entry.module === 'homestead') {
-          if (t.homesteadBuildingTypes[entry.buildingType].toLowerCase().includes(trimmed)) {
-            matched = true
-          } else if (
-            entry.gatheringLocation &&
-            resolveLocalizedText(entry.gatheringLocation, locale).toLowerCase().includes(trimmed)
-          ) {
-            matched = true
-          } else if (
-            entry.gatheringSiteType &&
-            resolveLocalizedText(entry.gatheringSiteType, locale).toLowerCase().includes(trimmed)
-          ) {
-            matched = true
-          } else if (entry.laborRoles.some((r) => t.homesteadRoles[r].toLowerCase().includes(trimmed))) {
-            matched = true
-          } else if (
-            entry.gatheringDrops?.some((d) => {
-              const target = d.kind === 'kiboEgg' ? EGG_BY_ID.get(d.id) : ITEM_BY_ID.get(d.id)
-              return target ? resolveLocalizedText(target.name, locale).toLowerCase().includes(trimmed) : false
-            })
-          ) {
-            matched = true
-          } else if (
-            entry.worldBuffs?.some((b) => {
-              if (b.description && resolveLocalizedText(b.description, locale).toLowerCase().includes(trimmed)) {
-                return true
-              }
-              if (b.drop) {
-                const target = b.drop.kind === 'kiboEgg' ? EGG_BY_ID.get(b.drop.id) : ITEM_BY_ID.get(b.drop.id)
-                return target ? resolveLocalizedText(target.name, locale).toLowerCase().includes(trimmed) : false
-              }
-              return false
-            })
-          ) {
-            matched = true
-          } else {
-            matched = entry.recipes.some((recipe) => {
-              if (recipe.output.kind === 'item') {
-                const item = ITEM_BY_ID.get(recipe.output.id)
-                return item ? resolveLocalizedText(item.name, locale).toLowerCase().includes(trimmed) : false
-              }
-              if (recipe.output.kind === 'homestead') {
-                const bld = HOMESTEAD_BY_ID.get(recipe.output.id)
-                return bld ? resolveLocalizedText(bld.name, locale).toLowerCase().includes(trimmed) : false
-              }
-              if (recipe.output.kind === 'equipmentPool') {
-                if (
-                  recipe.output.name &&
-                  resolveLocalizedText(recipe.output.name, locale).toLowerCase().includes(trimmed)
-                ) {
-                  return true
-                }
-                return (
-                  recipe.output.pool?.some((poolItem) => {
-                    const equip = EQUIPMENT_BY_ID.get(poolItem.equipmentId)
-                    return equip
-                      ? resolveLocalizedText(equip.name, locale).toLowerCase().includes(trimmed)
-                      : false
-                  }) ?? false
-                )
-              }
-              return recipe.output.name
-                ? resolveLocalizedText(recipe.output.name, locale).toLowerCase().includes(trimmed)
-                : false
-            })
-          }
-        }
-        if (!matched) {
-          return false
-        }
-      }
-
       if (entry.module === 'characters') {
         if (elementFilter && !entry.elements?.includes(elementFilter as ElementKey)) return false
         if (professionFilter && entry.profession !== professionFilter) return false
@@ -599,14 +458,10 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
     scopedEntries,
     elementFilter,
     homesteadFilter,
-    locale,
     professionFilter,
-    query,
     rarityFilter,
     slotFilter,
     stageFilter,
-    t.homesteadBuildingTypes,
-    t.homesteadRoles,
   ])
 
   return (
@@ -619,7 +474,7 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
       />
 
       {module === 'dungeons' && (
-        <div className="row" style={{ gap: 6, marginBottom: 12 }}>
+        <nav className="nav-chip-group" aria-label={copy.title}>
           {DUNGEON_SUB_PAGES.map((section) => {
             const count = definition.entries.filter(
               (e) => e.module === 'dungeons' && section.categories.includes(e.category),
@@ -628,19 +483,18 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
               <NavLink
                 key={section.key}
                 to={localePath(`dungeons/${section.path}`)}
-                className={({ isActive }) => (isActive ? 'md-pill accent' : 'md-pill')}
-                style={{ textDecoration: 'none' }}
+                className={({ isActive }) => (isActive ? 'nav-chip active' : 'nav-chip')}
               >
                 <span>{t.dungeonSubPages[section.key].title}</span>
-                <span className="mono muted" style={{ fontSize: 11 }}>{count}</span>
+                <span className="nav-chip-count">{count}</span>
               </NavLink>
             )
           })}
-        </div>
+        </nav>
       )}
 
       {module === 'items' && (
-        <div className="row" style={{ gap: 6, marginBottom: 12 }}>
+        <nav className="nav-chip-group" aria-label={copy.title}>
           {ITEM_SUB_PAGES.map((section) => {
             const count = definition.entries.filter(
               (e) => e.module === 'items' && matchesItemSubPage(e, section),
@@ -649,19 +503,18 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
               <NavLink
                 key={section.key}
                 to={localePath(`items/${section.path}`)}
-                className={({ isActive }) => (isActive ? 'md-pill accent' : 'md-pill')}
-                style={{ textDecoration: 'none' }}
+                className={({ isActive }) => (isActive ? 'nav-chip active' : 'nav-chip')}
               >
                 <span>{t.itemSubPages[section.key].title}</span>
-                <span className="mono muted" style={{ fontSize: 11 }}>{count}</span>
+                <span className="nav-chip-count">{count}</span>
               </NavLink>
             )
           })}
-        </div>
+        </nav>
       )}
 
       {module === 'homestead' && (
-        <div className="row" style={{ gap: 6, marginBottom: 12 }}>
+        <nav className="nav-chip-group" aria-label={copy.title}>
           {HOMESTEAD_SUB_PAGES.map((section) => {
             const count = definition.entries.filter(
               (e) => e.module === 'homestead' && matchesHomesteadSubPage(e, section),
@@ -670,20 +523,17 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
               <NavLink
                 key={section.key}
                 to={localePath(`homestead/${section.path}`)}
-                className={({ isActive }) => (isActive ? 'md-pill accent' : 'md-pill')}
-                style={{ textDecoration: 'none' }}
+                className={({ isActive }) => (isActive ? 'nav-chip active' : 'nav-chip')}
               >
                 <span>{t.homesteadSubPages[section.key].title}</span>
-                <span className="mono muted" style={{ fontSize: 11 }}>{count}</span>
+                <span className="nav-chip-count">{count}</span>
               </NavLink>
             )
           })}
-        </div>
+        </nav>
       )}
 
       <FilterBar
-        query={query}
-        onQueryChange={setQuery}
         totalCount={filteredEntries.length}
         filters={filters}
         hasActiveFilters={hasActiveFilters}

@@ -89,7 +89,6 @@ export const zh = {
     },
   },
   filters: {
-    searchInSection: '在当前分类中筛选...',
     filterAll: '全部',
     resetFilters: '重置筛选',
     element: '属性',
@@ -267,7 +266,6 @@ export const zh = {
     homesteadBuildLimits: '建造数量上限',
     homesteadBuildLimitCap: '可建造上限：{count}',
     homesteadHatchingLinkHint: '查看全部可孵化的奇波蛋及其孵化池概率',
-    homesteadRecipeSearchPlaceholder: '搜索产物、材料或科技节点...',
     homesteadOutputSaddle: '奇波鞍具',
     homesteadOutputBuilding: '家园建筑',
     homesteadMultiQuality: '{count} 档品质',
@@ -424,7 +422,6 @@ export const zh = {
     equipmentSkillEffect: '效果',
     equipmentPerksTitle: '装备词条',
     equipmentPerksDescription: '收录全部装备词条及各等级完整效果。不同部位装备的同名词条等级可叠加生效。',
-    equipmentPerksSearchPlaceholder: '搜索词条名称或效果...',
     equipmentPerksEquipmentCount: '{count} 件装备',
     equipmentPerksStackingHint: '不同部位装备提供同名词条时等级叠加计算（例如上装 Lv.2 + 下装 Lv.3 = 总计 Lv.5），按叠加后的总等级触发对应效果。',
     equipmentPerksSourcesTitle: '提供该词条的装备',

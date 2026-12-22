@@ -91,7 +91,6 @@ export const en: TranslationSchema = {
     },
   },
   filters: {
-    searchInSection: 'Filter within this section...',
     filterAll: 'All',
     resetFilters: 'Reset',
     element: 'Element',
@@ -269,7 +268,6 @@ export const en: TranslationSchema = {
     homesteadBuildLimits: 'Build Limits',
     homesteadBuildLimitCap: 'Max Count: {count}',
     homesteadHatchingLinkHint: 'Browse all hatchable Kibo eggs and their hatch pools',
-    homesteadRecipeSearchPlaceholder: 'Search output, material, or tech node...',
     homesteadOutputSaddle: 'Mount Saddle',
     homesteadOutputBuilding: 'Building',
     homesteadMultiQuality: '{count} qualities',
@@ -426,7 +424,6 @@ export const en: TranslationSchema = {
     equipmentSkillEffect: 'Effect',
     equipmentPerksTitle: 'Equipment Perks',
     equipmentPerksDescription: 'Complete index of all equipment perks and full level scaling. Identical perks across different equipment slots stack together.',
-    equipmentPerksSearchPlaceholder: 'Search perk name or effect...',
     equipmentPerksEquipmentCount: '{count} pieces',
     equipmentPerksStackingHint: 'Perk levels from different equipment slots stack additively (e.g. Top Lv.2 + Bottom Lv.3 = Lv.5 total), activating the effect for the combined total level.',
     equipmentPerksSourcesTitle: 'Equipment Providing This Perk',

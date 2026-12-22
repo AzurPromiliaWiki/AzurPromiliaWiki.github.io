@@ -1,5 +1,5 @@
 import { Egg, Hammer, MapPin, Sparkles, Wrench } from 'lucide-react'
-import { TextField } from 'material/react'
+import { Chip, Chips } from 'material/react'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { EntityLink } from '@/components/wiki/EntityLink'
@@ -7,13 +7,12 @@ import { formatDuration } from '@/components/wiki/kibo-detail/shared'
 import { ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
 import { useI18n } from '@/contexts/I18nContext'
 import { EGGS_LIST, KIBO_LIST } from '@/data'
-import { EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, ITEM_BY_ID } from '@/data/indexes'
+import { HOMESTEAD_BY_ID } from '@/data/indexes'
 import { formatMessage, resolveLocalizedText, type Locale } from '@/i18n'
 import type { TranslationSchema } from '@/i18n/messages/zh'
 import type {
   HomesteadEntry,
   HomesteadGatheringDrop,
-  HomesteadProductionRecipe,
   HomesteadUnlockCondition,
 } from '@/types/wiki'
 
@@ -271,53 +270,10 @@ interface HomesteadRecipesTabProps {
   entry: HomesteadEntry
 }
 
-function getRecipeSearchText(recipe: HomesteadProductionRecipe, locale: Locale): string {
-  const parts: string[] = []
-  if (recipe.output.kind === 'item') {
-    const item = ITEM_BY_ID.get(recipe.output.id)
-    if (item) parts.push(resolveLocalizedText(item.name, locale))
-  } else if (recipe.output.kind === 'homestead') {
-    const bld = HOMESTEAD_BY_ID.get(recipe.output.id)
-    if (bld) parts.push(resolveLocalizedText(bld.name, locale))
-  } else if (recipe.output.kind === 'equipmentPool') {
-    if (recipe.output.name) {
-      parts.push(resolveLocalizedText(recipe.output.name, locale))
-    }
-    for (const poolItem of recipe.output.pool ?? []) {
-      const equip = EQUIPMENT_BY_ID.get(poolItem.equipmentId)
-      if (equip) parts.push(resolveLocalizedText(equip.name, locale))
-    }
-  } else if (recipe.output.name) {
-    parts.push(resolveLocalizedText(recipe.output.name, locale))
-  }
-  for (const mat of recipe.materials ?? []) {
-    const item = ITEM_BY_ID.get(mat.itemId)
-    if (item) parts.push(resolveLocalizedText(item.name, locale))
-  }
-  for (const selectGroup of recipe.materialSelects ?? []) {
-    for (const opt of selectGroup.options) {
-      const item = ITEM_BY_ID.get(opt.itemId)
-      if (item) parts.push(resolveLocalizedText(item.name, locale))
-    }
-  }
-  for (const cost of recipe.locateCost ?? []) {
-    const item = ITEM_BY_ID.get(cost.itemId)
-    if (item) parts.push(resolveLocalizedText(item.name, locale))
-  }
-  if (recipe.unlockCondition?.techName) {
-    parts.push(resolveLocalizedText(recipe.unlockCondition.techName, locale))
-  }
-  if (recipe.unlockCondition?.dungeonName) {
-    parts.push(resolveLocalizedText(recipe.unlockCondition.dungeonName, locale))
-  }
-  return parts.join(' ').toLowerCase()
-}
-
 export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
   const { locale, t } = useI18n()
   const [selectedTabId, setSelectedTabId] = useState<number | 'all'>('all')
   const [selectedDifficulty, setSelectedDifficulty] = useState<number | 'all'>('all')
-  const [query, setQuery] = useState('')
 
   // Filter out "全部" (all) tab IDs (201, 7001) so we render a single clean "All" pill
   const filterTabs = useMemo(() => {
@@ -340,14 +296,12 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
   }, [entry.recipes, filterTabs.length])
 
   const filteredRecipes = useMemo(() => {
-    const trimmed = query.trim().toLowerCase()
     return entry.recipes.filter((recipe) => {
       if (selectedTabId !== 'all' && recipe.tabId !== selectedTabId) return false
       if (selectedDifficulty !== 'all' && recipe.output.difficulty !== selectedDifficulty) return false
-      if (trimmed && !getRecipeSearchText(recipe, locale).includes(trimmed)) return false
       return true
     })
-  }, [entry.recipes, locale, query, selectedDifficulty, selectedTabId])
+  }, [entry.recipes, selectedDifficulty, selectedTabId])
 
   if (entry.recipes.length === 0) {
     return <p className="muted" style={{ fontSize: 13 }}>{t.detail.noExtraData}</p>
@@ -357,79 +311,61 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
     <div className="stack">
       <div className="row" style={{ gap: 10, alignItems: 'center', justifyContent: 'space-between' }}>
         {filterTabs.length > 0 ? (
-          <div className="row" style={{ gap: 6 }}>
-            <button
-              type="button"
-              className={selectedTabId === 'all' ? 'md-pill accent' : 'md-pill'}
-              style={{ cursor: 'pointer', border: 'none' }}
-              onClick={() => setSelectedTabId('all')}
-            >
-              <span>{t.filters.filterAll}</span>
-              <span className="mono" style={{ fontSize: 11 }}>{entry.recipes.length}</span>
-            </button>
+          <Chips
+            selection="single"
+            selectionRequired
+            value={selectedTabId === 'all' ? 'all' : String(selectedTabId)}
+            onChange={(e) => {
+              const next = e.detail.value
+              if (typeof next === 'string') {
+                setSelectedTabId(next === 'all' ? 'all' : Number(next))
+              }
+            }}
+          >
+            <Chip variant="filter" value="all" label={`${t.filters.filterAll} ${entry.recipes.length}`} />
             {filterTabs.map((tab) => {
               const count = entry.recipes.filter((r) => r.tabId === tab.id).length
               return (
-                <button
+                <Chip
                   key={tab.id}
-                  type="button"
-                  className={selectedTabId === tab.id ? 'md-pill accent' : 'md-pill'}
-                  style={{ cursor: 'pointer', border: 'none' }}
-                  onClick={() => setSelectedTabId(tab.id)}
-                >
-                  <span>{resolveLocalizedText(tab.name, locale)}</span>
-                  <span className="mono" style={{ fontSize: 11 }}>{count}</span>
-                </button>
+                  variant="filter"
+                  value={String(tab.id)}
+                  label={`${resolveLocalizedText(tab.name, locale)} ${count}`}
+                />
               )
             })}
-          </div>
+          </Chips>
         ) : difficultyTabs.length > 0 ? (
-          <div className="row" style={{ gap: 6 }}>
-            <button
-              type="button"
-              className={selectedDifficulty === 'all' ? 'md-pill accent' : 'md-pill'}
-              style={{ cursor: 'pointer', border: 'none' }}
-              onClick={() => setSelectedDifficulty('all')}
-            >
-              <span>{t.filters.filterAll}</span>
-              <span className="mono" style={{ fontSize: 11 }}>{entry.recipes.length}</span>
-            </button>
+          <Chips
+            selection="single"
+            selectionRequired
+            value={selectedDifficulty === 'all' ? 'all' : String(selectedDifficulty)}
+            onChange={(e) => {
+              const next = e.detail.value
+              if (typeof next === 'string') {
+                setSelectedDifficulty(next === 'all' ? 'all' : Number(next))
+              }
+            }}
+          >
+            <Chip variant="filter" value="all" label={`${t.filters.filterAll} ${entry.recipes.length}`} />
             {difficultyTabs.map((diff) => {
               const count = entry.recipes.filter((r) => r.output.difficulty === diff).length
               return (
-                <button
+                <Chip
                   key={diff}
-                  type="button"
-                  className={selectedDifficulty === diff ? 'md-pill accent' : 'md-pill'}
-                  style={{ cursor: 'pointer', border: 'none' }}
-                  onClick={() => setSelectedDifficulty(diff)}
-                >
-                  <span>
-                    {formatMessage(t.detail.homesteadDifficultyLabel, {
-                      code: formatDifficultyCode(diff),
-                    })}
-                  </span>
-                  <span className="mono" style={{ fontSize: 11 }}>{count}</span>
-                </button>
+                  variant="filter"
+                  value={String(diff)}
+                  label={`${formatMessage(t.detail.homesteadDifficultyLabel, {
+                    code: formatDifficultyCode(diff),
+                  })} ${count}`}
+                />
               )
             })}
-          </div>
+          </Chips>
         ) : (
           <span className="muted" style={{ fontSize: 12 }}>
             {formatMessage(t.detail.homesteadRecipeCount, { count: filteredRecipes.length })}
           </span>
-        )}
-
-        {entry.recipes.length > 6 && (
-          <div style={{ minWidth: 220, flex: '0 1 280px' }}>
-            <TextField
-              variant="outlined"
-              placeholder={t.detail.homesteadRecipeSearchPlaceholder}
-              value={query}
-              onInput={(e) => setQuery(e.detail.value)}
-              style={{ width: '100%' }}
-            />
-          </div>
         )}
       </div>
 
