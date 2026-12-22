@@ -54,6 +54,18 @@ function main() {
     routeEntries.push({ path: `homestead/${subPath}`, priority: '0.8' })
   }
 
+  routeEntries.push({ path: 'equipment/perks', priority: '0.8' })
+  try {
+    const eqSys = JSON.parse(readFileSync(path.join(DATA_DIR, 'equipment-system.json'), 'utf8'))
+    for (const def of eqSys?.skillEntryDefinitions ?? []) {
+      if (def?.skillEntryId !== undefined) {
+        routeEntries.push({ path: `equipment/perks/${def.skillEntryId}`, priority: '0.6' })
+      }
+    }
+  } catch {
+    // ignore if equipment-system.json is absent
+  }
+
   for (const mod of MODULES) {
     const raw = readFileSync(path.join(DATA_DIR, `${mod}.json`), 'utf8')
     const entries = JSON.parse(raw)

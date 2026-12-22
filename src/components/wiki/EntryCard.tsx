@@ -181,6 +181,9 @@ export function EntryCard({ entry }: EntryCardProps) {
       return (
         <div className="row" style={{ gap: 6 }}>
           <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />
+          {entry.gatheringLocation && (
+            <TagPill label={resolveLocalizedText(entry.gatheringLocation, locale)} />
+          )}
           {entry.tierLabel && (
             <TagPill label={t.detail[entry.tierLabel === 'advanced' ? 'homesteadTierAdvanced' : 'homesteadTierBasic']} />
           )}
@@ -198,6 +201,12 @@ export function EntryCard({ entry }: EntryCardProps) {
           ))}
           {entry.recipes.length > 0 && (
             <TagPill label={formatMessage(t.detail.homesteadRecipeCount, { count: entry.recipes.length })} />
+          )}
+          {entry.gatheringDrops && entry.gatheringDrops.length > 0 && (
+            <TagPill label={formatMessage(t.detail.homesteadGatheringDropCount, { count: entry.gatheringDrops.length })} />
+          )}
+          {entry.worldBuffs && entry.worldBuffs.length > 0 && (
+            <TagPill label={formatMessage(t.detail.homesteadWorldBuffCount, { count: entry.worldBuffs.length })} />
           )}
         </div>
       )

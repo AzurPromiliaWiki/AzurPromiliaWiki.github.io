@@ -75,9 +75,15 @@ export type KiboRaceKey =
 
 export type HomesteadSizeKey = 'small' | 'medium' | 'large' | 'extraLarge'
 
-export type HomesteadSubPageKey = 'production'
+export type HomesteadSubPageKey = 'production' | 'home-gathering' | 'world-gathering'
 
-export type HomesteadBuildingTypeKey = 'processing' | 'equipment' | 'cooking' | 'hatching'
+export type HomesteadBuildingTypeKey =
+  | 'processing'
+  | 'equipment'
+  | 'cooking'
+  | 'hatching'
+  | 'homeGathering'
+  | 'worldGathering'
 
 export type EquipmentSlotKey = 'weapon' | 'top' | 'bottom' | 'headwear' | 'handwear'
 
@@ -773,6 +779,115 @@ export interface EquipmentUpgradeLevel {
   entries: number
   smeltPoint: number
   cost?: ItemStack[]
+  returnItems?: ItemStack[]
+}
+
+export interface EquipmentSetBonus {
+  pieces: number
+  skillId: number
+  description: LocalizedText
+}
+
+export interface EquipmentMainStat {
+  mainAttrId: number
+  attrId: number
+  attrType: number
+  name: LocalizedText
+  isRatio: boolean
+  values: Array<{ level: number; value: number }>
+}
+
+export interface EquipmentSkillEntryUpgrade {
+  star: number
+  skillLv: number
+}
+
+export interface EquipmentSkillEntry {
+  subAttrId: number
+  skillEntryId: number
+  upgrades: EquipmentSkillEntryUpgrade[]
+}
+
+export interface EquipmentSkillEntryLevel {
+  level: number
+  params: string[]
+  description: LocalizedText
+  statBonus?: CharacterStatBonus
+}
+
+export interface EquipmentSkillEntryDefinition {
+  skillEntryId: number
+  name: LocalizedText
+  iconUrl?: string
+  commonDesc?: LocalizedText
+  levels: EquipmentSkillEntryLevel[]
+}
+
+export interface EquipmentQualityTier {
+  id: number
+  name: LocalizedText
+  /** Multiplier in basis points (e.g. 6000 = 60%, 10000 = 100%). */
+  value: number
+}
+
+export interface EquipmentUpgradeRule {
+  rarity: number
+  grade: number
+  count: number
+  cost?: ItemStack[]
+}
+
+export interface EquipmentRarityScoreRange {
+  rarity: number
+  scoreMin: number
+  scoreMax: number
+}
+
+export interface EquipmentScoreRule {
+  minScore: number
+  maxScore: number
+  rarities: Array<{ rarity: number; probability: number; maxScore: number }>
+}
+
+export interface EquipmentPetRarityProduct {
+  id: number
+  minLaborScore: number
+  maxLaborScore: number
+  weights: Array<{ rarity: number; weight: number }>
+}
+
+export interface EquipmentForgeOutput {
+  equipmentId: string
+  weight: number
+  qualityWeights?: Array<{ qualityId: number; weight: number }>
+}
+
+export interface EquipmentForgeRecipe {
+  id: number
+  name: LocalizedText
+  difficulty: number
+  buildingId: string
+  dungeonStageId?: string
+  unlockDungeonId?: number
+  craftSeconds: number
+  satietyScore?: number
+  numberLimit?: number
+  materials?: ItemStack[]
+  materialSelect?: HomesteadMaterialOption
+  locateCost?: ItemStack[]
+  iconUrl?: string
+  bgUrl?: string
+  outputs: EquipmentForgeOutput[]
+}
+
+export interface EquipmentSystemReference {
+  qualities: EquipmentQualityTier[]
+  upgrades: EquipmentUpgradeRule[]
+  rarityScores: EquipmentRarityScoreRange[]
+  scoreRules: EquipmentScoreRule[]
+  petRarityProducts: EquipmentPetRarityProduct[]
+  forgeRecipes: EquipmentForgeRecipe[]
+  skillEntryDefinitions: EquipmentSkillEntryDefinition[]
 }
 
 export interface EquipmentEntry extends BaseWikiEntry {
@@ -783,10 +898,16 @@ export interface EquipmentEntry extends BaseWikiEntry {
   element?: ElementKey
   setId?: number
   setName?: LocalizedText
+  setBonuses?: EquipmentSetBonus[]
   maxLevel?: number
   headRank?: number
   smeltPoint?: number
+  smeltReturn?: ItemStack[]
   obtainWay?: LocalizedText
+  uiIconUrl?: string
+  largeIconUrl?: string
+  mainStats?: EquipmentMainStat[]
+  skillEntries?: EquipmentSkillEntry[]
   upgradeLevels?: EquipmentUpgradeLevel[]
 }
 
@@ -951,12 +1072,17 @@ export interface GachaEntry extends BaseWikiEntry {
 
 export interface HomesteadUnlockCondition {
   conditionId: number
-  kind: 'playerLevel' | 'homeLevel' | 'technology' | 'quest' | 'other'
+  kind: 'playerLevel' | 'homeLevel' | 'technology' | 'quest' | 'dungeonStage' | 'other'
   level?: number
   techNodeId?: number
   techName?: LocalizedText
   questId?: number
   questName?: LocalizedText
+  dungeonId?: string
+  dungeonStageId?: string
+  dungeonName?: LocalizedText
+  difficulty?: number
+  stars?: number
   raw: string
 }
 
@@ -981,11 +1107,21 @@ export interface HomesteadBuildingCraftRecipe {
   unlockCondition?: HomesteadUnlockCondition
 }
 
+export interface HomesteadForgeOutputItem {
+  equipmentId: string
+  rate: number
+}
+
 export interface HomesteadRecipeOutput {
-  kind: 'item' | 'homestead' | 'building' | 'mountSaddle'
+  kind: 'item' | 'homestead' | 'building' | 'mountSaddle' | 'equipmentPool'
   id: string
   amount: number
   name?: LocalizedText
+  iconUrl?: string
+  dungeonId?: string
+  dungeonStageId?: string
+  difficulty?: number
+  pool?: HomesteadForgeOutputItem[]
 }
 
 export interface HomesteadMaterialOption {
@@ -1000,12 +1136,34 @@ export interface HomesteadProductionRecipe {
   tabId?: number
   output: HomesteadRecipeOutput
   materials?: ItemStack[]
-  materialSelect?: HomesteadMaterialOption
+  materialSelects?: HomesteadMaterialOption[]
+  locateCost?: ItemStack[]
   craftSeconds: number
   satietyScore?: number
   numberLimit?: number
   isNeedPet?: boolean
   unlockCondition?: HomesteadUnlockCondition
+}
+
+export interface HomesteadGatheringDrop {
+  productCollectionId: number
+  kind: 'item' | 'kiboEgg'
+  id: string
+  minAmount: number
+  maxAmount: number
+  dropTimeSeconds: number
+  rate: number
+  dropType?: number
+  dropTypeName?: LocalizedText
+  isUnlock?: boolean
+}
+
+export interface HomesteadWorldBuffEffect {
+  id: number
+  buffId: number
+  description?: LocalizedText
+  targetBuildingIds?: string[]
+  drop?: HomesteadGatheringDrop
 }
 
 export interface HomesteadEntry extends BaseWikiEntry {
@@ -1027,6 +1185,14 @@ export interface HomesteadEntry extends BaseWikiEntry {
   buildLimits?: HomesteadBuildLimit[]
   craftRecipe?: HomesteadBuildingCraftRecipe
   recipes: HomesteadProductionRecipe[]
+  talents?: KiboHomesteadTalent[]
+  gatheringLocation?: LocalizedText
+  gatheringSiteType?: LocalizedText
+  repairMaterials?: ItemStack[]
+  gatheringDrops?: HomesteadGatheringDrop[]
+  worldBuffs?: HomesteadWorldBuffEffect[]
+  targetBuildingIds?: string[]
+  linkedWorldBuildingIds?: string[]
 }
 
 export type AnyWikiEntry =

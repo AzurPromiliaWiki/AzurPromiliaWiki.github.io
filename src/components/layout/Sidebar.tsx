@@ -3,7 +3,7 @@ import { Button, Divider, IconButton, NavigationDrawer, NavigationDrawerItem } f
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
-import { DUNGEONS_LIST, HOMESTEAD_LIST, ITEMS_LIST, WIKI_MODULES } from '@/data'
+import { DUNGEONS_LIST, EQUIPMENT_SYSTEM, HOMESTEAD_LIST, ITEMS_LIST, WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
 import { HOMESTEAD_SUB_PAGES, matchesHomesteadSubPage } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES, matchesItemSubPage } from '@/data/itemSections'
@@ -37,6 +37,7 @@ export function Sidebar({
     if (itemSub) return `items/${itemSub.path}`
     const homesteadSub = HOMESTEAD_SUB_PAGES.find((s) => pathname.includes(`/homestead/${s.path}`))
     if (homesteadSub) return `homestead/${homesteadSub.path}`
+    if (pathname.includes('/equipment/perks')) return 'equipment/perks'
     return WIKI_MODULES.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
   })()
 
@@ -73,6 +74,29 @@ export function Sidebar({
 
           <div className="stack-sm" style={{ gap: 2 }}>
             {databaseModules.map((mod) => {
+              if (mod.key === 'equipment') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, mod.entries.length, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        <NavLink
+                          to={localePath('equipment/perks')}
+                          className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                          style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                        >
+                          <span className="truncate" style={{ flex: 1 }}>
+                            {t.detail.equipmentPerksTitle}
+                          </span>
+                          <span className="md-pill" style={{ fontSize: 11 }}>
+                            {EQUIPMENT_SYSTEM.skillEntryDefinitions.length}
+                          </span>
+                        </NavLink>
+                      </div>
+                    )}
+                  </div>
+                )
+              }
               if (mod.key === 'dungeons') {
                 return (
                   <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
@@ -195,6 +219,23 @@ export function Sidebar({
         <NavigationDrawerItem value="__home__" label={t.nav.home} icon={getModuleIconSvg('home')} />
         <NavigationDrawerItem type="divider" />
         {databaseModules.map((mod) => {
+          if (mod.key === 'equipment') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+                badge={String(mod.entries.length)}
+              />,
+              <NavigationDrawerItem
+                key="equipment-perks"
+                value="equipment/perks"
+                label={`  ${t.detail.equipmentPerksTitle}`}
+                badge={String(EQUIPMENT_SYSTEM.skillEntryDefinitions.length)}
+              />,
+            ]
+          }
           if (mod.key === 'dungeons') {
             return [
               <NavigationDrawerItem

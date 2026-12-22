@@ -1,4 +1,4 @@
-import { CHARACTERS, DUNGEONS_LIST, GACHA_LIST } from '@/data'
+import { CHARACTERS, DUNGEONS_LIST, GACHA_LIST, HOMESTEAD_LIST } from '@/data'
 import { resolveLocalizedText, type Locale, type LocalizedText } from '@/i18n'
 import type { EntityLinkKind } from '@/components/wiki/EntityLink'
 import type { DungeonCategoryKey, DungeonEntry, DungeonStage } from '@/types/wiki'
@@ -137,6 +137,38 @@ function matchSingleLine(rawLine: string): string | undefined {
  */
 export function resolveObtainWayRoute(line: string, zhLine?: string): string | undefined {
   return matchSingleLine(line) ?? (zhLine && zhLine !== line ? matchSingleLine(zhLine) : undefined)
+}
+
+const HOMESTEAD_PREFIXES = new Set(['家园', '家園', '農園', 'homestead', 'home'])
+
+const HOMESTEAD_BY_NAME: ReadonlyMap<string, string> = (() => {
+  const map = new Map<string, string>()
+  for (const building of HOMESTEAD_LIST) {
+    for (const loc of ['zh', 'zh-tw', 'ja', 'en'] as const) {
+      const key = normalizeText(building.name[loc])
+      if (key && !map.has(key)) map.set(key, building.id)
+    }
+  }
+  return map
+})()
+
+/**
+ * Resolve homestead facility references (e.g. `家园-锻造铺`) from an entry's `obtainWay`.
+ */
+export function resolveHomesteadObtainWayIds(obtainWay?: LocalizedText): string[] {
+  if (!obtainWay) return []
+  const raw = obtainWay.zh ?? obtainWay['zh-tw'] ?? obtainWay.ja ?? obtainWay.en
+  if (!raw) return []
+
+  const ids: string[] = []
+  for (const rawLine of raw.split('\n')) {
+    const match = PREFIXED_LINE_RE.exec(rawLine.trim())
+    if (!match) continue
+    if (!HOMESTEAD_PREFIXES.has(match[1].trim().toLowerCase())) continue
+    const id = HOMESTEAD_BY_NAME.get(normalizeText(match[2]))
+    if (id && !ids.includes(id)) ids.push(id)
+  }
+  return ids
 }
 
 export interface ObtainWayEntityTarget {

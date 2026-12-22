@@ -4,61 +4,13 @@ import { ChevronRight } from 'lucide-react'
 import { Divider } from 'material/react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import type { DungeonEntry, DungeonStage, EquipmentEntry, ItemEntry } from '@/types/wiki'
+import type { DungeonEntry, DungeonStage, ItemEntry } from '@/types/wiki'
 import { ElementBadge, ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { CHARACTER_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { resolveObtainWayRoute } from './obtainWayLinks'
 import { DROP_SOURCES_BY_REF, ITEM_USAGES_BY_ID } from './reverseIndexes'
-import { DropSourcesBlock, DropSourcesList, DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
-
-interface EquipmentProgressionSectionProps {
-  entry: EquipmentEntry
-}
-
-export function EquipmentProgressionSection({ entry }: EquipmentProgressionSectionProps) {
-  const { locale, t } = useI18n()
-  const levels = entry.upgradeLevels ?? []
-
-  return (
-    <div className="stack">
-      {entry.obtainWay && (
-        <div className="surface-sub stack-sm" style={{ gap: 4 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.obtainWay}</div>
-          <p style={{ fontSize: 14 }}>{resolveLocalizedText(entry.obtainWay, locale)}</p>
-        </div>
-      )}
-
-      {levels.length > 0 ? (
-        <div className="table-wrap">
-          <table className="md-table">
-            <thead>
-              <tr>
-                <th>{t.detail.level}</th>
-                <th>{t.detail.substats}</th>
-                <th>{t.detail.smeltPoint}</th>
-                <th>{t.detail.cost}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {levels.map((lvl) => (
-                <tr key={lvl.level}>
-                  <td className="mono" style={{ fontWeight: 600 }}>+{lvl.level}</td>
-                  <td className="mono">{lvl.entries}</td>
-                  <td className="mono">{lvl.smeltPoint}</td>
-                  <td>{lvl.cost && lvl.cost.length > 0 ? <ItemStackList items={lvl.cost} /> : '—'}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      ) : (
-        <p className="muted">{t.detail.noExtraData}</p>
-      )}
-      <DropSourcesBlock refId={entry.id} />
-    </div>
-  )
-}
+import { DropSourcesList, DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
 
 interface DungeonStagesSectionProps {
   entry: DungeonEntry

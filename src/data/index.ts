@@ -2,6 +2,7 @@ import charactersData from './generated/characters.json'
 import dungeonsData from './generated/dungeons.json'
 import eggsData from './generated/eggs.json'
 import equipmentData from './generated/equipment.json'
+import equipmentSystemData from './generated/equipment-system.json'
 import gachaData from './generated/gacha.json'
 import homesteadData from './generated/homestead.json'
 import itemsData from './generated/items.json'
@@ -14,6 +15,7 @@ import type {
   DungeonEntry,
   EggEntry,
   EquipmentEntry,
+  EquipmentSystemReference,
   GachaEntry,
   HomesteadEntry,
   ItemEntry,
@@ -33,6 +35,7 @@ export const EGGS_LIST: EggEntry[] = eggsData as EggEntry[]
 export const KIBO_SYSTEM: KiboSystemReference = kiboSystemData as KiboSystemReference
 export const SOULESSENCES_LIST: SoulessenceEntry[] = soulessencesData as SoulessenceEntry[]
 export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
+export const EQUIPMENT_SYSTEM: EquipmentSystemReference = equipmentSystemData as EquipmentSystemReference
 export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
 export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
 export const GACHA_LIST: GachaEntry[] = gachaData as GachaEntry[]

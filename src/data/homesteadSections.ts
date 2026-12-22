@@ -12,6 +12,14 @@ export const HOMESTEAD_SUB_PAGES: readonly HomesteadSubPageDefinition[] = [
     key: 'production',
     path: 'production',
   },
+  {
+    key: 'home-gathering',
+    path: 'home-gathering',
+  },
+  {
+    key: 'world-gathering',
+    path: 'world-gathering',
+  },
 ] as const
 
 export function matchesHomesteadSubPage(
