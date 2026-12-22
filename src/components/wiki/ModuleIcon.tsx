@@ -1,6 +1,7 @@
 import {
   Backpack,
   Castle,
+  Egg,
   Gem,
   Home,
   Sparkles,
@@ -25,6 +26,7 @@ const MODULE_ICON_PATHS: Record<ModuleIconKey, string> = {
   characters:
     '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
   kibo: '<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>',
+  eggs: '<path d="M12 22c6.23-.05 7.87-5.57 7.5-10-.36-4.34-3.95-9.96-7.5-10-3.55.04-7.14 5.66-7.5 10-.37 4.43 1.27 9.95 7.5 10z"/>',
   soulessences:
     '<path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/>',
   equipment:
@@ -49,6 +51,8 @@ export function ModuleIcon({ module, ...props }: ModuleIconProps) {
       return <Users {...props} />
     case 'kibo':
       return <Sparkles {...props} />
+    case 'eggs':
+      return <Egg {...props} />
     case 'soulessences':
       return <Gem {...props} />
     case 'equipment':

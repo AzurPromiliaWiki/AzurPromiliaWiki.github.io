@@ -6,7 +6,8 @@
     "module": "gacha",
     "name": {
       "zh": "桃笺为契",
-      "ja": "桃花の契り"
+      "ja": "桃花の契り",
+      "en": "[AI]Pact of the Peach Letter"
     },
     "summary": {
       "zh": "弦定观测 · 五星UP：涂山小玉 · 90抽保底",
@@ -16,7 +17,8 @@
     "gachaTypeId": 1,
     "typeName": {
       "zh": "弦定观测",
-      "ja": "星弦の観測"
+      "ja": "星弦の観測",
+      "en": "[AI]Chordbound Observation"
     },
     "order": 1,
     "costItemId": "item-501001",
@@ -44,7 +46,8 @@
         "baseProbability": 0.8,
         "description": {
           "zh": "90 次观测必定获得",
-          "ja": "90回の観測で必ず獲得"
+          "ja": "90回の観測で必ず獲得",
+          "en": "[AI]Guaranteed to obtain within 90 observations"
         }
       },
       {
@@ -60,7 +63,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -561,7 +565,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101010.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_101010.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "gacha-1002",
@@ -580,7 +584,8 @@
     "gachaTypeId": 1,
     "typeName": {
       "zh": "弦定观测",
-      "ja": "星弦の観測"
+      "ja": "星弦の観測",
+      "en": "[AI]Chordbound Observation"
     },
     "order": 1,
     "costItemId": "item-501001",
@@ -608,7 +613,8 @@
         "baseProbability": 0.8,
         "description": {
           "zh": "90 次观测必定获得",
-          "ja": "90回の観測で必ず獲得"
+          "ja": "90回の観測で必ず獲得",
+          "en": "[AI]Guaranteed to obtain within 90 observations"
         }
       },
       {
@@ -624,7 +630,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -1125,7 +1132,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_104001.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_104001.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "gacha-2001",
@@ -1134,7 +1141,8 @@
     "module": "gacha",
     "name": {
       "zh": "绯影入怀",
-      "ja": "花霞を胸に"
+      "ja": "花霞を胸に",
+      "en": "[AI]Crimson Shadow in My Arms"
     },
     "summary": {
       "zh": "羁点观测 · 五星UP：花之舞 · 80抽保底",
@@ -1144,7 +1152,8 @@
     "gachaTypeId": 2,
     "typeName": {
       "zh": "羁点观测",
-      "ja": "絆心の観測"
+      "ja": "絆心の観測",
+      "en": "[AI]Bondpoint Observation"
     },
     "order": 2,
     "costItemId": "item-501002",
@@ -1172,7 +1181,8 @@
         "baseProbability": 1.2,
         "description": {
           "zh": "80 次观测必定获得",
-          "ja": "80回の観測で必ず獲得"
+          "ja": "80回の観測で必ず獲得",
+          "en": "[AI]Guaranteed to obtain within 80 observations"
         }
       },
       {
@@ -1188,7 +1198,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -1560,7 +1571,7 @@
     ],
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101010_122.png",
     "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_101010_122.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "gacha-2002",
@@ -1579,7 +1590,8 @@
     "gachaTypeId": 2,
     "typeName": {
       "zh": "羁点观测",
-      "ja": "絆心の観測"
+      "ja": "絆心の観測",
+      "en": "[AI]Bondpoint Observation"
     },
     "order": 2,
     "costItemId": "item-501002",
@@ -1607,7 +1619,8 @@
         "baseProbability": 1.2,
         "description": {
           "zh": "80 次观测必定获得",
-          "ja": "80回の観測で必ず獲得"
+          "ja": "80回の観測で必ず獲得",
+          "en": "[AI]Guaranteed to obtain within 80 observations"
         }
       },
       {
@@ -1623,7 +1636,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -1995,7 +2009,7 @@
     ],
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_164.png",
     "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_104001_164.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "gacha-8001",
@@ -2004,7 +2018,8 @@
     "module": "gacha",
     "name": {
       "zh": "始源观测",
-      "ja": "始源の観測"
+      "ja": "始源の観測",
+      "en": "[AI]Origin Observation"
     },
     "summary": {
       "zh": "新手观测 · 30抽保底",
@@ -2014,7 +2029,8 @@
     "gachaTypeId": 8,
     "typeName": {
       "zh": "新手观测",
-      "ja": "始源の観測"
+      "ja": "始源の観測",
+      "en": "[AI]Beginner Observation"
     },
     "order": 8,
     "costItemId": "item-501000",
@@ -2042,7 +2058,8 @@
         ],
         "description": {
           "zh": "30 次观测必定获得五星角色",
-          "ja": "30回の観測で★5キャラクターを必ず獲得"
+          "ja": "30回の観測で★5キャラクターを必ず獲得",
+          "en": "[AI]Guaranteed to obtain a 5-star character within 30 observations"
         }
       },
       {
@@ -2057,7 +2074,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -2438,7 +2456,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "gacha-9001",
@@ -2447,7 +2465,8 @@
     "module": "gacha",
     "name": {
       "zh": "恒常观测",
-      "ja": "恒常観測"
+      "ja": "恒常観測",
+      "en": "[AI]Eternal Observation"
     },
     "summary": {
       "zh": "角色常驻 · 90抽保底",
@@ -2457,7 +2476,8 @@
     "gachaTypeId": 9,
     "typeName": {
       "zh": "角色常驻",
-      "ja": "恒常観測"
+      "ja": "恒常観測",
+      "en": "[AI]Permanent Character"
     },
     "order": 9,
     "costItemId": "item-501000",
@@ -2545,7 +2565,10 @@
         "isInheritable": false,
         "poolTypes": [
           "aim"
-        ]
+        ],
+        "description": {
+          "en": "(감탄사)"
+        }
       },
       {
         "id": 901,
@@ -2558,7 +2581,8 @@
         "baseProbability": 0.8,
         "description": {
           "zh": "90 次观测必定获得五星角色",
-          "ja": "90回の観測で★5キャラクターを必ず獲得"
+          "ja": "90回の観測で★5キャラクターを必ず獲得",
+          "en": "[AI]Guaranteed to obtain a 5-star character within 90 observations"
         }
       },
       {
@@ -2573,7 +2597,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -2960,7 +2985,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "gacha-10001",
@@ -2969,7 +2994,8 @@
     "module": "gacha",
     "name": {
       "zh": "恒序观测",
-      "ja": "恒序観測"
+      "ja": "恒序観測",
+      "en": "[AI]Order Observation"
     },
     "summary": {
       "zh": "灵子常驻 · 80抽保底",
@@ -2979,7 +3005,8 @@
     "gachaTypeId": 10,
     "typeName": {
       "zh": "灵子常驻",
-      "ja": "恒序観測"
+      "ja": "恒序観測",
+      "en": "[AI]Permanent Spirit"
     },
     "order": 10,
     "costItemId": "item-501000",
@@ -3069,7 +3096,8 @@
         "baseProbability": 1.2,
         "description": {
           "zh": "80 次观测必定获得选定五星灵子",
-          "ja": "80回の観測で選択した★5アニマを必ず獲得"
+          "ja": "80回の観測で選択した★5アニマを必ず獲得",
+          "en": "[AI]Guaranteed to obtain the selected 5-star Spirit within 80 observations"
         }
       },
       {
@@ -3084,7 +3112,8 @@
         "baseProbability": 6,
         "description": {
           "zh": "10 次观测必定获得四星及以上内容",
-          "ja": "10回の観測で★4以上を必ず獲得"
+          "ja": "10回の観測で★4以上を必ず獲得",
+          "en": "[AI]Guaranteed to obtain 4-star or better content within 10 observations"
         }
       }
     ],
@@ -3471,6 +3500,6 @@
     ],
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107002_146.png",
     "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_107002_146.png",
-    "updatedAt": "game-client-r35381908"
+    "updatedAt": "game-client-r35620693"
   }
 ]

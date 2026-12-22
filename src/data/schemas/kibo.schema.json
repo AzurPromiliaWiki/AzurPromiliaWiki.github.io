@@ -300,42 +300,6 @@
       },
       "additionalProperties": false
     },
-    "KiboRegionSpawnCount": {
-      "type": "object",
-      "properties": {
-        "regionId": { "type": "integer" },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "mapName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "count": { "type": "integer", "minimum": 1 }
-      },
-      "required": ["regionId", "name", "count"],
-      "additionalProperties": false
-    },
-    "KiboBossSpawnRef": {
-      "type": "object",
-      "properties": {
-        "bossId": { "type": "integer" },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "regionId": { "type": "integer" },
-        "regionName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "mapName": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
-      },
-      "required": ["bossId", "name"],
-      "additionalProperties": false
-    },
-    "KiboSourceSummary": {
-      "type": "object",
-      "properties": {
-        "wildCount": { "type": "integer", "minimum": 0 },
-        "bossCount": { "type": "integer", "minimum": 0 },
-        "fightCount": { "type": "integer", "minimum": 0 },
-        "wildRegions": { "type": "array", "items": { "$ref": "#/$defs/KiboRegionSpawnCount" } },
-        "bossLocations": { "type": "array", "items": { "$ref": "#/$defs/KiboBossSpawnRef" } },
-        "fightRegions": { "type": "array", "items": { "$ref": "#/$defs/KiboRegionSpawnCount" } }
-      },
-      "required": ["wildCount", "bossCount", "fightCount"],
-      "additionalProperties": false
-    },
     "KiboCharacterRewardLink": {
       "type": "object",
       "properties": {
@@ -415,9 +379,8 @@
     "howToGet": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
     "codexDrops": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
     "codexResearch": { "$ref": "#/$defs/KiboCodexResearch" },
-    "sourceSummary": { "$ref": "#/$defs/KiboSourceSummary" },
     "obtainedFromCharacters": { "type": "array", "items": { "$ref": "#/$defs/KiboCharacterRewardLink" } },
-    "eggs": { "type": "array", "items": { "$ref": "#/$defs/KiboEggRef" } },
+    "eggIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
     "skins": { "type": "array", "items": { "$ref": "#/$defs/KiboSkin" } },
     "growthStats": { "type": "array", "items": { "$ref": "#/$defs/KiboStatBonus" } },
     "recommendedStats": { "type": "array", "items": { "$ref": "#/$defs/KiboRecommendedStat" } },

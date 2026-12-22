@@ -1,4 +1,4 @@
-import { Egg, Map as MapIcon, MapPin } from 'lucide-react'
+import { Map as MapIcon } from 'lucide-react'
 import type { CSSProperties, ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
@@ -6,6 +6,7 @@ import {
   CHARACTER_BY_ID,
   DUNGEON_BY_ID,
   DUNGEON_STAGE_BY_ID,
+  EGG_BY_ID,
   EQUIPMENT_BY_ID,
   GACHA_BY_ID,
   ITEM_BY_ID,
@@ -33,11 +34,11 @@ export type EntityLinkKind =
   | 'dungeonStage'
   | 'gacha'
   | 'map'
-  | 'mapRegion'
 
 const MODULE_BY_KIND: Partial<Record<EntityLinkKind, WikiModuleKey>> = {
   character: 'characters',
   kibo: 'kibo',
+  kiboEgg: 'eggs',
   soulessence: 'soulessences',
   equipment: 'equipment',
   item: 'items',
@@ -48,14 +49,8 @@ const MODULE_BY_KIND: Partial<Record<EntityLinkKind, WikiModuleKey>> = {
 
 function renderFallbackIcon(kind: EntityLinkKind, size: number) {
   const iconStyle: CSSProperties = { flexShrink: 0, opacity: 0.8 }
-  if (kind === 'kiboEgg') {
-    return <Egg size={size} aria-hidden="true" style={iconStyle} />
-  }
   if (kind === 'map') {
     return <MapIcon size={size} aria-hidden="true" style={iconStyle} />
-  }
-  if (kind === 'mapRegion') {
-    return <MapPin size={size} aria-hidden="true" style={iconStyle} />
   }
   const mod = MODULE_BY_KIND[kind]
   if (!mod) return null
@@ -200,10 +195,19 @@ function resolveEntity(
         alignTop: true,
       }
     }
-    case 'kiboEgg':
-    case 'map':
-    case 'mapRegion': {
-      // Kibo eggs, maps, and map regions do not have standalone Wiki entry indexes yet.
+    case 'kiboEgg': {
+      const entry = EGG_BY_ID.get(id)
+      if (!entry) return undefined
+      return {
+        route: `eggs/${entry.slug}`,
+        label: resolveLocalizedText(entry.name, locale),
+        iconUrl: entry.iconUrl,
+        rarity: entry.rarity,
+        cover: false,
+        alignTop: false,
+      }
+    }
+    case 'map': {
       return {
         route: undefined,
         label: id,
@@ -245,8 +249,8 @@ export interface EntityLinkProps {
 
 /**
  * Generic inline hyperlink pill for any supported Wiki entity:
- * character, kibo, soulessence, equipment, item, dungeon, dungeonStage, gacha,
- * map, or mapRegion (map and mapRegion are currently display-only).
+ * character, kibo, kiboEgg, soulessence, equipment, item, dungeon, dungeonStage, gacha,
+ * or map (map is currently display-only).
  *
  * Displays the entity icon followed by its text description, and matches
  * the background/border color to the entity's rarity whenever one is defined.

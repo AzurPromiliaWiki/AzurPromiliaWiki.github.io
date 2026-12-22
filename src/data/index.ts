@@ -1,5 +1,6 @@
 import charactersData from './generated/characters.json'
 import dungeonsData from './generated/dungeons.json'
+import eggsData from './generated/eggs.json'
 import equipmentData from './generated/equipment.json'
 import gachaData from './generated/gacha.json'
 import itemsData from './generated/items.json'
@@ -10,6 +11,7 @@ import type {
   AnyWikiEntry,
   CharacterEntry,
   DungeonEntry,
+  EggEntry,
   EquipmentEntry,
   GachaEntry,
   ItemEntry,
@@ -25,6 +27,7 @@ import type {
  */
 export const CHARACTERS: CharacterEntry[] = charactersData as CharacterEntry[]
 export const KIBO_LIST: KiboEntry[] = kiboData as KiboEntry[]
+export const EGGS_LIST: EggEntry[] = eggsData as EggEntry[]
 export const KIBO_SYSTEM: KiboSystemReference = kiboSystemData as KiboSystemReference
 export const SOULESSENCES_LIST: SoulessenceEntry[] = soulessencesData as SoulessenceEntry[]
 export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
@@ -57,6 +60,14 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     dataFile: 'src/data/index.ts → KIBO_LIST',
     supportsDetail: true,
     entries: KIBO_LIST,
+  },
+  {
+    key: 'eggs',
+    group: 'database',
+    path: 'eggs',
+    dataFile: 'src/data/index.ts → EGGS_LIST',
+    supportsDetail: true,
+    entries: EGGS_LIST,
   },
   {
     key: 'soulessences',

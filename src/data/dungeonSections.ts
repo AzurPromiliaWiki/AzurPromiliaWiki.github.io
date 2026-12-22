@@ -8,7 +8,6 @@ export type DungeonSubPageKey =
   | 'commissions'
   | 'crisis'
   | 'abyss'
-  | 'world-bosses'
   | 'training'
   | 'events'
 
@@ -53,11 +52,6 @@ export const DUNGEON_SUB_PAGES: readonly DungeonSubPageDefinition[] = [
     key: 'abyss',
     path: 'abyss',
     categories: ['abyss'],
-  },
-  {
-    key: 'world-bosses',
-    path: 'world-bosses',
-    categories: ['worldBoss'],
   },
   {
     key: 'training',

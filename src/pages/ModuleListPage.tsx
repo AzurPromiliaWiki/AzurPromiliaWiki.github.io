@@ -19,7 +19,7 @@ import {
   matchesItemSubPage,
   type ItemSubPageKey,
 } from '@/data/itemSections'
-import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { CHARACTER_BY_ID, EQUIPMENT_BY_ID, ITEM_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type {
@@ -204,6 +204,23 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         options: [...roles].map((r) => ({ value: r, label: t.homesteadRoles[r] })),
         onChange: (v) => setHomesteadFilter(v),
       })
+    } else if (module === 'eggs') {
+      const elements = new Set<ElementKey>()
+      const rarities = new Set<number>()
+      for (const e of entries) {
+        if (e.module !== 'eggs') continue
+        if (e.element) elements.add(e.element)
+        if (e.rarity !== undefined) rarities.add(e.rarity)
+      }
+
+      controls.push({
+        id: 'element',
+        label: t.filters.element,
+        value: elementFilter,
+        options: [...elements].map((el) => ({ value: el, label: t.elements[el] })),
+        onChange: (v) => setElementFilter(v),
+      })
+      controls.push(makeRarityFilter(rarities))
     } else if (module === 'soulessences') {
       const professions = new Set<ProfessionKey>()
       const rarities = new Set<number>()
@@ -279,7 +296,6 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         'mainCommission',
         'crisisCrusade',
         'abyss',
-        'worldBoss',
         'training',
         'repeatEvent',
       ]
@@ -348,6 +364,16 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         const name = resolveLocalizedText(entry.name, locale).toLowerCase()
         const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
         let matched = name.includes(trimmed) || summary.includes(trimmed)
+        if (!matched && entry.module === 'eggs') {
+          if (entry.specialDesc && resolveLocalizedText(entry.specialDesc, locale).toLowerCase().includes(trimmed)) {
+            matched = true
+          } else {
+            matched = entry.hatchPool.some((item) => {
+              const kibo = KIBO_BY_ID.get(item.kiboId)
+              return kibo ? resolveLocalizedText(kibo.name, locale).toLowerCase().includes(trimmed) : false
+            })
+          }
+        }
         if (!matched && entry.module === 'soulessences' && entry.skill) {
           const skillName = resolveLocalizedText(entry.skill.name, locale).toLowerCase()
           const skillDesc = resolveLocalizedText(entry.skill.description, locale).toLowerCase()
@@ -412,6 +438,9 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage }: ModuleListPa
         if (homesteadFilter && !entry.homesteadRoles?.includes(homesteadFilter as HomesteadRoleKey)) {
           return false
         }
+      } else if (entry.module === 'eggs') {
+        if (elementFilter && entry.element !== elementFilter) return false
+        if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
       } else if (entry.module === 'soulessences') {
         if (rarityFilter && String(entry.rarity) !== rarityFilter) return false
         if (professionFilter === '__universal__') {

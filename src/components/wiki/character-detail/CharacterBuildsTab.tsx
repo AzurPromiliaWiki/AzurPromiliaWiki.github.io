@@ -7,31 +7,25 @@ import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
 import { STAGE_DROP_SOURCES_BY_REF, type StageDropSource } from '@/components/wiki/detail/reverseIndexes'
 import { EQUIPMENT_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
-import type { CharacterRecommendedEquipmentBuild, DungeonCategoryKey, KiboEggRef, KiboEntry } from '@/types/wiki'
+import type { CharacterRecommendedEquipmentBuild, DungeonCategoryKey, KiboEntry } from '@/types/wiki'
 import type { CharacterSectionProps } from './shared'
 
 const DUNGEON_CATEGORY_ORDER: Record<DungeonCategoryKey, number> = {
   equipmentDomain: 0,
   crisisCrusade: 1,
-  worldBoss: 2,
-  basicMaterial: 3,
-  bossChallenge: 4,
-  weeklyBoss: 5,
-  mainCommission: 6,
-  abyss: 7,
-  training: 8,
-  repeatEvent: 9,
-}
-
-interface KiboEggSourceLink {
-  egg: KiboEggRef
-  sourceKiboSlug: string
+  basicMaterial: 2,
+  bossChallenge: 3,
+  weeklyBoss: 4,
+  mainCommission: 5,
+  abyss: 6,
+  training: 7,
+  repeatEvent: 8,
 }
 
 interface KiboSourceTags {
-  eggs: KiboEggSourceLink[]
+  eggIds: string[]
   hasEggHint: boolean
-  regions: Array<{ key: string; label: string; kind: 'map' | 'mapRegion' }>
+  regions: Array<{ key: string; label: string }>
 }
 
 function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags {
@@ -45,15 +39,15 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
     cur = prevId ? KIBO_BY_ID.get(prevId) : undefined
   }
 
-  const eggMap = new Map<string, KiboEggSourceLink>()
+  const eggIdSet = new Set<string>()
   for (const m of chain) {
-    for (const egg of m.eggs ?? []) {
-      if (!eggMap.has(egg.id)) eggMap.set(egg.id, { egg, sourceKiboSlug: m.slug })
+    for (const eggId of m.eggIds ?? []) {
+      eggIdSet.add(eggId)
     }
   }
 
   const hasEggHint =
-    eggMap.size === 0 &&
+    eggIdSet.size === 0 &&
     chain.some((m) => {
       const zh = m.howToGet?.zh ?? ''
       const ja = m.howToGet?.ja ?? ''
@@ -61,54 +55,20 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
       return zh.includes('奇波蛋') || ja.includes('タマゴ') || /egg/i.test(en)
     })
 
-  const regionMap = new Map<string, { label: string; kind: 'map' | 'mapRegion' }>()
-  const addRegion = (id: number | string | undefined, label: string, kind: 'map' | 'mapRegion') => {
-    const trimmed = label.trim()
-    if (!trimmed) return
-    const key = id !== undefined ? `id:${id}` : `name:${trimmed}`
-    if (!regionMap.has(key)) regionMap.set(key, { label: trimmed, kind })
-  }
-
-  const formatArea = (mapName?: { zh?: string; ja?: string; en?: string }, regionName?: { zh?: string; ja?: string; en?: string }) => {
-    const mapText = mapName ? resolveLocalizedText(mapName, locale) : ''
-    const regText = regionName ? resolveLocalizedText(regionName, locale) : ''
-    if (mapText && regText && mapText !== regText) return `${mapText} · ${regText}`
-    return regText || mapText
-  }
-
-  const resolveAreaKind = (mapName?: { zh?: string; ja?: string; en?: string }, regionName?: { zh?: string; ja?: string; en?: string }): 'map' | 'mapRegion' => {
-    const mapText = mapName ? resolveLocalizedText(mapName, locale) : ''
-    const regText = regionName ? resolveLocalizedText(regionName, locale) : ''
-    return mapText && regText && mapText !== regText ? 'mapRegion' : 'map'
-  }
-
+  const regionMap = new Map<string, string>()
   for (const m of chain) {
-    const ss = m.sourceSummary
-    for (const reg of ss?.wildRegions ?? []) {
-      addRegion(reg.regionId, formatArea(reg.mapName, reg.name), resolveAreaKind(reg.mapName, reg.name))
-    }
-    for (const boss of ss?.bossLocations ?? []) {
-      if (boss.regionName) {
-        addRegion(boss.regionId, formatArea(boss.mapName, boss.regionName), resolveAreaKind(boss.mapName, boss.regionName))
-      }
-    }
-    for (const reg of ss?.fightRegions ?? []) {
-      addRegion(reg.regionId, formatArea(reg.mapName, reg.name), resolveAreaKind(reg.mapName, reg.name))
-    }
-  }
-
-  if (regionMap.size === 0) {
-    for (const m of chain) {
-      for (const spot of m.habitats ?? []) {
-        addRegion(spot.id, resolveLocalizedText(spot.name, locale), 'map')
-      }
+    for (const spot of m.habitats ?? []) {
+      const label = resolveLocalizedText(spot.name, locale).trim()
+      if (!label) continue
+      const key = `id:${spot.id}`
+      if (!regionMap.has(key)) regionMap.set(key, label)
     }
   }
 
   return {
-    eggs: [...eggMap.values()],
+    eggIds: [...eggIdSet],
     hasEggHint,
-    regions: [...regionMap.entries()].map(([key, value]) => ({ key, ...value })),
+    regions: [...regionMap.entries()].map(([key, label]) => ({ key, label })),
   }
 }
 
@@ -367,22 +327,18 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                     </div>
                   </Link>
 
-                  {(sourceTags.eggs.length > 0 || sourceTags.hasEggHint) && (
+                  {(sourceTags.eggIds.length > 0 || sourceTags.hasEggHint) && (
                     <div className="row" style={{ gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
                       <span className="muted" style={{ fontSize: 11 }}>{t.detail.kiboEggTagLabel}</span>
-                      {sourceTags.eggs.map(({ egg, sourceKiboSlug }) => (
+                      {sourceTags.eggIds.map((eggId) => (
                         <EntityLink
-                          key={egg.id}
+                          key={eggId}
                           kind="kiboEgg"
-                          id={egg.id}
-                          route={`kibo/${sourceKiboSlug}/evolution`}
-                          label={resolveLocalizedText(egg.name, locale)}
-                          iconUrl={egg.iconUrl}
-                          rarity={egg.rarity}
+                          id={eggId}
                           style={{ fontSize: 12 }}
                         />
                       ))}
-                      {sourceTags.eggs.length === 0 && sourceTags.hasEggHint && (
+                      {sourceTags.eggIds.length === 0 && sourceTags.hasEggHint && (
                         <TagPill label={t.detail.kiboEggHatchHint} tone="accent" />
                       )}
                     </div>
@@ -394,7 +350,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                       {sourceTags.regions.map((reg) => (
                         <EntityLink
                           key={reg.key}
-                          kind={reg.kind}
+                          kind="map"
                           id={reg.key}
                           label={reg.label}
                           style={{ fontSize: 12 }}
