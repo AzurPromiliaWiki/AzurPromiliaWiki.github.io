@@ -3474,6 +3474,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_workbench.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -3732,6 +3733,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_furnace.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -3860,6 +3862,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_tannerymachine.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -3988,6 +3991,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_spinningwheel.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -4968,6 +4972,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_elementstonefurnace.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -5276,6 +5281,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_mill.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -5495,6 +5501,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_Alchemyplatform.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -6031,6 +6038,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_petworkshop.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -6340,6 +6348,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_furnace_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -6482,6 +6491,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_tannerymachine_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -6624,6 +6634,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_spinningwheel_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -11253,6 +11264,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_workbench_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -12548,6 +12560,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_cookingpot.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -14069,6 +14082,7 @@
         }
       }
     ],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_cookingpot_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -14132,6 +14146,7 @@
       }
     ],
     "recipes": [],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_weaponcraftingbench.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -14198,6 +14213,7 @@
       }
     ],
     "recipes": [],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_armorcraftingbench.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -14310,6 +14326,7 @@
       }
     },
     "recipes": [],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_weaponcraftingbench_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -14378,6 +14395,7 @@
       }
     ],
     "recipes": [],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_armorcraftingbench_l2.png",
     "updatedAt": "game-client-r35620693"
   },
   {
@@ -14489,6 +14507,7 @@
       }
     },
     "recipes": [],
+    "iconUrl": "/images/UI/Icon/HomeBuilding/tex_icon_homebuilding_hatcherybed.png",
     "updatedAt": "game-client-r35620693"
   }
 ]
