@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom'
 import { WikiLayout } from '@/components/layout/WikiLayout'
 import { I18nProvider } from '@/contexts/I18nContext'
@@ -6,7 +7,8 @@ import { WIKI_MODULES } from '@/data'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
 import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
-import { detectPreferredLocale, isSupportedLocale } from '@/i18n'
+import { detectPreferredLocale, isSupportedLocale, type Locale } from '@/i18n'
+import { isStringTableLoaded, loadStringTable } from '@/i18n/stringTable'
 import { DungeonsHubPage } from '@/pages/DungeonsHubPage'
 import { EquipmentPerkDetailPage } from '@/pages/EquipmentPerkDetailPage'
 import { EquipmentPerksPage } from '@/pages/EquipmentPerksPage'
@@ -19,9 +21,28 @@ import { NotFoundPage } from '@/pages/NotFoundPage'
 
 function LocaleGate() {
   const { locale } = useParams<{ locale: string }>()
+  const [loadedLocale, setLoadedLocale] = useState<Locale | null>(() =>
+    isSupportedLocale(locale) && isStringTableLoaded(locale) ? locale : null,
+  )
+
+  useEffect(() => {
+    if (!isSupportedLocale(locale)) return
+    let cancelled = false
+    void loadStringTable(locale).then(() => {
+      if (!cancelled) setLoadedLocale(locale)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [locale])
 
   if (!isSupportedLocale(locale)) {
     return <Navigate to={`/${detectPreferredLocale()}`} replace />
+  }
+
+  const ready = isStringTableLoaded(locale) || loadedLocale === locale
+  if (!ready) {
+    return null
   }
 
   return (

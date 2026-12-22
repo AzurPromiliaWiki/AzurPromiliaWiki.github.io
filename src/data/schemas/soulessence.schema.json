@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/soulessence.schema.json",
+  "title": "SoulessenceEntry",
+  "description": "Schema for a Soulessence (星灵) Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "$defs": {
+    "SoulessenceSkillRank": {
+      "type": "object",
+      "properties": {
+        "grade": { "type": "integer", "minimum": 1 },
+        "params": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["grade", "params"],
+      "additionalProperties": false
+    },
+    "SoulessenceSkill": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "ranks": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/SoulessenceSkillRank" }
+        }
+      },
+      "required": ["id", "name", "description", "ranks"],
+      "additionalProperties": false
+    },
+    "SoulessenceStatPoint": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "bonuses": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/StatBonus" }
+        }
+      },
+      "required": ["level", "bonuses"],
+      "additionalProperties": false
+    },
+    "SoulessenceAscension": {
+      "type": "object",
+      "properties": {
+        "rank": { "type": "integer", "minimum": 0 },
+        "levelLimit": { "type": "integer", "minimum": 1 },
+        "coinCost": { "type": "integer", "minimum": 0 },
+        "requiredLevel": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["rank", "levelLimit"],
+      "additionalProperties": false
+    },
+    "SoulessenceReading": {
+      "type": "object",
+      "properties": {
+        "seriesId": { "type": "integer" },
+        "title": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "intro": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "text": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["seriesId", "text"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "module": { "const": "soulessences" },
+    "rarity": { "$ref": "./common.schema.json#/$defs/Rarity" },
+    "profession": { "$ref": "./common.schema.json#/$defs/ProfessionKey" },
+    "inHandbook": { "type": "boolean" },
+    "fodderExp": { "type": "integer", "minimum": 0 },
+    "decomposed": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+    },
+    "obtainWay": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "skill": { "$ref": "#/$defs/SoulessenceSkill" },
+    "stats": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/SoulessenceStatPoint" }
+    },
+    "ascensions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/SoulessenceAscension" }
+    },
+    "reading": { "$ref": "#/$defs/SoulessenceReading" }
+  },
+  "unevaluatedProperties": false
+}

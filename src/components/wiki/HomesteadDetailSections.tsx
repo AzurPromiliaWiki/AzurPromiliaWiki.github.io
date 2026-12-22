@@ -695,6 +695,7 @@ export function HomesteadWorkersTab({ entry }: HomesteadWorkersTabProps) {
                   <img
                     src={entry.laborRoleIcons[role]}
                     alt=""
+                    loading="lazy"
                     style={{ width: 14, height: 14, objectFit: 'contain' }}
                   />
                 )}

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/gacha.schema.json",
+  "title": "GachaEntry",
+  "description": "Schema for a Gacha banner Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "$defs": {
+    "GachaPoolTarget": {
+      "type": "object",
+      "properties": {
+        "kind": { "enum": ["character", "soulessence"] },
+        "id": { "type": "string", "minLength": 1 },
+        "gameId": { "type": "integer" },
+        "rarity": { "enum": [3, 4, 5] },
+        "isUp": { "type": "boolean" }
+      },
+      "required": ["kind", "id", "gameId", "rarity"],
+      "additionalProperties": false
+    },
+    "GachaGuaranteeRule": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "count": { "type": "integer", "minimum": 1 },
+        "isRepeatable": { "type": "boolean" },
+        "isInheritable": { "type": "boolean" },
+        "poolTypes": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "baseProbability": { "type": "number", "minimum": 0 },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["id", "count", "isRepeatable", "isInheritable", "poolTypes"],
+      "additionalProperties": false
+    },
+    "GachaProbabilities": {
+      "type": "object",
+      "properties": {
+        "probListId": { "type": "integer" },
+        "ssr": { "type": "number", "minimum": 0 },
+        "sr": { "type": "number", "minimum": 0 },
+        "r": { "type": "number", "minimum": 0 },
+        "upSsrCharacterRatio": { "type": "number", "minimum": 0 },
+        "upSsrSoulessenceRatio": { "type": "number", "minimum": 0 },
+        "nonUpSsrCharacterRatio": { "type": "number", "minimum": 0 },
+        "nonUpSsrSoulessenceRatio": { "type": "number", "minimum": 0 },
+        "upSrCharacterRatio": { "type": "number", "minimum": 0 },
+        "upSrSoulessenceRatio": { "type": "number", "minimum": 0 },
+        "nonUpSrCharacterRatio": { "type": "number", "minimum": 0 },
+        "nonUpSrSoulessenceRatio": { "type": "number", "minimum": 0 }
+      },
+      "required": ["probListId", "ssr", "sr", "r"],
+      "additionalProperties": false
+    },
+    "GachaMilestoneReward": {
+      "type": "object",
+      "properties": {
+        "stage": { "type": "integer", "minimum": 1 },
+        "count": { "type": "integer", "minimum": 1 },
+        "isKeyStage": { "type": "boolean" },
+        "rewards": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        }
+      },
+      "required": ["stage", "count", "rewards"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "module": { "const": "gacha" },
+    "category": { "$ref": "./common.schema.json#/$defs/GachaCategoryKey" },
+    "gachaTypeId": { "type": "integer" },
+    "typeName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "order": { "type": "integer" },
+    "costItemId": { "type": "string", "minLength": 1 },
+    "pullLimit": { "type": "integer", "minimum": 1 },
+    "onlyTenPull": { "type": "boolean" },
+    "tenPullDiscount": { "type": "number", "minimum": 0 },
+    "specialRule": { "type": "string" },
+    "timelimitId": { "type": "integer" },
+    "selfChooseThreshold": { "type": "integer", "minimum": 1 },
+    "selfChooseLoop": { "type": "integer", "minimum": 0 },
+    "selfChooseTargets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaPoolTarget" }
+    },
+    "selfChooseUpEntry": { "type": "boolean" },
+    "selfChooseUpTargets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaPoolTarget" }
+    },
+    "probabilities": { "$ref": "#/$defs/GachaProbabilities" },
+    "guarantees": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaGuaranteeRule" }
+    },
+    "featuredTargets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaPoolTarget" }
+    },
+    "poolTargets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaPoolTarget" }
+    },
+    "stepRewards": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaMilestoneReward" }
+    },
+    "upRewards": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/GachaMilestoneReward" }
+    }
+  },
+  "required": ["category", "gachaTypeId", "typeName", "guarantees", "featuredTargets", "poolTargets"],
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/dungeon.schema.json",
+  "title": "DungeonEntry",
+  "description": "Schema for a Dungeon / Challenge Wiki entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "./common.schema.json#/$defs/BaseWikiEntry"
+    }
+  ],
+  "$defs": {
+    "DungeonDrop": {
+      "type": "object",
+      "properties": {
+        "kind": { "enum": ["item", "equipment"] },
+        "refId": { "type": "string", "minLength": 1 },
+        "amount": { "type": "integer", "minimum": 0 },
+        "minAmount": { "type": "integer", "minimum": 0 },
+        "maxAmount": { "type": "integer", "minimum": 0 },
+        "isMain": { "type": "boolean" }
+      },
+      "required": ["kind", "refId"],
+      "additionalProperties": false
+    },
+    "DungeonEnemyRef": {
+      "type": "object",
+      "properties": {
+        "enemyId": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "count": { "type": "integer", "minimum": 1 },
+        "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" }
+      },
+      "required": ["enemyId", "name", "count"],
+      "additionalProperties": false
+    },
+    "DungeonBuffInfo": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    },
+    "DungeonTimeScore": {
+      "type": "object",
+      "properties": {
+        "seconds": { "type": "number", "minimum": 0 },
+        "percent": { "type": "number", "minimum": 0 }
+      },
+      "required": ["seconds", "percent"],
+      "additionalProperties": false
+    },
+    "DungeonSubStage": {
+      "type": "object",
+      "properties": {
+        "dungeonId": { "type": "integer" },
+        "monsterLevel": { "type": "integer", "minimum": 0 },
+        "recommendedElement": { "$ref": "./common.schema.json#/$defs/ElementKey" },
+        "enemies": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonEnemyRef" }
+        }
+      },
+      "required": ["dungeonId"],
+      "additionalProperties": false
+    },
+    "DungeonScheduleWindow": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "startTime": { "type": "string", "minLength": 1 },
+        "endTime": { "type": "string", "minLength": 1 },
+        "buff": { "$ref": "#/$defs/DungeonBuffInfo" }
+      },
+      "required": ["id", "startTime", "endTime"],
+      "additionalProperties": false
+    },
+    "DungeonMilestoneReward": {
+      "type": "object",
+      "properties": {
+        "stars": { "type": "integer", "minimum": 1 },
+        "drops": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonDrop" }
+        }
+      },
+      "required": ["stars", "drops"],
+      "additionalProperties": false
+    },
+    "DungeonStage": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "gameId": { "type": "integer" },
+        "dungeonId": { "type": "integer" },
+        "code": { "type": "string" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "difficulty": { "type": "integer", "minimum": 0 },
+        "isSurprise": { "type": "boolean" },
+        "recommendedLevel": { "type": "integer", "minimum": 0 },
+        "monsterLevel": { "type": "integer", "minimum": 0 },
+        "recommendedElements": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ElementKey" }
+        },
+        "staminaCost": { "$ref": "./common.schema.json#/$defs/ItemStack" },
+        "target": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "entrustNpc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "tags": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+        },
+        "unlockText": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "mountAvailable": { "type": "boolean" },
+        "contributionValue": { "type": "number" },
+        "timeScores": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonTimeScore" }
+        },
+        "enemies": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonEnemyRef" }
+        },
+        "subStages": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonSubStage" }
+        },
+        "buffs": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonBuffInfo" }
+        },
+        "challengeDescriptions": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+        },
+        "drops": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonDrop" }
+        },
+        "firstClearDrops": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonDrop" }
+        },
+        "extraDrops": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DungeonDrop" }
+        },
+        "extraDropLimit": { "type": "integer", "minimum": 0 },
+        "starRewards": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/DungeonDrop" }
+          }
+        }
+      },
+      "required": ["id", "drops"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "module": { "const": "dungeons" },
+    "category": { "$ref": "./common.schema.json#/$defs/DungeonCategoryKey" },
+    "sourceTable": { "$ref": "./common.schema.json#/$defs/DungeonSourceTable" },
+    "groupName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "staminaCost": { "$ref": "./common.schema.json#/$defs/ItemStack" },
+    "minLevel": { "type": "integer", "minimum": 0 },
+    "maxLevel": { "type": "integer", "minimum": 0 },
+    "recommendedElements": {
+      "type": "array",
+      "items": { "$ref": "./common.schema.json#/$defs/ElementKey" }
+    },
+    "schedules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DungeonScheduleWindow" }
+    },
+    "milestoneRewards": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DungeonMilestoneReward" }
+    },
+    "featuredDrops": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DungeonDrop" }
+    },
+    "stages": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DungeonStage" }
+    }
+  },
+  "required": ["category", "sourceTable", "stages"],
+  "unevaluatedProperties": false
+}

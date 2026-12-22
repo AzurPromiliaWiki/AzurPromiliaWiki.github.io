@@ -4,17 +4,14 @@
   "title": "AnyWikiEntry",
   "description": "Union schema matching any valid AzurPromiliaWiki content entry.",
   "oneOf": [
-    {
-      "$ref": "./character.schema.json"
-    },
-    {
-      "$ref": "./kibo.schema.json"
-    },
-    {
-      "$ref": "./equipment.schema.json"
-    },
-    {
-      "$ref": "./item.schema.json"
-    }
+    { "$ref": "./character.schema.json" },
+    { "$ref": "./kibo.schema.json" },
+    { "$ref": "./egg.schema.json" },
+    { "$ref": "./soulessence.schema.json" },
+    { "$ref": "./equipment.schema.json" },
+    { "$ref": "./item.schema.json" },
+    { "$ref": "./dungeon.schema.json" },
+    { "$ref": "./gacha.schema.json" },
+    { "$ref": "./homestead.schema.json" }
   ]
 }

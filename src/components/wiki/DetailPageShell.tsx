@@ -54,7 +54,10 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     breadcrumbs,
   })
 
-  const { infoboxRows, tabs } = buildDetailConfig(entry, { locale, t, localePath })
+  const { infoboxRows, tabs } = useMemo(
+    () => buildDetailConfig(entry, { locale, t, localePath }),
+    [entry, locale, t, localePath],
+  )
 
   const [portraitIdx, setPortraitIdx] = useState(0)
   const characterPortraits = entry.module === 'characters' ? (entry.portraits ?? []) : []
@@ -239,7 +242,15 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
         <Divider />
       </div>
 
-      <div>{currentTab.content}</div>
+      {allTabs.map((tabItem) => (
+        <div
+          key={tabItem.key}
+          role="tabpanel"
+          hidden={tabItem.key !== currentTab.key}
+        >
+          {tabItem.content}
+        </div>
+      ))}
     </div>
   )
 }

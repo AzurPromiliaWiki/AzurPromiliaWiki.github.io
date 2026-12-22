@@ -67,11 +67,16 @@ const MAIN_COMMISSION_BY_CODE: ReadonlyMap<string, string> = (() => {
   return map
 })()
 
-const DUNGEONS_BY_NAME: ReadonlyMap<string, DungeonEntry[]> = (() => {
+const dungeonsByNameCache = new Map<Locale, ReadonlyMap<string, DungeonEntry[]>>()
+
+function getDungeonsByName(locale: Locale): ReadonlyMap<string, DungeonEntry[]> {
+  const cached = dungeonsByNameCache.get(locale)
+  if (cached) return cached
+
   const map = new Map<string, DungeonEntry[]>()
-  const add = (rawName: string | undefined, dungeon: DungeonEntry) => {
-    const key = normalizeText(rawName)
-    if (!key) return
+  for (const dungeon of DUNGEONS_LIST) {
+    const key = normalizeText(resolveLocalizedText(dungeon.name, locale))
+    if (!key) continue
     const list = map.get(key)
     if (!list) {
       map.set(key, [dungeon])
@@ -79,21 +84,16 @@ const DUNGEONS_BY_NAME: ReadonlyMap<string, DungeonEntry[]> = (() => {
       list.push(dungeon)
     }
   }
-  for (const dungeon of DUNGEONS_LIST) {
-    add(dungeon.name.zh, dungeon)
-    add(dungeon.name['zh-tw'], dungeon)
-    add(dungeon.name.ja, dungeon)
-    add(dungeon.name.en, dungeon)
-  }
+  dungeonsByNameCache.set(locale, map)
   return map
-})()
+}
 
 function findStageByCode(dungeon: DungeonEntry, code: string): DungeonStage | undefined {
   const target = normalizeText(code)
   return dungeon.stages.find((stage) => normalizeText(stage.code) === target)
 }
 
-function matchSingleLine(rawLine: string): string | undefined {
+function matchSingleLine(rawLine: string, locale: Locale): string | undefined {
   const line = rawLine.trim()
   if (!line) return undefined
 
@@ -118,7 +118,7 @@ function matchSingleLine(rawLine: string): string | undefined {
     stageSuffix = romanMatch[2].toUpperCase()
   }
 
-  const candidates = DUNGEONS_BY_NAME.get(baseName)
+  const candidates = getDungeonsByName(locale).get(baseName)
   if (!candidates || candidates.length === 0) return undefined
 
   const dungeon = candidates.find((d) => d.category === hintCategory) ?? candidates[0]
@@ -133,39 +133,46 @@ function matchSingleLine(rawLine: string): string | undefined {
 /**
  * Resolve a single `obtainWay` text line to a locale-relative dungeon or stage route
  * (e.g. `dungeons/dungeon-material-101#stage-material-10101`).
- * Falls back to the corresponding canonical Chinese line when localized text differs.
  */
-export function resolveObtainWayRoute(line: string, zhLine?: string): string | undefined {
-  return matchSingleLine(line) ?? (zhLine && zhLine !== line ? matchSingleLine(zhLine) : undefined)
+export function resolveObtainWayRoute(line: string, locale: Locale): string | undefined {
+  return matchSingleLine(line, locale)
 }
 
 const HOMESTEAD_PREFIXES = new Set(['家园', '家園', '農園', 'homestead', 'home'])
 
-const HOMESTEAD_BY_NAME: ReadonlyMap<string, string> = (() => {
+const homesteadByNameCache = new Map<Locale, ReadonlyMap<string, string>>()
+
+function getHomesteadByName(locale: Locale): ReadonlyMap<string, string> {
+  const cached = homesteadByNameCache.get(locale)
+  if (cached) return cached
+
   const map = new Map<string, string>()
   for (const building of HOMESTEAD_LIST) {
-    for (const loc of ['zh', 'zh-tw', 'ja', 'en'] as const) {
-      const key = normalizeText(building.name[loc])
-      if (key && !map.has(key)) map.set(key, building.id)
-    }
+    const key = normalizeText(resolveLocalizedText(building.name, locale))
+    if (key && !map.has(key)) map.set(key, building.id)
   }
+  homesteadByNameCache.set(locale, map)
   return map
-})()
+}
 
 /**
  * Resolve homestead facility references (e.g. `家园-锻造铺`) from an entry's `obtainWay`.
  */
-export function resolveHomesteadObtainWayIds(obtainWay?: LocalizedText): string[] {
+export function resolveHomesteadObtainWayIds(
+  obtainWay: LocalizedText | undefined,
+  locale: Locale,
+): string[] {
   if (!obtainWay) return []
-  const raw = obtainWay.zh ?? obtainWay['zh-tw'] ?? obtainWay.ja ?? obtainWay.en
+  const raw = resolveLocalizedText(obtainWay, locale)
   if (!raw) return []
 
+  const homesteadByName = getHomesteadByName(locale)
   const ids: string[] = []
   for (const rawLine of raw.split('\n')) {
     const match = PREFIXED_LINE_RE.exec(rawLine.trim())
     if (!match) continue
     if (!HOMESTEAD_PREFIXES.has(match[1].trim().toLowerCase())) continue
-    const id = HOMESTEAD_BY_NAME.get(normalizeText(match[2]))
+    const id = homesteadByName.get(normalizeText(match[2]))
     if (id && !ids.includes(id)) ids.push(id)
   }
   return ids
@@ -180,36 +187,44 @@ export interface ObtainWayEntityTarget {
 
 const STANDARD_POOL_ALIASES = new Set(['普通卡池', 'ノーマルガチャ', 'standard banner', 'standard pool'])
 
-const GACHA_BY_LABEL: ReadonlyMap<string, string> = (() => {
+const gachaByLabelCache = new Map<Locale, ReadonlyMap<string, string>>()
+
+function getGachaByLabel(locale: Locale): ReadonlyMap<string, string> {
+  const cached = gachaByLabelCache.get(locale)
+  if (cached) return cached
+
   const map = new Map<string, string>()
   const add = (raw: string | undefined, id: string) => {
     const key = normalizeText(raw)
     if (key && !map.has(key)) map.set(key, id)
   }
   for (const gacha of GACHA_LIST) {
-    for (const loc of ['zh', 'zh-tw', 'ja', 'en'] as const) {
-      const name = gacha.name[loc]
-      const typeName = gacha.typeName[loc]
-      add(name, gacha.id)
-      if (typeName && name) {
-        add(`${typeName} - ${name}`, gacha.id)
-        add(`${typeName} · ${name}`, gacha.id)
-      }
+    const name = resolveLocalizedText(gacha.name, locale)
+    const typeName = resolveLocalizedText(gacha.typeName, locale)
+    add(name, gacha.id)
+    if (typeName && name) {
+      add(`${typeName} - ${name}`, gacha.id)
+      add(`${typeName} · ${name}`, gacha.id)
     }
   }
+  gachaByLabelCache.set(locale, map)
   return map
-})()
+}
 
-const CHARACTER_BY_NAME: ReadonlyMap<string, string> = (() => {
+const characterByNameCache = new Map<Locale, ReadonlyMap<string, string>>()
+
+function getCharacterByName(locale: Locale): ReadonlyMap<string, string> {
+  const cached = characterByNameCache.get(locale)
+  if (cached) return cached
+
   const map = new Map<string, string>()
   for (const ch of CHARACTERS) {
-    for (const loc of ['zh', 'zh-tw', 'ja', 'en'] as const) {
-      const key = normalizeText(ch.name[loc])
-      if (key && !map.has(key)) map.set(key, ch.id)
-    }
+    const key = normalizeText(resolveLocalizedText(ch.name, locale))
+    if (key && !map.has(key)) map.set(key, ch.id)
   }
+  characterByNameCache.set(locale, map)
   return map
-})()
+}
 
 const BOND_STORY_PATTERNS: ReadonlyArray<RegExp> = [
   /^(.+?)\s*(牵绊剧情)$/,
@@ -234,44 +249,39 @@ export function resolveSoulessenceObtainWayLink(
   locale: Locale,
 ): ObtainWayEntityTarget | undefined {
   const localized = resolveLocalizedText(obtainWay, locale).trim()
-  const zh = obtainWay.zh?.trim()
-  const candidates = zh && zh !== localized ? [localized, zh] : [localized]
+  const norm = normalizeText(localized)
+  if (!norm) return undefined
 
-  for (const text of candidates) {
-    const norm = normalizeText(text)
-    if (!norm) continue
+  const gachaId = getGachaByLabel(locale).get(norm)
+  if (gachaId) {
+    return { kind: 'gacha', id: gachaId }
+  }
 
-    const gachaId = GACHA_BY_LABEL.get(norm)
-    if (gachaId) {
-      return { kind: 'gacha', id: gachaId }
+  if (STANDARD_POOL_ALIASES.has(norm)) {
+    const standardPool = GACHA_LIST.find((g) => g.category === 'standardSoulessence')
+    if (standardPool) {
+      return { kind: 'gacha', id: standardPool.id }
     }
+  }
 
-    if (STANDARD_POOL_ALIASES.has(norm)) {
-      const standardPool = GACHA_LIST.find((g) => g.category === 'standardSoulessence')
-      if (standardPool) {
-        return { kind: 'gacha', id: standardPool.id }
+  const characterByName = getCharacterByName(locale)
+  for (const re of BOND_STORY_PATTERNS) {
+    const match = re.exec(localized)
+    if (!match) continue
+    const charId = characterByName.get(normalizeText(match[1]))
+    if (charId) {
+      return {
+        kind: 'character',
+        id: charId,
+        suffix: `· ${match[2]}`,
       }
     }
+  }
 
-    for (const re of BOND_STORY_PATTERNS) {
-      const match = re.exec(text)
-      if (!match) continue
-      const charId = CHARACTER_BY_NAME.get(normalizeText(match[1]))
-      if (charId) {
-        const localMatch = re.exec(localized)
-        return {
-          kind: 'character',
-          id: charId,
-          suffix: localMatch ? `· ${localMatch[2]}` : `· ${match[2]}`,
-        }
-      }
-    }
-
-    for (const re of EXPLORATION_REWARD_PATTERNS) {
-      const match = re.exec(text)
-      if (match) {
-        return { kind: 'map', id: match[1].trim(), label: localized }
-      }
+  for (const re of EXPLORATION_REWARD_PATTERNS) {
+    const match = re.exec(localized)
+    if (match) {
+      return { kind: 'map', id: match[1].trim(), label: localized }
     }
   }
 

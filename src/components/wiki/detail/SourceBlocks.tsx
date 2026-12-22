@@ -130,9 +130,9 @@ interface DropSourcesBlockProps {
 }
 
 export function DropSourcesBlock({ refId, obtainWay }: DropSourcesBlockProps) {
-  const { t } = useI18n()
+  const { locale, t } = useI18n()
   const sources = DROP_SOURCES_BY_REF.get(refId) ?? []
-  const homesteadIds = resolveHomesteadObtainWayIds(obtainWay)
+  const homesteadIds = resolveHomesteadObtainWayIds(obtainWay, locale)
   if (sources.length === 0 && homesteadIds.length === 0) return null
 
   const hasHomestead = homesteadIds.length > 0
