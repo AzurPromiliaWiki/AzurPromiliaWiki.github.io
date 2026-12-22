@@ -602,6 +602,68 @@ export function HomesteadWorkersTab({ entry }: HomesteadWorkersTabProps) {
     })
   }, [entry.laborRoles, entry.petSizes])
 
+  const workerRows = useMemo(() => {
+    const roleSet = new Set(entry.laborRoles)
+    const buildingTalentGroupSet = new Set((entry.talents ?? []).map((item) => item.groupId))
+    const rows: Array<{
+      key: string
+      kibo: (typeof KIBO_LIST)[number]
+      role: (typeof entry.laborRoles)[number]
+      scoreRange?: [number, number]
+      upperRange?: [number, number]
+      talents: NonNullable<HomesteadEntry['talents']>
+    }> = []
+
+    for (const kibo of compatibleKibo) {
+      const matchingDetails = (kibo.homestead?.laborDetails ?? []).filter((d) =>
+        roleSet.has(d.role),
+      )
+      if (matchingDetails.length > 0) {
+        for (const detail of matchingDetails) {
+          const matchingTalents = (detail.talents ?? []).filter((talent) =>
+            buildingTalentGroupSet.has(talent.groupId),
+          )
+          rows.push({
+            key: `${kibo.id}-${detail.role}`,
+            kibo,
+            role: detail.role,
+            scoreRange: detail.scoreRange,
+            upperRange: detail.upperRange,
+            talents: matchingTalents,
+          })
+        }
+      } else {
+        const fallbackRole = kibo.homesteadRoles?.find((r) => roleSet.has(r)) ?? entry.laborRoles[0]
+        if (fallbackRole) {
+          rows.push({
+            key: `${kibo.id}-${fallbackRole}`,
+            kibo,
+            role: fallbackRole,
+            talents: [],
+          })
+        }
+      }
+    }
+
+    rows.sort((a, b) => {
+      const aMax = a.scoreRange?.[1] ?? -1
+      const bMax = b.scoreRange?.[1] ?? -1
+      if (bMax !== aMax) return bMax - aMax
+      const aMin = a.scoreRange?.[0] ?? -1
+      const bMin = b.scoreRange?.[0] ?? -1
+      if (bMin !== aMin) return bMin - aMin
+      const aUp = a.upperRange?.[1] ?? -1
+      const bUp = b.upperRange?.[1] ?? -1
+      if (bUp !== aUp) return bUp - aUp
+      return (a.kibo.gameId ?? 0) - (b.kibo.gameId ?? 0)
+    })
+
+    return rows
+  }, [compatibleKibo, entry.laborRoles, entry.talents])
+
+  const showRoleColumn = entry.laborRoles.length > 1
+  const showTalentsColumn = Boolean(entry.talents?.length)
+
   const kiboIdsByTalentGroup = useMemo(() => {
     const map = new Map<number, string[]>()
     if (!entry.talents?.length) return map
@@ -645,11 +707,67 @@ export function HomesteadWorkersTab({ entry }: HomesteadWorkersTabProps) {
           </span>
         </div>
 
-        {compatibleKibo.length > 0 ? (
-          <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
-            {compatibleKibo.map((kibo) => (
-              <EntityLink key={kibo.id} kind="kibo" id={kibo.id} />
-            ))}
+        {workerRows.length > 0 ? (
+          <div className="table-wrap">
+            <table className="md-table">
+              <thead>
+                <tr>
+                  <th>{t.modules.kibo.title}</th>
+                  <th>{t.detail.homesteadSize}</th>
+                  {showRoleColumn && <th>{t.detail.homesteadRoles}</th>}
+                  <th>{t.detail.laborScore}</th>
+                  <th>{t.detail.laborUpper}</th>
+                  {showTalentsColumn && <th>{t.detail.kiboHomesteadTalents}</th>}
+                </tr>
+              </thead>
+              <tbody>
+                {workerRows.map((row) => (
+                  <tr key={row.key}>
+                    <td>
+                      <EntityLink kind="kibo" id={row.kibo.id} />
+                    </td>
+                    <td>
+                      {row.kibo.homestead?.size
+                        ? t.homesteadSizes[row.kibo.homestead.size]
+                        : '—'}
+                    </td>
+                    {showRoleColumn && (
+                      <td>
+                        <TagPill label={t.homesteadRoles[row.role]} />
+                      </td>
+                    )}
+                    <td className="mono">
+                      {row.scoreRange
+                        ? `${row.scoreRange[0]} – ${row.scoreRange[1]}`
+                        : '—'}
+                    </td>
+                    <td className="mono">
+                      {row.upperRange
+                        ? `${row.upperRange[0]} – ${row.upperRange[1]}`
+                        : '—'}
+                    </td>
+                    {showTalentsColumn && (
+                      <td>
+                        {row.talents.length > 0 ? (
+                          <div className="row" style={{ gap: 4, flexWrap: 'wrap' }}>
+                            {row.talents.map((talent) => (
+                              <EntityLink
+                                key={talent.groupId}
+                                kind="homesteadTalent"
+                                id={String(talent.groupId)}
+                                link={false}
+                              />
+                            ))}
+                          </div>
+                        ) : (
+                          '—'
+                        )}
+                      </td>
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         ) : (
           <p className="muted" style={{ fontSize: 13, margin: 0 }}>{t.detail.noExtraData}</p>

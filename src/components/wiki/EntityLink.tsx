@@ -10,6 +10,7 @@ import {
   EQUIPMENT_BY_ID,
   GACHA_BY_ID,
   HOMESTEAD_BY_ID,
+  HOMESTEAD_TALENT_BY_ID,
   ITEM_BY_ID,
   KIBO_BY_ID,
   SOULESSENCE_BY_ID,
@@ -35,6 +36,7 @@ export type EntityLinkKind =
   | 'dungeonStage'
   | 'gacha'
   | 'homestead'
+  | 'homesteadTalent'
   | 'map'
 
 const MODULE_BY_KIND: Partial<Record<EntityLinkKind, WikiModuleKey>> = {
@@ -48,6 +50,7 @@ const MODULE_BY_KIND: Partial<Record<EntityLinkKind, WikiModuleKey>> = {
   dungeonStage: 'dungeons',
   gacha: 'gacha',
   homestead: 'homestead',
+  homesteadTalent: 'homestead',
 }
 
 function renderFallbackIcon(kind: EntityLinkKind, size: number) {
@@ -217,6 +220,17 @@ function resolveEntity(
         route: `homestead/${entry.slug}`,
         label: resolveLocalizedText(entry.name, locale),
         iconUrl: entry.iconUrl,
+        cover: false,
+        alignTop: false,
+      }
+    }
+    case 'homesteadTalent': {
+      const talent = HOMESTEAD_TALENT_BY_ID.get(id)
+      if (!talent) return undefined
+      return {
+        route: undefined,
+        label: resolveLocalizedText(talent.name, locale),
+        iconUrl: talent.iconUrl ?? talent.tagIconUrl,
         cover: false,
         alignTop: false,
       }

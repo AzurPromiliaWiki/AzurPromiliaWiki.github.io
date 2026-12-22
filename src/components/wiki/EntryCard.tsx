@@ -182,7 +182,12 @@ export function EntryCard({ entry }: EntryCardProps) {
         <div className="row" style={{ gap: 6 }}>
           <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />
           {entry.gatheringLocation && (
-            <TagPill label={resolveLocalizedText(entry.gatheringLocation, locale)} />
+            <EntityLink
+              kind="map"
+              id={resolveLocalizedText(entry.gatheringLocation, locale)}
+              link={false}
+              compact
+            />
           )}
           {entry.tierLabel && (
             <TagPill label={t.detail[entry.tierLabel === 'advanced' ? 'homesteadTierAdvanced' : 'homesteadTierBasic']} />
