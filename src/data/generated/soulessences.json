@@ -21,6 +21,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -37,6 +38,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放留场型星携技后，全队恢复携带者生命值上限{0}的生命值，攻击力提高{1}，持续24秒。",
+        "zh-tw": "攜帶者施放留場型星攜技後，全隊恢復攜帶者生命值上限{0}的生命值，攻擊力提高{1}，持續24秒。",
         "ja": "装着者が持続型の星閃スキルを発動した後、チーム全体のHPを装着者のHP上限の{0}分回復し、攻撃力が{1}上昇する（効果時間：24秒）。",
         "en": "[AI]After the bearer uses a lingering-type Star Companion Skill, the whole party recovers HP equal to {0} of the bearer's Max HP, and their ATK increases by {1} for 24s."
       },
@@ -714,6 +716,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -730,6 +733,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放星鸣技时，自身超限强度提高{0}，持续20秒，可叠加3层。",
+        "zh-tw": "攜帶者施放星鳴技時，自身超限強度提高{0}，持續20秒，可疊加3層。",
         "ja": "装着者が星響スキルを発動した時、自身のEX強度が{0}上昇する（最大3スタック、効果時間：20秒）。",
         "en": "[AI]When the bearer uses a Star Cry Skill, their Overlimit Intensity increases by {0} for 20s, stacking up to 3 times."
       },
@@ -1391,6 +1395,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -1407,6 +1412,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高{0}，重击伤害提高{1}。",
+        "zh-tw": "擁有2枚及以上浮水印記或光印記時，攜帶者重擊暴擊率提高{0}，重擊傷害提高{1}。",
         "ja": "水の刻印または光の刻印を2つ以上所持している時、装着者のチャージ攻撃の会心率が{0}上昇し、チャージ攻撃ダメージが{1}増加する。",
         "en": "[AI]While holding 2 or more Water Sigils or Light Sigils, the bearer's Heavy Attack CRIT Rate increases by {0}, and Heavy Attack damage increases by {1}."
       },
@@ -2084,6 +2090,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -2100,6 +2107,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高{0}，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高{1}，持续24秒。",
+        "zh-tw": "攜帶者施放普攻時，自身獲得1層「威勢」效果：架勢破壞效率提高{0}，持續3秒，可疊加2層；攜帶者消耗風印記時，消耗2層「威勢」效果，使全隊攻擊力提高{1}，持續24秒。",
         "ja": "装着者が通常攻撃を行った時、自身が「威勢」を1スタック獲得する。ブレイク効率が{0}上昇する（最大2スタック、効果時間：3秒）。装着者が風の刻印を消費した時、「威勢」を2スタック消費してチーム全体の攻撃力が{1}上昇する（効果時間：24秒）。",
         "en": "[AI]When the bearer's Basic Attack hits an enemy, they gain 1 stack of \"Might\": Stance Break Efficiency increases by {0} for 3s, stacking up to 2 times; when the bearer consumes a Wind Sigil, 2 stacks of \"Might\" are consumed to increase their Stance Break Efficiency by {1} for 15s."
       },
@@ -2766,6 +2774,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -2782,6 +2791,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者造成暗属性伤害后，使全队攻击力提高{0}，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+        "zh-tw": "攜帶者造成暗屬性傷害後，使全隊攻擊力提高{0}，持續20秒，至多疊加5層，每隔2.8秒才能觸發一次。",
         "ja": "装着者が闇属性ダメージを与えた後、チーム全体の攻撃力が{0}上昇する（最大5スタック、効果時間：20秒、クールタイム：2.8秒）。",
         "en": "[AI]While the bearer is on the field, when an Ice Sigil is gained, the whole party's Overlimit Intensity increases by {0} for 12s, stacking up to 5 times."
       },
@@ -3443,6 +3453,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "羁点观测 - 绯影入怀",
+      "zh-tw": "羈點觀測 - 緋影入懷",
       "ja": "絆心の観測 - 花霞を胸に",
       "en": "[AI]Anchor Point Observation - Scarlet Shadow Embrace / (감탄사)"
     },
@@ -3459,6 +3470,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高{0}，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高{1}，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+        "zh-tw": "攜帶者造成風超限傷害或光超限傷害時，自身超限強度提高{0}，持續8秒。施放普攻後，自身獲得1層「花舞」效果：超限會心率提高{1}，持續4秒，可疊加3層；施放星鳴技或星決技後，自身獲得3層「花舞」效果。",
         "ja": "装着者が風属性または光属性のEXダメージを与えた時、自身のEX強度が{0}上昇する（効果時間：8秒）。通常攻撃を行った後、「花舞」を1スタック獲得し、EX会心率が{1}上昇する（最大3スタック、効果時間：4秒）。星響スキルまたは星極スキルを発動した後は、「花舞」を3スタック獲得する。",
         "en": "[AI]When the bearer deals Wind or Light Overlimit damage, their Overlimit Intensity increases by {0} for 8s. After using a Basic Attack, they gain 1 stack of \"Flower Dance\": Overlimit CRIT Rate increases by {1} for 4s, stacking up to 3 times; after using a Star Cry Skill or Star Verdict Skill, they gain 3 stacks of \"Flower Dance\"."
       },
@@ -4125,6 +4137,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -4141,6 +4154,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "获得木印记或风印记后，若携带者在6秒内施放重击，使全队攻击力提高{0}，持续20秒。",
+        "zh-tw": "獲得木印記或風印記後，若攜帶者在6秒內施放重擊，使全隊攻擊力提高{0}，持續20秒。",
         "ja": "木の刻印または風の刻印を獲得した後6秒以内に装着者がチャージ攻撃を行った場合、チーム全体の攻撃力が{0}上昇する（効果時間：20秒）。",
         "en": "[AI]After the bearer consumes a Wood Sigil or Wind Sigil, if they use a Heavy Attack within 6s, the whole party's ATK increases by {0} for 20s."
       },
@@ -4813,6 +4827,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -4829,6 +4844,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高{0}。携带者消耗水印记或木印记时，使全队重击伤害提高{1}，持续24秒。",
+        "zh-tw": "攜帶者施放入場型星攜技後6秒內，自身重擊時的架勢破壞效率提高{0}。攜帶者消耗浮水印記或木印記時，使全隊重擊傷害提高{1}，持續24秒。",
         "ja": "装着者が登場型の星閃スキルを発動した後6秒以内は、チャージ攻撃時のブレイク効率が{0}上昇する。装着者が水の刻印または木の刻印を消費した時、チーム全体のチャージ攻撃ダメージが{1}増加する（効果時間：24秒）。",
         "en": "[AI]After the bearer uses an entry-type Star Companion Skill, their Heavy Attack Stance Break Efficiency increases by {0} for 6s."
       },
@@ -5495,6 +5511,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -5511,6 +5528,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者消耗火印记时，自身普攻暴击率提高{0}，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高{1}，持续5秒，可叠加5层。",
+        "zh-tw": "攜帶者消耗火印記時，自身普攻暴擊率提高{0}，持續20秒。每次施放普攻時，自身普攻的暴擊傷害提高{1}，持續5秒，可疊加5層。",
         "ja": "装着者が火の刻印を消費した時、自身の通常攻撃の会心率が{0}上昇する（効果時間：20秒）。通常攻撃を行うたび、自身の通常攻撃の会心ダメージが{1}増加する（最大5スタック、効果時間：5秒）。",
         "en": "[AI]When the bearer consumes a Fire Sigil, their Basic Attack CRIT Rate increases by {0} for 20s. Each time they use a Basic Attack, their Basic Attack CRIT DMG increases by {1} for 5s, stacking up to 5 times."
       },
@@ -6186,6 +6204,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "羁点观测 - 一刃入鞘",
+      "zh-tw": "羈點觀測 - 一刃入鞘",
       "ja": "絆心の観測 - 孤剣は鞘へ"
     },
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_164.png",
@@ -6201,6 +6220,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加{0}暴击率与{1}暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+        "zh-tw": "擁有2枚及以上暗印記時，攜帶者施放重擊、星鳴技、星決技造成傷害，各使自身獲得1、2、3層「利刃」效果：增加{0}暴擊率與{1}暴擊傷害，持續12秒，可疊加4層；「利刃」的每種獲取方式，冷卻時間3秒。",
         "ja": "闇の刻印を2つ以上所持している時、装着者がチャージ攻撃、星響スキル、星極スキルでダメージを与えると、それぞれ「鋭刃」を1／2／3スタック獲得する。1スタックにつき会心率が{0}上昇し、会心ダメージが{1}増加する（最大4スタック、効果時間：12秒）。獲得方法ごとに発動間隔がある（クールタイム：3秒）。",
         "en": "[AI]While holding 2 or more Dark Sigils, when the bearer deals damage with a Heavy Attack, Star Cry Skill, or Star Verdict Skill, they gain 1, 2, or 3 stacks of \"Sharp Blade\" respectively: increases CRIT Rate by {0} and CRIT DMG by {1} for 12s, stacking up to 4 times; each method of gaining \"Sharp Blade\" has a 3s cooldown."
       },
@@ -6859,6 +6879,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -6875,6 +6896,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "每获得一种属性的印记，全队攻击力提高{0}，持续24秒。每种属性印记提供的效果独立计算持续时间。",
+        "zh-tw": "每獲得一種屬性的印記，全隊攻擊力提高{0}，持續24秒。每種屬性印記提供的效果獨立計算持續時間。",
         "ja": "異なる属性の刻印を1種類獲得するたび、チーム全体の攻撃力が{0}上昇する（効果時間：24秒）。効果時間は刻印の属性ごとに個別に計算される。",
         "en": "[AI]For each attribute Sigil gained, the whole party's ATK increases by {0} for 24s. The effect provided by each attribute Sigil has an independent duration."
       },
@@ -7528,6 +7550,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / 하우징 생산품"
     },
@@ -7544,6 +7567,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者进入战斗后，自身每秒获得1层「积累」效果：攻击力提高{0}，可叠加5层；脱战持续5秒后，清空「积累」层数。",
+        "zh-tw": "攜帶者進入戰鬥後，自身每秒獲得1層「積累」效果：攻擊力提高{0}，可疊加5層；脫離戰鬥持續5秒後，「積累」層數歸零。",
         "ja": "装着者が戦闘に入った後、1秒ごとに「蓄積」を1スタック獲得し、攻撃力が{0}上昇する（最大5スタック）。戦闘を離れた状態が5秒続いた後、「蓄積」のスタック数はリセットされる。",
         "en": "[AI]After entering battle, the bearer gains 1 stack of \"Accumulation\" per second: ATK increases by {0}, stacking up to 5 times; after being out of combat for 5s, all \"Accumulation\" stacks are cleared."
       },
@@ -8197,6 +8221,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / 하우징 생산품"
     },
@@ -8213,6 +8238,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者每消耗2枚印记，自身超限强度提高{0}，持续15秒。",
+        "zh-tw": "攜帶者每消耗2枚印記，自身超限強度提高{0}，持續15秒。",
         "ja": "装着者が刻印を2つ消費するごとに、自身のEX強度が{0}上昇する（効果時間：15秒）。",
         "en": "[AI]For every 2 Sigils the bearer consumes, their Overlimit Intensity increases by {0} for 15s."
       },
@@ -8855,6 +8881,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -8871,6 +8898,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者进入战斗后，自身攻击力提高{0}；受到伤害时，失去此效果；2秒后再次获得此效果。",
+        "zh-tw": "攜帶者進入戰鬥後，自身攻擊力提高{0}；受到傷害時，失去此效果；2秒後再次獲得此效果。",
         "ja": "装着者が戦闘に入った後、自身の攻撃力が{0}上昇する。ダメージを受けた時、この効果は解除され、2秒後に再び獲得する。",
         "en": "[AI]After entering battle, the bearer's ATK increases by {0}; when they take damage, this effect is lost; they regain it 2s later."
       },
@@ -9524,6 +9552,7 @@
     "inHandbook": true,
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -9540,6 +9569,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放普攻、重击、星鸣技、星决技时，各使自身各获得1种对应「标记」；获得4种「标记」时，消耗全部「标记」，使自身伤害提高{0}，持续24秒。",
+        "zh-tw": "攜帶者施放普攻、重擊、星鳴技、星決技時，各使自身各獲得1種對應「標記」；獲得4種「標記」時，消耗全部「標記」，使自身傷害提高{0}，持續24秒。",
         "ja": "装着者が通常攻撃、チャージ攻撃、星響スキル、星極スキルを発動した時、それぞれに対応する「マーカー」を1種類獲得する。4種類揃った時、すべて消費して自身の与ダメージが{0}増加する（効果時間：24秒）。",
         "en": "[AI]When the bearer uses a Basic Attack, Heavy Attack, Star Cry Skill, or Star Verdict Skill, each grants them 1 corresponding type of \"Mark\"; upon gaining all 4 types of \"Mark\", all \"Marks\" are consumed, increasing their damage dealt by {0} for 24s."
       },
@@ -10194,6 +10224,7 @@
     "inHandbook": false,
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -10210,6 +10241,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者造成地属性伤害后，自身光属性伤害提高{0}，持续5秒。携带者造成光属性伤害后，自身重击伤害提高{1}，持续5秒。",
+        "zh-tw": "攜帶者造成地屬性傷害後，自身光屬性傷害提高{0}，持續5秒。攜帶者造成光屬性傷害後，自身重擊傷害提高{1}，持續5秒。",
         "ja": "装着者が地属性ダメージを与えた後、自身の光属性ダメージが{0}増加する（効果時間：5秒）。装着者が光属性ダメージを与えた後、自身のチャージ攻撃ダメージが{1}増加する（効果時間：5秒）。",
         "en": "[AI]After the bearer deals Earth damage, their Light damage increases by {0} for 5s. After the bearer deals Light damage, their Heavy Attack damage increases by {1} for 5s."
       },
@@ -10894,6 +10926,7 @@
     ],
     "obtainWay": {
       "zh": "普罗米利亚游记",
+      "zh-tw": "普羅米利亞遊記",
       "ja": "プロミリア漫遊記",
       "en": "[AI]Travels in Promilia / (감탄사)"
     },
@@ -10910,6 +10943,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者每次造成暴击伤害时，自身造成的伤害提高{0}，持续15秒，可叠加3层。",
+        "zh-tw": "攜帶者每次造成暴擊傷害時，自身造成的傷害提高{0}，持續15秒，可疊加3層。",
         "ja": "装着者が会心ダメージを与えた時は毎回、自身の与ダメージが{0}増加する（最大3スタック、効果時間：15秒）。",
         "en": "[AI]Each time the bearer deals a critical hit, the damage they deal increases by {0} for 15s, stacking up to 3 times."
       },
@@ -11571,6 +11605,7 @@
     ],
     "obtainWay": {
       "zh": "普罗米利亚游记",
+      "zh-tw": "普羅米利亞遊記",
       "ja": "プロミリア漫遊記",
       "en": "[AI]Travels in Promilia / (감탄사)"
     },
@@ -11587,6 +11622,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者破坏敌方架势槽后，全队攻击力提高{0}，持续24秒。",
+        "zh-tw": "攜帶者破壞敵方架勢槽後，全隊攻擊力提高{0}，持續24秒。",
         "ja": "装着者が敵をブレイクした後、チーム全体の攻撃力が{0}上昇する（効果時間：24秒）。",
         "en": "[AI]After the bearer breaks an enemy's Stance Gauge, the whole party's ATK increases by {0} for 24s."
       },
@@ -12237,6 +12273,7 @@
     ],
     "obtainWay": {
       "zh": "普罗米利亚游记",
+      "zh-tw": "普羅米利亞遊記",
       "ja": "プロミリア漫遊記",
       "en": "[AI]Travels in Promilia / (감탄사)"
     },
@@ -12253,6 +12290,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "拥有3枚及以上印记时，携带者超限强度提高{0}；印记不足3枚持续8秒后，失去此效果。",
+        "zh-tw": "擁有3枚及以上印記時，攜帶者超限強度提高{0}；印記不足3枚持續8秒後，失去此效果。",
         "ja": "装着者が刻印を3つ以上所持している時、自身のEX強度が{0}上昇する。刻印が3つ未満の状態が8秒続いた後、この効果は解除される。",
         "en": "[AI]While holding 3 or more Sigils, the bearer's Overlimit Intensity increases by {0}; after holding fewer than 3 Sigils for 8s, this effect is lost."
       },
@@ -12903,6 +12941,7 @@
     ],
     "obtainWay": {
       "zh": "普罗米利亚游记",
+      "zh-tw": "普羅米利亞遊記",
       "ja": "プロミリア漫遊記",
       "en": "[AI]Travels in Promilia / (감탄사)"
     },
@@ -12919,6 +12958,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放星携技后，全队受到的伤害降低{0}，造成的伤害提高{1}，持续24秒。",
+        "zh-tw": "攜帶者施放星攜技後，全隊受到的傷害降低{0}，造成的傷害提高{1}，持續24秒。",
         "ja": "装着者が星閃スキルを発動した後、チーム全体の被ダメージが{0}減少し、与ダメージが{1}増加する（効果時間：24秒）。",
         "en": "[AI]After the bearer uses a Star Companion Skill, the whole party's damage taken is reduced by {0} and damage dealt is increased by {1} for 24s."
       },
@@ -13585,6 +13625,7 @@
     ],
     "obtainWay": {
       "zh": "普罗米利亚游记",
+      "zh-tw": "普羅米利亞遊記",
       "ja": "プロミリア漫遊記",
       "en": "[AI]Travels in Promilia / (감탄사)"
     },
@@ -13601,6 +13642,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者在场，获得印记时使自身获得1层「直觉」效果，可叠加5层；施放星决技时，消耗全部「直觉」层数，每层使全队超限会心率提高{0}，持续24秒。",
+        "zh-tw": "攜帶者在場，獲得印記時使自身獲得1層「直覺」效果，可疊加5層；施放星決技時，消耗全部「直覺」層數，每層使全隊超限會心率提高{0}，持續24秒。",
         "ja": "装着者がフィールド上で刻印を獲得した時、自身が「直感」を1スタック獲得する（最大5スタック）。星極スキルを発動した時、「直感」をすべて消費し、1スタックにつきチーム全体のEX会心率が{0}上昇する（効果時間：24秒）。",
         "en": "[AI]While the bearer is on the field, gaining a Sigil grants them 1 stack of \"Intuition\", stacking up to 5 times; when using a Star Verdict Skill, all \"Intuition\" stacks are consumed, and each stack increases the whole party's Overlimit CRIT Rate by {0} for 24s."
       },
@@ -14255,6 +14297,7 @@
     "inHandbook": false,
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -14271,6 +14314,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_26.png",
       "description": {
         "zh": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高{0}，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高{1}，持续24秒。",
+        "zh-tw": "攜帶者施放重擊消耗雷印記或暗印記時，自身架勢破壞效率提高{0}，持續24秒；施放星決技消耗雷印記或暗印記時，全隊暴擊率提高{1}，持續24秒。",
         "ja": "装着者がチャージ攻撃で雷の刻印または闇の刻印を消費した時、自身のブレイク効率が{0}上昇する（効果時間：24秒）。星極スキルで雷の刻印または闇の刻印を消費した時、チーム全体の会心率が{1}上昇する（効果時間：24秒）。",
         "en": "[AI]When the bearer uses a Heavy Attack that consumes a Lightning Sigil or Dark Sigil, their Stance Break Efficiency increases by {0} for 24s; when they use a Star Verdict Skill that consumes a Lightning Sigil or Dark Sigil, the whole party's CRIT Rate increases by {1} for 24s."
       },
@@ -14944,6 +14988,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / 하우징 생산품"
     },
@@ -14960,6 +15005,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放重击后，自身架势破坏效率提高{0}，持续10秒。",
+        "zh-tw": "攜帶者每次施放重擊後，自身架勢破壞效率提高{0}，持續10秒。",
         "ja": "装着者がチャージ攻撃を行った後、自身のブレイク効率が{0}上昇する（効果時間：10秒）。",
         "en": "[AI]Each time the bearer uses a Heavy Attack, their Stance Break Efficiency increases by {0} for 5s, stacking up to 4 times."
       },
@@ -15628,6 +15674,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -15644,6 +15691,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高{0}，持续12秒。",
+        "zh-tw": "攜帶者施放重擊消耗浮水印記或木印記時，自身架勢破壞效率提高{0}，持續12秒。",
         "ja": "装着者がチャージ攻撃で水の刻印または木の刻印を消費した時、自身のブレイク効率が{0}上昇する（効果時間：12秒）。",
         "en": "[AI]When the bearer uses a Heavy Attack that consumes a Water Sigil or Wood Sigil, their Stance Break Efficiency increases by {0} for 12s."
       },
@@ -16312,6 +16360,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -16328,6 +16377,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技后，若拥有2枚及以上地印记，全队攻击力提高{0}，持续12秒。",
+        "zh-tw": "攜帶者施放星鳴技後，若擁有2枚及以上地印記，全隊攻擊力提高{0}，持續12秒。",
         "ja": "装着者が星響スキルを発動した後、地の刻印を2つ以上所持している場合、チーム全体の攻撃力が{0}上昇する（効果時間：12秒）。",
         "en": "[AI]After the bearer uses a Star Cry Skill, if they hold 2 or more Earth Sigils, the whole party's ATK increases by {0} for 12s."
       },
@@ -17007,6 +17057,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -17023,6 +17074,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "拥有2枚及以上雷印记时，携带者每次重击命中敌方，使全队雷属性伤害提高{0}，持续12秒，可叠加5层。",
+        "zh-tw": "擁有2枚及以上雷印記時，攜帶者每次重擊命中敵方，使全隊雷屬性傷害提高{0}，持續12秒，可疊加5層。",
         "ja": "雷の刻印を2つ以上所持している時、装着者のチャージ攻撃が敵に命中した時は毎回、チーム全体の雷属性ダメージが{0}増加する（最大5スタック、効果時間：12秒）。",
         "en": "[AI]While holding 2 or more Lightning Sigils, each time the bearer's Heavy Attack hits an enemy, the whole party's Lightning damage increases by {0} for 12s, stacking up to 20 times."
       },
@@ -17691,6 +17743,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -17707,6 +17760,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者造成火超限伤害或风超限伤害时，自身火属性伤害提高{0}，持续16秒。",
+        "zh-tw": "攜帶者造成火超限傷害或風超限傷害時，自身火屬性傷害提高{0}，持續16秒。",
         "ja": "装着者が火属性または風属性のEXダメージを与えた時、自身の火属性ダメージが{0}増加する（効果時間：16秒）。",
         "en": "[AI]When the bearer deals Fire or Wind Overlimit damage, their Fire damage increases by {0} for 16s."
       },
@@ -18375,6 +18429,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -18391,6 +18446,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高{0}。",
+        "zh-tw": "擁有2枚及以上雷印記時，攜帶者星鳴技與星決技傷害提高{0}",
         "ja": "雷の刻印を2つ以上所持している時、装着者の星響スキルと星極スキルのダメージが{0}増加する。",
         "en": "[AI]While holding 2 or more Lightning Sigils, the bearer's Star Cry Skill and Star Verdict Skill damage increases by {0}."
       },
@@ -19059,6 +19115,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -19075,6 +19132,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放重击时，自身超限伤害强度提高{0}，持续6秒，可叠加4层。",
+        "zh-tw": "攜帶者施放重擊時，自身超限傷害強度提高{0}，持續6秒，可疊加4層。",
         "ja": "装着者がチャージ攻撃を行った時、自身のEXダメージ強度が{0}上昇する（最大4スタック、効果時間：6秒）。",
         "en": "[AI]When the bearer uses a Heavy Attack, their Overlimit DMG Intensity increases by {0} for 6s, stacking up to 4 times."
       },
@@ -19741,6 +19799,7 @@
     ],
     "obtainWay": {
       "zh": "羁点观测 - 一刃入鞘",
+      "zh-tw": "羈點觀測 - 一刃入鞘",
       "ja": "絆心の観測 - 孤剣は鞘へ"
     },
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_086.png",
@@ -19756,6 +19815,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技时，自身暴击率提高{0}，持续12秒。",
+        "zh-tw": "攜帶者施放星鳴技時，自身暴擊率提高{0}，持續12秒。",
         "ja": "装着者が星響スキルを発動した時、自身の会心率が{0}上昇する（効果時間：12秒）。",
         "en": "[AI]When the bearer uses a Star Cry Skill, their CRIT Rate increases by {0} for 12s."
       },
@@ -20417,6 +20477,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -20433,6 +20494,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技后，自身重击伤害提高{0}，持续15秒。",
+        "zh-tw": "攜帶者施放星鳴技後，自身重擊傷害提高{0}，持續15秒。",
         "ja": "装着者が星響スキルを発動した後、自身のチャージ攻撃ダメージが{0}増加する（効果時間：15秒）。",
         "en": "[AI]After the bearer uses a Star Cry Skill, their Heavy Attack damage increases by {0} for 15s."
       },
@@ -21112,6 +21174,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -21128,6 +21191,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者格挡成功后5秒内，若获得1枚风印记，使全队攻击力提高{0}，持续16秒。",
+        "zh-tw": "攜帶者格擋成功後5秒內，若獲得1枚風印記，使全隊攻擊力提高{0}，持續16秒。",
         "ja": "装着者がガードに成功した後5秒以内に風の刻印を1つ獲得した場合、チーム全体の攻撃力が{0}上昇する（効果時間：16秒）。",
         "en": "[AI]Within 5s of the bearer successfully blocking, if they gain a Wind Sigil, the whole party's ATK increases by {0} for 16s."
       },
@@ -21806,6 +21870,7 @@
     ],
     "obtainWay": {
       "zh": "夏儿牵绊剧情",
+      "zh-tw": "夏兒牽絆劇情",
       "ja": "シャルの絆ストーリー",
       "en": "상점 테스트 / (감탄사)"
     },
@@ -21822,6 +21887,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放重击命中敌方后，自身重击伤害提高{0}，持续4秒。",
+        "zh-tw": "攜帶者每次施放重擊命中敵方後，自身重擊傷害提高{0}，持續4秒。",
         "ja": "装着者のチャージ攻撃が敵に命中した後は毎回、自身のチャージ攻撃ダメージが{0}増加する（効果時間：4秒）。",
         "en": "[AI]Each time the bearer's Heavy Attack hits an enemy, their Heavy Attack damage increases by {0} for 4s, stacking up to 6 times."
       },
@@ -22483,6 +22549,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / 하우징 생산품"
     },
@@ -22499,6 +22566,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放普攻命中敌方时，自身普攻架势破坏效率提高{0}，持续4秒，可叠加5层。",
+        "zh-tw": "攜帶者每次施放普攻命中敵方時，自身普攻架勢破壞效率提高{0}，持續4秒，可疊加5層。",
         "ja": "装着者の通常攻撃が敵に命中した時は毎回、自身の通常攻撃によるブレイク効率が{0}上昇する（最大5スタック、効果時間：4秒）。",
         "en": "[AI]Each time the bearer's Basic Attack hits an enemy, their Basic Attack Stance Break Efficiency increases by {0} for 4s, stacking up to 30 times."
       },
@@ -23167,6 +23235,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -23183,6 +23252,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放星鸣技时，恢复全队各自生命值上限{1}的生命值，并使全队暴击伤害提高{0}，持续15秒。",
+        "zh-tw": "攜帶者每次施放星鳴技時，恢復全隊各自生命值上限{1}的生命值，並使全隊暴擊傷害提高{0}，持續15秒。",
         "ja": "装着者が星響スキルを発動した時は毎回、チーム全員のHPをそれぞれのHP上限の{1}分回復し、会心ダメージが{0}増加する（効果時間：15秒）。",
         "en": "[AI]Each time the bearer uses a Star Cry Skill, each party member recovers HP equal to {1} of their own Max HP, and the whole party's CRIT DMG increases by {0} for 15s."
       },
@@ -23867,6 +23937,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -23883,6 +23954,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者造成冰属性伤害后，全队超限强度提高{0}，持续12秒。",
+        "zh-tw": "攜帶者造成冰屬性傷害後，全隊超限強度提高{0}，持續12秒。",
         "ja": "装着者が氷属性ダメージを与えた後、チーム全体のEX強度が{0}上昇する（効果時間：12秒）。",
         "en": "[AI]After the bearer deals Ice damage, the whole party's Overlimit Intensity increases by {0} for 6s."
       },
@@ -24551,6 +24623,7 @@
     ],
     "obtainWay": {
       "zh": "羁点观测 - 绯影入怀",
+      "zh-tw": "羈點觀測 - 緋影入懷",
       "ja": "絆心の観測 - 花霞を胸に",
       "en": "[AI]Anchor Point Observation - Scarlet Shadow Embrace / (감탄사)"
     },
@@ -24567,6 +24640,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放普攻、重击、星鸣技、星决技时，各使自身各获得1种「扇底风」效果：风属性伤害提高{0}，持续20秒；每种「扇底风」效果独立计算持续时间。",
+        "zh-tw": "攜帶者施放普攻、重擊、星鳴技、星決技時，各使自身各獲得1種「扇底風」效果：風屬性傷害提高{0}，持續20秒；每種「扇底風」效果獨立計算持續時間。",
         "ja": "装着者が通常攻撃、チャージ攻撃、星響スキル、星極スキルを発動した時、それぞれに対応する「扇底の風」を1種類獲得する。「扇底の風」1種類につき風属性ダメージが{0}増加する（効果時間：20秒）。効果時間は種類ごとに個別に計算される。",
         "en": "[AI]When the bearer uses a Basic Attack, Heavy Attack, Star Cry Skill, or Star Verdict Skill, each grants them 1 type of \"Fan Breeze\" effect: Wind damage increases by {0} for 20s; each type of \"Fan Breeze\" effect has an independent duration."
       },
@@ -25234,6 +25308,7 @@
     ],
     "obtainWay": {
       "zh": "涂山小玉牵绊剧情",
+      "zh-tw": "塗山小玉牽絆劇情",
       "ja": "塗山小玉の絆ストーリー",
       "en": "일반 카드풀 / (감탄사)"
     },
@@ -25250,6 +25325,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者造成风超限伤害时，自身风属性伤害提高{0}，持续12秒。",
+        "zh-tw": "攜帶者造成風超限傷害時，自身風屬性傷害提高{0}，持續12秒。",
         "ja": "装着者が風属性のEXダメージを与えた時、自身の風属性ダメージが{0}増加する（効果時間：12秒）。",
         "en": "[AI]When the bearer deals Wind Overlimit damage, their Wind damage increases by {0} for 12s."
       },
@@ -25911,6 +25987,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -25927,6 +26004,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者造成雷属性伤害时，自身重击伤害提高{0}，持续5秒。",
+        "zh-tw": "攜帶者造成雷屬性傷害時，自身重擊傷害提高{0}，持續5秒。",
         "ja": "装着者が雷属性ダメージを与えた時、自身のチャージ攻撃ダメージが{0}増加する（効果時間：5秒）。",
         "en": "[AI]When the bearer deals Lightning damage, their Heavy Attack damage increases by {0} for 5s."
       },
@@ -26595,6 +26673,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -26611,6 +26690,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者进行治疗后，受治疗角色攻击力提高{0}，持续8秒。",
+        "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高{0}，持續8秒。",
         "ja": "装着者が回復を行った後、回復を受けたキャラの攻撃力が{0}上昇する（効果時間：8秒）。",
         "en": "[AI]After the bearer heals, the healed character's ATK increases by {0} for 8s."
       },
@@ -27287,6 +27367,7 @@
     ],
     "obtainWay": {
       "zh": "源千代牵绊剧情",
+      "zh-tw": "源千代牽絆劇情",
       "ja": "源千代の絆ストーリー"
     },
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_148.png",
@@ -27302,6 +27383,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放普攻时，自身暴击率提高{0}，持续3秒，可叠加5层。",
+        "zh-tw": "攜帶者每次施放普攻時，自身暴擊率提高{0}，持續3秒，可疊加5層。",
         "ja": "装着者が通常攻撃を行った時は毎回、自身の会心率が{0}上昇する（最大5スタック、効果時間：3秒）。",
         "en": "[AI]Each time the bearer uses a Basic Attack, their CRIT Rate increases by {0} for 3s, stacking up to 10 times."
       },
@@ -27963,6 +28045,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -27979,6 +28062,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者在场，获得火印记时，全队超限强度提高{0}，持续24秒。",
+        "zh-tw": "攜帶者在場，獲得火印記時，全隊超限強度提高{0}，持續24秒。",
         "ja": "装着者がフィールド上で火の刻印を獲得した時、チーム全体のEX強度が{0}上昇する（効果時間：24秒）。",
         "en": "[AI]While the bearer is on the field, when a Fire Sigil is gained, the whole party's Overlimit Intensity increases by {0} for 24s."
       },
@@ -28647,6 +28731,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -28663,6 +28748,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放普攻命中敌方时，自身火属性伤害提高{0}，持续5秒，可叠加5层。",
+        "zh-tw": "攜帶者每次施放普攻命中敵方時，自身火屬性傷害提高{0}，持續5秒，可疊加5層。",
         "ja": "装着者の通常攻撃が敵に命中した時は毎回、自身の火属性ダメージが{0}増加する（最大5スタック、効果時間：5秒）。",
         "en": "[AI]Each time the bearer's Basic Attack hits an enemy, their Fire damage increases by {0} for 5s, stacking up to 5 times."
       },
@@ -29342,6 +29428,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -29358,6 +29445,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者在场并获得护盾时，全队攻击力提高{0}，持续20秒。",
+        "zh-tw": "攜帶者在場並獲得護盾時，全隊攻擊力提高{0}，持續20秒。",
         "ja": "装着者がフィールド上でシールドを獲得した時、チーム全体の攻撃力が{0}上昇する（効果時間：20秒）。",
         "en": "[AI]While the bearer is on the field and gains a Shield, the whole party's ATK increases by {0} for 20s."
       },
@@ -30037,6 +30125,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -30053,6 +30142,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星决技进行治疗时，受治疗角色攻击力提高{0}，持续20秒。",
+        "zh-tw": "攜帶者施放星決技進行治療時，受治療角色攻擊力提高{0}，持續20秒。",
         "ja": "装着者が星極スキルで回復した時、回復を受けたキャラの攻撃力が{0}上昇する（効果時間：20秒）。",
         "en": "[AI]When the bearer heals with a Star Verdict Skill, the healed character's ATK increases by {0} for 20s."
       },
@@ -30731,6 +30821,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -30747,6 +30838,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者奇波搭档造成的伤害提高{0}。",
+        "zh-tw": "攜帶者奇波搭檔造成的傷害提高{0}。",
         "ja": "装着者のパートナーであるキボの与ダメージが{0}増加する。",
         "en": "[AI]The bearer's Kibo partner deals {0} increased damage."
       },
@@ -31407,6 +31499,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -31423,6 +31516,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技或奇波搭档施放奇波特技时，自身与奇波搭档火属性伤害提高{0}，持续8秒。",
+        "zh-tw": "攜帶者施放星鳴技或奇波搭檔施放奇波特技時，自身與奇波搭檔火屬性傷害提高{0}，持續8秒。",
         "ja": "装着者が星響スキルを発動した時、またはパートナーのキボがキボ特殊スキルを発動した時、両者の火属性ダメージが{0}増加する（効果時間：8秒）。",
         "en": "[AI]When the bearer uses a Star Cry Skill or their Kibo partner uses a Kibo Special Skill, the Fire damage of both the bearer and their Kibo partner increases by {0} for 8s."
       },
@@ -32084,6 +32178,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -32100,6 +32195,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技时，全队攻击力提高{0}，持续15秒，可叠加2层。",
+        "zh-tw": "攜帶者施放星鳴技時，全隊攻擊力提高{0}，持續15秒，可疊加2層。",
         "ja": "装着者が星響スキルを発動した時、チーム全体の攻撃力が{0}上昇する（最大2スタック、効果時間：15秒）。",
         "en": "[AI]When the bearer uses a Star Cry Skill, the whole party's ATK increases by {0} for 15s, stacking up to 2 times."
       },
@@ -32778,6 +32874,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -32794,6 +32891,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星携技后，全队获得等同于携带者生命值上限{0}的护盾。",
+        "zh-tw": "攜帶者施放星攜技後，全隊獲得等同於攜帶者生命值上限{0}的護盾。",
         "ja": "装着者が星閃スキルを発動した後、チーム全体が装着者のHP上限の{0}分のシールドを獲得する。",
         "en": "[AI]After the bearer uses a Star Companion Skill, the whole party gains a Shield equal to {0} of the bearer's Max HP."
       },
@@ -33454,6 +33552,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -33470,6 +33569,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者受到伤害时，自身防御力提高{0}，受治疗效果提高{1}，持续8秒。",
+        "zh-tw": "攜帶者受到傷害時，自身防禦力提高{0}，受治療效果提高{1}，持續8秒。",
         "ja": "装着者がダメージを受けた時、自身の防御力が{0}上昇し、被回復効果が{1}上昇する（効果時間：8秒）。",
         "en": "[AI]When the bearer takes damage, their DEF increases by {0} and healing received increases by {1} for 8s."
       },
@@ -34135,6 +34235,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -34151,6 +34252,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者入场时，自身攻击力提高{0}，持续15秒，冷却时间12秒。",
+        "zh-tw": "攜帶者入場時，自身攻擊力提高{0}，持續15秒，冷卻時間12秒。",
         "ja": "装着者がフィールドに出た時、自身の攻撃力が{0}上昇する（効果時間：15秒、クールタイム：12秒）。",
         "en": "[AI]When the bearer enters battle, their ATK increases by {0} for 15s. 12s cooldown."
       },
@@ -34811,6 +34913,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -34827,6 +34930,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次施放含治疗效果的技能时，自身恢复{0}点星决蓄能，冷却时间6秒。",
+        "zh-tw": "攜帶者每次施放含治療效果的技能時，自身恢復{0}點星決蓄能，冷卻時間6秒。",
         "ja": "装着者が回復効果のあるスキルを発動した時は毎回、自身の星極チャージを{0}回復する（クールタイム：6秒）。",
         "en": "[AI]Each time the bearer uses a skill with a healing effect, they restore {0} Star Verdict Energy. 6s cooldown."
       },
@@ -35487,6 +35591,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -35503,6 +35608,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技时，自身架势破坏效率提高{0}，持续16秒。",
+        "zh-tw": "攜帶者施放星鳴技時，自身架勢破壞效率提高{0}，持續16秒。",
         "ja": "装着者が星響スキルを発動した時、自身のブレイク効率が{0}上昇する（効果時間：16秒）。",
         "en": "[AI]When the bearer uses a Star Cry Skill, their Stance Break Efficiency increases by {0} for 16s."
       },
@@ -36152,6 +36258,7 @@
     ],
     "obtainWay": {
       "zh": "家园 - 共鸣石台",
+      "zh-tw": "家園 - 共鳴石台",
       "ja": "農園 - 共鳴の石台",
       "en": "[AI]Home - Resonance Stone Platform / (감탄사)"
     },
@@ -36168,6 +36275,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者每次消耗印记时，全队攻击力提高{0}，持续24秒。",
+        "zh-tw": "攜帶者每次消耗印記時，全隊攻擊力提高{0}，持續24秒。",
         "ja": "装着者が刻印を消費した時は毎回、チーム全体の攻撃力が{0}上昇する（効果時間：24秒）。",
         "en": "[AI]Each time the bearer consumes a Sigil, the whole party's ATK increases by {0} for 24s."
       },
@@ -36818,6 +36926,7 @@
     ],
     "obtainWay": {
       "zh": "普通卡池",
+      "zh-tw": "普通卡池",
       "ja": "ノーマルガチャ",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -36834,6 +36943,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放重击时，自身地属性伤害提高{0}，持续5秒，可叠加4层。",
+        "zh-tw": "攜帶者施放重擊時，自身地屬性傷害提高{0}，持續5秒，可疊加4層。",
         "ja": "装着者がチャージ攻撃を行った時、自身の地属性ダメージが{0}増加する（最大4スタック、効果時間：5秒）。",
         "en": "[AI]When the bearer uses a Heavy Attack, their Earth damage increases by {0} for 5s, stacking up to 4 times."
       },
@@ -37512,6 +37622,7 @@
     ],
     "obtainWay": {
       "zh": "活动获取",
+      "zh-tw": "活動獲得",
       "ja": "イベントで獲得",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -37528,6 +37639,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者施放星鸣技后，全队攻击力提高{0}，持续15秒；在此效果持续时间内施放星决技，使全队伤害提高{1}，持续15秒。",
+        "zh-tw": "攜帶者施放星鳴技後，全隊攻擊力提高{0}，持續15秒；在此效果持續時間內施放星決技，使全隊傷害提高{1}，持續15秒。",
         "ja": "装着者が星響スキルを発動した後、チーム全体の攻撃力が{0}上昇する（効果時間：15秒）。効果時間中に星極スキルを発動した時、チーム全体の与ダメージが{1}増加する（効果時間：15秒）。",
         "en": "[AI]After the bearer uses a Star Cry Skill, the whole party's ATK increases by {0} for 15s; if a Star Verdict Skill is used while this effect lasts, the whole party's damage increases by {1} for 15s."
       },
@@ -38194,6 +38306,7 @@
     ],
     "obtainWay": {
       "zh": "新芽山谷探索度奖励",
+      "zh-tw": "新芽山谷探索度獎勵",
       "ja": "芽吹の谷の探索度報酬",
       "en": "[AI]Standard Banner / (감탄사)"
     },
@@ -38210,6 +38323,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_27.png",
       "description": {
         "zh": "携带者在场，获得印记时，自身恢复{0}点星决蓄能。",
+        "zh-tw": "攜帶者在場，獲得印記時，自身恢復{0}點星決蓄能。",
         "ja": "装着者がフィールド上で刻印を獲得した時、自身の星極チャージを{0}回復する。",
         "en": "[AI]While the bearer is on the field, when a Sigil is gained, they restore {0} Star Verdict Energy."
       },
@@ -38870,6 +38984,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -38885,6 +39000,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者造成的伤害提高{0}。",
+        "zh-tw": "攜帶者造成的傷害提高{0}。",
         "ja": "装着者の与ダメージが{0}増加する。",
         "en": "[AI]The bearer's damage dealt increases by {0}."
       },
@@ -39534,6 +39650,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -39549,6 +39666,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者防御穿透提高{0}。",
+        "zh-tw": "攜帶者防禦穿透提高{0}。",
         "ja": "装着者の防御貫通が{0}上昇する。",
         "en": "[AI]The bearer's DEF Penetration increases by {0}."
       },
@@ -40209,6 +40327,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -40224,6 +40343,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者光属性伤害提高{0}。",
+        "zh-tw": "攜帶者光屬性傷害提高{0}。",
         "ja": "装着者の光属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Light damage increases by {0}."
       },
@@ -40884,6 +41004,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -40899,6 +41020,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者火属性伤害提高{0}。",
+        "zh-tw": "攜帶者火屬性傷害提高{0}。",
         "ja": "装着者の火属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Fire damage increases by {0}."
       },
@@ -41559,6 +41681,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -41574,6 +41697,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者入场时，自身攻击力提高{0}，持续8秒。",
+        "zh-tw": "攜帶者入場時，自身攻擊力提高{0}，持續8秒。",
         "ja": "装着者がフィールドに出た時、自身の攻撃力が{0}上昇する（効果時間：8秒）。",
         "en": "[AI]When the bearer enters battle, their ATK increases by {0} for 8s."
       },
@@ -42234,6 +42358,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -42249,6 +42374,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者暗属性伤害提高{0}。",
+        "zh-tw": "攜帶者暗屬性傷害提高{0}。",
         "ja": "装着者の闇属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Dark damage increases by {0}."
       },
@@ -42909,6 +43035,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -42924,6 +43051,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者获得印记时，自身造成的治疗效果提高{0}，持续10秒。",
+        "zh-tw": "攜帶者獲得印記時，自身造成的治療效果提高{0}，持續10秒。",
         "ja": "装着者が刻印を獲得した時、自身の回復効果が{0}上昇する（効果時間：10秒）。",
         "en": "[AI]When the bearer gains a Sigil, their healing effectiveness increases by {0} for 10s."
       },
@@ -43584,6 +43712,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -43599,6 +43728,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者施放星决技后，全队超限强度提高{0}，持续20秒。",
+        "zh-tw": "攜帶者施放星決技後，全隊超限強度提高{0}，持續20秒。",
         "ja": "装着者が星極スキルを発動した後、チーム全体のEX強度が{0}上昇する（効果時間：20秒）。",
         "en": "[AI]After the bearer uses a Star Verdict Skill, the whole party's Overlimit Intensity increases by {0} for 20s."
       },
@@ -44248,6 +44378,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -44263,6 +44394,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者风属性伤害提高{0}。",
+        "zh-tw": "攜帶者風屬性傷害提高{0}。",
         "ja": "装着者の風属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Wind damage increases by {0}."
       },
@@ -44923,6 +45055,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -44938,6 +45071,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者木属性伤害提高{0}。",
+        "zh-tw": "攜帶者木屬性傷害提高{0}。",
         "ja": "装着者の木属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Wood damage increases by {0}."
       },
@@ -45598,6 +45732,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -45613,6 +45748,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者地属性伤害提高{0}。",
+        "zh-tw": "攜帶者地屬性傷害提高{0}。",
         "ja": "装着者の地属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Earth damage increases by {0}."
       },
@@ -46273,6 +46409,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -46288,6 +46425,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者雷属性伤害提高{0}。",
+        "zh-tw": "攜帶者雷屬性傷害提高{0}。",
         "ja": "装着者の雷属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Lightning damage increases by {0}."
       },
@@ -46948,6 +47086,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -46963,6 +47102,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者施放星鸣技后，自身普攻伤害提高{0}，持续24秒。",
+        "zh-tw": "攜帶者施放星鳴技後，自身普攻傷害提高{0}，持續24秒。",
         "ja": "装着者が星響スキルを発動した後、自身の通常攻撃ダメージが{0}増加する（効果時間：24秒）。",
         "en": "[AI]After the bearer uses a Star Cry Skill, their Basic Attack damage increases by {0} for 24s."
       },
@@ -47623,6 +47763,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -47638,6 +47779,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者冰属性伤害提高{0}。",
+        "zh-tw": "攜帶者冰屬性傷害提高{0}。",
         "ja": "装着者の氷属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Ice damage increases by {0}."
       },
@@ -48298,6 +48440,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / 하우징 생산품"
     },
@@ -48313,6 +48456,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者水属性伤害提高{0}。",
+        "zh-tw": "攜帶者水屬性傷害提高{0}。",
         "ja": "装着者の水属性ダメージが{0}増加する。",
         "en": "[AI]The bearer's Water damage increases by {0}."
       },
@@ -48973,6 +49117,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -48988,6 +49133,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者击败敌方后，恢复自身生命值上限{0}的生命值。",
+        "zh-tw": "攜帶者擊敗敵方後，恢復自身生命值上限{0}的生命值。",
         "ja": "装着者が敵を倒した後、自身のHP上限の{0}分のHPを回復する。",
         "en": "[AI]After the bearer defeats an enemy, they recover HP equal to {0} of their Max HP."
       },
@@ -49648,6 +49794,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -49663,6 +49810,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者架势破坏效率提高{0}。",
+        "zh-tw": "攜帶者架勢破壞效率提高{0}。",
         "ja": "装着者のブレイク効率が{0}上昇する。",
         "en": "[AI]The bearer's Stance Break Efficiency increases by {0}."
       },
@@ -50312,6 +50460,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -50327,6 +50476,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者造成的治疗效果提高{0}。",
+        "zh-tw": "攜帶者造成的治療效果提高{0}。",
         "ja": "装着者の回復効果が{0}上昇する。",
         "en": "[AI]The bearer's healing effectiveness increases by {0}."
       },
@@ -50987,6 +51137,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -51002,6 +51153,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者超限强度提高{0}。",
+        "zh-tw": "攜帶者超限強度提高{0}。",
         "ja": "装着者のEX強度が{0}上昇する。",
         "en": "[AI]The bearer's Overlimit Intensity increases by {0}."
       },
@@ -51651,6 +51803,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -51666,6 +51819,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者超限会心率提高{0}。",
+        "zh-tw": "攜帶者超限會心率提高{0}。",
         "ja": "装着者のEX会心率が{0}上昇する。",
         "en": "[AI]The bearer's Overlimit CRIT Rate increases by {0}."
       },
@@ -52315,6 +52469,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -52330,6 +52485,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者暴击率提高{0}。",
+        "zh-tw": "攜帶者暴擊率提高{0}。",
         "ja": "装着者の会心率が{0}上昇する。",
         "en": "[AI]The bearer's CRIT Rate increases by {0}."
       },
@@ -52990,6 +53146,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -53005,6 +53162,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者星决蓄能恢复速度提高{0}。",
+        "zh-tw": "攜帶者星決蓄能恢復速度提高{0}。",
         "ja": "装着者の星極チャージ回復速度が{0}上昇する。",
         "en": "[AI]The bearer's Star Verdict Energy recovery speed increases by {0}."
       },
@@ -53665,6 +53823,7 @@
     ],
     "obtainWay": {
       "zh": "恒序观测",
+      "zh-tw": "恆序觀測",
       "ja": "恒序観測",
       "en": "[AI]Constant Order Observation / (감탄사)"
     },
@@ -53680,6 +53839,7 @@
       "iconUrl": "/images/UI/Icon/BuffS/tex_icon_status_skill_entry_28.png",
       "description": {
         "zh": "携带者暴击伤害提高{0}。",
+        "zh-tw": "攜帶者暴擊傷害提高{0}。",
         "ja": "装着者の会心ダメージが{0}増加する。",
         "en": "[AI]The bearer's CRIT DMG increases by {0}."
       },

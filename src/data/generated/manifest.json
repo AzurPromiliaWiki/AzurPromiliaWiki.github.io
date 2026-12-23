@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-22T10:58:39.625Z",
+      "syncedAt": "2026-12-22T14:53:06.853Z",
       "tableVersion": "35620693",
       "assetVersion": "35620693"
     }
@@ -27,10 +27,10 @@
     "soulessences": {
       "count": 80,
       "added": 0,
-      "updated": 80,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
-      "sha256": "88a9ce71beead0c2d4340e4957b122f4c8e0af4a0ee48ef60b69f84263c9eeb3"
+      "unchanged": 80,
+      "sha256": "8e36f85ccfece079e78d7552ae7331206a2fffa6a79c70a653aede965e9f0fdb"
     },
     "gacha": {
       "count": 7,
@@ -38,7 +38,7 @@
       "updated": 7,
       "removed": 0,
       "unchanged": 0,
-      "sha256": "c5b52ac1cfb5796208d1b3d4fa0c6411d42f9e5fc2d758eb1a41bd65a8f7affd"
+      "sha256": "cd4971867fc9d6736165293d8538e5e1f340a2f0fd2c14d3ad1a616077ba33cd"
     },
     "kibo": {
       "count": 216,
@@ -67,9 +67,9 @@
     "equipment": {
       "count": 147,
       "added": 0,
-      "updated": 147,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
+      "unchanged": 147,
       "sha256": "ff3d34dfdc0d7506d2c4c78355f9a287eb19025b530c440e61e8c9d1a67bc150"
     },
     "eggs": {
@@ -83,10 +83,10 @@
     "homestead": {
       "count": 63,
       "added": 0,
-      "updated": 19,
+      "updated": 63,
       "removed": 0,
-      "unchanged": 44,
-      "sha256": "c4d6deac7c221cfc8b3bc2a0347e03222f96829dab372adab4a5d513e52dc080"
+      "unchanged": 0,
+      "sha256": "6b7860b1d851ef4ff4aa43bb0a217a2d7ab33f23a365ed9f699e5580df8e47c2"
     }
   }
 }
