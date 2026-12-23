@@ -39,8 +39,8 @@ export function I18nProvider({ locale, children }: I18nProviderProps) {
 
   const localePath = useCallback(
     (path = '') => {
-      const normalized = path.replace(/^\/+/, '')
-      return normalized ? `/${locale}/${normalized}` : `/${locale}`
+      const normalized = path.replace(/^\/+|\/+$/g, '')
+      return normalized ? `/${locale}/${normalized}/` : `/${locale}/`
     },
     [locale],
   )
@@ -50,7 +50,7 @@ export function I18nProvider({ locale, children }: I18nProviderProps) {
       if (nextLocale === locale) return
       const segments = location.pathname.split('/').filter(Boolean)
       const rest = segments.slice(1).join('/')
-      const nextPath = rest ? `/${nextLocale}/${rest}` : `/${nextLocale}`
+      const nextPath = rest ? `/${nextLocale}/${rest}/` : `/${nextLocale}/`
       navigate(`${nextPath}${location.search}${location.hash}`)
     },
     [locale, location.hash, location.pathname, location.search, navigate],

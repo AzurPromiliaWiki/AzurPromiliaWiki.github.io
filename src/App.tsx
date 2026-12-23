@@ -61,7 +61,7 @@ function LocaleGate() {
   }, [locale])
 
   if (!isSupportedLocale(locale)) {
-    return <Navigate to={`/${detectPreferredLocale()}`} replace />
+    return <Navigate to={`/${detectPreferredLocale()}/`} replace />
   }
 
   return (
@@ -72,7 +72,7 @@ function LocaleGate() {
 }
 
 function RootRedirect() {
-  return <Navigate to={`/${detectPreferredLocale()}`} replace />
+  return <Navigate to={`/${detectPreferredLocale()}/`} replace />
 }
 
 export function App() {
