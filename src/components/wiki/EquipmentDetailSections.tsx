@@ -1,4 +1,4 @@
-import { ChevronRight, Hammer } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
 import { Chip, Chips } from 'material/react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
@@ -57,7 +57,7 @@ function EquipmentQualitySelector({
           onChange(Number(e.detail.value))
         }
       }}
-      style={{ maxWidth: '100%', minWidth: 0 }}
+      style={{ width: 'auto', maxWidth: '100%', minWidth: 0 }}
     >
       {EQUIPMENT_SYSTEM.qualities.map((q) => (
         <Chip
@@ -593,6 +593,7 @@ interface EquipmentForgeTabProps {
 }
 
 export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
+  const { t } = useI18n()
   const { hash } = useLocation()
   const targetRecipeId = hash.startsWith('#forge-recipe-')
     ? hash.slice('#forge-recipe-'.length)
@@ -604,6 +605,11 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
         r.outputs.some((o) => o.equipmentId === entry.id),
       ),
     [entry.id],
+  )
+
+  const buildingIds = useMemo(
+    () => [...new Set(matchingRecipes.map((r) => r.buildingId))],
+    [matchingRecipes],
   )
 
   useEffect(() => {
@@ -620,20 +626,27 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
 
   return (
     <div className="stack-lg">
-      <div className="row" style={{ gap: 8 }}>
-        <Hammer size={16} className="muted" />
-        <EntityLink kind="homestead" id={matchingRecipes[0].buildingId} />
-      </div>
-      <div className="stack">
-        {matchingRecipes.map((recipe) => (
-          <ForgeRecipeCard
-            key={recipe.id}
-            recipe={recipe}
-            highlightEquipmentId={entry.id}
-            isTargeted={targetRecipeId === String(recipe.id)}
-          />
-        ))}
-      </div>
+      <WikiSection
+        title={t.detail.equipmentForgeTab}
+        actions={
+          <FieldGroup label={t.detail.homesteadCraftStation} layout="inline">
+            {buildingIds.map((buildingId) => (
+              <EntityLink key={buildingId} kind="homestead" id={buildingId} />
+            ))}
+          </FieldGroup>
+        }
+      >
+        <div className="stack">
+          {matchingRecipes.map((recipe) => (
+            <ForgeRecipeCard
+              key={recipe.id}
+              recipe={recipe}
+              highlightEquipmentId={entry.id}
+              isTargeted={targetRecipeId === String(recipe.id)}
+            />
+          ))}
+        </div>
+      </WikiSection>
       <EquipmentForgeMechanicsBlock />
     </div>
   )
@@ -644,6 +657,7 @@ interface HomesteadForgeRecipesTabProps {
 }
 
 export function HomesteadForgeRecipesTab({ buildingId }: HomesteadForgeRecipesTabProps) {
+  const { t } = useI18n()
   const recipes = useMemo(
     () => EQUIPMENT_SYSTEM.forgeRecipes.filter((r) => r.buildingId === buildingId),
     [buildingId],
@@ -653,11 +667,13 @@ export function HomesteadForgeRecipesTab({ buildingId }: HomesteadForgeRecipesTa
 
   return (
     <div className="stack-lg">
-      <div className="stack">
-        {recipes.map((recipe) => (
-          <ForgeRecipeCard key={recipe.id} recipe={recipe} />
-        ))}
-      </div>
+      <WikiSection title={t.detail.homesteadRecipesTab}>
+        <div className="stack">
+          {recipes.map((recipe) => (
+            <ForgeRecipeCard key={recipe.id} recipe={recipe} />
+          ))}
+        </div>
+      </WikiSection>
       <EquipmentForgeMechanicsBlock />
     </div>
   )

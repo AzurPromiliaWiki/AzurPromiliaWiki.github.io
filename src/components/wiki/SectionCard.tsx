@@ -49,12 +49,12 @@ export function SectionCard({
     <div id={id} className={classes}>
       {hasHeader && (
         <div className="wiki-card-header">
-          <div className="row" style={{ gap: 8, minWidth: 0, flex: '1 1 auto' }}>
+          <div className="wiki-card-title-group">
             {leading}
             {title && <h3 className="t-title-sm">{title}</h3>}
             {badges}
           </div>
-          {actions && <div className="row" style={{ gap: 6, flexShrink: 0 }}>{actions}</div>}
+          {actions && <div className="wiki-card-actions">{actions}</div>}
         </div>
       )}
       {children}
