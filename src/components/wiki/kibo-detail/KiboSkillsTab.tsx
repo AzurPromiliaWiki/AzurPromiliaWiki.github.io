@@ -29,7 +29,7 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
           <div className="stack">
             {skills.map((skill) => {
               const desc = skill.description
-                ? stripUnityRichText(resolveLocalizedText(skill.description, locale))
+                ? stripUnityRichText(resolveLocalizedText(skill.description, locale) ?? '')
                 : ''
               const levels = skill.levels ?? []
               const showLevels = levels.some((lv) => lv.values?.length || lv.petLevel !== undefined)
@@ -42,7 +42,7 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
                         <div className="thumb" style={{ width: 40, height: 40, padding: 4, background: '#18181b' }}>
                           <img
                             src={skill.iconUrl}
-                            alt={resolveLocalizedText(skill.name, locale)}
+                            alt={resolveLocalizedText(skill.name, locale) ?? ''}
                             loading="lazy"
                             style={{ objectFit: 'contain' }}
                           />
@@ -121,12 +121,12 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
                       <div
                         key={tag.id}
                         className="md-pill accent"
-                        title={tag.description ? resolveLocalizedText(tag.description, locale) : undefined}
+                        title={resolveLocalizedText(tag.description, locale) ?? undefined}
                       >
                         {tag.iconUrl && (
                           <img
                             src={tag.iconUrl}
-                            alt={resolveLocalizedText(tag.name, locale)}
+                            alt={resolveLocalizedText(tag.name, locale) ?? ''}
                             loading="lazy"
                             style={{ width: 16, height: 16, objectFit: 'contain' }}
                           />
@@ -159,7 +159,7 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
             <div className="stack">
               {duel.skills.map((skill) => {
                 const desc = skill.description
-                  ? stripUnityRichText(resolveLocalizedText(skill.description, locale))
+                  ? stripUnityRichText(resolveLocalizedText(skill.description, locale) ?? '')
                   : ''
                 return (
                   <div key={`duel-${skill.role}-${skill.id}`} className="surface-sub stack-sm">
@@ -168,7 +168,7 @@ export function KiboSkillsTab({ entry }: KiboSectionProps) {
                         <div className="thumb" style={{ width: 36, height: 36, padding: 4, background: '#18181b' }}>
                           <img
                             src={skill.iconUrl}
-                            alt={resolveLocalizedText(skill.name, locale)}
+                            alt={resolveLocalizedText(skill.name, locale) ?? ''}
                             loading="lazy"
                             style={{ objectFit: 'contain' }}
                           />

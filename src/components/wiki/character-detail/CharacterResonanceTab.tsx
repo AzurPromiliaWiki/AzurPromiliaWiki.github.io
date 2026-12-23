@@ -22,7 +22,7 @@ export function CharacterResonanceTab({ entry }: CharacterSectionProps) {
             <h4 style={{ fontSize: 14 }}>{resolveLocalizedText(grade.title, locale)}</h4>
           </div>
           <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>
-            {stripUnityRichText(resolveLocalizedText(grade.description, locale))}
+            {stripUnityRichText(resolveLocalizedText(grade.description, locale) ?? '')}
           </p>
           {grade.statBonuses && grade.statBonuses.length > 0 && <StatBonusPills bonuses={grade.statBonuses} />}
           {grade.quoteBody && (

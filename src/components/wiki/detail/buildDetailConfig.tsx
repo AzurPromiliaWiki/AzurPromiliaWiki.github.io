@@ -304,22 +304,24 @@ export function buildDetailConfig(
       label: t.detail.homesteadBuildingType,
       value: <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />,
     })
-    if (entry.gatheringLocation) {
+    const gatheringLocation = resolveLocalizedText(entry.gatheringLocation, locale)
+    if (gatheringLocation) {
       infoboxRows.push({
         label: t.detail.homesteadGatheringLocation,
         value: (
           <EntityLink
             kind="map"
-            id={resolveLocalizedText(entry.gatheringLocation, locale)}
+            id={gatheringLocation}
             compact
           />
         ),
       })
     }
-    if (entry.gatheringSiteType) {
+    const gatheringSiteType = resolveLocalizedText(entry.gatheringSiteType, locale)
+    if (gatheringSiteType) {
       infoboxRows.push({
         label: t.detail.homesteadGatheringSiteType,
-        value: <TagPill label={resolveLocalizedText(entry.gatheringSiteType, locale)} />,
+        value: <TagPill label={gatheringSiteType} />,
       })
     }
     if (entry.targetBuildingIds?.length) {

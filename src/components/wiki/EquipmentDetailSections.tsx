@@ -222,7 +222,7 @@ export function EquipmentOverviewBlocks({ entry }: EquipmentOverviewBlocksProps)
                       {def.iconUrl && (
                         <img
                           src={def.iconUrl}
-                          alt={skillName}
+                          alt={skillName ?? ''}
                           loading="lazy"
                           style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
                         />
@@ -461,7 +461,7 @@ function ForgeRecipeCard({
           {(recipe.bgUrl ?? recipe.iconUrl) && (
             <img
               src={recipe.bgUrl ?? recipe.iconUrl}
-              alt={recipeName}
+              alt={recipeName ?? ''}
               loading="lazy"
               style={{
                 width: recipe.bgUrl ? 44 : 28,

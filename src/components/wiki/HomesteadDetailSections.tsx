@@ -36,17 +36,16 @@ function formatUnlockCondition(
     return formatMessage(t.detail.homesteadUnlockPlayerLevel, { level: cond.level })
   }
   if (cond.kind === 'technology') {
-    const name = cond.techName ? resolveLocalizedText(cond.techName, locale) : `#${cond.techNodeId ?? ''}`
+    const name = resolveLocalizedText(cond.techName, locale) || `#${cond.techNodeId ?? ''}`
     return formatMessage(t.detail.homesteadUnlockTech, { name })
   }
   if (cond.kind === 'quest') {
-    const name = cond.questName ? resolveLocalizedText(cond.questName, locale) : `#${cond.questId ?? ''}`
+    const name = resolveLocalizedText(cond.questName, locale) || `#${cond.questId ?? ''}`
     return formatMessage(t.detail.homesteadUnlockQuest, { name })
   }
   if (cond.kind === 'dungeonStage') {
-    const name = cond.dungeonName
-      ? resolveLocalizedText(cond.dungeonName, locale)
-      : `#${cond.dungeonStageId ?? ''}`
+    const name =
+      resolveLocalizedText(cond.dungeonName, locale) || `#${cond.dungeonStageId ?? ''}`
     return formatMessage(t.detail.homesteadUnlockDungeonStage, {
       stars: cond.stars ?? 1,
       name,
@@ -733,7 +732,7 @@ export function HomesteadWorkersTab({ entry }: HomesteadWorkersTabProps) {
                       {iconSrc && (
                         <img
                           src={iconSrc}
-                          alt={resolveLocalizedText(talent.name, locale)}
+                          alt={resolveLocalizedText(talent.name, locale) ?? ''}
                           loading="lazy"
                           style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
                         />

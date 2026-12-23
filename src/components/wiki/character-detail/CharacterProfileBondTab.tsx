@@ -127,30 +127,36 @@ export function CharacterProfileBondTab({ entry }: CharacterSectionProps) {
       {stories.length > 0 && (
         <section className="stack-sm">
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.storiesTitle}</h3>
-          {stories.map((story) => (
-            <div key={story.id} className="surface-sub stack-sm">
-              <div className="row">
-                <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(story.title, locale)}</strong>
-                {story.unlockCondition && <TagPill label={resolveLocalizedText(story.unlockCondition, locale)} />}
+          {stories.map((story) => {
+            const unlockText = resolveLocalizedText(story.unlockCondition, locale)
+            return (
+              <div key={story.id} className="surface-sub stack-sm">
+                <div className="row">
+                  <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(story.title, locale)}</strong>
+                  {unlockText && <TagPill label={unlockText} />}
+                </div>
+                <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(story.text, locale)}</p>
               </div>
-              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(story.text, locale)}</p>
-            </div>
-          ))}
+            )
+          })}
         </section>
       )}
 
       {voiceLines.length > 0 && (
         <section className="stack-sm">
           <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.voiceLinesTitle}</h3>
-          {voiceLines.map((voice) => (
-            <div key={voice.id} className="surface-sub stack-sm" style={{ gap: 6 }}>
-              <div className="row">
-                <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(voice.title, locale)}</strong>
-                {voice.unlockCondition && <TagPill label={resolveLocalizedText(voice.unlockCondition, locale)} />}
+          {voiceLines.map((voice) => {
+            const unlockText = resolveLocalizedText(voice.unlockCondition, locale)
+            return (
+              <div key={voice.id} className="surface-sub stack-sm" style={{ gap: 6 }}>
+                <div className="row">
+                  <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(voice.title, locale)}</strong>
+                  {unlockText && <TagPill label={unlockText} />}
+                </div>
+                <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(voice.text, locale)}</p>
               </div>
-              <p className="muted pre-line" style={{ fontSize: 14, lineHeight: '20px' }}>{resolveLocalizedText(voice.text, locale)}</p>
-            </div>
-          ))}
+            )
+          })}
         </section>
       )}
     </div>

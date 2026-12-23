@@ -11,9 +11,7 @@ export function KiboAppearanceTab({ entry }: KiboSectionProps) {
 
   if (entry.variant?.shinyIconUrl) {
     assets.push({
-      label: entry.variant.shinyName
-        ? resolveLocalizedText(entry.variant.shinyName, locale)
-        : t.detail.kiboShinyForm,
+      label: resolveLocalizedText(entry.variant.shinyName, locale) || t.detail.kiboShinyForm,
       url: entry.variant.shinyIconUrl,
     })
   }
@@ -55,7 +53,7 @@ export function KiboAppearanceTab({ entry }: KiboSectionProps) {
                   <div className="thumb" style={{ borderRadius: 10, background: '#111' }}>
                     <img
                       src={skin.splashUrl}
-                      alt={resolveLocalizedText(skin.name, locale)}
+                      alt={resolveLocalizedText(skin.name, locale) ?? ''}
                       loading="lazy"
                       style={{ maxHeight: 220, objectFit: 'contain' }}
                     />
@@ -66,7 +64,7 @@ export function KiboAppearanceTab({ entry }: KiboSectionProps) {
                     {skin.iconUrl && (
                       <img
                         src={skin.iconUrl}
-                        alt={resolveLocalizedText(skin.name, locale)}
+                        alt={resolveLocalizedText(skin.name, locale) ?? ''}
                         loading="lazy"
                         style={{ width: 32, height: 32, objectFit: 'contain' }}
                       />

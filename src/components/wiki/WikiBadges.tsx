@@ -120,11 +120,12 @@ export function RarityPill({ rarity }: RarityPillProps) {
 }
 
 interface TagPillProps {
-  label: string
+  label: string | null | undefined
   tone?: 'neutral' | 'accent'
 }
 
 export function TagPill({ label, tone = 'neutral' }: TagPillProps) {
+  if (!label) return null
   return <span className={`md-pill${tone === 'accent' ? ' accent' : ''}`}>{label}</span>
 }
 
@@ -147,7 +148,7 @@ export function RarityThumb({
 }: RarityThumbProps) {
   const { locale } = useI18n()
   const imgSrc = src ?? entry.iconUrl
-  const alt = resolveLocalizedText(entry.name, locale)
+  const alt = resolveLocalizedText(entry.name, locale) ?? ''
   const isCharacter = entry.module === 'characters'
   const cover = isCharacter || entry.module === 'gacha'
   const rarity = 'rarity' in entry ? entry.rarity : undefined

@@ -33,8 +33,8 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const { locale, t, localePath } = useI18n()
   const navigate = useNavigate()
   const moduleText = t.modules[module]
-  const title = resolveLocalizedText(entry.name, locale)
-  const summary = resolveLocalizedText(entry.summary, locale)
+  const title = resolveLocalizedText(entry.name, locale) ?? ''
+  const summary = resolveLocalizedText(entry.summary, locale) ?? ''
   const seoImage =
     ('coverUrl' in entry && entry.coverUrl ? entry.coverUrl : undefined) ?? entry.iconUrl
   const breadcrumbs = useMemo(

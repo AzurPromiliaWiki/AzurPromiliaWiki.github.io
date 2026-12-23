@@ -42,8 +42,8 @@ export function SearchModalContent({ onClose }: SearchModalContentProps) {
     return allEntries.filter((entry) => {
       if (activeCategory !== 'all' && entry.module !== activeCategory) return false
       if (!trimmed) return true
-      const name = resolveLocalizedText(entry.name, locale).toLowerCase()
-      const summary = resolveLocalizedText(entry.summary, locale).toLowerCase()
+      const name = (resolveLocalizedText(entry.name, locale) ?? '').toLowerCase()
+      const summary = (resolveLocalizedText(entry.summary, locale) ?? '').toLowerCase()
       return name.includes(trimmed) || summary.includes(trimmed)
     })
   }, [activeCategory, allEntries, locale, query])

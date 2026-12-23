@@ -93,7 +93,7 @@ export function KiboHomesteadTab({ entry }: KiboSectionProps) {
                                 {iconSrc && (
                                   <img
                                     src={iconSrc}
-                                    alt={resolveLocalizedText(talent.name, locale)}
+                                    alt={resolveLocalizedText(talent.name, locale) ?? ''}
                                     loading="lazy"
                                     style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
                                   />

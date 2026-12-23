@@ -76,14 +76,14 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
   const hasEggHint =
     eggs.length === 0 &&
     chain.some((m) => {
-      const how = resolveLocalizedText(m.howToGet, locale)
+      const how = resolveLocalizedText(m.howToGet, locale) ?? ''
       return how.includes('奇波蛋') || how.includes('タマゴ') || /egg/i.test(how)
     })
 
   const regionMap = new Map<string, string>()
   for (const m of chain) {
     for (const spot of m.habitats ?? []) {
-      const label = resolveLocalizedText(spot.name, locale).trim()
+      const label = (resolveLocalizedText(spot.name, locale) ?? '').trim()
       if (!label) continue
       const key = `id:${spot.id}`
       if (!regionMap.has(key)) regionMap.set(key, label)
@@ -98,7 +98,7 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
 }
 
 function formatStageLabel(source: StageDropSource, locale: Locale): string {
-  const dungeonName = resolveLocalizedText(source.dungeon.name, locale)
+  const dungeonName = resolveLocalizedText(source.dungeon.name, locale) ?? ''
   const stageName = source.stage.name ? resolveLocalizedText(source.stage.name, locale) : ''
   const code = source.stage.code ?? ''
 
@@ -382,7 +382,7 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                   >
                     <div className="thumb" style={{ width: 44, height: 44, padding: 4, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                       {kibo.iconUrl ? (
-                        <img src={kibo.iconUrl} alt={kiboName} loading="lazy" style={{ objectFit: 'contain' }} />
+                        <img src={kibo.iconUrl} alt={kiboName ?? ''} loading="lazy" style={{ objectFit: 'contain' }} />
                       ) : (
                         <ModuleIcon module="kibo" size={20} />
                       )}
