@@ -1,11 +1,15 @@
 import { BookOpen, Sparkles } from 'lucide-react'
-import { Chip, Chips, Divider } from 'material/react'
+import { Chip, Chips } from 'material/react'
 import { Fragment, useState } from 'react'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { SoulessenceEntry } from '@/types/wiki'
+import { DataTable } from './DataTable'
 import { formatStatValue } from './detailTextUtils'
+import { SectionCard } from './SectionCard'
+import { InlineEmpty } from './StatePanel'
 import { StatIcon, TagPill } from './WikiBadges'
+import { WikiSection } from './WikiSection'
 
 interface SoulessenceSectionProps {
   entry: SoulessenceEntry
@@ -32,102 +36,97 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
   const activeRank = ranks[selectedIdx] ?? ranks[0]
 
   if (!skill) {
-    return <p className="muted">{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
-  const descTemplate = skill ? resolveLocalizedText(skill.description, locale) : ''
+  const descTemplate = resolveLocalizedText(skill.description, locale) ?? ''
   const paramCount = activeRank?.params.length ?? 0
 
   return (
     <div className="stack-lg">
-      {skill && (
-        <section className="stack">
-          <div className="surface-sub stack">
-            <div className="row-between">
-              <div className="row-nowrap" style={{ minWidth: 0 }}>
-                {skill.iconUrl ? (
-                  <div className="thumb" style={{ width: 44, height: 44, padding: 6 }}>
-                    <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale) ?? ''} loading="lazy" style={{ objectFit: 'contain' }} />
-                  </div>
-                ) : (
-                  <span className="icon-box">
-                    <Sparkles size={20} />
-                  </span>
-                )}
-                <div className="stack-sm" style={{ gap: 4, minWidth: 0 }}>
-                  <h3 style={{ fontSize: 16 }}>{resolveLocalizedText(skill.name, locale)}</h3>
-                  <div>
-                    <TagPill
-                      label={entry.profession ? t.professions[entry.profession] : t.detail.soulessenceProfessionAll}
-                      tone={entry.profession ? 'accent' : 'neutral'}
-                    />
-                  </div>
-                </div>
-              </div>
+      <SectionCard
+        title={resolveLocalizedText(skill.name, locale) ?? undefined}
+        leading={
+          skill.iconUrl ? (
+            <div className="thumb" style={{ width: 44, height: 44, padding: 6 }}>
+              <img
+                src={skill.iconUrl}
+                alt={resolveLocalizedText(skill.name, locale) ?? ''}
+                loading="lazy"
+                style={{ objectFit: 'contain' }}
+              />
+            </div>
+          ) : (
+            <span className="icon-box">
+              <Sparkles size={20} />
+            </span>
+          )
+        }
+        badges={
+          <TagPill
+            label={entry.profession ? t.professions[entry.profession] : t.detail.soulessenceProfessionAll}
+            tone={entry.profession ? 'accent' : 'neutral'}
+          />
+        }
+        actions={
+          ranks.length > 1 ? (
+            <Chips
+              selection="single"
+              selectionRequired
+              aria-label={t.detail.soulessenceAllRanks}
+              value={String(selectedIdx)}
+              onChange={(e) => {
+                if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
+              }}
+              style={{ maxWidth: '100%' }}
+            >
+              {ranks.map((rk, idx) => (
+                <Chip
+                  key={rk.grade}
+                  value={String(idx)}
+                  label={formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
+                />
+              ))}
+            </Chips>
+          ) : undefined
+        }
+      >
+        {descTemplate && (
+          <p className="t-body-md pre-line">
+            {renderInterpolatedDescription(descTemplate, activeRank?.params ?? [])}
+          </p>
+        )}
+      </SectionCard>
 
-              {ranks.length > 1 && (
-                <Chips
-                  selection="single"
-                  selectionRequired
-                  aria-label={t.detail.soulessenceAllRanks}
-                  value={String(selectedIdx)}
-                  onChange={(e) => {
-                    if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
-                  }}
-                  style={{ maxWidth: '100%' }}
-                >
-                  {ranks.map((rk, idx) => (
-                    <Chip
+      {ranks.length > 1 && paramCount > 0 && (
+        <WikiSection title={t.detail.soulessenceAllRanks}>
+          <DataTable>
+            <thead>
+              <tr>
+                {ranks.map((rk) => (
+                  <th key={rk.grade}>
+                    {formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {Array.from({ length: paramCount }, (_, pIdx) => (
+                <tr key={pIdx}>
+                  {ranks.map((rk, rIdx) => (
+                    <td
                       key={rk.grade}
-                      value={String(idx)}
-                      label={formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
-                    />
+                      className={`mono num${rIdx === selectedIdx ? ' primary-text' : ''}`}
+                      style={{ fontWeight: rIdx === selectedIdx ? 600 : 400 }}
+                    >
+                      {rk.params[pIdx] ?? '-'}
+                    </td>
                   ))}
-                </Chips>
-              )}
-            </div>
-
-            {descTemplate && (
-              <p className="pre-line" style={{ fontSize: 14, lineHeight: 1.7 }}>
-                {renderInterpolatedDescription(descTemplate, activeRank?.params ?? [])}
-              </p>
-            )}
-          </div>
-
-          {ranks.length > 1 && paramCount > 0 && (
-            <div className="stack-sm">
-              <div className="nav-group-label" style={{ padding: 0 }}>{t.detail.soulessenceAllRanks}</div>
-              <div className="table-wrap">
-                <table className="md-table">
-                  <thead>
-                    <tr>
-                      {ranks.map((rk) => (
-                        <th key={rk.grade}>
-                          {formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {Array.from({ length: paramCount }, (_, pIdx) => (
-                      <tr key={pIdx}>
-                        {ranks.map((rk, rIdx) => (
-                          <td
-                            key={rk.grade}
-                            className={`mono${rIdx === selectedIdx ? ' primary-text' : ''}`}
-                            style={{ fontWeight: rIdx === selectedIdx ? 700 : 400 }}
-                          >
-                            {rk.params[pIdx] ?? '-'}
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          )}
-        </section>
+                </tr>
+              ))}
+            </tbody>
+          </DataTable>
+        </WikiSection>
       )}
     </div>
   )
@@ -140,7 +139,7 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
   const [selectedIdx, setSelectedIdx] = useState(Math.max(0, stats.length - 1))
 
   if (stats.length === 0 && ascensions.length === 0) {
-    return <p className="muted">{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   const activePoint = stats[selectedIdx] ?? stats[0]
@@ -149,9 +148,9 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
   return (
     <div className="stack-lg">
       {stats.length > 0 && activePoint && (
-        <section className="stack">
-          <div className="row-between">
-            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.soulessenceStatLevel}</h3>
+        <WikiSection
+          title={t.detail.soulessenceStatLevel}
+          actions={
             <Chips
               selection="single"
               selectionRequired
@@ -166,121 +165,119 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
                 <Chip key={pt.level} value={String(idx)} label={`Lv.${pt.level}`} />
               ))}
             </Chips>
-          </div>
-
+          }
+        >
           <div className="grid-4">
             {activePoint.bonuses.map((bonus) => (
-              <div key={bonus.attrId} className="surface-sub">
-                <div className="row muted" style={{ fontSize: 12, gap: 6 }}>
+              <SectionCard key={bonus.attrId}>
+                <div className="row muted t-label-md" style={{ gap: 6 }}>
                   <StatIcon attrId={bonus.attrId} size={14} />
-                  <span>{resolveLocalizedText(bonus.name, locale)}{bonus.isRatio ? ' %' : ''}</span>
+                  <span>
+                    {resolveLocalizedText(bonus.name, locale)}
+                    {bonus.isRatio ? ' %' : ''}
+                  </span>
                 </div>
-                <div className="mono" style={{ fontSize: 22, lineHeight: '28px', fontWeight: 500, marginTop: 4 }}>
+                <div className="mono num t-title-lg" style={{ fontWeight: 500 }}>
                   {formatStatValue(bonus)}
                 </div>
-              </div>
+              </SectionCard>
             ))}
           </div>
 
-          <div className="table-wrap">
-            <table className="md-table">
-              <thead>
-                <tr>
-                  <th>{t.detail.level}</th>
-                  {attrColumns.map((col) => (
-                    <th key={col.attrId}>
-                      <span className="row-nowrap" style={{ gap: 5 }}>
-                        <StatIcon attrId={col.attrId} size={13} />
-                        <span>{resolveLocalizedText(col.name, locale)}{col.isRatio ? ' (%)' : ''}</span>
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.detail.level}</th>
+                {attrColumns.map((col) => (
+                  <th key={col.attrId}>
+                    <span className="row-nowrap" style={{ gap: 5 }}>
+                      <StatIcon attrId={col.attrId} size={13} />
+                      <span>
+                        {resolveLocalizedText(col.name, locale)}
+                        {col.isRatio ? ' (%)' : ''}
                       </span>
-                    </th>
+                    </span>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {stats.map((pt, idx) => (
+                <tr key={pt.level} className={idx === selectedIdx ? 'selected' : undefined}>
+                  <td className="mono num" style={{ fontWeight: 600 }}>
+                    Lv.{pt.level}
+                  </td>
+                  {pt.bonuses.map((bonus) => (
+                    <td key={bonus.attrId} className="mono num">
+                      {formatStatValue(bonus)}
+                    </td>
                   ))}
                 </tr>
-              </thead>
-              <tbody>
-                {stats.map((pt, idx) => (
-                  <tr key={pt.level} className={idx === selectedIdx ? 'selected' : undefined}>
-                    <td className="mono" style={{ fontWeight: 600 }}>Lv.{pt.level}</td>
-                    {pt.bonuses.map((bonus) => (
-                      <td key={bonus.attrId} className="mono">
-                        {formatStatValue(bonus)}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
+              ))}
+            </tbody>
+          </DataTable>
+        </WikiSection>
       )}
 
       {ascensions.length > 0 && (
-        <>
-          <Divider />
-          <section className="stack-sm">
-            <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.ascensionTitle}</h3>
-            <div className="table-wrap">
-              <table className="md-table">
-                <thead>
-                  <tr>
-                    <th>{t.detail.ascensionTitle}</th>
-                    <th>{t.detail.levelCap}</th>
-                    <th>{t.detail.cost}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {ascensions.map((asc) => (
-                    <tr key={asc.rank}>
-                      <td style={{ fontWeight: 600 }}>
-                        {formatMessage(t.detail.ascensionRank, { rank: asc.rank })}
-                      </td>
-                      <td className="mono">Lv.{asc.levelLimit}</td>
-                      <td className="mono">{asc.coinCost ? asc.coinCost.toLocaleString() : '—'}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        </>
+        <WikiSection title={t.detail.ascensionTitle}>
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.detail.ascensionTitle}</th>
+                <th>{t.detail.levelCap}</th>
+                <th>{t.detail.cost}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ascensions.map((asc) => (
+                <tr key={asc.rank}>
+                  <td style={{ fontWeight: 500 }}>
+                    {formatMessage(t.detail.ascensionRank, { rank: asc.rank })}
+                  </td>
+                  <td className="mono num">Lv.{asc.levelLimit}</td>
+                  <td className="mono num">{asc.coinCost ? asc.coinCost.toLocaleString() : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </DataTable>
+        </WikiSection>
       )}
     </div>
   )
 }
 
 export function SoulessenceReadingTab({ entry }: SoulessenceSectionProps) {
-  const { locale, t } = useI18n()
+  const { locale } = useI18n()
   const summary = resolveLocalizedText(entry.summary, locale)
   const reading = entry.reading
 
   if (!summary && !reading) {
-    return <p className="muted">{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   return (
-    <div className="stack">
+    <div className="stack-lg">
       {summary && (
-        <div className="surface-sub">
-          <p className="pre-line" style={{ fontSize: 16, lineHeight: '24px', letterSpacing: '0.5px' }}>{summary}</p>
-        </div>
+        <SectionCard tone="subtle">
+          <p className="t-body-lg pre-line">{summary}</p>
+        </SectionCard>
       )}
 
       {reading && (
-        <article className="surface-sub stack-sm">
+        <article className="wiki-card">
           <div className="row primary-text">
             <BookOpen size={18} />
-            <h3 style={{ fontSize: 16, color: 'var(--mtrl-sys-color-on-surface)' }}>
+            <h2 className="t-title-md" style={{ color: 'var(--mtrl-sys-color-on-surface)' }}>
               {reading.title
                 ? resolveLocalizedText(reading.title, locale)
                 : resolveLocalizedText(entry.name, locale)}
-            </h3>
+            </h2>
           </div>
           {reading.intro && (
             <blockquote className="quote-block">{resolveLocalizedText(reading.intro, locale)}</blockquote>
           )}
-          <div className="pre-line" style={{ fontSize: 16, lineHeight: '24px', letterSpacing: '0.5px', marginTop: 6 }}>
-            {resolveLocalizedText(reading.text, locale)}
-          </div>
+          <div className="t-body-lg pre-line">{resolveLocalizedText(reading.text, locale)}</div>
         </article>
       )}
     </div>

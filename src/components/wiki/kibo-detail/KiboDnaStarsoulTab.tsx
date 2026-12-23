@@ -1,12 +1,14 @@
-import { Divider } from 'material/react'
-import { useI18n } from '@/contexts/I18nContext'
-import { formatMessage, resolveLocalizedText } from '@/i18n'
-import type { KiboDnaEntry, KiboStarsoulNode } from '@/types/wiki'
+import { DataTable } from '@/components/wiki/DataTable'
 import { formatStatValue, stripUnityRichText } from '@/components/wiki/detailTextUtils'
 import { EntityLink } from '@/components/wiki/EntityLink'
+import { SectionCard } from '@/components/wiki/SectionCard'
+import { InlineEmpty } from '@/components/wiki/StatePanel'
 import { ElementBadge, ItemStackList, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
-import { getRarityClass } from '@/components/wiki/rarity'
+import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
+import { useI18n } from '@/contexts/I18nContext'
 import { ITEM_BY_ID } from '@/data/indexes'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
+import type { KiboDnaEntry, KiboStarsoulNode } from '@/types/wiki'
 import type { KiboSectionProps } from './shared'
 
 interface DnaGroupSectionProps {
@@ -20,73 +22,73 @@ function DnaGroupSection({ title, items, dnaNameById }: DnaGroupSectionProps) {
   if (items.length === 0) return null
 
   return (
-    <section className="stack-sm">
-      <div className="row-between">
-        <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{title}</h3>
-        <span className="muted mono" style={{ fontSize: 12 }}>
+    <WikiSection
+      title={title}
+      meta={
+        <span className="muted mono num t-label-md">
           {formatMessage(t.detail.dnaCount, { count: items.length })}
         </span>
-      </div>
-      <div className="grid-2" style={{ gap: 10 }}>
+      }
+    >
+      <div className="grid-2">
         {items.map((dna) => {
           const fruitItem = dna.fruitItemId ? ITEM_BY_ID.get(dna.fruitItemId) : undefined
           const evoTarget = dna.evoDnaId ? dnaNameById.get(dna.evoDnaId) : undefined
           const desc = dna.description
             ? stripUnityRichText(resolveLocalizedText(dna.description, locale) ?? '')
             : ''
-          const rarityClass = getRarityClass(dna.rarity)
           return (
-            <div
+            <SectionCard
               key={dna.id}
-              className={`surface-sub stack-sm${rarityClass ? ` ${rarityClass}` : ''}`}
-              style={{ gap: 6 }}
-            >
-              <div className="row-between" style={{ gap: 6 }}>
-                <div className="row" style={{ gap: 6, minWidth: 0 }}>
-                  {dna.typeIconUrl && (
-                    <img
-                      src={dna.typeIconUrl}
-                      alt={resolveLocalizedText(dna.typeName, locale) ?? ''}
-                      loading="lazy"
-                      style={{ width: 20, height: 20, objectFit: 'contain', flexShrink: 0 }}
-                    />
-                  )}
-                  <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{resolveLocalizedText(dna.name, locale)}</strong>
-                  {dna.element && <ElementBadge element={dna.element} />}
-                </div>
-                <div className="row" style={{ gap: 4, flexShrink: 0 }}>
+              title={resolveLocalizedText(dna.name, locale) ?? undefined}
+              rarity={dna.rarity}
+              leading={
+                dna.typeIconUrl ? (
+                  <img
+                    src={dna.typeIconUrl}
+                    alt={resolveLocalizedText(dna.typeName, locale) ?? ''}
+                    loading="lazy"
+                    style={{ width: 20, height: 20, objectFit: 'contain', flexShrink: 0 }}
+                  />
+                ) : undefined
+              }
+              badges={dna.element ? <ElementBadge element={dna.element} /> : undefined}
+              actions={
+                <>
                   {dna.isRarity && <TagPill label={t.detail.kiboDnaRarityTag} tone="accent" />}
                   {dna.gradeScore !== undefined && (
-                    <span className="md-pill mono" style={{ fontSize: 11 }}>
+                    <span className="md-pill mono num t-label-sm">
                       {t.detail.kiboGradeScore} {dna.gradeScore}
                     </span>
                   )}
-                </div>
-              </div>
+                </>
+              }
+            >
               <div className="row" style={{ gap: 6 }}>
                 {dna.typeName && <TagPill label={resolveLocalizedText(dna.typeName, locale)} />}
                 {dna.talentDnaType !== undefined && (
-                  <span className="muted mono" style={{ fontSize: 11 }}>#{dna.talentDnaType}</span>
+                  <span className="muted mono num t-label-sm">#{dna.talentDnaType}</span>
                 )}
                 {dna.evoDnaId !== undefined && (
-                  <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
+                  <span className="muted t-body-sm">
                     {t.detail.kiboDnaEvolvesTo}:{' '}
-                    <strong>{evoTarget ? resolveLocalizedText(evoTarget.name, locale) : `#${dna.evoDnaId}`}</strong>
+                    <strong>
+                      {evoTarget ? resolveLocalizedText(evoTarget.name, locale) : `#${dna.evoDnaId}`}
+                    </strong>
                   </span>
                 )}
               </div>
-              {desc && <p className="muted pre-line" style={{ fontSize: 12, lineHeight: 1.55 }}>{desc}</p>}
+              {desc && <p className="muted t-body-sm pre-line">{desc}</p>}
               {fruitItem && dna.fruitItemId && (
-                <div className="row" style={{ gap: 6 }}>
-                  <span className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.kiboDnaFruit}:</span>
+                <FieldGroup label={t.detail.kiboDnaFruit} layout="inline">
                   <EntityLink kind="item" id={dna.fruitItemId} />
-                </div>
+                </FieldGroup>
               )}
-            </div>
+            </SectionCard>
           )
         })}
       </div>
-    </section>
+    </WikiSection>
   )
 }
 
@@ -103,7 +105,7 @@ export function KiboDnaStarsoulTab({ entry }: KiboSectionProps) {
   const hasDna = innate.length > 0 || special.length > 0 || recommended.length > 0
   const hasStarsoul = starsoulNodes.length > 0 || Boolean(starsoulItem)
 
-  if (!hasDna && !hasStarsoul) return <p className="muted">{t.detail.noExtraData}</p>
+  if (!hasDna && !hasStarsoul) return <InlineEmpty />
 
   const groups = new Map<number, KiboStarsoulNode[]>()
   for (const node of starsoulNodes) {
@@ -114,103 +116,126 @@ export function KiboDnaStarsoulTab({ entry }: KiboSectionProps) {
 
   return (
     <div className="stack-lg">
-      {innate.length > 0 && <DnaGroupSection title={t.detail.innateDna} items={innate} dnaNameById={dnaNameById} />}
-      {special.length > 0 && <DnaGroupSection title={t.detail.specialDna} items={special} dnaNameById={dnaNameById} />}
-      {recommended.length > 0 && <DnaGroupSection title={t.detail.recommendedDna} items={recommended} dnaNameById={dnaNameById} />}
+      {innate.length > 0 && (
+        <DnaGroupSection title={t.detail.innateDna} items={innate} dnaNameById={dnaNameById} />
+      )}
+      {special.length > 0 && (
+        <DnaGroupSection title={t.detail.specialDna} items={special} dnaNameById={dnaNameById} />
+      )}
+      {recommended.length > 0 && (
+        <DnaGroupSection
+          title={t.detail.recommendedDna}
+          items={recommended}
+          dnaNameById={dnaNameById}
+        />
+      )}
 
       {hasStarsoul && (
-        <section className="stack">
-          {hasDna && <Divider />}
-          <div className="row-between">
-            <div className="row" style={{ gap: 8 }}>
-              <h2 style={{ fontSize: 16 }}>{t.detail.kiboStarsoulTree}</h2>
-              {entry.starsoulId !== undefined && (
-                <TagPill label={`${t.detail.starsoul}: #${entry.starsoulId}`} />
-              )}
-            </div>
-            {starsoulItem && entry.starsoulItemId && (
-              <div className="row" style={{ gap: 6 }}>
-                <span className="muted" style={{ fontSize: 12 }}>{t.detail.starsoulItem}:</span>
+        <WikiSection
+          title={t.detail.kiboStarsoulTree}
+          level={hasDna ? 'major' : 'section'}
+          meta={
+            entry.starsoulId !== undefined ? (
+              <TagPill label={`${t.detail.starsoul}: #${entry.starsoulId}`} />
+            ) : undefined
+          }
+          actions={
+            starsoulItem && entry.starsoulItemId ? (
+              <FieldGroup label={t.detail.starsoulItem} layout="inline">
                 <EntityLink kind="item" id={entry.starsoulItemId} />
-              </div>
-            )}
-          </div>
-
-          <div className="stack">
+              </FieldGroup>
+            ) : undefined
+          }
+        >
+          <div className="stack-lg">
             {[...groups.entries()].map(([groupId, nodes]) => {
               const unlockLv = nodes[0]?.unlockLevel ?? 0
               return (
                 <div key={groupId} className="stack-sm">
                   <div className="row" style={{ gap: 8 }}>
-                    <strong style={{ fontSize: 14, lineHeight: '20px' }}>{formatMessage(t.detail.kiboStarsoulStage, { group: groupId })}</strong>
+                    <h3 className="t-title-sm">
+                      {formatMessage(t.detail.kiboStarsoulStage, { group: groupId })}
+                    </h3>
                     {unlockLv > 0 && (
-                      <TagPill label={formatMessage(t.detail.kiboStarsoulUnlock, { level: unlockLv })} />
+                      <TagPill
+                        label={formatMessage(t.detail.kiboStarsoulUnlock, { level: unlockLv })}
+                      />
                     )}
                   </div>
-                  <div className="table-wrap">
-                    <table className="md-table">
-                        <thead>
-                          <tr>
-                            <th>#</th>
-                            <th>{t.detail.kiboGrowthStats}</th>
-                            <th>{t.detail.cost}</th>
-                            <th>{t.detail.kiboStarsoulRefund}</th>
+                  <DataTable>
+                    <thead>
+                      <tr>
+                        <th>#</th>
+                        <th>{t.detail.kiboGrowthStats}</th>
+                        <th>{t.detail.cost}</th>
+                        <th>{t.detail.kiboStarsoulRefund}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {nodes.map((node) => {
+                        const costItems = [
+                          ...(node.costs ?? []),
+                          ...(node.echoCost && entry.starsoulItemId
+                            ? [{ itemId: entry.starsoulItemId, amount: node.echoCost }]
+                            : []),
+                        ]
+                        const refundItems = [
+                          ...(node.returnItems ?? []),
+                          ...(node.returnEcho && entry.starsoulItemId
+                            ? [{ itemId: entry.starsoulItemId, amount: node.returnEcho }]
+                            : []),
+                        ]
+                        return (
+                          <tr key={node.id}>
+                            <td className="mono num" style={{ whiteSpace: 'nowrap', fontWeight: 600 }}>
+                              {formatMessage(t.detail.kiboStarsoulNode, { node: node.node })}
+                            </td>
+                            <td>
+                              <div className="row" style={{ gap: 4 }}>
+                                {node.statBonuses?.map((b) => (
+                                  <span key={`${node.id}-${b.attrId}`} className="md-pill accent">
+                                    <StatIcon attrId={b.attrId} size={12} />
+                                    <span>{resolveLocalizedText(b.name, locale)}</span>
+                                    <span className="mono num">+{formatStatValue(b)}</span>
+                                  </span>
+                                ))}
+                                {node.skillGain !== undefined && node.skillGain > 0 && (
+                                  <TagPill
+                                    label={formatMessage(t.detail.kiboStarsoulSkillGain, {
+                                      count: node.skillGain,
+                                    })}
+                                    tone="accent"
+                                  />
+                                )}
+                                {!node.statBonuses?.length && !node.skillGain && (
+                                  <span className="muted">—</span>
+                                )}
+                              </div>
+                            </td>
+                            <td>
+                              {costItems.length > 0 ? (
+                                <ItemStackList items={costItems} />
+                              ) : (
+                                <span className="muted">—</span>
+                              )}
+                            </td>
+                            <td>
+                              {refundItems.length > 0 ? (
+                                <ItemStackList items={refundItems} />
+                              ) : (
+                                <span className="muted">—</span>
+                              )}
+                            </td>
                           </tr>
-                        </thead>
-                        <tbody>
-                          {nodes.map((node) => {
-                            const costItems = [
-                              ...(node.costs ?? []),
-                              ...(node.echoCost && entry.starsoulItemId
-                                ? [{ itemId: entry.starsoulItemId, amount: node.echoCost }]
-                                : []),
-                            ]
-                            const refundItems = [
-                              ...(node.returnItems ?? []),
-                              ...(node.returnEcho && entry.starsoulItemId
-                                ? [{ itemId: entry.starsoulItemId, amount: node.returnEcho }]
-                                : []),
-                            ]
-                            return (
-                              <tr key={node.id}>
-                                <td className="mono" style={{ whiteSpace: 'nowrap', fontWeight: 600 }}>
-                                  {formatMessage(t.detail.kiboStarsoulNode, { node: node.node })}
-                                </td>
-                                <td>
-                                  <div className="row" style={{ gap: 4 }}>
-                                    {node.statBonuses?.map((b) => (
-                                      <span key={`${node.id}-${b.attrId}`} className="md-pill accent">
-                                        <StatIcon attrId={b.attrId} size={12} />
-                                        <span>{resolveLocalizedText(b.name, locale)}</span>
-                                        <span className="mono">+{formatStatValue(b)}</span>
-                                      </span>
-                                    ))}
-                                    {node.skillGain !== undefined && node.skillGain > 0 && (
-                                      <TagPill
-                                        label={formatMessage(t.detail.kiboStarsoulSkillGain, { count: node.skillGain })}
-                                        tone="accent"
-                                      />
-                                    )}
-                                    {!node.statBonuses?.length && !node.skillGain && <span className="muted">—</span>}
-                                  </div>
-                                </td>
-                                <td>
-                                  {costItems.length > 0 ? <ItemStackList items={costItems} /> : <span className="muted">—</span>}
-                                </td>
-                                <td>
-                                  {refundItems.length > 0 ? <ItemStackList items={refundItems} /> : <span className="muted">—</span>}
-                                </td>
-                              </tr>
-                            )
-                          })}
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
+                        )
+                      })}
+                    </tbody>
+                  </DataTable>
+                </div>
               )
             })}
           </div>
-        </section>
+        </WikiSection>
       )}
     </div>
   )

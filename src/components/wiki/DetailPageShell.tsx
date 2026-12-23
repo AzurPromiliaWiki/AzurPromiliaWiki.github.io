@@ -1,20 +1,25 @@
-import { ArrowLeft, ChevronRight, Layers } from 'lucide-react'
-import { Button, ButtonGroup, ButtonGroupItem, Divider, Tab, Tabs } from 'material/react'
+import { ArrowLeft, Layers } from 'lucide-react'
+import { Button, ButtonGroup, ButtonGroupItem, Tab, Tabs } from 'material/react'
 import { useMemo, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { getDungeonSubPageForCategory } from '@/data/dungeonSections'
 import { getHomesteadSubPageForEntry } from '@/data/homesteadSections'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
+import type { BreadcrumbItem } from './Breadcrumbs'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
 import { DropSourcesBlock, GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
+import { DetailHeader } from './DetailHeader'
 import { EquipmentOverviewBlocks } from './EquipmentDetailSections'
 import { GachaOverviewTab } from './GachaDetailSections'
 import { HomesteadOverviewBlocks } from './HomesteadDetailSections'
+import { KeyValueGrid } from './KeyValueGrid'
 import { ModuleIcon } from './ModuleIcon'
+import { StatePanel } from './StatePanel'
 import { ElementBadge, RarityThumb } from './WikiBadges'
+import { WikiSection } from './WikiSection'
 
 interface DetailPageShellProps {
   module: WikiModuleKey
@@ -37,7 +42,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const summary = resolveLocalizedText(entry.summary, locale) ?? ''
   const seoImage =
     ('coverUrl' in entry && entry.coverUrl ? entry.coverUrl : undefined) ?? entry.iconUrl
-  const breadcrumbs = useMemo(
+  const seoBreadcrumbs = useMemo(
     () => [
       { name: t.site.name, path: '' },
       { name: moduleText.title, path: module },
@@ -51,7 +56,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
     description: summary || moduleText.description,
     path: `${module}/${entry.slug}`,
     image: seoImage,
-    breadcrumbs,
+    breadcrumbs: seoBreadcrumbs,
   })
 
   const { infoboxRows, tabs } = useMemo(
@@ -79,8 +84,8 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const overviewContent = (
     <div className="stack-lg">
       {(isSoulessence || isGacha) && entry.coverUrl && (
-        <div className="thumb" style={{ borderRadius: 14, background: '#111' }}>
-          <img src={entry.coverUrl} alt={title} style={{ maxHeight: 420, objectFit: 'cover', objectPosition: 'top' }} />
+        <div className="wiki-card-cover">
+          <img src={entry.coverUrl} alt={title} />
         </div>
       )}
 
@@ -127,19 +132,11 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
         )}
 
         <div className="stack" style={{ minWidth: 260, flex: 1 }}>
-          {summary && <p className="muted pre-line" style={{ fontSize: 14, lineHeight: 1.7 }}>{summary}</p>}
+          {summary && <p className="muted t-body-md pre-line">{summary}</p>}
           {infoboxRows.length > 0 && (
-            <div>
-              <div className="nav-group-label" style={{ padding: 0, marginBottom: 4 }}>{t.detail.infoboxTitle}</div>
-              <dl className="grid-2" style={{ margin: 0, columnGap: 28, rowGap: 0 }}>
-                {infoboxRows.map((row) => (
-                  <div key={row.label} className="infobox-row">
-                    <dt className="muted" style={{ flexShrink: 0 }}>{row.label}</dt>
-                    <dd style={{ margin: 0, textAlign: 'right', fontWeight: 500 }}>{row.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
+            <WikiSection title={t.detail.infoboxTitle}>
+              <KeyValueGrid items={infoboxRows} columns={2} variant="rows" />
+            </WikiSection>
           )}
         </div>
       </div>
@@ -148,25 +145,17 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
 
       {entry.module === 'equipment' && <EquipmentOverviewBlocks entry={entry} />}
 
-      {entry.module === 'equipment' && <DropSourcesBlock refId={entry.id} obtainWay={entry.obtainWay} />}
+      {entry.module === 'equipment' && (
+        <DropSourcesBlock refId={entry.id} obtainWay={entry.obtainWay} />
+      )}
 
       {(entry.module === 'soulessences' || entry.module === 'kibo' || entry.module === 'equipment') && (
         <RecommendedCharactersSection entry={entry} />
       )}
 
-      {entry.module === 'gacha' && (
-        <>
-          <Divider />
-          <GachaOverviewTab entry={entry} />
-        </>
-      )}
+      {entry.module === 'gacha' && <GachaOverviewTab entry={entry} />}
 
-      {entry.module === 'homestead' && (
-        <>
-          <Divider />
-          <HomesteadOverviewBlocks entry={entry} />
-        </>
-      )}
+      {entry.module === 'homestead' && <HomesteadOverviewBlocks entry={entry} />}
     </div>
   )
 
@@ -176,71 +165,74 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   ]
   const currentTab = (tab ? allTabs.find((item) => item.key === tab) : undefined) ?? allTabs[0]
 
-  const dungeonSubPage = entry.module === 'dungeons' ? getDungeonSubPageForCategory(entry.category) : undefined
-  const homesteadSubPage = entry.module === 'homestead' ? getHomesteadSubPageForEntry(entry) : undefined
+  const dungeonSubPage =
+    entry.module === 'dungeons' ? getDungeonSubPageForCategory(entry.category) : undefined
+  const homesteadSubPage =
+    entry.module === 'homestead' ? getHomesteadSubPageForEntry(entry) : undefined
+
+  const headerBreadcrumbs: BreadcrumbItem[] = [
+    { label: t.nav.home, to: localePath() },
+    { label: moduleText.title, to: localePath(module) },
+    ...(dungeonSubPage
+      ? [
+          {
+            label: t.dungeonSubPages[dungeonSubPage.key].title,
+            to: localePath(`dungeons/${dungeonSubPage.path}`),
+          },
+        ]
+      : []),
+    ...(homesteadSubPage
+      ? [
+          {
+            label: t.homesteadSubPages[homesteadSubPage.key].title,
+            to: localePath(`homestead/${homesteadSubPage.path}`),
+          },
+        ]
+      : []),
+    { label: title },
+  ]
 
   return (
     <div className="stack-lg">
-      <nav aria-label="Breadcrumb" className="breadcrumbs">
-        <Link to={localePath()}>{t.nav.home}</Link>
-        <ChevronRight size={14} />
-        <Link to={localePath(module)}>{moduleText.title}</Link>
-        {dungeonSubPage && (
-          <>
-            <ChevronRight size={14} />
-            <Link to={localePath(`dungeons/${dungeonSubPage.path}`)}>
-              {t.dungeonSubPages[dungeonSubPage.key].title}
-            </Link>
-          </>
-        )}
-        {homesteadSubPage && (
-          <>
-            <ChevronRight size={14} />
-            <Link to={localePath(`homestead/${homesteadSubPage.path}`)}>
-              {t.homesteadSubPages[homesteadSubPage.key].title}
-            </Link>
-          </>
-        )}
-        <ChevronRight size={14} />
-        <span>{title}</span>
-      </nav>
-
-      <div>
-        <div className="row-nowrap" style={{ paddingBottom: 16, alignItems: 'flex-start', gap: 16 }}>
-          {entry.iconUrl ? (
+      <DetailHeader
+        breadcrumbs={headerBreadcrumbs}
+        leading={
+          entry.iconUrl ? (
             <RarityThumb entry={entry} size={64} />
           ) : (
             <span className="icon-box" style={{ width: 48, height: 48 }}>
               <ModuleIcon module={module} size={24} />
             </span>
-          )}
-          <div style={{ minWidth: 0, flex: 1 }}>
-            <div className="row" style={{ gap: 8 }}>
-              <span className="primary-text" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500, letterSpacing: '0.5px' }}>{moduleText.category}</span>
-              {'elements' in entry && entry.elements?.map((el) => <ElementBadge key={el} element={el} />)}
-            </div>
-            <h1 style={{ fontSize: 28, lineHeight: '36px', fontWeight: 400, marginTop: 4 }}>{title}</h1>
-          </div>
-        </div>
-
-        <Divider />
-
-        <Tabs
-          scrollable
-          aria-label="Entry sections"
-          value={currentTab.key}
-          onChange={(e) => {
-            const key = e.detail.value
-            if (!key) return
-            navigate(key === 'overview' ? localePath(`${module}/${entry.slug}`) : localePath(`${module}/${entry.slug}/${key}`))
-          }}
-        >
-          {allTabs.map((tabItem) => (
-            <Tab key={tabItem.key} value={tabItem.key} label={tabItem.label} />
-          ))}
-        </Tabs>
-        <Divider />
-      </div>
+          )
+        }
+        eyebrow={moduleText.category}
+        badges={
+          'elements' in entry && entry.elements
+            ? entry.elements.map((el) => <ElementBadge key={el} element={el} />)
+            : undefined
+        }
+        title={title}
+        tabs={
+          <Tabs
+            scrollable
+            aria-label="Entry sections"
+            value={currentTab.key}
+            onChange={(e) => {
+              const key = e.detail.value
+              if (!key) return
+              navigate(
+                key === 'overview'
+                  ? localePath(`${module}/${entry.slug}`)
+                  : localePath(`${module}/${entry.slug}/${key}`),
+              )
+            }}
+          >
+            {allTabs.map((tabItem) => (
+              <Tab key={tabItem.key} value={tabItem.key} label={tabItem.label} />
+            ))}
+          </Tabs>
+        }
+      />
 
       {allTabs.map((tabItem) => (
         <div
@@ -267,21 +259,19 @@ function DetailNotFoundState({ module, slug }: { module: WikiModuleKey; slug?: s
   })
 
   return (
-    <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '56px 16px' }}>
-      <span className="icon-box" style={{ width: 56, height: 56 }}>
-        <Layers size={28} />
-      </span>
-      <h1 style={{ fontSize: 22, lineHeight: '28px', fontWeight: 400 }}>{t.detail.notFoundTitle}</h1>
-      <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 440 }}>
-        {t.detail.notFoundDescription}{slug ? ` (${slug})` : ''}
-      </p>
-      <Button variant="filled" onClick={() => navigate(localePath(module))}>
-        <span className="row-nowrap" style={{ gap: 6 }}>
-          <ArrowLeft size={16} />
-          <span>{t.detail.backToList}</span>
-        </span>
-      </Button>
-    </div>
+    <StatePanel
+      icon={<Layers size={28} />}
+      title={t.detail.notFoundTitle}
+      description={`${t.detail.notFoundDescription}${slug ? ` (${slug})` : ''}`}
+      action={
+        <Button variant="filled" onClick={() => navigate(localePath(module))}>
+          <span className="row-nowrap" style={{ gap: 6 }}>
+            <ArrowLeft size={16} />
+            <span>{t.detail.backToList}</span>
+          </span>
+        </Button>
+      }
+    />
   )
 }
 

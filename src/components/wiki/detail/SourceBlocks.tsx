@@ -1,10 +1,10 @@
-import { Divider } from 'material/react'
-import { Link } from 'react-router-dom'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { InteractiveCard, SectionCard } from '@/components/wiki/SectionCard'
+import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
+import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { resolveLocalizedText, type LocalizedText } from '@/i18n'
 import type { AnyWikiEntry, DungeonDrop, ItemCount } from '@/types/wiki'
-import { EntityLink } from '@/components/wiki/EntityLink'
-import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
 import { resolveHomesteadObtainWayIds } from './obtainWayLinks'
 import {
   DROP_SOURCES_BY_REF,
@@ -53,23 +53,21 @@ export function GachaSourcesBlock({ targetId }: GachaSourcesBlockProps) {
   if (!sources || sources.length === 0) return null
 
   return (
-    <div className="surface-sub stack-sm">
-      <div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>{t.detail.gachaSources}</div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.gachaSourcesHint}</div>
-      </div>
-      <div className="row">
-        {sources.map((gacha) => (
-          <EntityLink
-            key={gacha.id}
-            kind="gacha"
-            id={gacha.id}
-            suffix={`· ${t.detail.gachaUpBadge}`}
-            tone="accent"
-          />
-        ))}
-      </div>
-    </div>
+    <WikiSection title={t.detail.gachaSources} description={t.detail.gachaSourcesHint}>
+      <SectionCard>
+        <div className="row" style={{ gap: 6 }}>
+          {sources.map((gacha) => (
+            <EntityLink
+              key={gacha.id}
+              kind="gacha"
+              id={gacha.id}
+              suffix={`· ${t.detail.gachaUpBadge}`}
+              tone="accent"
+            />
+          ))}
+        </div>
+      </SectionCard>
+    </WikiSection>
   )
 }
 
@@ -99,7 +97,7 @@ export function DropSourcesList({ refId, homesteadIds = [] }: DropSourcesListPro
   }
 
   return (
-    <div className="row">
+    <div className="row" style={{ gap: 6 }}>
       {sources.map(({ dungeon, stageCodes, kinds }) => {
         const codes = stageCodes.length > 0 ? ` (${stageCodes.join(' / ')})` : ''
         const kindText = kinds.map(kindLabel).join(' / ')
@@ -138,17 +136,14 @@ export function DropSourcesBlock({ refId, obtainWay }: DropSourcesBlockProps) {
   const hasHomestead = homesteadIds.length > 0
 
   return (
-    <div className="surface-sub stack-sm">
-      <div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>
-          {hasHomestead ? t.detail.obtainWay : t.detail.dropSources}
-        </div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>
-          {hasHomestead ? t.detail.dropAndCraftSourcesHint : t.detail.dropSourcesHint}
-        </div>
-      </div>
-      <DropSourcesList refId={refId} homesteadIds={homesteadIds} />
-    </div>
+    <WikiSection
+      title={hasHomestead ? t.detail.obtainWay : t.detail.dropSources}
+      description={hasHomestead ? t.detail.dropAndCraftSourcesHint : t.detail.dropSourcesHint}
+    >
+      <SectionCard>
+        <DropSourcesList refId={refId} homesteadIds={homesteadIds} />
+      </SectionCard>
+    </WikiSection>
   )
 }
 
@@ -198,26 +193,21 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
     .filter((g) => g.entries.length > 0)
 
   return (
-    <div className="surface-sub stack-sm">
-      <div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500 }}>{t.detail.itemUsageSources}</div>
-        <div className="muted" style={{ fontSize: 12, lineHeight: '16px' }}>{t.detail.itemUsageSourcesHint}</div>
-      </div>
-      <div className="stack-sm" style={{ gap: 8 }}>
-        {grouped.map(({ kind, entries }) => (
-          <div key={kind} className="stack-sm" style={{ gap: 4 }}>
-            <div className="nav-group-label" style={{ padding: 0 }}>
-              {usageLabel(kind)} ({entries.length})
-            </div>
-            <div className="row" style={{ gap: 6 }}>
-              {entries.map((u) => (
-                <EntityLink key={`${u.kind}:${u.id}`} kind={u.entityKind} id={u.id} />
-              ))}
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
+    <WikiSection title={t.detail.itemUsageSources} description={t.detail.itemUsageSourcesHint}>
+      <SectionCard>
+        <div className="stack">
+          {grouped.map(({ kind, entries }) => (
+            <FieldGroup key={kind} label={`${usageLabel(kind)} (${entries.length})`}>
+              <div className="row" style={{ gap: 6 }}>
+                {entries.map((u) => (
+                  <EntityLink key={`${u.kind}:${u.id}`} kind={u.entityKind} id={u.id} />
+                ))}
+              </div>
+            </FieldGroup>
+          ))}
+        </div>
+      </SectionCard>
+    </WikiSection>
   )
 }
 
@@ -239,40 +229,32 @@ export function RecommendedCharactersSection({ entry }: RecommendedCharactersSec
   if (matches.length === 0) return null
 
   return (
-    <>
-      <Divider />
-      <section className="stack-sm">
-        <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>
-          {t.detail.recommendedCharacters}
-        </h3>
-        <div className="grid-2">
-          {matches.map(({ character, isPrimary }) => {
-            const charName = resolveLocalizedText(character.name, locale)
-            return (
-              <Link
-                key={character.id}
-                to={localePath(`characters/${character.slug}`)}
-                className="card-link"
-              >
-                <div className="row-nowrap" style={{ minWidth: 0 }}>
-                  {character.iconUrl && <RarityThumb entry={character} size={44} />}
-                  <div style={{ minWidth: 0, flex: 1 }}>
-                    <div className="row" style={{ gap: 6 }}>
-                      <span className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>
-                        {charName}
-                      </span>
-                      {isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
-                    </div>
-                    <div className="row" style={{ gap: 6, marginTop: 4 }}>
-                      {character.elements?.map((el) => <ElementBadge key={el} element={el} />)}
-                    </div>
+    <WikiSection title={t.detail.recommendedCharacters}>
+      <div className="grid-2">
+        {matches.map(({ character, isPrimary }) => {
+          const charName = resolveLocalizedText(character.name, locale)
+          return (
+            <InteractiveCard
+              key={character.id}
+              to={localePath(`characters/${character.slug}`)}
+              compact
+            >
+              <div className="row-nowrap" style={{ minWidth: 0 }}>
+                {character.iconUrl && <RarityThumb entry={character} size={44} />}
+                <div style={{ minWidth: 0, flex: 1 }}>
+                  <div className="row" style={{ gap: 6 }}>
+                    <h3 className="truncate t-title-sm">{charName}</h3>
+                    {isPrimary && <TagPill label={t.detail.primaryRecommendation} tone="accent" />}
+                  </div>
+                  <div className="row" style={{ gap: 6, marginTop: 4 }}>
+                    {character.elements?.map((el) => <ElementBadge key={el} element={el} />)}
                   </div>
                 </div>
-              </Link>
-            )
-          })}
-        </div>
-      </section>
-    </>
+              </div>
+            </InteractiveCard>
+          )
+        })}
+      </div>
+    </WikiSection>
   )
 }

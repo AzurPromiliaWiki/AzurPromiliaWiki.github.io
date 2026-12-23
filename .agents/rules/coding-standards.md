@@ -1,6 +1,6 @@
 ---
 trigger: always_on
-description: TypeScript, React, Tailwind CSS, and verification coding standards for AzurPromiliaWiki.
+description: TypeScript, React, material/react MD3 styling, and verification coding standards for AzurPromiliaWiki.
 ---
 
 # Coding Standards
@@ -17,10 +17,16 @@ description: TypeScript, React, Tailwind CSS, and verification coding standards 
 - Avoid `any`; narrow unknown values properly or type them via `src/types/wiki.ts`.
 - Keep components focused and composable; extract shared UI patterns into `src/components/wiki/`.
 
-## Styling (Tailwind CSS v4)
-- Use Tailwind utility classes with semantic palette tokens defined in `src/index.css` (`celestial-*`, `astral-*`, `slate-*`).
-- Every new UI surface, border, and text color must look clean in **both light mode (default) and dark mode (`dark:`)**.
-- Preserve responsive behavior across mobile (`<640px`), tablet (`640px–1024px`), and desktop (`>=1024px`).
+## Styling (`material/react` & MD3 `src/styles/layout.css`)
+- Use `material/react` MD3 components and semantic system tokens (`--mtrl-sys-color-*`, `--mtrl-sys-typescale-*`) defined via `material/styles/base` and `src/styles/layout.css`.
+- Follow the MD3 layout primitives and hierarchy in `src/components/wiki/`:
+  - Place section headings outside containers with `WikiSection` (`h2`, `t-title-md` / `t-title-lg`), and item headings inside `SectionCard` (`h3`, `t-title-sm`).
+  - Keep surface layering forward-ordered (`surface` → L1 `.wiki-card` / `.wiki-interactive-card` → L2 `.wiki-subcard`) — never nest L1 inside L2.
+  - Use `DataTable` directly inside `WikiSection` (or `embedded` inside a single-entity `SectionCard`) — do not wrap section tables in a card with a title.
+  - Use `.static-list` / `.static-row` for non-interactive read-only rows (no hover state), and `InteractiveCard` / `.list-row` only for clickable items.
+  - Prefer MD3 typography classes (`.t-display-sm` ~ `.t-label-sm`), `.num` (`tabular-nums`), and `--wiki-space-*` tokens over inline `fontSize` / `fontWeight` / hardcoded dark colors (use `--wiki-media-backdrop` / `--wiki-media-stage` for media frames).
+- Every new UI surface, border, and text color must look clean in **both light mode (default) and dark mode (`:root[data-theme-mode='dark']`)**.
+- Preserve responsive behavior across mobile (`<600px`), tablet (`600px–1023px`), and desktop (`>=1024px`).
 - Ensure interactive controls include accessible `aria-label` or visible text and keyboard support (e.g., `Escape` to dismiss overlays).
 
 ## Naming Conventions
