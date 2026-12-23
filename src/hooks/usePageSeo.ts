@@ -41,7 +41,7 @@ function toAbsoluteUrl(value: string): string {
 
 function buildLocalizedUrl(locale: Locale, path = ''): string {
   const normalized = path.replace(/^\/+|\/+$/g, '')
-  return normalized ? `${SITE_ORIGIN}/${locale}/${normalized}` : `${SITE_ORIGIN}/${locale}`
+  return normalized ? `${SITE_ORIGIN}/${locale}/${normalized}/` : `${SITE_ORIGIN}/${locale}/`
 }
 
 function upsertMeta(selector: string, attrs: Record<string, string>, content: string) {
@@ -70,8 +70,41 @@ function upsertLink(rel: string, href: string, hreflang?: string) {
   el.setAttribute('href', href)
 }
 
+function formatMetaDescription(raw: string, fallback: string, maxLen = 160): string {
+  const normalized = (raw.trim() || fallback.trim()).replace(/\s+/g, ' ')
+  if (normalized.length <= maxLen) return normalized
+  const slice = normalized.slice(0, maxLen)
+  const lastBreak = Math.max(
+    slice.lastIndexOf('。'),
+    slice.lastIndexOf('！'),
+    slice.lastIndexOf('？'),
+    slice.lastIndexOf('；'),
+    slice.lastIndexOf('，'),
+    slice.lastIndexOf('. '),
+    slice.lastIndexOf(' '),
+  )
+  const cut = lastBreak >= maxLen * 0.6 ? slice.slice(0, lastBreak).trim() : slice.trim()
+  return `${cut}…`
+}
+
 function removeMeta(selector: string) {
-  document.head.querySelector(selector)?.remove()
+  document.head.querySelectorAll(selector).forEach((el) => el.remove())
+}
+
+function syncAlternateOgLocales(activeLocale: Locale) {
+  removeMeta('meta[property="og:locale:alternate"]')
+  for (const loc of SUPPORTED_LOCALES) {
+    if (loc === activeLocale) continue
+    const el = document.createElement('meta')
+    el.setAttribute('property', 'og:locale:alternate')
+    el.setAttribute('content', OG_LOCALE_MAP[loc])
+    document.head.appendChild(el)
+  }
+}
+
+function removeCanonicalAndAlternates() {
+  document.head.querySelector('link[rel="canonical"]')?.remove()
+  document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove())
 }
 
 function upsertJsonLd(data: Record<string, unknown> | null) {
@@ -105,7 +138,7 @@ export function usePageSeo({
     const fullTitle = title
       ? `${title} | ${t.site.name}`
       : `${t.site.name} · ${t.site.subtitle}`
-    const metaDescription = (description?.trim() || t.home.description).slice(0, 180)
+    const metaDescription = formatMetaDescription(description ?? '', t.home.description)
     const canonicalUrl = buildLocalizedUrl(locale, path)
     const imageUrl = image ? toAbsoluteUrl(image) : undefined
 
@@ -118,11 +151,15 @@ export function usePageSeo({
       noindex ? 'noindex, follow' : 'index, follow',
     )
 
-    upsertLink('canonical', canonicalUrl)
-    for (const loc of SUPPORTED_LOCALES) {
-      upsertLink('alternate', buildLocalizedUrl(loc, path), LOCALE_META[loc].htmlLang)
+    if (noindex) {
+      removeCanonicalAndAlternates()
+    } else {
+      upsertLink('canonical', canonicalUrl)
+      for (const loc of SUPPORTED_LOCALES) {
+        upsertLink('alternate', buildLocalizedUrl(loc, path), LOCALE_META[loc].htmlLang)
+      }
+      upsertLink('alternate', buildLocalizedUrl(DEFAULT_LOCALE, path), 'x-default')
     }
-    upsertLink('alternate', buildLocalizedUrl(DEFAULT_LOCALE, path), 'x-default')
 
     upsertMeta('meta[property="og:type"]', { property: 'og:type' }, isHome ? 'website' : 'article')
     upsertMeta('meta[property="og:site_name"]', { property: 'og:site_name' }, t.site.name)
@@ -130,6 +167,7 @@ export function usePageSeo({
     upsertMeta('meta[property="og:description"]', { property: 'og:description' }, metaDescription)
     upsertMeta('meta[property="og:url"]', { property: 'og:url' }, canonicalUrl)
     upsertMeta('meta[property="og:locale"]', { property: 'og:locale' }, OG_LOCALE_MAP[locale])
+    syncAlternateOgLocales(locale)
 
     upsertMeta(
       'meta[name="twitter:card"]',
