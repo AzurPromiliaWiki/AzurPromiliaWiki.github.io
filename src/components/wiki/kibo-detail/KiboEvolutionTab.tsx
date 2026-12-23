@@ -1,9 +1,12 @@
 import { Divider } from 'material/react'
-import { useI18n } from '@/contexts/I18nContext'
-import { formatMessage, resolveLocalizedText } from '@/i18n'
 import { EntityLink } from '@/components/wiki/EntityLink'
+import { KeyValueGrid, type KeyValueItem } from '@/components/wiki/KeyValueGrid'
+import { SectionCard } from '@/components/wiki/SectionCard'
 import { ItemStackList } from '@/components/wiki/WikiBadges'
+import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
+import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTER_BY_ID, EGG_BY_ID, ITEM_BY_ID, KIBO_BY_ID } from '@/data/indexes'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { KiboSectionProps } from './shared'
 
 interface RefreshProbListProps {
@@ -16,20 +19,23 @@ function RefreshProbList({ label, list }: RefreshProbListProps) {
   const total = list.reduce((sum, item) => sum + item.weight, 0) || 1
   const qLabels = t.detail.kiboQualityLabels as Record<string, string>
   return (
-    <div className="surface stack-sm" style={{ gap: 6, padding: 10 }}>
-      <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{label}</div>
-      <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
-        {list.map((item) => {
-          const qLabel = qLabels[String(item.quality)] ?? formatMessage(t.detail.kiboTierLabel, { tier: item.quality })
-          return (
-            <span key={item.quality} className="md-pill" style={{ fontSize: 11 }}>
-              <span>{qLabel}</span>
-              <span className="mono">{Number(((item.weight / total) * 100).toFixed(3))}%</span>
-            </span>
-          )
-        })}
-      </div>
-    </div>
+    <SectionCard sub>
+      <FieldGroup label={label}>
+        <div className="row" style={{ gap: 6 }}>
+          {list.map((item) => {
+            const qLabel =
+              qLabels[String(item.quality)] ??
+              formatMessage(t.detail.kiboTierLabel, { tier: item.quality })
+            return (
+              <span key={item.quality} className="md-pill t-label-sm">
+                <span>{qLabel}</span>
+                <span className="mono num">{Number(((item.weight / total) * 100).toFixed(3))}%</span>
+              </span>
+            )
+          })}
+        </div>
+      </FieldGroup>
+    </SectionCard>
   )
 }
 
@@ -42,71 +48,132 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
     .filter((item) => item.id)
 
   const codexDropItems = (entry.codexDrops ?? []).map((id) => ({ id, item: ITEM_BY_ID.get(id) }))
+  const visibleHabitats = (entry.habitats ?? [])
+    .map((spot) => ({ spot, name: resolveLocalizedText(spot.name, locale) ?? '' }))
+    .filter((item) => item.name.length > 0)
+
+  const evoItems: KeyValueItem[] = []
+  if (evo?.groupName) {
+    evoItems.push({
+      label: t.detail.evolutionFamily,
+      value: resolveLocalizedText(evo.groupName, locale),
+    })
+  }
+  if (evo?.levelNeed !== undefined) {
+    evoItems.push({
+      label: t.detail.evolutionLevel,
+      value: <span className="mono num">Lv.{evo.levelNeed}</span>,
+    })
+  }
+  if (evo?.fromId) {
+    evoItems.push({
+      label: t.detail.evolvesFrom,
+      value: fromKibo ? (
+        <EntityLink kind="kibo" id={evo.fromId} tone="accent" />
+      ) : (
+        <span className="muted">{evo.fromId}</span>
+      ),
+    })
+  }
+  if (nextKibos.length > 0) {
+    evoItems.push({
+      label: t.detail.evolvesTo,
+      value: (
+        <div className="row" style={{ gap: 6 }}>
+          {nextKibos.map(({ id, kibo }) =>
+            kibo ? (
+              <EntityLink key={id} kind="kibo" id={id} tone="accent" />
+            ) : (
+              <span key={id} className="muted">
+                {id}
+              </span>
+            ),
+          )}
+        </div>
+      ),
+    })
+  }
+
+  const catchItems: KeyValueItem[] = []
+  if (entry.catchInfo?.hp !== undefined) {
+    catchItems.push({
+      label: t.detail.kiboCatchHp,
+      value: <span className="mono num">{entry.catchInfo.hp.toLocaleString()}</span>,
+    })
+  }
+  if (entry.catchInfo?.modulus !== undefined) {
+    catchItems.push({
+      label: t.detail.kiboCatchModulus,
+      value: <span className="mono num">{entry.catchInfo.modulus.toLocaleString()}</span>,
+    })
+  }
+  if (entry.catchInfo?.radianModulus !== undefined) {
+    catchItems.push({
+      label: t.detail.kiboCatchRadian,
+      value: <span className="mono num">{entry.catchInfo.radianModulus.toLocaleString()}</span>,
+    })
+  }
 
   return (
-    <div className="stack">
+    <div className="stack-lg">
       {entry.howToGet && (
-        <div className="surface-sub stack-sm" style={{ gap: 4 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.howToGet}</div>
-          <p style={{ fontSize: 14 }}>{resolveLocalizedText(entry.howToGet, locale)}</p>
-        </div>
+        <WikiSection title={t.detail.howToGet}>
+          <SectionCard>
+            <p className="t-body-md">{resolveLocalizedText(entry.howToGet, locale)}</p>
+          </SectionCard>
+        </WikiSection>
       )}
 
       {entry.obtainedFromCharacters && entry.obtainedFromCharacters.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboBondGiftFrom}</div>
-          <div className="row" style={{ gap: 8 }}>
-            {entry.obtainedFromCharacters.map((link) => (
-              <EntityLink
-                key={link.characterId}
-                kind="character"
-                id={link.characterId}
-                fallbackLabel={resolveLocalizedText(link.characterName, locale) ?? undefined}
-                suffix={
-                  (() => {
+        <WikiSection title={t.detail.kiboBondGiftFrom}>
+          <SectionCard>
+            <div className="row" style={{ gap: 8 }}>
+              {entry.obtainedFromCharacters.map((link) => (
+                <EntityLink
+                  key={link.characterId}
+                  kind="character"
+                  id={link.characterId}
+                  fallbackLabel={resolveLocalizedText(link.characterName, locale) ?? undefined}
+                  suffix={(() => {
                     const unlockText = resolveLocalizedText(link.unlockDesc, locale)
                     return unlockText ? `· ${unlockText}` : undefined
-                  })()
-                }
-                link={CHARACTER_BY_ID.has(link.characterId)}
-              />
-            ))}
-          </div>
-        </div>
+                  })()}
+                  link={CHARACTER_BY_ID.has(link.characterId)}
+                />
+              ))}
+            </div>
+          </SectionCard>
+        </WikiSection>
       )}
 
       {entry.eggIds && entry.eggIds.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboEggs}</div>
-          <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
-            {entry.eggIds.map((eggId) => {
-              const egg = EGG_BY_ID.get(eggId)
-              const isDedicated = egg?.hatchPool.length === 1
-              return (
-                <EntityLink
-                  key={eggId}
-                  kind="kiboEgg"
-                  id={eggId}
-                  suffix={
-                    egg && !isDedicated
-                      ? formatMessage(t.detail.eggHatchCount, { count: egg.hatchPool.length })
-                      : undefined
-                  }
-                />
-              )
-            })}
-          </div>
-        </div>
+        <WikiSection title={t.detail.kiboEggs}>
+          <SectionCard>
+            <div className="row" style={{ gap: 6 }}>
+              {entry.eggIds.map((eggId) => {
+                const egg = EGG_BY_ID.get(eggId)
+                const isDedicated = egg?.hatchPool.length === 1
+                return (
+                  <EntityLink
+                    key={eggId}
+                    kind="kiboEgg"
+                    id={eggId}
+                    suffix={
+                      egg && !isDedicated
+                        ? formatMessage(t.detail.eggHatchCount, { count: egg.hatchPool.length })
+                        : undefined
+                    }
+                  />
+                )
+              })}
+            </div>
+          </SectionCard>
+        </WikiSection>
       )}
 
-      {(() => {
-        const visibleHabitats = (entry.habitats ?? [])
-          .map((spot) => ({ spot, name: resolveLocalizedText(spot.name, locale) ?? '' }))
-          .filter((item) => item.name.length > 0)
-        if (visibleHabitats.length === 0) return null
-        return (
-          <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-            <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboHabitats}</div>
+      {visibleHabitats.length > 0 && (
+        <WikiSection title={t.detail.kiboHabitats}>
+          <SectionCard>
             <div className="row" style={{ gap: 6 }}>
               {visibleHabitats.map(({ spot, name }) => (
                 <EntityLink
@@ -118,115 +185,71 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
                       ? `${name} (${formatMessage(t.detail.kiboCityId, { id: spot.cityId })})`
                       : name
                   }
-                  style={{ fontSize: 12 }}
                 />
               ))}
             </div>
-          </div>
-        )
-      })()}
+          </SectionCard>
+        </WikiSection>
+      )}
 
-      {(entry.codexResearch?.dailyRefreshProb?.length || entry.codexResearch?.onceRefreshProb?.length) && (
-        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboRefreshProb}</div>
-          <div className="grid-2" style={{ gap: 10 }}>
-            {entry.codexResearch?.dailyRefreshProb && entry.codexResearch.dailyRefreshProb.length > 0 && (
-              <RefreshProbList label={t.detail.kiboDailyRefresh} list={entry.codexResearch.dailyRefreshProb} />
-            )}
-            {entry.codexResearch?.onceRefreshProb && entry.codexResearch.onceRefreshProb.length > 0 && (
-              <RefreshProbList label={t.detail.kiboOnceRefresh} list={entry.codexResearch.onceRefreshProb} />
-            )}
-          </div>
-        </div>
+      {(entry.codexResearch?.dailyRefreshProb?.length ||
+        entry.codexResearch?.onceRefreshProb?.length) && (
+        <WikiSection title={t.detail.kiboRefreshProb}>
+          <SectionCard>
+            <div className="grid-2">
+              {entry.codexResearch?.dailyRefreshProb &&
+                entry.codexResearch.dailyRefreshProb.length > 0 && (
+                  <RefreshProbList
+                    label={t.detail.kiboDailyRefresh}
+                    list={entry.codexResearch.dailyRefreshProb}
+                  />
+                )}
+              {entry.codexResearch?.onceRefreshProb &&
+                entry.codexResearch.onceRefreshProb.length > 0 && (
+                  <RefreshProbList
+                    label={t.detail.kiboOnceRefresh}
+                    list={entry.codexResearch.onceRefreshProb}
+                  />
+                )}
+            </div>
+          </SectionCard>
+        </WikiSection>
       )}
 
       {codexDropItems.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboCodexDrops}</div>
-          <div className="row" style={{ gap: 6 }}>
-            {codexDropItems.map(({ id }) => (
-              <EntityLink key={id} kind="item" id={id} />
-            ))}
-          </div>
-        </div>
+        <WikiSection title={t.detail.kiboCodexDrops}>
+          <SectionCard>
+            <div className="row" style={{ gap: 6 }}>
+              {codexDropItems.map(({ id }) => (
+                <EntityLink key={id} kind="item" id={id} />
+              ))}
+            </div>
+          </SectionCard>
+        </WikiSection>
       )}
 
-      {evo && (
-        <div className="surface-sub stack">
-          <div className="grid-2" style={{ fontSize: 14, lineHeight: '20px' }}>
-            {evo.groupName && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionFamily}</div>
-                <strong>{resolveLocalizedText(evo.groupName, locale)}</strong>
-              </div>
+      {evo && (evoItems.length > 0 || (evo.items && evo.items.length > 0)) && (
+        <WikiSection title={t.detail.evolutionTab}>
+          <SectionCard>
+            {evoItems.length > 0 && <KeyValueGrid items={evoItems} columns={2} variant="tiles" />}
+            {evo.items && evo.items.length > 0 && (
+              <>
+                <Divider />
+                <FieldGroup label={t.detail.evolutionItems}>
+                  <ItemStackList items={evo.items} />
+                </FieldGroup>
+              </>
             )}
-            {evo.levelNeed !== undefined && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionLevel}</div>
-                <strong className="mono">Lv.{evo.levelNeed}</strong>
-              </div>
-            )}
-            {evo.fromId && (
-              <div>
-                <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.evolvesFrom}</div>
-                {fromKibo ? (
-                  <EntityLink kind="kibo" id={evo.fromId} tone="accent" />
-                ) : (
-                  <span className="muted">{evo.fromId}</span>
-                )}
-              </div>
-            )}
-            {nextKibos.length > 0 && (
-              <div>
-                <div className="muted" style={{ fontSize: 12, marginBottom: 4 }}>{t.detail.evolvesTo}</div>
-                <div className="row" style={{ gap: 6 }}>
-                  {nextKibos.map(({ id, kibo }) =>
-                    kibo ? (
-                      <EntityLink key={id} kind="kibo" id={id} tone="accent" />
-                    ) : (
-                      <span key={id} className="muted">{id}</span>
-                    ),
-                  )}
-                </div>
-              </div>
-            )}
-          </div>
-          {evo.items && evo.items.length > 0 && (
-            <>
-              <Divider />
-              <div className="stack-sm" style={{ gap: 6 }}>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.evolutionItems}</div>
-                <ItemStackList items={evo.items} />
-              </div>
-            </>
-          )}
-        </div>
+          </SectionCard>
+        </WikiSection>
       )}
 
-      {entry.catchInfo && (
-        <div className="surface-sub stack-sm">
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>{t.detail.kiboCatchParams}</div>
-          <div className="grid-4" style={{ fontSize: 14, lineHeight: '20px' }}>
-            {entry.catchInfo.hp !== undefined && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboCatchHp}</div>
-                <strong className="mono">{entry.catchInfo.hp.toLocaleString()}</strong>
-              </div>
-            )}
-            {entry.catchInfo.modulus !== undefined && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboCatchModulus}</div>
-                <strong className="mono">{entry.catchInfo.modulus.toLocaleString()}</strong>
-              </div>
-            )}
-            {entry.catchInfo.radianModulus !== undefined && (
-              <div>
-                <div className="muted" style={{ fontSize: 12 }}>{t.detail.kiboCatchRadian}</div>
-                <strong className="mono">{entry.catchInfo.radianModulus.toLocaleString()}</strong>
-              </div>
-            )}
-          </div>
-        </div>
+      {catchItems.length > 0 && (
+        <WikiSection title={t.detail.kiboCatchParams}>
+          <SectionCard>
+            <KeyValueGrid items={catchItems} columns={4} variant="tiles" />
+          </SectionCard>
+        </WikiSection>
       )}
     </div>
   )

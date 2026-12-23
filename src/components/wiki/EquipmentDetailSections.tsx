@@ -1,10 +1,14 @@
-import { ChevronRight, Hammer, Sparkles } from 'lucide-react'
-import { Chip, Chips, Divider } from 'material/react'
+import { ChevronRight, Hammer } from 'lucide-react'
+import { Chip, Chips } from 'material/react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { DataTable } from '@/components/wiki/DataTable'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { formatDuration } from '@/components/wiki/kibo-detail/shared'
+import { SectionCard } from '@/components/wiki/SectionCard'
+import { InlineEmpty } from '@/components/wiki/StatePanel'
 import { ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
+import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { EQUIPMENT_LIST, EQUIPMENT_SYSTEM } from '@/data'
 import { formatMessage, resolveLocalizedText, type Locale } from '@/i18n'
@@ -58,6 +62,7 @@ function EquipmentQualitySelector({
       {EQUIPMENT_SYSTEM.qualities.map((q) => (
         <Chip
           key={q.id}
+          variant="filter"
           value={String(q.id)}
           label={`${resolveLocalizedText(q.name, locale)} ${Math.round(q.value / 100)}%`}
         />
@@ -93,113 +98,93 @@ export function EquipmentOverviewBlocks({ entry }: EquipmentOverviewBlocksProps)
   if (!hasMainStats && !hasSetBonuses && !hasSkillEntries && !hasSmeltReturn) return null
 
   return (
-    <div className="stack">
+    <div className="stack-lg">
       {hasMainStats && entry.mainStats && (
-        <div className="surface-sub stack-sm" style={{ gap: 10 }}>
-          <div className="row-between" style={{ gap: 8 }}>
-            <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.equipmentMainStats}
-            </div>
+        <WikiSection
+          title={t.detail.equipmentMainStats}
+          actions={
             <EquipmentQualitySelector
               selectedQualityId={selectedQualityId}
               onChange={setSelectedQualityId}
               ariaLabel={t.detail.equipmentQualityScale}
             />
-          </div>
-          <div className="grid-2" style={{ gap: 10 }}>
+          }
+        >
+          <div className="grid-2">
             {entry.mainStats.map((stat) => {
               const first = stat.values[0]
               const last = stat.values[stat.values.length - 1]
               return (
-                <div
-                  key={stat.mainAttrId}
-                  className="surface row-between"
-                  style={{ padding: '8px 12px', gap: 8 }}
-                >
-                  <div className="row-nowrap" style={{ gap: 6 }}>
-                    <StatIcon attrId={stat.attrId} size={16} />
-                    <span style={{ fontSize: 13, fontWeight: 600 }}>
-                      {resolveLocalizedText(stat.name, locale)}
-                    </span>
+                <SectionCard key={stat.mainAttrId}>
+                  <div className="row-between" style={{ gap: 8 }}>
+                    <div className="row-nowrap" style={{ gap: 6 }}>
+                      <StatIcon attrId={stat.attrId} size={16} />
+                      <span className="t-title-sm">{resolveLocalizedText(stat.name, locale)}</span>
+                    </div>
+                    <div className="mono num t-title-sm">
+                      {first && last && first.level !== last.level ? (
+                        <>
+                          <span className="muted">+{first.level} </span>
+                          {formatEquipmentStatValue(first.value, stat.isRatio, qualityValue)}
+                          <span className="muted"> → +{last.level} </span>
+                          <span className="primary-text">
+                            {formatEquipmentStatValue(last.value, stat.isRatio, qualityValue)}
+                          </span>
+                        </>
+                      ) : first ? (
+                        formatEquipmentStatValue(first.value, stat.isRatio, qualityValue)
+                      ) : (
+                        '—'
+                      )}
+                    </div>
                   </div>
-                  <div className="mono" style={{ fontSize: 13, fontWeight: 600 }}>
-                    {first && last && first.level !== last.level ? (
-                      <>
-                        <span className="muted">+{first.level} </span>
-                        {formatEquipmentStatValue(first.value, stat.isRatio, qualityValue)}
-                        <span className="muted"> → +{last.level} </span>
-                        <span className="primary-text">
-                          {formatEquipmentStatValue(last.value, stat.isRatio, qualityValue)}
-                        </span>
-                      </>
-                    ) : first ? (
-                      formatEquipmentStatValue(first.value, stat.isRatio, qualityValue)
-                    ) : (
-                      '—'
-                    )}
-                  </div>
-                </div>
+                </SectionCard>
               )
             })}
           </div>
-        </div>
+        </WikiSection>
       )}
 
       {hasSetBonuses && entry.setBonuses && (
-        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-          <div className="row-between" style={{ gap: 8 }}>
-            <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.equipmentSetBonuses}
-              {entry.setName ? ` · ${resolveLocalizedText(entry.setName, locale)}` : ''}
+        <WikiSection
+          title={`${t.detail.equipmentSetBonuses}${entry.setName ? ` · ${resolveLocalizedText(entry.setName, locale)}` : ''}`}
+        >
+          <SectionCard>
+            <div className="stack-sm">
+              {entry.setBonuses.map((bonus) => (
+                <SectionCard key={bonus.pieces} sub compact>
+                  <div className="row-nowrap" style={{ gap: 10, alignItems: 'flex-start' }}>
+                    <TagPill
+                      label={formatMessage(t.detail.equipmentSetPieces, { count: bonus.pieces })}
+                      tone="accent"
+                    />
+                    <span className="t-body-md">{resolveLocalizedText(bonus.description, locale)}</span>
+                  </div>
+                </SectionCard>
+              ))}
             </div>
-          </div>
-          <div className="stack-sm" style={{ gap: 6 }}>
-            {entry.setBonuses.map((bonus) => (
-              <div
-                key={bonus.pieces}
-                className="surface row-nowrap"
-                style={{ padding: '8px 12px', gap: 10, alignItems: 'flex-start' }}
-              >
-                <TagPill
-                  label={formatMessage(t.detail.equipmentSetPieces, { count: bonus.pieces })}
-                  tone="accent"
-                />
-                <span style={{ fontSize: 13, lineHeight: 1.6 }}>
-                  {resolveLocalizedText(bonus.description, locale)}
-                </span>
-              </div>
-            ))}
-          </div>
-          {setMembers.length > 1 && (
-            <div className="stack-sm" style={{ gap: 4, marginTop: 2 }}>
-              <div className="nav-group-label" style={{ padding: 0 }}>
-                {t.detail.equipmentSetMembers} ({setMembers.length})
-              </div>
-              <div className="row" style={{ gap: 6 }}>
-                {setMembers.map((member) => (
-                  <EntityLink
-                    key={member.id}
-                    kind="equipment"
-                    id={member.id}
-                    suffix={member.slot ? t.equipmentSlots[member.slot] : undefined}
-                    link={member.id !== entry.id}
-                  />
-                ))}
-              </div>
-            </div>
-          )}
-        </div>
+            {setMembers.length > 1 && (
+              <FieldGroup label={`${t.detail.equipmentSetMembers} (${setMembers.length})`}>
+                <div className="row" style={{ gap: 6 }}>
+                  {setMembers.map((member) => (
+                    <EntityLink
+                      key={member.id}
+                      kind="equipment"
+                      id={member.id}
+                      suffix={member.slot ? t.equipmentSlots[member.slot] : undefined}
+                      link={member.id !== entry.id}
+                    />
+                  ))}
+                </div>
+              </FieldGroup>
+            )}
+          </SectionCard>
+        </WikiSection>
       )}
 
       {hasSkillEntries && entry.skillEntries && (
-        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-          <div className="row-nowrap" style={{ gap: 6 }}>
-            <Sparkles size={14} className="muted" />
-            <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.equipmentSkillEntries}
-            </span>
-          </div>
-          <div className="stack-sm" style={{ gap: 8 }}>
+        <WikiSection title={t.detail.equipmentSkillEntries}>
+          <div className="stack">
             {entry.skillEntries.map((skill) => {
               const def = SKILL_ENTRY_DEF_BY_ID.get(skill.skillEntryId)
               if (!def) return null
@@ -208,11 +193,7 @@ export function EquipmentOverviewBlocks({ entry }: EquipmentOverviewBlocksProps)
                 ? resolveLocalizedText(def.commonDesc, locale)
                 : undefined
               return (
-                <div
-                  key={`${skill.subAttrId}:${skill.skillEntryId}`}
-                  className="surface stack-sm"
-                  style={{ padding: '10px 12px', gap: 6 }}
-                >
+                <SectionCard key={`${skill.subAttrId}:${skill.skillEntryId}`}>
                   <Link
                     to={localePath(`equipment/perks/${skill.skillEntryId}`)}
                     className="row-between"
@@ -227,49 +208,40 @@ export function EquipmentOverviewBlocks({ entry }: EquipmentOverviewBlocksProps)
                           style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
                         />
                       )}
-                      <strong className="primary-text" style={{ fontSize: 13 }}>{skillName}</strong>
-                      {commonDesc && (
-                        <span className="muted" style={{ fontSize: 12 }}>
-                          {commonDesc}
-                        </span>
-                      )}
+                      <h3 className="primary-text t-title-sm">{skillName}</h3>
+                      {commonDesc && <span className="muted t-body-sm">{commonDesc}</span>}
                     </div>
                     <ChevronRight size={14} className="muted" style={{ flexShrink: 0 }} />
                   </Link>
                   <div className="row" style={{ gap: 6 }}>
                     {skill.upgrades.map((up) => (
-                      <span
-                        key={`${up.star}:${up.skillLv}`}
-                        className="md-pill"
-                        style={{ fontSize: 12 }}
-                      >
+                      <span key={`${up.star}:${up.skillLv}`} className="md-pill">
                         <span
-                          className="mono"
-                          style={{ fontWeight: 700, color: 'var(--mtrl-sys-color-warning)' }}
+                          className="mono num"
+                          style={{ fontWeight: 600, color: 'var(--mtrl-sys-color-warning)' }}
                         >
                           {formatMessage(t.detail.equipmentSkillStar, { star: up.star })}
                         </span>
                         <span className="muted">→</span>
-                        <span className="mono" style={{ fontWeight: 600 }}>
+                        <span className="mono num" style={{ fontWeight: 500 }}>
                           Lv.{up.skillLv}
                         </span>
                       </span>
                     ))}
                   </div>
-                </div>
+                </SectionCard>
               )
             })}
           </div>
-        </div>
+        </WikiSection>
       )}
 
       {hasSmeltReturn && entry.smeltReturn && (
-        <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-            {t.detail.equipmentSmeltReturn}
-          </div>
-          <ItemStackList items={entry.smeltReturn} />
-        </div>
+        <WikiSection title={t.detail.equipmentSmeltReturn}>
+          <SectionCard>
+            <ItemStackList items={entry.smeltReturn} />
+          </SectionCard>
+        </WikiSection>
       )}
     </div>
   )
@@ -308,118 +280,108 @@ export function EquipmentProgressionTab({ entry }: EquipmentProgressionTabProps)
   return (
     <div className="stack-lg">
       {entry.obtainWay && (
-        <div className="surface-sub stack-sm" style={{ gap: 4 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-            {t.detail.obtainWay}
-          </div>
-          <p className="pre-line" style={{ fontSize: 14 }}>
-            {resolveLocalizedText(entry.obtainWay, locale)}
-          </p>
-        </div>
+        <WikiSection title={t.detail.obtainWay}>
+          <SectionCard>
+            <p className="t-body-md pre-line">{resolveLocalizedText(entry.obtainWay, locale)}</p>
+          </SectionCard>
+        </WikiSection>
       )}
 
       {levels.length > 0 ? (
-        <div className="stack-sm">
-          {mainStats.length > 0 && EQUIPMENT_SYSTEM.qualities.length > 0 && (
-            <div className="row-between" style={{ gap: 8 }}>
-              <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>
-                {t.detail.equipmentQualityScale}
-              </h3>
+        <WikiSection
+          title={t.detail.equipmentUpgradeTab}
+          actions={
+            mainStats.length > 0 && EQUIPMENT_SYSTEM.qualities.length > 0 ? (
               <EquipmentQualitySelector
                 selectedQualityId={selectedQualityId}
                 onChange={setSelectedQualityId}
                 ariaLabel={t.detail.equipmentQualityScale}
               />
-            </div>
-          )}
-
-          <div className="table-wrap">
-            <table className="md-table">
-              <thead>
-                <tr>
-                  <th>{t.detail.level}</th>
-                  {mainStatLookup.map(({ stat }) => (
-                    <th key={stat.mainAttrId}>
-                      <span className="row-nowrap" style={{ gap: 4 }}>
-                        <StatIcon attrId={stat.attrId} size={14} />
-                        <span>{resolveLocalizedText(stat.name, locale)}</span>
-                      </span>
-                    </th>
-                  ))}
-                  <th>{t.detail.substats}</th>
-                  <th>{t.detail.smeltPoint}</th>
-                  <th>{t.detail.cost}</th>
-                  {hasReturnItems && <th>{t.detail.equipmentReturnItems}</th>}
-                </tr>
-              </thead>
-              <tbody>
-                {levels.map((lvl) => (
-                  <tr key={lvl.level}>
-                    <td className="mono" style={{ fontWeight: 600 }}>
-                      +{lvl.level}
-                    </td>
-                    {mainStatLookup.map(({ stat, byLevel }) => {
-                      const val = byLevel.get(lvl.level)
-                      return (
-                        <td key={stat.mainAttrId} className="mono" style={{ fontWeight: 500 }}>
-                          {val !== undefined
-                            ? formatEquipmentStatValue(val, stat.isRatio, qualityValue)
-                            : '—'}
-                        </td>
-                      )
-                    })}
-                    <td className="mono">{lvl.entries}</td>
-                    <td className="mono">{lvl.smeltPoint}</td>
-                    <td>
-                      {lvl.cost && lvl.cost.length > 0 ? <ItemStackList items={lvl.cost} /> : '—'}
-                    </td>
-                    {hasReturnItems && (
-                      <td>
-                        {lvl.returnItems && lvl.returnItems.length > 0 ? (
-                          <ItemStackList items={lvl.returnItems} />
-                        ) : (
-                          '—'
-                        )}
-                      </td>
-                    )}
-                  </tr>
+            ) : undefined
+          }
+        >
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.detail.level}</th>
+                {mainStatLookup.map(({ stat }) => (
+                  <th key={stat.mainAttrId}>
+                    <span className="row-nowrap" style={{ gap: 4 }}>
+                      <StatIcon attrId={stat.attrId} size={14} />
+                      <span>{resolveLocalizedText(stat.name, locale)}</span>
+                    </span>
+                  </th>
                 ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
+                <th>{t.detail.substats}</th>
+                <th>{t.detail.smeltPoint}</th>
+                <th>{t.detail.cost}</th>
+                {hasReturnItems && <th>{t.detail.equipmentReturnItems}</th>}
+              </tr>
+            </thead>
+            <tbody>
+              {levels.map((lvl) => (
+                <tr key={lvl.level}>
+                  <td className="mono num" style={{ fontWeight: 600 }}>
+                    +{lvl.level}
+                  </td>
+                  {mainStatLookup.map(({ stat, byLevel }) => {
+                    const val = byLevel.get(lvl.level)
+                    return (
+                      <td key={stat.mainAttrId} className="mono num" style={{ fontWeight: 500 }}>
+                        {val !== undefined
+                          ? formatEquipmentStatValue(val, stat.isRatio, qualityValue)
+                          : '—'}
+                      </td>
+                    )
+                  })}
+                  <td className="mono num">{lvl.entries}</td>
+                  <td className="mono num">{lvl.smeltPoint}</td>
+                  <td>
+                    {lvl.cost && lvl.cost.length > 0 ? <ItemStackList items={lvl.cost} /> : '—'}
+                  </td>
+                  {hasReturnItems && (
+                    <td>
+                      {lvl.returnItems && lvl.returnItems.length > 0 ? (
+                        <ItemStackList items={lvl.returnItems} />
+                      ) : (
+                        '—'
+                      )}
+                    </td>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </DataTable>
+        </WikiSection>
       ) : (
-        <p className="muted">{t.detail.noExtraData}</p>
+        <InlineEmpty />
       )}
 
       {upgradeRules.length > 0 && (
-        <div className="stack-sm">
-          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>
-            {t.detail.equipmentAscensionTitle}
-          </h3>
-          <div className="table-wrap">
-            <table className="md-table">
-              <thead>
-                <tr>
-                  <th>{t.detail.equipmentAscensionGrade}</th>
-                  <th>{t.detail.equipmentAscensionCopies}</th>
-                  <th>{t.detail.cost}</th>
+        <WikiSection title={t.detail.equipmentAscensionTitle}>
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.detail.equipmentAscensionGrade}</th>
+                <th>{t.detail.equipmentAscensionCopies}</th>
+                <th>{t.detail.cost}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {upgradeRules.map((rule) => (
+                <tr key={rule.grade}>
+                  <td className="mono num" style={{ fontWeight: 600 }}>
+                    +{rule.grade}
+                  </td>
+                  <td className="mono num">×{rule.count}</td>
+                  <td>
+                    {rule.cost && rule.cost.length > 0 ? <ItemStackList items={rule.cost} /> : '—'}
+                  </td>
                 </tr>
-              </thead>
-              <tbody>
-                {upgradeRules.map((rule) => (
-                  <tr key={rule.grade}>
-                    <td className="mono" style={{ fontWeight: 600 }}>
-                      +{rule.grade}
-                    </td>
-                    <td className="mono">×{rule.count}</td>
-                    <td>{rule.cost && rule.cost.length > 0 ? <ItemStackList items={rule.cost} /> : '—'}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
+              ))}
+            </tbody>
+          </DataTable>
+        </WikiSection>
       )}
     </div>
   )
@@ -442,92 +404,69 @@ function ForgeRecipeCard({
     : undefined
 
   return (
-    <div
+    <SectionCard
       id={`forge-recipe-${recipe.id}`}
-      className="surface-sub stack-sm"
-      style={{
-        gap: 10,
-        scrollMarginTop: 72,
-        ...(isTargeted
-          ? {
-              borderColor: 'var(--mtrl-sys-color-primary)',
-              boxShadow: '0 0 0 1px var(--mtrl-sys-color-primary)',
-            }
-          : undefined),
-      }}
-    >
-      <div className="row-between" style={{ gap: 8 }}>
-        <div className="row-nowrap" style={{ gap: 10 }}>
-          {(recipe.bgUrl ?? recipe.iconUrl) && (
-            <img
-              src={recipe.bgUrl ?? recipe.iconUrl}
-              alt={recipeName ?? ''}
-              loading="lazy"
-              style={{
-                width: recipe.bgUrl ? 44 : 28,
-                height: recipe.bgUrl ? 44 : 28,
-                borderRadius: recipe.bgUrl ? 8 : undefined,
-                objectFit: 'contain',
-                flexShrink: 0,
-              }}
-            />
-          )}
-          <strong style={{ fontSize: 14 }}>{recipeName}</strong>
-          <TagPill
-            label={formatMessage(t.detail.equipmentForgeDifficulty, { level: recipe.difficulty })}
-            tone="accent"
+      title={recipeName ?? undefined}
+      highlighted={isTargeted}
+      leading={
+        (recipe.bgUrl ?? recipe.iconUrl) ? (
+          <img
+            src={recipe.bgUrl ?? recipe.iconUrl}
+            alt={recipeName ?? ''}
+            loading="lazy"
+            style={{
+              width: recipe.bgUrl ? 44 : 28,
+              height: recipe.bgUrl ? 44 : 28,
+              borderRadius: recipe.bgUrl ? 8 : undefined,
+              objectFit: 'contain',
+              flexShrink: 0,
+            }}
           />
-        </div>
-        <div className="row" style={{ gap: 6 }}>
-          {recipe.craftSeconds > 0 && (
-            <TagPill label={formatDuration(recipe.craftSeconds, t)} />
-          )}
+        ) : undefined
+      }
+      badges={
+        <TagPill
+          label={formatMessage(t.detail.equipmentForgeDifficulty, { level: recipe.difficulty })}
+          tone="accent"
+        />
+      }
+      actions={
+        <>
+          {recipe.craftSeconds > 0 && <TagPill label={formatDuration(recipe.craftSeconds, t)} />}
           {recipe.satietyScore !== undefined && (
             <TagPill
               label={formatMessage(t.detail.homesteadSatietyCost, { value: recipe.satietyScore })}
             />
           )}
-        </div>
-      </div>
-
+        </>
+      }
+    >
       {recipe.dungeonStageId && (
-        <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-          <span className="muted" style={{ fontSize: 12 }}>
-            {t.detail.equipmentForgeUnlock}:
-          </span>
+        <FieldGroup label={t.detail.equipmentForgeUnlock} layout="inline">
           <EntityLink kind="dungeonStage" id={recipe.dungeonStageId} />
-        </div>
+        </FieldGroup>
       )}
 
       {recipe.materials && recipe.materials.length > 0 && (
-        <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-          <span className="muted" style={{ fontSize: 12 }}>
-            {t.detail.homesteadCraftMaterials}:
-          </span>
+        <FieldGroup label={t.detail.homesteadCraftMaterials} layout="inline">
           <ItemStackList items={recipe.materials} />
-        </div>
+        </FieldGroup>
       )}
 
       {recipe.materialSelect && recipe.materialSelect.options.length > 0 && (
-        <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-          <span className="muted" style={{ fontSize: 12 }}>
-            {t.detail.equipmentForgeOptionalMaterial}:
-          </span>
+        <FieldGroup label={t.detail.equipmentForgeOptionalMaterial} layout="inline">
           <ItemStackList items={recipe.materialSelect.options} />
-        </div>
+        </FieldGroup>
       )}
 
       {recipe.locateCost && recipe.locateCost.length > 0 && (
-        <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-          <span className="muted" style={{ fontSize: 12 }}>
-            {t.detail.equipmentForgeLocateCost}:
-          </span>
+        <FieldGroup label={t.detail.equipmentForgeLocateCost} layout="inline">
           <ItemStackList items={recipe.locateCost} />
-        </div>
+        </FieldGroup>
       )}
 
       {highlightedOutput && (
-        <div className="row" style={{ gap: 8, alignItems: 'center' }}>
+        <div className="row" style={{ gap: 8 }}>
           {totalWeight > 0 && (
             <TagPill
               label={`${t.detail.equipmentForgeDropChance}: ${Number(((highlightedOutput.weight / totalWeight) * 100).toFixed(1))}%`}
@@ -535,35 +474,33 @@ function ForgeRecipeCard({
             />
           )}
           {highlightedOutput.qualityWeights && highlightedOutput.qualityWeights.length > 0 && (
-            <div className="row" style={{ gap: 4, alignItems: 'center' }}>
-              <span className="muted" style={{ fontSize: 12 }}>
-                {t.detail.equipmentForgeQualityDist}:
-              </span>
+            <FieldGroup label={t.detail.equipmentForgeQualityDist} layout="inline">
               {(() => {
                 const qTotal = highlightedOutput.qualityWeights.reduce((s, q) => s + q.weight, 0)
                 return highlightedOutput.qualityWeights.map((qw) => (
-                  <span key={qw.qualityId} className="md-pill" style={{ fontSize: 11 }}>
+                  <span key={qw.qualityId} className="md-pill">
                     <span>{formatQualityName(qw.qualityId, locale)}</span>
-                    <span className="mono muted">
-                      {qTotal > 0 ? `${Number(((qw.weight / qTotal) * 100).toFixed(1))}%` : qw.weight}
+                    <span className="mono num muted">
+                      {qTotal > 0
+                        ? `${Number(((qw.weight / qTotal) * 100).toFixed(1))}%`
+                        : qw.weight}
                     </span>
                   </span>
                 ))
               })()}
-            </div>
+            </FieldGroup>
           )}
         </div>
       )}
 
       {recipe.outputs.length > 0 && (
-        <div className="stack-sm" style={{ gap: 4 }}>
-          <div className="nav-group-label" style={{ padding: 0 }}>
-            {t.detail.equipmentForgeOutputs} ({recipe.outputs.length})
-          </div>
+        <FieldGroup label={`${t.detail.equipmentForgeOutputs} (${recipe.outputs.length})`}>
           <div className="row" style={{ gap: 6 }}>
             {recipe.outputs.map((out) => {
               const pct =
-                totalWeight > 0 ? `${Number(((out.weight / totalWeight) * 100).toFixed(1))}%` : undefined
+                totalWeight > 0
+                  ? `${Number(((out.weight / totalWeight) * 100).toFixed(1))}%`
+                  : undefined
               return (
                 <EntityLink
                   key={out.equipmentId}
@@ -576,9 +513,9 @@ function ForgeRecipeCard({
               )
             })}
           </div>
-        </div>
+        </FieldGroup>
       )}
-    </div>
+    </SectionCard>
   )
 }
 
@@ -586,80 +523,68 @@ function EquipmentForgeMechanicsBlock() {
   const { locale, t } = useI18n()
 
   return (
-    <div className="stack">
-      <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>
-        {t.detail.equipmentForgeMechanics}
-      </h3>
-
-      <div className="grid-2" style={{ gap: 12 }}>
-        <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-            {t.detail.equipmentQualityScale}
-          </div>
+    <WikiSection title={t.detail.equipmentForgeMechanics} level="major">
+      <div className="grid-2">
+        <SectionCard title={t.detail.equipmentQualityScale}>
           <div className="row" style={{ gap: 6 }}>
             {EQUIPMENT_SYSTEM.qualities.map((q) => (
-              <span key={q.id} className="md-pill" style={{ fontSize: 12 }}>
+              <span key={q.id} className="md-pill">
                 <strong>{resolveLocalizedText(q.name, locale)}</strong>
-                <span className="mono muted">{Math.round(q.value / 100)}%</span>
+                <span className="mono num muted">{Math.round(q.value / 100)}%</span>
               </span>
             ))}
           </div>
-        </div>
+        </SectionCard>
 
-        <div className="surface-sub stack-sm" style={{ gap: 6 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-            {t.detail.equipmentForgeScoreRange}
-          </div>
+        <SectionCard title={t.detail.equipmentForgeScoreRange}>
           <div className="row" style={{ gap: 6 }}>
             {EQUIPMENT_SYSTEM.rarityScores.map((rs) => (
-              <span key={rs.rarity} className="md-pill" style={{ fontSize: 12 }}>
+              <span key={rs.rarity} className="md-pill">
                 <RarityPill rarity={rs.rarity + 1} />
-                <span className="mono">
+                <span className="mono num">
                   {rs.scoreMin}–{rs.scoreMax}
                 </span>
               </span>
             ))}
           </div>
-        </div>
+        </SectionCard>
       </div>
 
       {EQUIPMENT_SYSTEM.petRarityProducts.length > 0 && (
-        <div className="table-wrap">
-          <table className="md-table">
-            <thead>
-              <tr>
-                <th>{t.detail.equipmentForgeLaborScore}</th>
-                {[0, 1, 2, 3, 4].map((rar) => (
-                  <th key={rar}>
-                    <RarityPill rarity={rar + 1} />
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {EQUIPMENT_SYSTEM.petRarityProducts.map((row) => {
-                const byRar = new Map(row.weights.map((w) => [w.rarity, w.weight]))
-                return (
-                  <tr key={row.id}>
-                    <td className="mono" style={{ fontWeight: 600 }}>
-                      {row.minLaborScore}–{row.maxLaborScore}
-                    </td>
-                    {[0, 1, 2, 3, 4].map((rar) => {
-                      const w = byRar.get(rar) ?? 0
-                      return (
-                        <td key={rar} className="mono">
-                          {w > 0 ? w : '—'}
-                        </td>
-                      )
-                    })}
-                  </tr>
-                )
-              })}
-            </tbody>
-          </table>
-        </div>
+        <DataTable>
+          <thead>
+            <tr>
+              <th>{t.detail.equipmentForgeLaborScore}</th>
+              {[0, 1, 2, 3, 4].map((rar) => (
+                <th key={rar}>
+                  <RarityPill rarity={rar + 1} />
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {EQUIPMENT_SYSTEM.petRarityProducts.map((row) => {
+              const byRar = new Map(row.weights.map((w) => [w.rarity, w.weight]))
+              return (
+                <tr key={row.id}>
+                  <td className="mono num" style={{ fontWeight: 600 }}>
+                    {row.minLaborScore}–{row.maxLaborScore}
+                  </td>
+                  {[0, 1, 2, 3, 4].map((rar) => {
+                    const w = byRar.get(rar) ?? 0
+                    return (
+                      <td key={rar} className="mono num">
+                        {w > 0 ? w : '—'}
+                      </td>
+                    )
+                  })}
+                </tr>
+              )
+            })}
+          </tbody>
+        </DataTable>
       )}
-    </div>
+    </WikiSection>
   )
 }
 
@@ -668,7 +593,6 @@ interface EquipmentForgeTabProps {
 }
 
 export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
-  const { t } = useI18n()
   const { hash } = useLocation()
   const targetRecipeId = hash.startsWith('#forge-recipe-')
     ? hash.slice('#forge-recipe-'.length)
@@ -691,12 +615,12 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
   }, [targetRecipeId, entry.id])
 
   if (matchingRecipes.length === 0) {
-    return <p className="muted">{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   return (
     <div className="stack-lg">
-      <div className="row" style={{ gap: 8, alignItems: 'center' }}>
+      <div className="row" style={{ gap: 8 }}>
         <Hammer size={16} className="muted" />
         <EntityLink kind="homestead" id={matchingRecipes[0].buildingId} />
       </div>
@@ -710,7 +634,6 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
           />
         ))}
       </div>
-      <Divider />
       <EquipmentForgeMechanicsBlock />
     </div>
   )
@@ -721,13 +644,12 @@ interface HomesteadForgeRecipesTabProps {
 }
 
 export function HomesteadForgeRecipesTab({ buildingId }: HomesteadForgeRecipesTabProps) {
-  const { t } = useI18n()
   const recipes = useMemo(
     () => EQUIPMENT_SYSTEM.forgeRecipes.filter((r) => r.buildingId === buildingId),
     [buildingId],
   )
 
-  if (recipes.length === 0) return <p className="muted">{t.detail.noExtraData}</p>
+  if (recipes.length === 0) return <InlineEmpty />
 
   return (
     <div className="stack-lg">
@@ -736,8 +658,6 @@ export function HomesteadForgeRecipesTab({ buildingId }: HomesteadForgeRecipesTa
           <ForgeRecipeCard key={recipe.id} recipe={recipe} />
         ))}
       </div>
-
-      <Divider />
       <EquipmentForgeMechanicsBlock />
     </div>
   )

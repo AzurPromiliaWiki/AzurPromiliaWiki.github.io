@@ -1,7 +1,9 @@
-import { Divider } from 'material/react'
+import { SectionCard } from '@/components/wiki/SectionCard'
+import { InlineEmpty } from '@/components/wiki/StatePanel'
+import { RarityPill } from '@/components/wiki/WikiBadges'
+import { WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { resolveLocalizedText } from '@/i18n'
-import { RarityPill } from '@/components/wiki/WikiBadges'
 import type { KiboSectionProps } from './shared'
 
 export function KiboAppearanceTab({ entry }: KiboSectionProps) {
@@ -25,7 +27,11 @@ export function KiboAppearanceTab({ entry }: KiboSectionProps) {
     assets.push({ label: t.detail.kiboPixelIcon, url: entry.pixelIconUrl, pixelated: true })
   }
   if (entry.variant?.shinyPixelIconUrl) {
-    assets.push({ label: t.detail.kiboShinyPixelIcon, url: entry.variant.shinyPixelIconUrl, pixelated: true })
+    assets.push({
+      label: t.detail.kiboShinyPixelIcon,
+      url: entry.variant.shinyPixelIconUrl,
+      pixelated: true,
+    })
   }
   if (entry.duelCardIconUrl) {
     assets.push({ label: t.detail.kiboDuelCard, url: entry.duelCardIconUrl })
@@ -38,77 +44,78 @@ export function KiboAppearanceTab({ entry }: KiboSectionProps) {
   }
 
   if (skins.length === 0 && assets.length === 0) {
-    return <p className="muted">{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   return (
     <div className="stack-lg">
       {skins.length > 0 && (
-        <section className="stack">
-          <h2 style={{ fontSize: 16 }}>{t.detail.kiboSkins}</h2>
-          <div className="grid-2" style={{ gap: 12 }}>
+        <WikiSection title={t.detail.kiboSkins}>
+          <div className="grid-2">
             {skins.map((skin) => (
-              <div key={skin.id} className="surface-sub stack-sm">
+              <SectionCard key={skin.id} flush>
                 {skin.splashUrl && (
-                  <div className="thumb" style={{ borderRadius: 10, background: '#111' }}>
+                  <div className="wiki-card-media dark-backdrop">
                     <img
                       src={skin.splashUrl}
                       alt={resolveLocalizedText(skin.name, locale) ?? ''}
                       loading="lazy"
-                      style={{ maxHeight: 220, objectFit: 'contain' }}
+                      style={{ maxHeight: 220, maxWidth: '100%', objectFit: 'contain' }}
                     />
                   </div>
                 )}
-                <div className="row-between">
-                  <div className="row" style={{ gap: 8 }}>
-                    {skin.iconUrl && (
-                      <img
-                        src={skin.iconUrl}
-                        alt={resolveLocalizedText(skin.name, locale) ?? ''}
-                        loading="lazy"
-                        style={{ width: 32, height: 32, objectFit: 'contain' }}
-                      />
-                    )}
-                    <strong style={{ fontSize: 14 }}>{resolveLocalizedText(skin.name, locale)}</strong>
+                <div className="wiki-card-body">
+                  <div className="row-between">
+                    <div className="row" style={{ gap: 8 }}>
+                      {skin.iconUrl && (
+                        <img
+                          src={skin.iconUrl}
+                          alt={resolveLocalizedText(skin.name, locale) ?? ''}
+                          loading="lazy"
+                          style={{ width: 32, height: 32, objectFit: 'contain' }}
+                        />
+                      )}
+                      <h3 className="t-title-sm">{resolveLocalizedText(skin.name, locale)}</h3>
+                    </div>
+                    {skin.rarity !== undefined && <RarityPill rarity={skin.rarity} />}
                   </div>
-                  {skin.rarity !== undefined && <RarityPill rarity={skin.rarity} />}
+                  {skin.description && (
+                    <p className="muted t-body-sm pre-line">
+                      {resolveLocalizedText(skin.description, locale)}
+                    </p>
+                  )}
                 </div>
-                {skin.description && (
-                  <p className="muted pre-line" style={{ fontSize: 12 }}>
-                    {resolveLocalizedText(skin.description, locale)}
-                  </p>
-                )}
-              </div>
+              </SectionCard>
             ))}
           </div>
-        </section>
+        </WikiSection>
       )}
 
       {assets.length > 0 && (
-        <section className="stack">
-          {skins.length > 0 && <Divider />}
-          <h2 style={{ fontSize: 16 }}>{t.detail.kiboVariantAssets}</h2>
-          <div className="grid-4" style={{ gap: 12 }}>
+        <WikiSection title={t.detail.kiboVariantAssets} level={skins.length > 0 ? 'major' : 'section'}>
+          <div className="grid-4">
             {assets.map((asset) => (
-              <div key={asset.url} className="surface-sub stack-sm" style={{ alignItems: 'center', textAlign: 'center' }}>
-                <div className="thumb" style={{ width: 96, height: 96, padding: 8 }}>
-                  <img
-                    src={asset.url}
-                    alt={asset.label}
-                    loading="lazy"
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'contain',
-                      imageRendering: asset.pixelated ? 'pixelated' : undefined,
-                    }}
-                  />
+              <SectionCard key={asset.url}>
+                <div className="stack-sm" style={{ alignItems: 'center', textAlign: 'center' }}>
+                  <div className="thumb" style={{ width: 96, height: 96, padding: 8 }}>
+                    <img
+                      src={asset.url}
+                      alt={asset.label}
+                      loading="lazy"
+                      style={{
+                        width: '100%',
+                        height: '100%',
+                        objectFit: 'contain',
+                        imageRendering: asset.pixelated ? 'pixelated' : undefined,
+                      }}
+                    />
+                  </div>
+                  <span className="muted t-body-sm">{asset.label}</span>
                 </div>
-                <span className="muted" style={{ fontSize: 12 }}>{asset.label}</span>
-              </div>
+              </SectionCard>
             ))}
           </div>
-        </section>
+        </WikiSection>
       )}
     </div>
   )

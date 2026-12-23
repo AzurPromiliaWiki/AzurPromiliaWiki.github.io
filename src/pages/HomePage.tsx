@@ -1,8 +1,9 @@
 import { ArrowRight, Search } from 'lucide-react'
 import { Button } from 'material/react'
-import { Link, useNavigate, useOutletContext } from 'react-router-dom'
+import { useNavigate, useOutletContext } from 'react-router-dom'
 import type { WikiLayoutOutletContext } from '@/components/layout/WikiLayout'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
+import { InteractiveCard } from '@/components/wiki/SectionCard'
 import { useI18n } from '@/contexts/I18nContext'
 import { WIKI_MODULE_METAS } from '@/data/modulesMeta'
 import { usePageSeo } from '@/hooks/usePageSeo'
@@ -22,10 +23,8 @@ export function HomePage() {
     <div className="stack-lg">
       <section className="stack" style={{ padding: '8px 0 4px' }}>
         <div style={{ maxWidth: 720 }} className="stack">
-          <h1 style={{ fontSize: 36, lineHeight: '44px', fontWeight: 400 }}>{t.home.title}</h1>
-          <p className="muted" style={{ fontSize: 16, lineHeight: '24px', letterSpacing: '0.5px' }}>
-            {t.home.description}
-          </p>
+          <h1 className="t-display-sm">{t.home.title}</h1>
+          <p className="muted t-body-lg">{t.home.description}</p>
           <div className="row" style={{ gap: 12, marginTop: 4 }}>
             <Button variant="filled" onClick={openSearch}>
               <span className="row-nowrap" style={{ gap: 8 }}>
@@ -43,31 +42,24 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="stack">
+      <section>
         <div className="grid-3">
           {WIKI_MODULE_METAS.map((mod) => {
             const copy = t.modules[mod.key]
             return (
-              <Link
-                key={mod.key}
-                to={localePath(mod.path)}
-                className="card-link stack"
-                style={{ justifyContent: 'space-between' }}
-              >
-                <div className="stack-sm">
-                  <div className="row-between">
-                    <span className="icon-box">
-                      <ModuleIcon module={mod.key} size={20} />
-                    </span>
-                    <span className="md-pill success">{t.home.statusReady}</span>
-                  </div>
-                  <div className="primary-text" style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500, letterSpacing: '0.5px', marginTop: 4 }}>
-                    {copy.category}
-                  </div>
-                  <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500, letterSpacing: '0.15px' }}>{copy.title}</h3>
-                  <p className="muted" style={{ fontSize: 14, lineHeight: '20px', letterSpacing: '0.25px' }}>{copy.description}</p>
+              <InteractiveCard key={mod.key} to={localePath(mod.path)}>
+                <div className="row-between">
+                  <span className="icon-box">
+                    <ModuleIcon module={mod.key} size={20} />
+                  </span>
+                  <span className="md-pill success">{t.home.statusReady}</span>
                 </div>
-              </Link>
+                <div className="primary-text t-label-md" style={{ marginTop: 4 }}>
+                  {copy.category}
+                </div>
+                <h2 className="t-title-md">{copy.title}</h2>
+                <p className="muted t-body-md">{copy.description}</p>
+              </InteractiveCard>
             )
           })}
         </div>

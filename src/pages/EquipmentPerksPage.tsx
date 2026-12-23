@@ -1,8 +1,6 @@
-import { ChevronRight } from 'lucide-react'
-import { Divider } from 'material/react'
 import { useMemo } from 'react'
-import { Link } from 'react-router-dom'
 import { PageHeader } from '@/components/wiki/PageHeader'
+import { InteractiveCard } from '@/components/wiki/SectionCard'
 import { TagPill } from '@/components/wiki/WikiBadges'
 import { useI18n } from '@/contexts/I18nContext'
 import { EQUIPMENT_LIST, EQUIPMENT_SYSTEM } from '@/data'
@@ -51,23 +49,18 @@ export function EquipmentPerksPage() {
   })
 
   return (
-    <div className="stack-lg">
-      <nav aria-label="Breadcrumb" className="breadcrumbs">
-        <Link to={localePath()}>{t.nav.home}</Link>
-        <ChevronRight size={14} />
-        <Link to={localePath('equipment')}>{t.modules.equipment.title}</Link>
-        <ChevronRight size={14} />
-        <span>{t.detail.equipmentPerksTitle}</span>
-      </nav>
-
+    <div>
       <PageHeader
+        module="equipment"
         category={t.modules.equipment.category}
         title={t.detail.equipmentPerksTitle}
         description={t.detail.equipmentPerksDescription}
-        module="equipment"
+        breadcrumbs={[
+          { label: t.nav.home, to: localePath() },
+          { label: t.modules.equipment.title, to: localePath('equipment') },
+          { label: t.detail.equipmentPerksTitle },
+        ]}
       />
-
-      <Divider />
 
       <div className="grid-2" style={{ gap: 12 }}>
         {perks.map((perk) => {
@@ -89,11 +82,9 @@ export function EquipmentPerksPage() {
               : undefined)
 
           return (
-            <Link
+            <InteractiveCard
               key={perk.skillEntryId}
               to={localePath(`equipment/perks/${perk.skillEntryId}`)}
-              className="card-link"
-              style={{ display: 'flex', flexDirection: 'column', gap: 8 }}
             >
               <div className="row-between" style={{ gap: 8, alignItems: 'flex-start' }}>
                 <div className="row-nowrap" style={{ gap: 10, minWidth: 0 }}>
@@ -106,9 +97,9 @@ export function EquipmentPerksPage() {
                     />
                   )}
                   <div style={{ minWidth: 0 }}>
-                    <div style={{ fontSize: 15, fontWeight: 600 }}>{name}</div>
+                    <h2 className="t-title-sm">{name}</h2>
                     {previewText && (
-                      <div className="muted" style={{ fontSize: 12, marginTop: 2 }}>
+                      <div className="muted t-body-sm" style={{ marginTop: 2 }}>
                         {previewText}
                       </div>
                     )}
@@ -123,19 +114,25 @@ export function EquipmentPerksPage() {
               </div>
 
               {firstLv && lastLv && firstLv.level !== lastLv.level && (
-                <div className="row muted" style={{ gap: 8, fontSize: 12 }}>
+                <div className="row muted t-body-sm" style={{ gap: 8 }}>
                   <span>
-                    <strong className="mono">Lv.{firstLv.level}</strong>:{' '}
-                    {interpolateParams(resolveLocalizedText(firstLv.description, locale) ?? '', firstLv.params)}
+                    <strong className="mono num">Lv.{firstLv.level}</strong>:{' '}
+                    {interpolateParams(
+                      resolveLocalizedText(firstLv.description, locale) ?? '',
+                      firstLv.params,
+                    )}
                   </span>
                   <span>→</span>
                   <span>
-                    <strong className="mono">Lv.{lastLv.level}</strong>:{' '}
-                    {interpolateParams(resolveLocalizedText(lastLv.description, locale) ?? '', lastLv.params)}
+                    <strong className="mono num">Lv.{lastLv.level}</strong>:{' '}
+                    {interpolateParams(
+                      resolveLocalizedText(lastLv.description, locale) ?? '',
+                      lastLv.params,
+                    )}
                   </span>
                 </div>
               )}
-            </Link>
+            </InteractiveCard>
           )
         })}
       </div>

@@ -1,8 +1,13 @@
-import { ArrowLeft, ChevronRight, Layers, Sparkles } from 'lucide-react'
-import { Button, ButtonGroup, ButtonGroupItem, Divider } from 'material/react'
+import { ArrowLeft, Layers, Sparkles } from 'lucide-react'
+import { Button, Chip, Chips } from 'material/react'
 import { useMemo, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
+import { DataTable } from '@/components/wiki/DataTable'
+import { DetailHeader } from '@/components/wiki/DetailHeader'
+import { InteractiveCard, SectionCard } from '@/components/wiki/SectionCard'
+import { InlineEmpty, StatePanel } from '@/components/wiki/StatePanel'
 import { RarityPill, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
+import { WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { EQUIPMENT_LIST, EQUIPMENT_SYSTEM } from '@/data'
 import { usePageSeo } from '@/hooks/usePageSeo'
@@ -97,22 +102,19 @@ export function EquipmentPerkDetailPage() {
 
   if (!perk) {
     return (
-      <div className="stack" style={{ alignItems: 'center', textAlign: 'center', padding: '56px 16px' }}>
-        <span className="icon-box" style={{ width: 56, height: 56 }}>
-          <Layers size={28} />
-        </span>
-        <h1 style={{ fontSize: 22, lineHeight: '28px', fontWeight: 400 }}>{t.detail.notFoundTitle}</h1>
-        <p className="muted" style={{ fontSize: 14, lineHeight: '20px', maxWidth: 440 }}>
-          {t.detail.notFoundDescription}
-          {perkId ? ` (${perkId})` : ''}
-        </p>
-        <Button variant="filled" onClick={() => navigate(localePath('equipment/perks'))}>
-          <span className="row-nowrap" style={{ gap: 6 }}>
-            <ArrowLeft size={16} />
-            <span>{t.detail.equipmentPerksTitle}</span>
-          </span>
-        </Button>
-      </div>
+      <StatePanel
+        icon={<Layers size={28} />}
+        title={t.detail.notFoundTitle}
+        description={`${t.detail.notFoundDescription}${perkId ? ` (${perkId})` : ''}`}
+        action={
+          <Button variant="filled" onClick={() => navigate(localePath('equipment/perks'))}>
+            <span className="row-nowrap" style={{ gap: 6 }}>
+              <ArrowLeft size={16} />
+              <span>{t.detail.equipmentPerksTitle}</span>
+            </span>
+          </Button>
+        }
+      />
     )
   }
 
@@ -120,19 +122,15 @@ export function EquipmentPerkDetailPage() {
 
   return (
     <div className="stack-lg">
-      <nav aria-label="Breadcrumb" className="breadcrumbs">
-        <Link to={localePath()}>{t.nav.home}</Link>
-        <ChevronRight size={14} />
-        <Link to={localePath('equipment')}>{t.modules.equipment.title}</Link>
-        <ChevronRight size={14} />
-        <Link to={localePath('equipment/perks')}>{t.detail.equipmentPerksTitle}</Link>
-        <ChevronRight size={14} />
-        <span>{title}</span>
-      </nav>
-
-      <div>
-        <div className="row-nowrap" style={{ paddingBottom: 16, alignItems: 'flex-start', gap: 16 }}>
-          {perk.iconUrl ? (
+      <DetailHeader
+        breadcrumbs={[
+          { label: t.nav.home, to: localePath() },
+          { label: t.modules.equipment.title, to: localePath('equipment') },
+          { label: t.detail.equipmentPerksTitle, to: localePath('equipment/perks') },
+          { label: title },
+        ]}
+        leading={
+          perk.iconUrl ? (
             <span className="icon-box" style={{ width: 56, height: 56, padding: 8 }}>
               <img
                 src={perk.iconUrl}
@@ -144,102 +142,89 @@ export function EquipmentPerkDetailPage() {
             <span className="icon-box" style={{ width: 56, height: 56 }}>
               <Sparkles size={24} />
             </span>
-          )}
-          <div style={{ minWidth: 0, flex: 1 }}>
-            <div className="row" style={{ gap: 8 }}>
-              <span
-                className="primary-text"
-                style={{ fontSize: 12, lineHeight: '16px', fontWeight: 500, letterSpacing: '0.5px' }}
-              >
-                {t.modules.equipment.title} / {t.detail.equipmentPerksTitle}
-              </span>
-              <TagPill label={`Lv.1–${maxLevel}`} tone="accent" />
-              <TagPill
-                label={formatMessage(t.detail.equipmentPerksEquipmentCount, { count: matches.length })}
-              />
-            </div>
-            <h1 style={{ fontSize: 28, lineHeight: '36px', fontWeight: 400, marginTop: 4 }}>{title}</h1>
-            {commonDesc && (
-              <p className="muted" style={{ fontSize: 14, marginTop: 6 }}>
-                {commonDesc}
-              </p>
-            )}
-          </div>
-        </div>
-        <Divider />
-      </div>
+          )
+        }
+        eyebrow={`${t.modules.equipment.title} / ${t.detail.equipmentPerksTitle}`}
+        badges={
+          <>
+            <TagPill label={`Lv.1–${maxLevel}`} tone="accent" />
+            <TagPill
+              label={formatMessage(t.detail.equipmentPerksEquipmentCount, { count: matches.length })}
+            />
+          </>
+        }
+        title={title}
+        subtitle={commonDesc ?? undefined}
+      />
 
-      <div className="surface-sub" style={{ fontSize: 13, lineHeight: 1.6 }}>
-        <span className="muted">{t.detail.equipmentPerksStackingHint}</span>
-      </div>
+      <SectionCard tone="subtle">
+        <span className="muted t-body-md">{t.detail.equipmentPerksStackingHint}</span>
+      </SectionCard>
 
-      <section className="stack-sm">
-        <h2 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 600 }}>
-          {t.detail.equipmentSkillAllLevels} (Lv.1–{maxLevel})
-        </h2>
-        <div className="table-wrap">
-          <table className="md-table">
-            <thead>
-              <tr>
-                <th style={{ width: 88 }}>{t.detail.level}</th>
-                <th>{t.detail.equipmentSkillEffect}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {perk.levels.map((lvl) => {
-                const rawDesc = resolveLocalizedText(lvl.description, locale)
-                const formattedDesc = rawDesc
-                  ? interpolateParams(rawDesc, lvl.params)
-                  : lvl.params.join(' / ')
-                return (
-                  <tr key={lvl.level}>
-                    <td className="mono" style={{ fontWeight: 600, whiteSpace: 'nowrap' }}>
-                      Lv.{lvl.level}
-                    </td>
-                    <td style={{ fontSize: 13 }}>{formattedDesc}</td>
-                  </tr>
-                )
-              })}
-            </tbody>
-          </table>
-        </div>
-      </section>
+      <WikiSection title={`${t.detail.equipmentSkillAllLevels} (Lv.1–${maxLevel})`}>
+        <DataTable>
+          <thead>
+            <tr>
+              <th style={{ width: 88 }}>{t.detail.level}</th>
+              <th>{t.detail.equipmentSkillEffect}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {perk.levels.map((lvl) => {
+              const rawDesc = resolveLocalizedText(lvl.description, locale)
+              const formattedDesc = rawDesc
+                ? interpolateParams(rawDesc, lvl.params)
+                : lvl.params.join(' / ')
+              return (
+                <tr key={lvl.level}>
+                  <td className="mono num" style={{ fontWeight: 500, whiteSpace: 'nowrap' }}>
+                    Lv.{lvl.level}
+                  </td>
+                  <td className="t-body-md">{formattedDesc}</td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </DataTable>
+      </WikiSection>
 
-      <Divider />
-
-      <section className="stack">
-        <div className="row-between" style={{ gap: 12, flexWrap: 'wrap' }}>
-          <h2 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 600 }}>
-            {t.detail.equipmentPerksSourcesTitle} ({filteredMatches.length})
-          </h2>
-
-          {availableSlots.length > 1 && (
-            <ButtonGroup
-              variant="outlined"
+      <WikiSection
+        title={t.detail.equipmentPerksSourcesTitle}
+        meta={<span className="md-pill num">{filteredMatches.length}</span>}
+        actions={
+          availableSlots.length > 1 ? (
+            <Chips
               selection="single"
-              required
+              selectionRequired
+              aria-label={t.filters.slot}
               value={selectedSlot}
               onChange={(e) => {
                 if (typeof e.detail.value === 'string') setSelectedSlot(e.detail.value)
               }}
+              style={{ maxWidth: '100%', minWidth: 0 }}
             >
-              <ButtonGroupItem value="all" label={`${t.filters.filterAll} (${matches.length})`} />
+              <Chip
+                variant="filter"
+                value="all"
+                label={`${t.filters.filterAll} (${matches.length})`}
+              />
               {availableSlots.map((slot) => {
                 const cnt = matches.filter((m) => m.equipment.slot === slot).length
                 return (
-                  <ButtonGroupItem
+                  <Chip
                     key={slot}
+                    variant="filter"
                     value={slot}
                     label={`${t.equipmentSlots[slot]} (${cnt})`}
                   />
                 )
               })}
-            </ButtonGroup>
-          )}
-        </div>
-
+            </Chips>
+          ) : undefined
+        }
+      >
         {filteredMatches.length === 0 ? (
-          <p className="muted">{t.detail.noExtraData}</p>
+          <InlineEmpty />
         ) : (
           <div className="grid-2" style={{ gap: 12 }}>
             {filteredMatches.map(({ equipment, upgrades }) => {
@@ -248,19 +233,15 @@ export function EquipmentPerkDetailPage() {
                 ? resolveLocalizedText(equipment.setName, locale)
                 : undefined
               return (
-                <Link
+                <InteractiveCard
                   key={equipment.id}
                   to={localePath(`equipment/${equipment.slug}`)}
-                  className="card-link"
-                  style={{ display: 'flex', flexDirection: 'column', gap: 8 }}
                 >
                   <div className="row-nowrap" style={{ gap: 12, minWidth: 0 }}>
                     {equipment.iconUrl && <RarityThumb entry={equipment} size={48} />}
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-                        <span className="truncate" style={{ fontSize: 14, fontWeight: 600 }}>
-                          {eqName}
-                        </span>
+                        <h3 className="truncate t-title-sm">{eqName}</h3>
                         {equipment.rarity !== undefined && <RarityPill rarity={equipment.rarity} />}
                       </div>
                       <div className="row" style={{ gap: 6, marginTop: 4 }}>
@@ -274,30 +255,26 @@ export function EquipmentPerkDetailPage() {
 
                   <div className="row" style={{ gap: 6 }}>
                     {upgrades.map((up) => (
-                      <span
-                        key={`${up.star}:${up.skillLv}`}
-                        className="md-pill"
-                        style={{ fontSize: 12 }}
-                      >
+                      <span key={`${up.star}:${up.skillLv}`} className="md-pill">
                         <span
-                          className="mono"
-                          style={{ fontWeight: 700, color: 'var(--mtrl-sys-color-warning)' }}
+                          className="mono num"
+                          style={{ fontWeight: 600, color: 'var(--mtrl-sys-color-warning)' }}
                         >
                           {formatMessage(t.detail.equipmentSkillStar, { star: up.star })}
                         </span>
                         <span className="muted">→</span>
-                        <span className="mono" style={{ fontWeight: 600 }}>
+                        <span className="mono num" style={{ fontWeight: 500 }}>
                           Lv.{up.skillLv}
                         </span>
                       </span>
                     ))}
                   </div>
-                </Link>
+                </InteractiveCard>
               )
             })}
           </div>
         )}
-      </section>
+      </WikiSection>
     </div>
   )
 }

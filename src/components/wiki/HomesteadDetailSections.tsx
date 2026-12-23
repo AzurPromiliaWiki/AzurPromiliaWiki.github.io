@@ -1,10 +1,14 @@
-import { Egg, Hammer, MapPin, Sparkles, Wrench } from 'lucide-react'
+import { Egg, Wrench } from 'lucide-react'
 import { Chip, Chips } from 'material/react'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { DataTable } from '@/components/wiki/DataTable'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { formatDuration } from '@/components/wiki/kibo-detail/shared'
+import { SectionCard } from '@/components/wiki/SectionCard'
+import { InlineEmpty } from '@/components/wiki/StatePanel'
 import { ItemStackList, TagPill } from '@/components/wiki/WikiBadges'
+import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { EGGS_LIST, KIBO_LIST } from '@/data'
 import { HOMESTEAD_BY_ID } from '@/data/indexes'
@@ -99,146 +103,109 @@ export function HomesteadOverviewBlocks({ entry }: HomesteadOverviewBlocksProps)
   const { locale, t, localePath } = useI18n()
   const craftUnlock = formatUnlockCondition(entry.craftRecipe?.unlockCondition, locale, t)
 
+  const hasAny = Boolean(
+    entry.craftRecipe ||
+      entry.buildLimits?.length ||
+      entry.repairMaterials?.length ||
+      entry.worldBuffs?.length ||
+      entry.linkedWorldBuildingIds?.length ||
+      entry.buildingType === 'hatching',
+  )
+
+  if (!hasAny) return null
+
   return (
-    <div className="stack">
+    <div className="stack-lg">
       {entry.craftRecipe && (
-        <div className="surface-sub stack-sm" style={{ gap: 10 }}>
-          <div className="row-between" style={{ gap: 8 }}>
-            <div className="row-nowrap" style={{ gap: 6 }}>
-              <Hammer size={14} className="muted" />
-              <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-                {t.detail.homesteadCraftRecipe}
-              </span>
-            </div>
-            <div className="row" style={{ gap: 6 }}>
+        <WikiSection
+          title={t.detail.homesteadCraftRecipe}
+          actions={
+            <>
               {entry.craftRecipe.craftSeconds > 0 && (
                 <TagPill label={formatDuration(entry.craftRecipe.craftSeconds, t)} />
               )}
               {craftUnlock && <TagPill label={craftUnlock} tone="accent" />}
-            </div>
-          </div>
+            </>
+          }
+        >
+          <SectionCard>
+            {entry.craftRecipe.stationIds.length > 0 && (
+              <FieldGroup label={t.detail.homesteadCraftStation} layout="inline">
+                {entry.craftRecipe.stationIds.map((stationId) => (
+                  <EntityLink key={stationId} kind="homestead" id={stationId} compact />
+                ))}
+              </FieldGroup>
+            )}
 
-          {entry.craftRecipe.stationIds.length > 0 && (
-            <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-              <span className="muted" style={{ fontSize: 12 }}>
-                {t.detail.homesteadCraftStation}:
-              </span>
-              {entry.craftRecipe.stationIds.map((stationId) => (
-                <EntityLink key={stationId} kind="homestead" id={stationId} compact />
-              ))}
-            </div>
-          )}
-
-          {entry.craftRecipe.materials.length > 0 && (
-            <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-              <span className="muted" style={{ fontSize: 12 }}>
-                {t.detail.homesteadCraftMaterials}:
-              </span>
-              <ItemStackList items={entry.craftRecipe.materials} />
-            </div>
-          )}
-        </div>
+            {entry.craftRecipe.materials.length > 0 && (
+              <FieldGroup label={t.detail.homesteadCraftMaterials} layout="inline">
+                <ItemStackList items={entry.craftRecipe.materials} />
+              </FieldGroup>
+            )}
+          </SectionCard>
+        </WikiSection>
       )}
 
       {entry.buildLimits && entry.buildLimits.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-          <div className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-            {t.detail.homesteadBuildLimits}
-          </div>
-          <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
-            {entry.buildLimits.map((limit, idx) => {
-              const condText = formatUnlockCondition(limit.unlockCondition, locale, t)
-              const descText = limit.unlockDesc
-                ? resolveLocalizedText(limit.unlockDesc, locale)
-                : formatMessage(t.detail.homesteadBuildLimitCap, { count: limit.totalCap })
-              return (
-                <span key={`${limit.totalCap}-${idx}`} className="md-pill" style={{ fontSize: 12 }}>
-                  {condText && <span className="muted">{condText}</span>}
-                  <strong>{descText}</strong>
-                </span>
-              )
-            })}
-          </div>
-        </div>
+        <WikiSection title={t.detail.homesteadBuildLimits}>
+          <SectionCard>
+            <div className="row" style={{ gap: 8 }}>
+              {entry.buildLimits.map((limit, idx) => {
+                const condText = formatUnlockCondition(limit.unlockCondition, locale, t)
+                const descText = limit.unlockDesc
+                  ? resolveLocalizedText(limit.unlockDesc, locale)
+                  : formatMessage(t.detail.homesteadBuildLimitCap, { count: limit.totalCap })
+                return (
+                  <span key={`${limit.totalCap}-${idx}`} className="md-pill">
+                    {condText && <span className="muted">{condText}</span>}
+                    <strong>{descText}</strong>
+                  </span>
+                )
+              })}
+            </div>
+          </SectionCard>
+        </WikiSection>
       )}
 
       {entry.repairMaterials && entry.repairMaterials.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-          <div className="row-nowrap" style={{ gap: 6 }}>
-            <Hammer size={14} className="muted" />
-            <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.homesteadRepairMaterials}
-            </span>
-          </div>
-          <ItemStackList items={entry.repairMaterials} />
-        </div>
+        <WikiSection title={t.detail.homesteadRepairMaterials}>
+          <SectionCard>
+            <ItemStackList items={entry.repairMaterials} />
+          </SectionCard>
+        </WikiSection>
       )}
 
       {entry.worldBuffs && entry.worldBuffs.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 10 }}>
-          <div className="row-nowrap" style={{ gap: 6 }}>
-            <Sparkles size={14} className="muted" />
-            <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.homesteadWorldBuffs}
-            </span>
-          </div>
-          <div className="stack-sm" style={{ gap: 8 }}>
+        <WikiSection title={t.detail.homesteadWorldBuffs}>
+          <div className="stack">
             {entry.worldBuffs.map((buff) => (
-              <div
-                key={buff.id}
-                className="stack-sm"
-                style={{
-                  gap: 6,
-                  padding: '8px 10px',
-                  borderRadius: 10,
-                  border: '1px solid var(--mtrl-sys-color-outline-variant)',
-                }}
-              >
+              <SectionCard key={buff.id}>
                 {buff.description && (
-                  <div style={{ fontSize: 13, fontWeight: 500 }}>
-                    {resolveLocalizedText(buff.description, locale)}
-                  </div>
+                  <div className="t-title-sm">{resolveLocalizedText(buff.description, locale)}</div>
                 )}
                 {buff.drop && <GatheringDropBadges drop={buff.drop} />}
-              </div>
+              </SectionCard>
             ))}
           </div>
-        </div>
+        </WikiSection>
       )}
 
       {entry.linkedWorldBuildingIds && entry.linkedWorldBuildingIds.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 10 }}>
-          <div className="row-between" style={{ gap: 8 }}>
-            <div className="row-nowrap" style={{ gap: 6 }}>
-              <MapPin size={14} className="muted" />
-              <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-                {t.detail.homesteadLinkedWorldBuildings}
-              </span>
-            </div>
-            <span className="mono muted" style={{ fontSize: 12 }}>
-              {entry.linkedWorldBuildingIds.length}
-            </span>
-          </div>
-          <div className="stack-sm" style={{ gap: 6 }}>
+        <WikiSection
+          title={t.detail.homesteadLinkedWorldBuildings}
+          meta={<span className="md-pill num">{entry.linkedWorldBuildingIds.length}</span>}
+        >
+          <div className="static-list">
             {entry.linkedWorldBuildingIds.map((wid) => {
               const worldBld = HOMESTEAD_BY_ID.get(wid)
               const buffSummary = worldBld
                 ? resolveLocalizedText(worldBld.summary, locale)
                 : undefined
               return (
-                <div
-                  key={wid}
-                  className="row-between"
-                  style={{
-                    gap: 8,
-                    padding: '6px 10px',
-                    borderRadius: 10,
-                    border: '1px solid var(--mtrl-sys-color-outline-variant)',
-                  }}
-                >
+                <div key={wid} className="static-row inline">
                   <EntityLink kind="homestead" id={wid} compact />
                   {buffSummary && (
-                    <span className="muted" style={{ fontSize: 12, flex: 1, textAlign: 'right' }}>
+                    <span className="muted t-body-sm" style={{ flex: 1, textAlign: 'right' }}>
                       {buffSummary}
                     </span>
                   )}
@@ -246,20 +213,22 @@ export function HomesteadOverviewBlocks({ entry }: HomesteadOverviewBlocksProps)
               )
             })}
           </div>
-        </div>
+        </WikiSection>
       )}
 
       {entry.buildingType === 'hatching' && (
-        <div className="surface-sub row-between" style={{ gap: 12 }}>
-          <div className="row-nowrap" style={{ gap: 8 }}>
-            <Egg size={16} className="muted" />
-            <span style={{ fontSize: 13 }}>{t.detail.homesteadHatchingLinkHint}</span>
+        <SectionCard tone="subtle">
+          <div className="row-between" style={{ gap: 12 }}>
+            <div className="row-nowrap" style={{ gap: 8 }}>
+              <Egg size={16} className="muted" />
+              <span className="t-body-md">{t.detail.homesteadHatchingLinkHint}</span>
+            </div>
+            <Link to={localePath('eggs')} className="md-pill accent">
+              <span>{t.modules.eggs.title}</span>
+              <span className="mono num">{EGGS_LIST.length}</span>
+            </Link>
           </div>
-          <Link to={localePath('eggs')} className="md-pill accent" style={{ textDecoration: 'none' }}>
-            <span>{t.modules.eggs.title}</span>
-            <span className="mono">{EGGS_LIST.length}</span>
-          </Link>
-        </div>
+        </SectionCard>
       )}
     </div>
   )
@@ -303,12 +272,12 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
   }, [entry.recipes, selectedDifficulty, selectedTabId])
 
   if (entry.recipes.length === 0) {
-    return <p className="muted" style={{ fontSize: 13 }}>{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   return (
     <div className="stack">
-      <div className="row" style={{ gap: 10, alignItems: 'center', justifyContent: 'space-between' }}>
+      <div className="row-between" style={{ gap: 10 }}>
         {filterTabs.length > 0 ? (
           <Chips
             selection="single"
@@ -321,7 +290,11 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
               }
             }}
           >
-            <Chip variant="filter" value="all" label={`${t.filters.filterAll} ${entry.recipes.length}`} />
+            <Chip
+              variant="filter"
+              value="all"
+              label={`${t.filters.filterAll} ${entry.recipes.length}`}
+            />
             {filterTabs.map((tab) => {
               const count = entry.recipes.filter((r) => r.tabId === tab.id).length
               return (
@@ -346,7 +319,11 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
               }
             }}
           >
-            <Chip variant="filter" value="all" label={`${t.filters.filterAll} ${entry.recipes.length}`} />
+            <Chip
+              variant="filter"
+              value="all"
+              label={`${t.filters.filterAll} ${entry.recipes.length}`}
+            />
             {difficultyTabs.map((diff) => {
               const count = entry.recipes.filter((r) => r.output.difficulty === diff).length
               return (
@@ -362,20 +339,20 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
             })}
           </Chips>
         ) : (
-          <span className="muted" style={{ fontSize: 12 }}>
+          <span className="muted t-label-md">
             {formatMessage(t.detail.homesteadRecipeCount, { count: filteredRecipes.length })}
           </span>
         )}
       </div>
 
       {filteredRecipes.length === 0 ? (
-        <p className="muted" style={{ fontSize: 13 }}>{t.search.noResults}</p>
+        <InlineEmpty message={t.search.noResults} />
       ) : (
-        <div className="list-surface">
+        <div className="static-list">
           {filteredRecipes.map((recipe) => {
             const unlockText = formatUnlockCondition(recipe.unlockCondition, locale, t)
             return (
-              <div key={recipe.id} className="list-row" style={{ flexDirection: 'column', alignItems: 'stretch', gap: 8 }}>
+              <div key={recipe.id} className="static-row">
                 <div className="row-between" style={{ gap: 8 }}>
                   <div className="row" style={{ gap: 6, alignItems: 'center' }}>
                     {recipe.output.kind === 'item' ? (
@@ -397,7 +374,7 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
                         dungeonId={recipe.output.dungeonId}
                       />
                     ) : (
-                      <span className="md-pill" style={{ fontSize: 13, fontWeight: 500 }}>
+                      <span className="md-pill t-title-sm">
                         <Wrench size={13} />
                         <span>
                           {recipe.output.name
@@ -405,7 +382,7 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
                             : recipe.output.id}
                         </span>
                         {recipe.output.amount > 1 && (
-                          <span className="mono">×{recipe.output.amount}</span>
+                          <span className="mono num">×{recipe.output.amount}</span>
                         )}
                       </span>
                     )}
@@ -442,54 +419,48 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
                 </div>
 
                 {recipe.materials && recipe.materials.length > 0 && (
-                  <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-                    <span className="muted" style={{ fontSize: 12 }}>
-                      {t.detail.homesteadCraftMaterials}:
-                    </span>
+                  <FieldGroup label={t.detail.homesteadCraftMaterials} layout="inline">
                     <ItemStackList items={recipe.materials} />
-                  </div>
+                  </FieldGroup>
                 )}
 
                 {recipe.materialSelects?.map((selectGroup) => (
-                  <div key={selectGroup.groupId} className="row" style={{ gap: 6, alignItems: 'center' }}>
-                    <span className="muted" style={{ fontSize: 12 }}>
-                      {t.detail.homesteadMaterialSelect}:
-                    </span>
+                  <FieldGroup
+                    key={selectGroup.groupId}
+                    label={t.detail.homesteadMaterialSelect}
+                    layout="inline"
+                  >
                     <ItemStackList items={selectGroup.options} />
-                  </div>
+                  </FieldGroup>
                 ))}
 
                 {recipe.locateCost && recipe.locateCost.length > 0 && (
-                  <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-                    <span className="muted" style={{ fontSize: 12 }}>
-                      {t.detail.homesteadForgeLocateCost}:
-                    </span>
+                  <FieldGroup label={t.detail.homesteadForgeLocateCost} layout="inline">
                     <ItemStackList items={recipe.locateCost} />
-                  </div>
+                  </FieldGroup>
                 )}
 
                 {recipe.output.kind === 'equipmentPool' &&
                   recipe.output.pool &&
                   recipe.output.pool.length > 0 && (
-                    <div className="stack-sm" style={{ gap: 6 }}>
-                      <span className="muted" style={{ fontSize: 12 }}>
-                        {t.detail.homesteadForgeOutputPool} ({recipe.output.pool.length}):
-                      </span>
-                      <div className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                    <FieldGroup
+                      label={`${t.detail.homesteadForgeOutputPool} (${recipe.output.pool.length})`}
+                    >
+                      <div className="row" style={{ gap: 6 }}>
                         {recipe.output.pool.map((poolItem) => (
                           <EntityLink
                             key={poolItem.equipmentId}
                             kind="equipment"
                             id={poolItem.equipmentId}
                             suffix={
-                              <span className="mono" style={{ fontSize: 11 }}>
+                              <span className="mono num t-label-sm">
                                 {Number((poolItem.rate / 100).toFixed(2))}%
                               </span>
                             }
                           />
                         ))}
                       </div>
-                    </div>
+                    </FieldGroup>
                   )}
               </div>
             )
@@ -501,17 +472,16 @@ export function HomesteadRecipesTab({ entry }: HomesteadRecipesTabProps) {
 }
 
 export function HomesteadGatheringDropsTab({ entry }: HomesteadOverviewBlocksProps) {
-  const { t } = useI18n()
   const drops = entry.gatheringDrops ?? []
 
   if (drops.length === 0) {
-    return <p className="muted" style={{ fontSize: 13 }}>{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   return (
-    <div className="list-surface">
+    <div className="static-list">
       {drops.map((drop) => (
-        <div key={drop.productCollectionId} className="list-row">
+        <div key={drop.productCollectionId} className="static-row">
           <GatheringDropBadges drop={drop} />
         </div>
       ))}
@@ -617,139 +587,123 @@ export function HomesteadWorkersTab({ entry }: HomesteadWorkersTabProps) {
   }, [compatibleKibo, entry.talents])
 
   return (
-    <div className="stack">
-      <div className="surface-sub stack-sm" style={{ gap: 8 }}>
-        <div className="row-between" style={{ gap: 8 }}>
-          <div className="row" style={{ gap: 6, alignItems: 'center' }}>
-            <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.homesteadCompatibleKibo}
-            </span>
-            {entry.laborRoles.map((role) => (
-              <span key={role} className="md-pill accent" style={{ fontSize: 12 }}>
-                {entry.laborRoleIcons?.[role] && (
-                  <img
-                    src={entry.laborRoleIcons[role]}
-                    alt=""
-                    loading="lazy"
-                    style={{ width: 14, height: 14, objectFit: 'contain' }}
-                  />
-                )}
-                <span>{t.homesteadRoles[role]}</span>
-              </span>
-            ))}
-          </div>
-          <span className="mono muted" style={{ fontSize: 12 }}>
+    <div className="stack-lg">
+      <WikiSection
+        title={t.detail.homesteadCompatibleKibo}
+        meta={entry.laborRoles.map((role) => (
+          <span key={role} className="md-pill accent">
+            {entry.laborRoleIcons?.[role] && (
+              <img
+                src={entry.laborRoleIcons[role]}
+                alt=""
+                loading="lazy"
+                style={{ width: 14, height: 14, objectFit: 'contain' }}
+              />
+            )}
+            <span>{t.homesteadRoles[role]}</span>
+          </span>
+        ))}
+        actions={
+          <span className="mono num muted t-label-md">
             {formatMessage(t.detail.homesteadCompatibleKiboCount, { count: compatibleKibo.length })}
           </span>
-        </div>
-
+        }
+      >
         {workerRows.length > 0 ? (
-          <div className="table-wrap">
-            <table className="md-table">
-              <thead>
-                <tr>
-                  <th>{t.modules.kibo.title}</th>
-                  <th>{t.detail.homesteadSize}</th>
-                  {showRoleColumn && <th>{t.detail.homesteadRoles}</th>}
-                  <th>{t.detail.laborScore}</th>
-                  <th>{t.detail.laborUpper}</th>
-                  {showTalentsColumn && <th>{t.detail.kiboHomesteadTalents}</th>}
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.modules.kibo.title}</th>
+                <th>{t.detail.homesteadSize}</th>
+                {showRoleColumn && <th>{t.detail.homesteadRoles}</th>}
+                <th>{t.detail.laborScore}</th>
+                <th>{t.detail.laborUpper}</th>
+                {showTalentsColumn && <th>{t.detail.kiboHomesteadTalents}</th>}
+              </tr>
+            </thead>
+            <tbody>
+              {workerRows.map((row) => (
+                <tr key={row.key}>
+                  <td>
+                    <EntityLink kind="kibo" id={row.kibo.id} />
+                  </td>
+                  <td>
+                    {row.kibo.homestead?.size ? t.homesteadSizes[row.kibo.homestead.size] : '—'}
+                  </td>
+                  {showRoleColumn && (
+                    <td>
+                      <TagPill label={t.homesteadRoles[row.role]} />
+                    </td>
+                  )}
+                  <td className="mono num">
+                    {row.scoreRange ? `${row.scoreRange[0]} – ${row.scoreRange[1]}` : '—'}
+                  </td>
+                  <td className="mono num">
+                    {row.upperRange ? `${row.upperRange[0]} – ${row.upperRange[1]}` : '—'}
+                  </td>
+                  {showTalentsColumn && (
+                    <td>
+                      {row.talents.length > 0 ? (
+                        <div className="row" style={{ gap: 4 }}>
+                          {row.talents.map((talent) => (
+                            <EntityLink
+                              key={talent.groupId}
+                              kind="homesteadTalent"
+                              id={String(talent.groupId)}
+                              link={false}
+                            />
+                          ))}
+                        </div>
+                      ) : (
+                        '—'
+                      )}
+                    </td>
+                  )}
                 </tr>
-              </thead>
-              <tbody>
-                {workerRows.map((row) => (
-                  <tr key={row.key}>
-                    <td>
-                      <EntityLink kind="kibo" id={row.kibo.id} />
-                    </td>
-                    <td>
-                      {row.kibo.homestead?.size
-                        ? t.homesteadSizes[row.kibo.homestead.size]
-                        : '—'}
-                    </td>
-                    {showRoleColumn && (
-                      <td>
-                        <TagPill label={t.homesteadRoles[row.role]} />
-                      </td>
-                    )}
-                    <td className="mono">
-                      {row.scoreRange
-                        ? `${row.scoreRange[0]} – ${row.scoreRange[1]}`
-                        : '—'}
-                    </td>
-                    <td className="mono">
-                      {row.upperRange
-                        ? `${row.upperRange[0]} – ${row.upperRange[1]}`
-                        : '—'}
-                    </td>
-                    {showTalentsColumn && (
-                      <td>
-                        {row.talents.length > 0 ? (
-                          <div className="row" style={{ gap: 4, flexWrap: 'wrap' }}>
-                            {row.talents.map((talent) => (
-                              <EntityLink
-                                key={talent.groupId}
-                                kind="homesteadTalent"
-                                id={String(talent.groupId)}
-                                link={false}
-                              />
-                            ))}
-                          </div>
-                        ) : (
-                          '—'
-                        )}
-                      </td>
-                    )}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+              ))}
+            </tbody>
+          </DataTable>
         ) : (
-          <p className="muted" style={{ fontSize: 13, margin: 0 }}>{t.detail.noExtraData}</p>
+          <InlineEmpty />
         )}
-      </div>
+      </WikiSection>
 
       {entry.talents && entry.talents.length > 0 && (
-        <div className="surface-sub stack-sm" style={{ gap: 10 }}>
-          <div className="row-between" style={{ gap: 8 }}>
-            <span className="muted" style={{ fontSize: 12, fontWeight: 600 }}>
-              {t.detail.homesteadCompatibleTalents}
-            </span>
-            <span className="mono muted" style={{ fontSize: 12 }}>
-              {entry.talents.length}
-            </span>
-          </div>
-
-          <div className="grid-2" style={{ gap: 8 }}>
+        <WikiSection
+          title={t.detail.homesteadCompatibleTalents}
+          meta={<span className="md-pill num">{entry.talents.length}</span>}
+        >
+          <div className="grid-2">
             {entry.talents.map((talent) => {
               const iconSrc = talent.iconUrl ?? talent.tagIconUrl
               const kiboIds = kiboIdsByTalentGroup.get(talent.groupId) ?? []
               return (
-                <div key={talent.groupId} className="surface stack-sm" style={{ padding: 10, gap: 6 }}>
-                  <div className="row-between" style={{ gap: 6 }}>
-                    <div className="row" style={{ gap: 6, minWidth: 0 }}>
-                      {iconSrc && (
-                        <img
-                          src={iconSrc}
-                          alt={resolveLocalizedText(talent.name, locale) ?? ''}
-                          loading="lazy"
-                          style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
-                        />
-                      )}
-                      <strong style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>
-                        {resolveLocalizedText(talent.name, locale)}
-                      </strong>
-                    </div>
-                    <span className="md-pill mono" style={{ fontSize: 11, flexShrink: 0 }}>
-                      Lv.{talent.minLevel === talent.maxLevel ? talent.minLevel : `${talent.minLevel}–${talent.maxLevel}`}
+                <SectionCard
+                  key={talent.groupId}
+                  title={resolveLocalizedText(talent.name, locale) ?? undefined}
+                  leading={
+                    iconSrc ? (
+                      <img
+                        src={iconSrc}
+                        alt={resolveLocalizedText(talent.name, locale) ?? ''}
+                        loading="lazy"
+                        style={{ width: 22, height: 22, objectFit: 'contain', flexShrink: 0 }}
+                      />
+                    ) : undefined
+                  }
+                  actions={
+                    <span className="md-pill mono num t-label-sm">
+                      Lv.
+                      {talent.minLevel === talent.maxLevel
+                        ? talent.minLevel
+                        : `${talent.minLevel}–${talent.maxLevel}`}
                     </span>
-                  </div>
-
-                  <div className="stack-sm" style={{ gap: 3 }}>
+                  }
+                >
+                  <div className="stack-sm" style={{ gap: 4 }}>
                     {talent.levels.map((lv) => (
-                      <div key={lv.level} style={{ fontSize: 12, lineHeight: 1.5, display: 'flex', gap: 6 }}>
-                        <span className="mono muted" style={{ flexShrink: 0, fontWeight: 600 }}>
+                      <div key={lv.level} className="t-body-sm" style={{ display: 'flex', gap: 6 }}>
+                        <span className="mono num muted" style={{ flexShrink: 0, fontWeight: 600 }}>
                           Lv.{lv.level}
                         </span>
                         <span className="muted">{resolveLocalizedText(lv.description, locale)}</span>
@@ -758,17 +712,17 @@ export function HomesteadWorkersTab({ entry }: HomesteadWorkersTabProps) {
                   </div>
 
                   {kiboIds.length > 0 && (
-                    <div className="row" style={{ gap: 4, flexWrap: 'wrap', paddingTop: 4 }}>
+                    <div className="row" style={{ gap: 4, paddingTop: 4 }}>
                       {kiboIds.map((kiboId) => (
                         <EntityLink key={kiboId} kind="kibo" id={kiboId} compact />
                       ))}
                     </div>
                   )}
-                </div>
+                </SectionCard>
               )
             })}
           </div>
-        </div>
+        </WikiSection>
       )}
     </div>
   )

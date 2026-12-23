@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react'
-import { NavLink } from 'react-router-dom'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
 import { KiboSystemReferencePanel } from '@/components/wiki/KiboSystemReferencePanel'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
+import { SubPageNavChips, type SubPageNavChipItem } from '@/components/wiki/SubPageNavChips'
 import { useI18n } from '@/contexts/I18nContext'
 import { getModuleDefinition } from '@/data'
 import {
@@ -464,6 +464,49 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
     stageFilter,
   ])
 
+  const hasSubSection = Boolean(activeDungeonSection || activeItemSection || activeHomesteadSection)
+  const headerBreadcrumbs = hasSubSection
+    ? [
+        { label: t.nav.home, to: localePath() },
+        { label: copy.title, to: localePath(definition.path) },
+        { label: headerTitle },
+      ]
+    : undefined
+
+  const subPageNavItems = useMemo<SubPageNavChipItem[]>(() => {
+    if (module === 'dungeons') {
+      return DUNGEON_SUB_PAGES.map((section) => ({
+        key: section.key,
+        to: localePath(`dungeons/${section.path}`),
+        label: t.dungeonSubPages[section.key].title,
+        count: definition.entries.filter(
+          (e) => e.module === 'dungeons' && section.categories.includes(e.category),
+        ).length,
+      }))
+    }
+    if (module === 'items') {
+      return ITEM_SUB_PAGES.map((section) => ({
+        key: section.key,
+        to: localePath(`items/${section.path}`),
+        label: t.itemSubPages[section.key].title,
+        count: definition.entries.filter(
+          (e) => e.module === 'items' && matchesItemSubPage(e, section),
+        ).length,
+      }))
+    }
+    if (module === 'homestead') {
+      return HOMESTEAD_SUB_PAGES.map((section) => ({
+        key: section.key,
+        to: localePath(`homestead/${section.path}`),
+        label: t.homesteadSubPages[section.key].title,
+        count: definition.entries.filter(
+          (e) => e.module === 'homestead' && matchesHomesteadSubPage(e, section),
+        ).length,
+      }))
+    }
+    return []
+  }, [definition.entries, localePath, module, t])
+
   return (
     <div>
       <PageHeader
@@ -471,67 +514,10 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
         category={copy.category}
         title={headerTitle}
         description={headerDescription}
+        breadcrumbs={headerBreadcrumbs}
       />
 
-      {module === 'dungeons' && (
-        <nav className="nav-chip-group" aria-label={copy.title}>
-          {DUNGEON_SUB_PAGES.map((section) => {
-            const count = definition.entries.filter(
-              (e) => e.module === 'dungeons' && section.categories.includes(e.category),
-            ).length
-            return (
-              <NavLink
-                key={section.key}
-                to={localePath(`dungeons/${section.path}`)}
-                className={({ isActive }) => (isActive ? 'nav-chip active' : 'nav-chip')}
-              >
-                <span>{t.dungeonSubPages[section.key].title}</span>
-                <span className="nav-chip-count">{count}</span>
-              </NavLink>
-            )
-          })}
-        </nav>
-      )}
-
-      {module === 'items' && (
-        <nav className="nav-chip-group" aria-label={copy.title}>
-          {ITEM_SUB_PAGES.map((section) => {
-            const count = definition.entries.filter(
-              (e) => e.module === 'items' && matchesItemSubPage(e, section),
-            ).length
-            return (
-              <NavLink
-                key={section.key}
-                to={localePath(`items/${section.path}`)}
-                className={({ isActive }) => (isActive ? 'nav-chip active' : 'nav-chip')}
-              >
-                <span>{t.itemSubPages[section.key].title}</span>
-                <span className="nav-chip-count">{count}</span>
-              </NavLink>
-            )
-          })}
-        </nav>
-      )}
-
-      {module === 'homestead' && (
-        <nav className="nav-chip-group" aria-label={copy.title}>
-          {HOMESTEAD_SUB_PAGES.map((section) => {
-            const count = definition.entries.filter(
-              (e) => e.module === 'homestead' && matchesHomesteadSubPage(e, section),
-            ).length
-            return (
-              <NavLink
-                key={section.key}
-                to={localePath(`homestead/${section.path}`)}
-                className={({ isActive }) => (isActive ? 'nav-chip active' : 'nav-chip')}
-              >
-                <span>{t.homesteadSubPages[section.key].title}</span>
-                <span className="nav-chip-count">{count}</span>
-              </NavLink>
-            )
-          })}
-        </nav>
-      )}
+      <SubPageNavChips ariaLabel={copy.title} items={subPageNavItems} />
 
       <FilterBar
         totalCount={filteredEntries.length}

@@ -1,17 +1,26 @@
 import { Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { useI18n } from '@/contexts/I18nContext'
-import { formatMessage, resolveLocalizedText, type Locale } from '@/i18n'
-import { EntityLink } from '@/components/wiki/EntityLink'
-import { ModuleIcon } from '@/components/wiki/ModuleIcon'
-import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
 import {
   FORGE_RECIPES_BY_EQUIPMENT,
   STAGE_DROP_SOURCES_BY_REF,
   type EquipmentForgeRecipeSource,
   type StageDropSource,
 } from '@/components/wiki/detail/reverseIndexes'
-import { EGG_BY_ID, EQUIPMENT_BY_ID, HOMESTEAD_BY_ID, KIBO_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
+import { EntityLink } from '@/components/wiki/EntityLink'
+import { ModuleIcon } from '@/components/wiki/ModuleIcon'
+import { InteractiveCard, SectionCard } from '@/components/wiki/SectionCard'
+import { InlineEmpty } from '@/components/wiki/StatePanel'
+import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
+import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
+import { useI18n } from '@/contexts/I18nContext'
+import {
+  EGG_BY_ID,
+  EQUIPMENT_BY_ID,
+  HOMESTEAD_BY_ID,
+  KIBO_BY_ID,
+  SOULESSENCE_BY_ID,
+} from '@/data/indexes'
+import { formatMessage, resolveLocalizedText, type Locale } from '@/i18n'
 import type { CharacterRecommendedEquipmentBuild, DungeonCategoryKey, KiboEntry } from '@/types/wiki'
 import type { CharacterSectionProps } from './shared'
 
@@ -123,8 +132,10 @@ function sortStageSources(sources: StageDropSource[]): StageDropSource[] {
     if (orderDiff !== 0) return orderDiff
     const dDiff = a.dungeon.id.localeCompare(b.dungeon.id)
     if (dDiff !== 0) return dDiff
-    return (a.stage.difficulty ?? a.stage.recommendedLevel ?? 0) -
+    return (
+      (a.stage.difficulty ?? a.stage.recommendedLevel ?? 0) -
       (b.stage.difficulty ?? b.stage.recommendedLevel ?? 0)
+    )
   })
 }
 
@@ -139,7 +150,17 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
   if (!eq) {
     return (
       <div className="row-nowrap" style={{ gap: 10 }}>
-        <div className="thumb muted mono" style={{ width: 44, height: 44, fontSize: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 4, flexShrink: 0 }}>
+        <div
+          className="thumb muted mono t-label-sm"
+          style={{
+            width: 44,
+            height: 44,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: 4,
+          }}
+        >
           {eqId}
         </div>
       </div>
@@ -160,7 +181,8 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
   }
 
   const forgeSources = FORGE_RECIPES_BY_EQUIPMENT.get(eqId) ?? []
-  const groupedForgeRecipes: Array<{ buildingId: string; recipes: EquipmentForgeRecipeSource[] }> = []
+  const groupedForgeRecipes: Array<{ buildingId: string; recipes: EquipmentForgeRecipeSource[] }> =
+    []
   for (const src of forgeSources) {
     const existing = groupedForgeRecipes.find((g) => g.buildingId === src.recipe.buildingId)
     if (existing) {
@@ -174,34 +196,24 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
     <div
       className="stack-sm"
       style={{
-        gap: 6,
-        paddingTop: 8,
+        paddingTop: 10,
         borderTop: '1px solid var(--mtrl-sys-color-outline-variant)',
       }}
     >
-      <Link
-        to={localePath(`equipment/${eq.slug}`)}
-        className="row-nowrap"
-        style={{ gap: 8, minWidth: 0 }}
-      >
+      <Link to={localePath(`equipment/${eq.slug}`)} className="row-nowrap" style={{ gap: 8, minWidth: 0 }}>
         <RarityThumb
           entry={eq}
           size={40}
           padding={4}
           fallback={<ModuleIcon module="equipment" size={20} />}
         />
-        <span className="truncate" style={{ fontSize: 13, lineHeight: '18px', fontWeight: 500 }}>
-          {eqName}
-        </span>
+        <span className="truncate t-title-sm">{eqName}</span>
       </Link>
 
       {(groupedStages.length > 0 || groupedForgeRecipes.length > 0) && (
         <div className="stack-sm" style={{ gap: 6, paddingLeft: 4 }}>
           {groupedStages.map((group) => (
-            <div key={group.category} className="stack-sm" style={{ gap: 4 }}>
-              <span className="muted" style={{ fontSize: 11, lineHeight: '16px' }}>
-                {t.dungeonCategories[group.category]}
-              </span>
+            <FieldGroup key={group.category} label={t.dungeonCategories[group.category]}>
               <div className="row" style={{ gap: 6 }}>
                 {group.stages.map((src) => (
                   <EntityLink
@@ -210,11 +222,10 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
                     id={src.stage.id}
                     dungeonId={src.dungeon.id}
                     label={formatStageLabel(src, locale)}
-                    style={{ fontSize: 12 }}
                   />
                 ))}
               </div>
-            </div>
+            </FieldGroup>
           ))}
           {groupedForgeRecipes.map((group) => {
             const building = HOMESTEAD_BY_ID.get(group.buildingId)
@@ -223,10 +234,7 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
               ? `${t.detail.equipmentForgeTab} · ${buildingName}`
               : t.detail.equipmentForgeTab
             return (
-              <div key={group.buildingId} className="stack-sm" style={{ gap: 4 }}>
-                <span className="muted" style={{ fontSize: 11, lineHeight: '16px' }}>
-                  {groupLabel}
-                </span>
+              <FieldGroup key={group.buildingId} label={groupLabel}>
                 <div className="row" style={{ gap: 6 }}>
                   {group.recipes.map((src) => {
                     const recipeName = resolveLocalizedText(src.recipe.name, locale)
@@ -245,12 +253,11 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
                         route={`equipment/${eq.slug}/forge#forge-recipe-${src.recipe.id}`}
                         label={`${recipeName} · ${diffLabel}`}
                         suffix={pct}
-                        style={{ fontSize: 12 }}
                       />
                     )
                   })}
                 </div>
-              </div>
+              </FieldGroup>
             )
           })}
         </div>
@@ -275,25 +282,24 @@ function BuildCard({ build }: BuildCardProps) {
   }
 
   return (
-    <div className="surface-sub stack-sm">
-      <div className="row-between">
-        <div className="row" style={{ gap: 8 }}>
-          <h4 style={{ fontSize: 14 }}>{resolveLocalizedText(build.name, locale)}</h4>
-          {setNames.map((setName) => (
-            <TagPill key={setName} label={setName} />
-          ))}
-        </div>
+    <SectionCard
+      title={resolveLocalizedText(build.name, locale) ?? undefined}
+      badges={setNames.map((setName) => (
+        <TagPill key={setName} label={setName} />
+      ))}
+      actions={
         <TagPill
           label={formatMessage(t.detail.recommendedStarSenseLevel, { level: build.recommendedLevel })}
           tone="accent"
         />
-      </div>
-      <div className="stack-sm" style={{ gap: 8 }}>
+      }
+    >
+      <div className="stack-sm">
         {build.equipmentIds.map((eqId) => (
           <EquipmentDropRow key={eqId} eqId={eqId} />
         ))}
       </div>
-    </div>
+    </SectionCard>
   )
 }
 
@@ -304,69 +310,72 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
   const kiboIds = entry.recommendedKiboIds ?? []
 
   if (builds.length === 0 && soulessences.length === 0 && kiboIds.length === 0) {
-    return <p className="muted">{t.detail.noExtraData}</p>
+    return <InlineEmpty />
   }
 
   return (
     <div className="stack-lg">
       {soulessences.length > 0 && (
-        <section className="stack-sm">
-          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedSoulessences}</h3>
+        <WikiSection title={t.detail.recommendedSoulessences}>
           <div className="grid-2">
             {soulessences.map((se) => {
               const linked = SOULESSENCE_BY_ID.get(se.id)
               const label = resolveLocalizedText(linked?.name ?? se.name, locale)
-              const obtainWay = linked?.obtainWay ? resolveLocalizedText(linked.obtainWay, locale) : ''
+              const obtainWay = linked?.obtainWay
+                ? resolveLocalizedText(linked.obtainWay, locale)
+                : ''
               const inner = (
-                <div className="row-between" style={{ gap: 8, flexWrap: 'wrap' }}>
+                <div className="row-between" style={{ gap: 8 }}>
                   <div className="row-nowrap" style={{ minWidth: 0, flex: '1 1 auto' }}>
                     {linked?.iconUrl ? (
-                      <RarityThumb entry={linked} size={36} padding={3} />
+                      <RarityThumb entry={linked} size={40} padding={3} />
                     ) : (
                       <Sparkles size={16} />
                     )}
-                    <span className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{label}</span>
+                    <h3 className="truncate t-title-sm">{label}</h3>
                   </div>
                   <div className="row" style={{ gap: 6, flexShrink: 0 }}>
                     {se.isPrimary && (
                       <TagPill label={t.detail.primaryRecommendation} tone="accent" />
                     )}
-                    {obtainWay && (
-                      <TagPill label={obtainWay} />
-                    )}
+                    {obtainWay && <TagPill label={obtainWay} />}
                   </div>
                 </div>
               )
               return linked ? (
-                <Link key={se.id} to={localePath(`soulessences/${linked.slug}`)} className="card-link" style={{ padding: 10 }}>
+                <InteractiveCard key={se.id} to={localePath(`soulessences/${linked.slug}`)} compact>
                   {inner}
-                </Link>
+                </InteractiveCard>
               ) : (
-                <div key={se.id} className="surface-sub" style={{ padding: 10 }}>{inner}</div>
+                <SectionCard key={se.id}>{inner}</SectionCard>
               )
             })}
           </div>
-        </section>
+        </WikiSection>
       )}
 
       {builds.length > 0 && (
-        <section className="stack-sm">
-          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedEquipmentTab}</h3>
+        <WikiSection title={t.detail.recommendedEquipmentTab}>
           <div className="grid-2">
             {builds.map((build) => (
               <BuildCard key={build.caseId} build={build} />
             ))}
           </div>
-        </section>
+        </WikiSection>
       )}
 
       {kiboIds.length > 0 && (
-        <section className="stack-sm">
-          <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{t.detail.recommendedKibo}</h3>
+        <WikiSection title={t.detail.recommendedKibo}>
           <div className="grid-2">
             {kiboIds.map((kiboId) => {
               const kibo = KIBO_BY_ID.get(kiboId)
-              if (!kibo) return <div key={kiboId} className="surface-sub mono muted" style={{ fontSize: 12 }}>{kiboId}</div>
+              if (!kibo) {
+                return (
+                  <SectionCard key={kiboId}>
+                    <span className="mono muted t-body-sm">{kiboId}</span>
+                  </SectionCard>
+                )
+              }
               const kiboName = resolveLocalizedText(kibo.name, locale)
               const codexLabel =
                 kibo.codexNumber !== undefined
@@ -374,35 +383,53 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                   : undefined
               const sourceTags = resolveKiboSourceTags(kibo, locale)
               return (
-                <div key={kiboId} className="surface-sub stack-sm" style={{ padding: 10, gap: 8 }}>
+                <SectionCard key={kiboId}>
                   <Link
                     to={localePath(`kibo/${kibo.slug}`)}
                     className="row-nowrap"
                     style={{ borderRadius: 8 }}
                   >
-                    <div className="thumb" style={{ width: 44, height: 44, padding: 4, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                    <div
+                      className="thumb"
+                      style={{
+                        width: 44,
+                        height: 44,
+                        padding: 4,
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                      }}
+                    >
                       {kibo.iconUrl ? (
-                        <img src={kibo.iconUrl} alt={kiboName ?? ''} loading="lazy" style={{ objectFit: 'contain' }} />
+                        <img
+                          src={kibo.iconUrl}
+                          alt={kiboName ?? ''}
+                          loading="lazy"
+                          style={{ objectFit: 'contain' }}
+                        />
                       ) : (
                         <ModuleIcon module="kibo" size={20} />
                       )}
                     </div>
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div className="row" style={{ gap: 6 }}>
-                        {codexLabel && <span className="mono muted" style={{ fontSize: 11 }}>{codexLabel}</span>}
-                        <strong className="truncate" style={{ fontSize: 14, lineHeight: '20px', fontWeight: 500 }}>{kiboName}</strong>
+                        {codexLabel && (
+                          <span className="mono num muted t-label-sm">{codexLabel}</span>
+                        )}
+                        <h3 className="truncate t-title-sm">{kiboName}</h3>
                       </div>
                       {kibo.elements && kibo.elements.length > 0 && (
                         <div className="row" style={{ gap: 4, marginTop: 4 }}>
-                          {kibo.elements.map((el) => <ElementBadge key={el} element={el} />)}
+                          {kibo.elements.map((el) => (
+                            <ElementBadge key={el} element={el} />
+                          ))}
                         </div>
                       )}
                     </div>
                   </Link>
 
                   {(sourceTags.eggs.length > 0 || sourceTags.hasEggHint) && (
-                    <div className="row" style={{ gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
-                      <span className="muted" style={{ fontSize: 11 }}>{t.detail.kiboEggTagLabel}</span>
+                    <FieldGroup label={t.detail.kiboEggTagLabel} layout="inline">
                       {sourceTags.eggs.map((egg) => (
                         <EntityLink
                           key={egg.id}
@@ -410,37 +437,29 @@ export function CharacterBuildsTab({ entry }: CharacterSectionProps) {
                           id={egg.id}
                           suffix={
                             egg.probability !== undefined ? (
-                              <span className="mono">{egg.probability}%</span>
+                              <span className="mono num">{egg.probability}%</span>
                             ) : undefined
                           }
-                          style={{ fontSize: 12 }}
                         />
                       ))}
                       {sourceTags.eggs.length === 0 && sourceTags.hasEggHint && (
                         <TagPill label={t.detail.kiboEggHatchHint} tone="accent" />
                       )}
-                    </div>
+                    </FieldGroup>
                   )}
 
                   {sourceTags.regions.length > 0 && (
-                    <div className="row" style={{ gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
-                      <span className="muted" style={{ fontSize: 11 }}>{t.detail.kiboRegionTagLabel}</span>
+                    <FieldGroup label={t.detail.kiboRegionTagLabel} layout="inline">
                       {sourceTags.regions.map((reg) => (
-                        <EntityLink
-                          key={reg.key}
-                          kind="map"
-                          id={reg.key}
-                          label={reg.label}
-                          style={{ fontSize: 12 }}
-                        />
+                        <EntityLink key={reg.key} kind="map" id={reg.key} label={reg.label} />
                       ))}
-                    </div>
+                    </FieldGroup>
                   )}
-                </div>
+                </SectionCard>
               )
             })}
           </div>
-        </section>
+        </WikiSection>
       )}
     </div>
   )
