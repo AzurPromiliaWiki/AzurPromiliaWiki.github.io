@@ -16,7 +16,7 @@ const ROMAN_MAP: ReadonlyArray<readonly [string, string]> = [
   ['Ⅹ', 'X'],
 ]
 
-function normalizeText(value: string | undefined): string {
+function normalizeText(value: string | null | undefined): string {
   if (!value) return ''
   let out = value.trim()
   for (const [full, ascii] of ROMAN_MAP) {
@@ -194,7 +194,7 @@ function getGachaByLabel(locale: Locale): ReadonlyMap<string, string> {
   if (cached) return cached
 
   const map = new Map<string, string>()
-  const add = (raw: string | undefined, id: string) => {
+  const add = (raw: string | null | undefined, id: string) => {
     const key = normalizeText(raw)
     if (key && !map.has(key)) map.set(key, id)
   }
@@ -248,7 +248,7 @@ export function resolveSoulessenceObtainWayLink(
   obtainWay: LocalizedText,
   locale: Locale,
 ): ObtainWayEntityTarget | undefined {
-  const localized = resolveLocalizedText(obtainWay, locale).trim()
+  const localized = (resolveLocalizedText(obtainWay, locale) ?? '').trim()
   const norm = normalizeText(localized)
   if (!norm) return undefined
 

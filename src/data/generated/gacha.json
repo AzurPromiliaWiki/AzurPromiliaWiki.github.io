@@ -14,7 +14,7 @@
       "zh": "弦定观测 · ★5PU：涂山小玉 · 90抽保底",
       "zh-tw": "弦定觀測 · ★5PU：塗山小玉 · 90抽保底",
       "ja": "星弦の観測 · ★5PU：塗山小玉 · 90回天井",
-      "en": "90-Pull Pity"
+      "en": "[AI]Chordbound Observation · ★5PU：[AI]Tushan Xiaoyu · 90-Pull Pity"
     },
     "category": "limitedCharacter",
     "gachaTypeId": 1,
@@ -587,7 +587,7 @@
       "zh": "弦定观测 · ★5PU：源千代 · 90抽保底",
       "zh-tw": "弦定觀測 · ★5PU：源千代 · 90抽保底",
       "ja": "星弦の観測 · ★5PU：源千代 · 90回天井",
-      "en": "90-Pull Pity"
+      "en": "[AI]Chordbound Observation · ★5PU：[AI]Minamoto Chiyo · 90-Pull Pity"
     },
     "category": "limitedCharacter",
     "gachaTypeId": 1,
@@ -1161,7 +1161,7 @@
       "zh": "羁点观测 · ★5PU：花之舞 · 80抽保底",
       "zh-tw": "羈點觀測 · ★5PU：花之舞 · 80抽保底",
       "ja": "絆心の観測 · ★5PU：花ノ舞 · 80回天井",
-      "en": "80-Pull Pity"
+      "en": "[AI]Bondpoint Observation · ★5PU：[AI]Dance of Flowers · 80-Pull Pity"
     },
     "category": "limitedSoulessence",
     "gachaTypeId": 2,
@@ -1605,7 +1605,7 @@
       "zh": "羁点观测 · ★5PU：斩尽妖影 · 80抽保底",
       "zh-tw": "羈點觀測 · ★5PU：斬盡妖影 · 80抽保底",
       "ja": "絆心の観測 · ★5PU：妖影斬り · 80回天井",
-      "en": "80-Pull Pity"
+      "en": "[AI]Bondpoint Observation · 80-Pull Pity"
     },
     "category": "limitedSoulessence",
     "gachaTypeId": 2,
@@ -2050,7 +2050,7 @@
       "zh": "新手观测 · 30抽保底",
       "zh-tw": "新手觀測 · 30抽保底",
       "ja": "始源の観測 · 30回天井",
-      "en": "30-Pull Pity"
+      "en": "[AI]Beginner Observation · 30-Pull Pity"
     },
     "category": "beginner",
     "gachaTypeId": 8,
@@ -2503,7 +2503,7 @@
       "zh": "角色常驻 · 90抽保底",
       "zh-tw": "角色常駐 · 90抽保底",
       "ja": "恒常観測 · 90回天井",
-      "en": "90-Pull Pity"
+      "en": "[AI]Permanent Character · 90-Pull Pity"
     },
     "category": "standardCharacter",
     "gachaTypeId": 9,
@@ -2601,6 +2601,9 @@
           "aim"
         ],
         "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -3038,7 +3041,7 @@
       "zh": "灵子常驻 · 80抽保底",
       "zh-tw": "靈子常駐 · 80抽保底",
       "ja": "恒序観測 · 80回天井",
-      "en": "80-Pull Pity"
+      "en": "[AI]Permanent Spirit · 80-Pull Pity"
     },
     "category": "standardSoulessence",
     "gachaTypeId": 10,

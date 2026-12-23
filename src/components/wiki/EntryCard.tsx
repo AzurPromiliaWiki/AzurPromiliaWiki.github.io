@@ -178,13 +178,14 @@ export function EntryCard({ entry }: EntryCardProps) {
     }
 
     if (entry.module === 'homestead') {
+      const gatheringLocation = resolveLocalizedText(entry.gatheringLocation, locale)
       return (
         <div className="row" style={{ gap: 6 }}>
           <TagPill label={t.homesteadBuildingTypes[entry.buildingType]} tone="accent" />
-          {entry.gatheringLocation && (
+          {gatheringLocation && (
             <EntityLink
               kind="map"
-              id={resolveLocalizedText(entry.gatheringLocation, locale)}
+              id={gatheringLocation}
               link={false}
               compact
             />

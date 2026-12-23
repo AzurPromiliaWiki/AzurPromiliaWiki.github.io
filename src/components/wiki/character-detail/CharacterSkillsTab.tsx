@@ -16,7 +16,7 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
       {skills.map((skill) => {
         const roleLabel = skillRoleMap[skill.role] ?? skill.role
         const description = skill.description
-          ? stripUnityRichText(resolveLocalizedText(skill.description, locale))
+          ? stripUnityRichText(resolveLocalizedText(skill.description, locale) ?? '')
           : ''
         const levelsWithData = (skill.levels ?? []).filter(
           (lv) => (lv.values && lv.values.length > 0) || lv.goldCost || (lv.items && lv.items.length > 0),
@@ -28,7 +28,7 @@ export function CharacterSkillsTab({ entry }: CharacterSectionProps) {
               <div className="row">
                 {skill.iconUrl && (
                   <div className="thumb" style={{ width: 40, height: 40, padding: 4, background: '#18181b' }}>
-                    <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale)} loading="lazy" style={{ objectFit: 'contain' }} />
+                    <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale) ?? ''} loading="lazy" style={{ objectFit: 'contain' }} />
                   </div>
                 )}
                 <h3 style={{ fontSize: 16, lineHeight: '24px', fontWeight: 500 }}>{resolveLocalizedText(skill.name, locale)}</h3>

@@ -47,7 +47,7 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
               <div className="row-nowrap" style={{ minWidth: 0 }}>
                 {skill.iconUrl ? (
                   <div className="thumb" style={{ width: 44, height: 44, padding: 6 }}>
-                    <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale)} loading="lazy" style={{ objectFit: 'contain' }} />
+                    <img src={skill.iconUrl} alt={resolveLocalizedText(skill.name, locale) ?? ''} loading="lazy" style={{ objectFit: 'contain' }} />
                   </div>
                 ) : (
                   <span className="icon-box">

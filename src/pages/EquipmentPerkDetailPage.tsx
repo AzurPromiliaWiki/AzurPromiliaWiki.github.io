@@ -73,7 +73,7 @@ export function EquipmentPerkDetailPage() {
     return matches.filter((m) => m.equipment.slot === selectedSlot)
   }, [matches, selectedSlot])
 
-  const title = perk ? resolveLocalizedText(perk.name, locale) : t.detail.notFoundTitle
+  const title = (perk ? resolveLocalizedText(perk.name, locale) : null) ?? t.detail.notFoundTitle
   const commonDesc = perk?.commonDesc ? resolveLocalizedText(perk.commonDesc, locale) : undefined
 
   const breadcrumbs = useMemo(

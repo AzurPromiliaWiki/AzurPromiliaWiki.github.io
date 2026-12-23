@@ -41,7 +41,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -351,7 +352,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -661,7 +663,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -971,7 +974,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -1281,7 +1285,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -1591,7 +1596,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -1901,7 +1907,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -2211,7 +2218,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -2521,7 +2529,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -2831,7 +2840,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -3141,7 +3151,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -3451,7 +3462,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -3761,7 +3773,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -4071,7 +4084,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -4381,7 +4395,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -4691,7 +4706,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -5107,7 +5123,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -5523,7 +5540,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -5939,7 +5957,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -6355,7 +6374,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -6771,7 +6791,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -7187,7 +7208,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -7603,7 +7625,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -8019,7 +8042,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -8435,7 +8459,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -8877,7 +8902,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -9618,7 +9644,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -10359,7 +10386,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -10424,7 +10452,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]Overlimit CRIT Rate"
         },
         "isRatio": true,
         "values": [
@@ -11165,7 +11194,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -11230,7 +11260,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -11971,7 +12002,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -12712,7 +12744,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -13453,7 +13486,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -13518,7 +13552,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -14259,7 +14294,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -14324,7 +14360,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -15065,7 +15102,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -15806,7 +15844,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -16547,7 +16586,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -16612,7 +16652,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -17353,7 +17394,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -17418,7 +17460,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": false,
         "values": [
@@ -18159,7 +18202,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -18900,7 +18944,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -19641,7 +19686,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -19706,7 +19752,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -20447,7 +20494,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -20512,7 +20560,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -21253,7 +21302,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -21994,7 +22044,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -22735,7 +22786,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -22800,7 +22852,8 @@
         "name": {
           "zh": "生命%",
           "zh-tw": "生命值%",
-          "ja": "HP%"
+          "ja": "HP%",
+          "en": "[AI]HP%"
         },
         "isRatio": true,
         "values": [
@@ -23541,7 +23594,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -23606,7 +23660,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -24320,7 +24375,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -24385,7 +24441,8 @@
         "name": {
           "zh": "暴击率",
           "zh-tw": "暴擊率",
-          "ja": "会心率"
+          "ja": "会心率",
+          "en": "[AI]CRIT Rate"
         },
         "isRatio": true,
         "values": [
@@ -25099,7 +25156,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -25164,7 +25222,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -25878,7 +25937,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -25943,7 +26003,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -26657,7 +26718,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -26722,7 +26784,8 @@
         "name": {
           "zh": "超限会心率",
           "zh-tw": "超限會心率",
-          "ja": "EX会心率"
+          "ja": "EX会心率",
+          "en": "[AI]Overlimit CRIT Rate"
         },
         "isRatio": true,
         "values": [
@@ -27436,7 +27499,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -27501,7 +27565,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -28215,7 +28280,8 @@
         "name": {
           "zh": "攻击",
           "zh-tw": "攻擊",
-          "ja": "攻撃力"
+          "ja": "攻撃力",
+          "en": "[AI]ATK"
         },
         "isRatio": false,
         "values": [
@@ -28280,7 +28346,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -29021,7 +29088,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -29973,7 +30041,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -30931,7 +31000,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -31895,7 +31965,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -32853,7 +32924,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -33817,7 +33889,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -34775,7 +34848,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -35739,7 +35813,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -36697,7 +36772,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -37655,7 +37731,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -38613,7 +38690,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -39571,7 +39649,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -40535,7 +40614,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -41493,7 +41573,8 @@
         "name": {
           "zh": "技能冷却减免%",
           "zh-tw": "技能冷卻減免%",
-          "ja": "スキルクールタイム短縮%"
+          "ja": "スキルクールタイム短縮%",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": true,
         "values": [
@@ -42457,7 +42538,8 @@
         "name": {
           "zh": "技能冷却减免%",
           "zh-tw": "技能冷卻減免%",
-          "ja": "スキルクールタイム短縮%"
+          "ja": "スキルクールタイム短縮%",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": true,
         "values": [
@@ -43421,7 +43503,8 @@
         "name": {
           "zh": "技能冷却减免%",
           "zh-tw": "技能冷卻減免%",
-          "ja": "スキルクールタイム短縮%"
+          "ja": "スキルクールタイム短縮%",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": true,
         "values": [
@@ -44385,7 +44468,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -45343,7 +45427,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -46301,7 +46386,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK"
         },
         "isRatio": true,
         "values": [
@@ -47259,7 +47345,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK"
         },
         "isRatio": true,
         "values": [
@@ -48223,7 +48310,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK"
         },
         "isRatio": true,
         "values": [
@@ -49181,7 +49269,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -50139,7 +50228,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -51103,7 +51193,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -52061,7 +52152,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -53019,7 +53111,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -53977,7 +54070,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -54935,7 +55029,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -55893,7 +55988,8 @@
         "name": {
           "zh": "暴击伤害",
           "zh-tw": "暴擊傷害",
-          "ja": "会心ダメージ"
+          "ja": "会心ダメージ",
+          "en": "[AI]CRIT DMG"
         },
         "isRatio": true,
         "values": [
@@ -56851,7 +56947,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -57809,7 +57906,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -58773,7 +58871,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -59731,7 +59830,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -60689,7 +60789,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -61647,7 +61748,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]ATK%"
         },
         "isRatio": false,
         "values": [
@@ -62611,7 +62713,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]ATK%"
         },
         "isRatio": false,
         "values": [
@@ -63575,7 +63678,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]ATK%"
         },
         "isRatio": false,
         "values": [
@@ -64533,7 +64637,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": true,
         "values": [
@@ -65485,7 +65590,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": true,
         "values": [
@@ -66443,7 +66549,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": true,
         "values": [
@@ -67401,7 +67508,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -68359,7 +68467,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -69317,7 +69426,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": false,
         "values": [
@@ -70275,7 +70385,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": false,
         "values": [
@@ -71233,7 +71344,8 @@
         "name": {
           "zh": "破韧值",
           "zh-tw": "破韌值",
-          "ja": "ブレイク値"
+          "ja": "ブレイク値",
+          "en": "[AI]Toughness Break"
         },
         "isRatio": false,
         "values": [
@@ -72191,7 +72303,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -73149,7 +73262,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -74107,7 +74221,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -75065,7 +75180,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -76029,7 +76145,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -76999,7 +77116,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -77963,7 +78081,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -78927,7 +79046,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -79891,7 +80011,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -80855,7 +80976,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -81819,7 +81941,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -82777,7 +82900,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -83735,7 +83859,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -84693,7 +84818,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -85651,7 +85777,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -86621,7 +86748,8 @@
         "name": {
           "zh": "治疗加成%",
           "zh-tw": "治療加成%",
-          "ja": "回復効果増加%"
+          "ja": "回復効果増加%",
+          "en": "[AI]Healing Bonus%"
         },
         "isRatio": true,
         "values": [
@@ -87585,7 +87713,8 @@
         "name": {
           "zh": "治疗加成%",
           "zh-tw": "治療加成%",
-          "ja": "回復効果増加%"
+          "ja": "回復効果増加%",
+          "en": "[AI]Healing Bonus%"
         },
         "isRatio": true,
         "values": [
@@ -88555,7 +88684,8 @@
         "name": {
           "zh": "治疗加成%",
           "zh-tw": "治療加成%",
-          "ja": "回復効果増加%"
+          "ja": "回復効果増加%",
+          "en": "[AI]Healing Bonus%"
         },
         "isRatio": true,
         "values": [
@@ -89513,7 +89643,8 @@
         "name": {
           "zh": "技能冷却减免%",
           "zh-tw": "技能冷卻減免%",
-          "ja": "スキルクールタイム短縮%"
+          "ja": "スキルクールタイム短縮%",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": true,
         "values": [
@@ -90477,7 +90608,8 @@
         "name": {
           "zh": "技能冷却减免%",
           "zh-tw": "技能冷卻減免%",
-          "ja": "スキルクールタイム短縮%"
+          "ja": "スキルクールタイム短縮%",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": true,
         "values": [
@@ -91441,7 +91573,8 @@
         "name": {
           "zh": "技能冷却减免%",
           "zh-tw": "技能冷卻減免%",
-          "ja": "スキルクールタイム短縮%"
+          "ja": "スキルクールタイム短縮%",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": true,
         "values": [
@@ -92399,7 +92532,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -93363,7 +93497,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -94327,7 +94462,8 @@
         "name": {
           "zh": "生命%",
           "zh-tw": "生命值%",
-          "ja": "HP%"
+          "ja": "HP%",
+          "en": "[AI]HP%"
         },
         "isRatio": true,
         "values": [
@@ -95291,7 +95427,8 @@
         "name": {
           "zh": "生命%",
           "zh-tw": "生命值%",
-          "ja": "HP%"
+          "ja": "HP%",
+          "en": "[AI]HP%"
         },
         "isRatio": true,
         "values": [
@@ -96261,7 +96398,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -97219,7 +97357,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -98177,7 +98316,8 @@
         "name": {
           "zh": "生命",
           "zh-tw": "生命",
-          "ja": "HP"
+          "ja": "HP",
+          "en": "[AI]HP"
         },
         "isRatio": false,
         "values": [
@@ -99135,7 +99275,8 @@
         "name": {
           "zh": "防御",
           "zh-tw": "防禦",
-          "ja": "防御力"
+          "ja": "防御力",
+          "en": "[AI]DEF"
         },
         "isRatio": false,
         "values": [
@@ -100099,7 +100240,8 @@
         "name": {
           "zh": "生命%",
           "zh-tw": "生命值%",
-          "ja": "HP%"
+          "ja": "HP%",
+          "en": "[AI]HP%"
         },
         "isRatio": true,
         "values": [
@@ -101063,7 +101205,8 @@
         "name": {
           "zh": "防御%",
           "zh-tw": "防禦力%",
-          "ja": "防御力%"
+          "ja": "防御力%",
+          "en": "[AI]HP%"
         },
         "isRatio": true,
         "values": [
@@ -102027,7 +102170,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -102985,7 +103129,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -103922,7 +104067,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -104853,7 +104999,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -105790,7 +105937,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -106721,7 +106869,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -107652,7 +107801,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -108583,7 +108733,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -109514,7 +109665,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -110445,7 +110597,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -111382,7 +111535,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -112325,7 +112479,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -113256,7 +113411,8 @@
         "name": {
           "zh": "超限强度",
           "zh-tw": "超限強度",
-          "ja": "EX強度"
+          "ja": "EX強度",
+          "en": "[AI]Overlimit Power"
         },
         "isRatio": false,
         "values": [
@@ -114187,7 +114343,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -115118,7 +115275,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -116055,7 +116213,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -116990,7 +117149,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -117958,7 +118118,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [
@@ -118920,7 +119081,8 @@
         "name": {
           "zh": "能量回复增幅%",
           "zh-tw": "能量回復增幅%",
-          "ja": "エネルギー回復増幅%"
+          "ja": "エネルギー回復増幅%",
+          "en": "[AI]Energy Regen Boost%"
         },
         "isRatio": true,
         "values": [
@@ -119855,7 +120017,8 @@
         "name": {
           "zh": "攻击%",
           "zh-tw": "攻擊力%",
-          "ja": "攻撃力%"
+          "ja": "攻撃力%",
+          "en": "[AI]ATK%"
         },
         "isRatio": true,
         "values": [

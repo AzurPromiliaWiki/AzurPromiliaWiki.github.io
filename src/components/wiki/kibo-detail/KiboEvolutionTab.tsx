@@ -61,8 +61,13 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
                 key={link.characterId}
                 kind="character"
                 id={link.characterId}
-                fallbackLabel={resolveLocalizedText(link.characterName, locale)}
-                suffix={link.unlockDesc ? `· ${resolveLocalizedText(link.unlockDesc, locale)}` : undefined}
+                fallbackLabel={resolveLocalizedText(link.characterName, locale) ?? undefined}
+                suffix={
+                  (() => {
+                    const unlockText = resolveLocalizedText(link.unlockDesc, locale)
+                    return unlockText ? `· ${unlockText}` : undefined
+                  })()
+                }
                 link={CHARACTER_BY_ID.has(link.characterId)}
               />
             ))}
@@ -96,7 +101,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
 
       {(() => {
         const visibleHabitats = (entry.habitats ?? [])
-          .map((spot) => ({ spot, name: resolveLocalizedText(spot.name, locale) }))
+          .map((spot) => ({ spot, name: resolveLocalizedText(spot.name, locale) ?? '' }))
           .filter((item) => item.name.length > 0)
         if (visibleHabitats.length === 0) return null
         return (

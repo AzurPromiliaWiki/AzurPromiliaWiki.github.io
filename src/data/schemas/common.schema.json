@@ -11,54 +11,52 @@
     },
     "LocalizedText": {
       "type": "object",
-      "description": "Multilingual text map supporting zh, zh-tw, ja, and en with at least one non-empty translation.",
+      "description": "Multilingual text map supporting zh, zh-tw, ja, and en with at least one non-empty translation. Empty string (\"\") indicates the key exists in that locale's game table as empty; omitted key indicates missing/absent.",
       "properties": {
         "zh": {
           "type": "string",
-          "minLength": 1,
           "description": "Simplified Chinese text."
         },
         "zh-tw": {
           "type": "string",
-          "minLength": 1,
           "description": "Traditional Chinese text."
         },
         "ja": {
           "type": "string",
-          "minLength": 1,
           "description": "Japanese text."
         },
         "en": {
           "type": "string",
-          "minLength": 1,
           "description": "English text."
         }
       },
       "minProperties": 1,
+      "anyOf": [
+        { "properties": { "zh": { "type": "string", "minLength": 1 } }, "required": ["zh"] },
+        { "properties": { "zh-tw": { "type": "string", "minLength": 1 } }, "required": ["zh-tw"] },
+        { "properties": { "ja": { "type": "string", "minLength": 1 } }, "required": ["ja"] },
+        { "properties": { "en": { "type": "string", "minLength": 1 } }, "required": ["en"] }
+      ],
       "additionalProperties": false
     },
     "OptionalLocalizedText": {
       "type": "object",
-      "description": "Multilingual text map supporting zh, zh-tw, ja, and en (may be empty object {} when no text exists).",
+      "description": "Multilingual text map supporting zh, zh-tw, ja, and en (may be empty object {} when no text exists). Empty string (\"\") indicates the key exists in that locale's game table as empty; omitted key indicates missing/absent.",
       "properties": {
         "zh": {
           "type": "string",
-          "minLength": 1,
           "description": "Simplified Chinese text."
         },
         "zh-tw": {
           "type": "string",
-          "minLength": 1,
           "description": "Traditional Chinese text."
         },
         "ja": {
           "type": "string",
-          "minLength": 1,
           "description": "Japanese text."
         },
         "en": {
           "type": "string",
-          "minLength": 1,
           "description": "English text."
         }
       },

@@ -12,7 +12,7 @@ export function CharacterOutfitsTab({ entry }: CharacterSectionProps) {
   return (
     <div className="stack">
       {outfits.map((outfit) => {
-        const name = outfit.name ? resolveLocalizedText(outfit.name, locale) : t.detail.defaultOutfit
+        const name = resolveLocalizedText(outfit.name, locale) ?? t.detail.defaultOutfit
         const splash = outfit.splashUrl ?? entry.splashUrl ?? outfit.iconUrl
 
         return (

@@ -8,7 +8,7 @@
       "zh": "寒悠悠",
       "zh-tw": "寒悠悠",
       "ja": "寒悠悠",
-      "en": "Han Youyou"
+      "en": "[AI]Han Youyou"
     },
     "summary": {
       "zh": "我叫寒悠悠…嘘…不要这么大声啦！先帮我看看有没有人跟在后面…",
@@ -50,6 +50,18 @@
       {
         "clothingId": "101003",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101003.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_101003.png",
@@ -57,12 +69,6 @@
           "zh": "可算是找到你了。走啦，我们去探险！",
           "zh-tw": "可算是找到你了。走啦，我們去探險！",
           "ja": "やっと見つけた～！\nさてさて、冒険に出かけるよ！"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -732,12 +738,21 @@
           "en": "[AI]Han Youyou's Starchime Skill can store up to 2 charges.\nStarchime Skill damage multiplier increased by 8%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -814,12 +829,21 @@
           "en": "[AI]When Han Youyou casts her Starchime Skill, she gains 1 stack of \"Scorch\".\nWhile she has the \"Scorch\" effect, each time the 5th stage of her Normal Attack or a Perfect Defense hits an enemy, she restores 5 additional Starverdict Charge.\nHan Youyou's Starverdict Skill damage multiplier increases by 10%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -907,6 +931,9 @@
           "en": "[AI]The real treasure might be right here. Hm? You don't know what it is? Don't worry—it won't grow legs and run away. We can take our sweet, sweet time looking for it."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -4384,6 +4411,9 @@
           "en": "[AI]That's right! I'm Han Yoyo. Oh, never mind where I'm from — if you get wind of any ancient treasure sites, you absolutely have to call me! Contraptions, hidden weapons, traps, ambushes — leave them all to me to crack!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4402,6 +4432,9 @@
           "en": "[AI]Don't be so serious!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4420,6 +4453,9 @@
           "en": "[AI]Underestimate me and you'll pay for it~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4438,6 +4474,9 @@
           "en": "[AI]Behold, my latest creation~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4456,6 +4495,9 @@
           "en": "[AI]What? Surprised I'm great at haggling? Hmph~ It's not about the money — as a master of mechanisms, if I couldn't judge true value, that would be a gross dereliction of duty!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4474,6 +4516,9 @@
           "en": "[AI]Building contraptions and breaking them are both a blast! But if I run into one of those thoughtless designs that's hard just for the sake of being hard, I'd sooner blow it up than waste another second on it."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4492,6 +4537,9 @@
           "en": "[AI]The Starfallen, huh... Seems like interesting things always happen around them — you'd never have to worry about being bored following that one. I'm sure I'm not the only one who thinks so, right? Even people who could never fit together gather around them of their own accord... whoa, I can't even imagine it!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4510,6 +4558,9 @@
           "en": "[AI]The situation the Starfallen faces might be more intricate than any mechanism I've ever seen... What is it that drives them onward? I'm curious... I'm so curious!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4528,6 +4579,9 @@
           "en": "[AI]Towering city walls give you a sense of security at a glance, right? But if you ask me, the warding beasts that run and leap, patrolling the streets on their own, are even more impressive!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4546,6 +4600,9 @@
           "en": "[AI]I once heard that in mechanism design, what benefits people is called ingenious, and what doesn't is called crude. Then nature's own uncanny craftsmanship must be \"great ingenuity that looks like crudeness,\" right..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4564,6 +4621,9 @@
           "en": "[AI]If you're willing to keep my secrets, I don't mind telling you a little more~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -4582,6 +4642,9 @@
           "en": "[AI]A spectacle ahead — bear witness! Whoosh— boom-bang! Fireworks like these, you've never seen, have you?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -4843,7 +4906,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -4860,7 +4923,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -4877,7 +4940,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -4900,7 +4963,7 @@
       "zh": "芃芃",
       "zh-tw": "芃芃",
       "ja": "ポンポン",
-      "en": "Pengpeng"
+      "en": "[AI]Pengpeng"
     },
     "summary": {
       "zh": "哟，你是功夫初学者吗？唔…瞧你根骨还不错，多跟我学着点吧！",
@@ -4943,6 +5006,18 @@
       {
         "clothingId": "101007",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101007.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_101007.png",
@@ -4950,12 +5025,6 @@
           "zh": "看入迷了吗！本大师的英姿！",
           "zh-tw": "看入迷了嗎！本大師的英姿！",
           "ja": "見たか！ポンポンの勇姿を！"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -5613,12 +5682,21 @@
           "en": "[AI]After Pengpeng casts an Enhanced Starchime Skill, the whole party's Fire and Earth damage increases by 8% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -5695,12 +5773,21 @@
           "en": "[AI]When each hit of the 4th stage of Pengpeng's Normal Attack hits an enemy, the Earth and Fire damage they take increases by 2% for 24s, stacking up to 8 times."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -5788,6 +5875,9 @@
           "en": "[AI]Hehe, look! Pretty amazing, right? Such skill isn't for ordinary folk... ugh, I'm dizzy..."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -9265,6 +9355,9 @@
           "en": "[AI]Introduce myself? Hm, you don't know me? You actually don't know the martial world's rising star, the future number-one-under-heaven, this kung fu master — Pengpeng? Seems you still need much tempering! Walk the jianghu a while longer, and you'll hear this master's name everywhere!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9283,6 +9376,9 @@
           "en": "[AI]Hehe, you're here! Have you trained properly today?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9301,6 +9397,9 @@
           "en": "[AI]Come see how my kung fu is coming along!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9319,6 +9418,9 @@
           "en": "[AI]Hehe, I'm amazing, right?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9337,6 +9439,9 @@
           "en": "[AI]I'm very particular about food! Take Gold-and-Silver Delight — it's best fried until just slightly crisped at the edges. As for Fresh Caltrop Soup, you need just-picked water caltrops to stew out that clean sweetness. Enough talk — push that plate of Hibiscus Tofu toward me, I can't reach..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9355,6 +9460,9 @@
           "en": "[AI]To challenge the kung fu masters of the world, I've traveled the whole Chen Dynasty! But of everywhere I've been, I still like Mirrorflower Isle best! There's food to eat and a place to sleep... You say any place can offer those two? Not necessarily! At least I've never found anywhere better than Jiyi House!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9373,6 +9481,9 @@
           "en": "[AI]They may look ordinary, but they're pretty dependable when it counts. In the \"reliability rankings\" of my heart, they rank near the top! Not that I mean I need to rely on them! How would this master ever need anyone's help, ahaha!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9391,6 +9502,9 @@
           "en": "[AI]Their kung fu is far below mine, of course, but they've got a bit of talent. If they practice their internal arts properly every day and learn a move or two from this master, they should be able to make a little name in the jianghu someday!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9409,6 +9523,9 @@
           "en": "[AI]Mistflower Valley? I've been there! The flowers and butterflies are beautiful, but all poisonous — scary, right! And the people there are so secretive. I don't recommend a kung fu beginner like you go alone; if you stir up trouble... I won't be able to save you, you know!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9427,6 +9544,9 @@
           "en": "[AI]I haven't been anywhere too far away yet... but once I make my name at the Summit Showdown, martial artists from foreign lands will surely flock to challenge me! Then I can take the chance to go see other places!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9445,6 +9565,9 @@
           "en": "[AI]Plenty of legends about this master circulate in the jianghu, you know!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -9463,6 +9586,9 @@
           "en": "[AI]Kung fu, you ask... is— steady! Precise! Ruthless! Behold my prowess!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -9724,7 +9850,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -9741,7 +9867,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -9758,7 +9884,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -9781,7 +9907,7 @@
       "zh": "佩佩",
       "zh-tw": "佩佩",
       "ja": "ペイペイ",
-      "en": "Peipei"
+      "en": "[AI]Peipei"
     },
     "summary": {
       "zh": "佩佩来帮你了！",
@@ -9823,6 +9949,18 @@
       {
         "clothingId": "101008",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101008.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_101008.png",
@@ -9830,12 +9968,6 @@
           "zh": "欸，客人已经来了？！等一下！佩佩马上就收拾好…！",
           "zh-tw": "欸，客人已經來了？！等一下！佩佩馬上就收拾好……！",
           "ja": "えっ？もうお客さまが！？\nすこし待っててくださいね。すぐに片付けます……！"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -10421,12 +10553,21 @@
           "en": "[AI]After Peipei casts her Starpact Skill, she gains the \"Yin-Yang Flow\" effect, and her CRIT Rate increases by 20% for 10s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -10515,12 +10656,21 @@
           "en": "[AI]While Peipei has the \"Yin-Yang Flow\" effect, her DEF increases by 30% and CRIT DMG increases by 50%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -10621,6 +10771,9 @@
           "en": "[AI]You're never like that. You never look down on Peipei, never look down on Peipei's dream. I can talk to you about anything... With you around, Peipei is happy!"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -14140,6 +14293,9 @@
           "en": "[AI]I live at Jiyi House in Jinghua Isle. I work the register, serve dishes, and practice kung fu. Three meals a day, early to bed, early to rise. Hm... feels like there was something else I had to say when meeting someone... Right, my name is Peipei."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14158,6 +14314,9 @@
           "en": "[AI]Peipei is right here, not running around."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14176,6 +14335,9 @@
           "en": "[AI]Heave-ho, heave-ho... Call if you need anything!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14194,6 +14356,9 @@
           "en": "[AI]Want a big steamed bun?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14212,6 +14377,9 @@
           "en": "[AI]Candied hawthorn is too hot fresh off the stove, but it melts if you wait too long. You have to hold it in your hand, close your eyes, and count to ten—that's when it's perfect to eat... Eight, nine, ten... Ah, someone stole a bite..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14230,6 +14398,9 @@
           "en": "[AI]Lots of moves have Kibo names in them, like 'Veggie Chick Spreads Its Wings,' where you swing your arms like a Veggie Chick flapping its wings. But the 'horse stance'—why don't you get on all fours and sprawl on the ground? Is it because that wouldn't look cool enough...?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14248,6 +14419,9 @@
           "en": "[AI]Peipei is a Pami. Some people treat Peipei like a little kid. They're not bad people, but they talk down to Peipei. The Starfallen doesn't treat Peipei like a kid. The Starfallen takes Peipei seriously. The Starfallen is good."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14266,6 +14440,9 @@
           "en": "[AI]Peipei wants to play with the Starfallen. If there's time, play outside all day long... But Jiyi House can't be left idle either... Wuh."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14284,6 +14461,9 @@
           "en": "[AI]Before moving to Jiyi House, the place I lived was surrounded by bamboo. In spring there were lots of bamboo shoots to eat, so fragrant... But people were always coming there to ask how to solve chess puzzles... Hm, Peipei doesn't know either..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14302,6 +14482,9 @@
           "en": "[AI]Jinghua Isle is huge, with so much good food! You can see lots of new dishes here, ones I've never seen before. I really want to try rock-sugar bamboo shoots..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14320,6 +14503,9 @@
           "en": "[AI]Want me to give you an introduction?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -14338,6 +14524,9 @@
           "en": "[AI]Yin and yang, gather—shatter all arts! Whoosh."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -14677,7 +14866,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -14694,7 +14883,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -14711,7 +14900,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -14734,7 +14923,7 @@
       "zh": "涂山小玉",
       "zh-tw": "塗山小玉",
       "ja": "塗山小玉",
-      "en": "Tushanxiaoyu"
+      "en": "[AI]Tushan Xiaoyu"
     },
     "summary": {
       "zh": "缘分其实是很不讲道理的，有时候需要你不顾一切牢牢抓紧，但有时候它又会因为你抓得太紧而悄悄溜走！你问我到底要怎么做？这个嘛…我觉得星临者只需要珍惜当下就好哦！",
@@ -15382,12 +15571,21 @@
           "en": "[AI]After Tushan Xiaoyu casts her Star Companion Skill, she immediately gains full stacks of her passive buff and 1 additional Wind Sigil.\nThe ATK boost from her Talent Skill is increased to 8%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -15476,12 +15674,21 @@
           "en": "[AI]During 「Bonded with You」, Tushan Xiaoyu recovers 3 Star Verdict Energy per second.\nWhen casting her Star Verdict Skill, gains 1 Light Sigil."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -15582,6 +15789,9 @@
           "en": "[AI]Fate has led you back to my side once more. So tell me — what can this little fox fairy do for you today?"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -19146,6 +19356,9 @@
           "en": "[AI]I'm Tushan Xiaoyu, a fox from Qinghua and a descendant of the Tushan clan. In the legends of Jinghua Isle, everyone calls me the fox spirit who guards the bonds of fate, but to become a true great fox immortal, I still need much more training... Meeting you must be a bond ordained by destiny!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19164,6 +19377,9 @@
           "en": "[AI]All the works of the world are bound by unbroken karma."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19182,6 +19398,9 @@
           "en": "[AI]Threads wound around fingers must someday be tied."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19200,6 +19419,9 @@
           "en": "[AI]A slip of peach blossom, a blessed match long foretold."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19218,6 +19440,9 @@
           "en": "[AI]I really do love this life of helping people form bonds, but can't I get a break once in a while?! I bump into quarreling couples while shopping, witness friends cutting ties while boating on the lake—how is it that even a fish I catch myself has a love letter in its belly?!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19236,6 +19461,9 @@
           "en": "[AI]Back when I was a little fox, I didn't understand what it meant to cultivate myself into an immortal. I practiced transformation arts just so I could take human form and have some fun—until I witnessed with my own eyes the suffering of people trapped in the webs of karma... To realize my dream of guarding the bonds of fate, I have to work even harder."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19254,6 +19482,9 @@
           "en": "[AI]I heard the Starfallen began their adventure knowing nothing of the outside world... Compared to that, I read plenty of storybooks about the mortal realm before leaving Qinghua! I'm supposed to be the one who knows more, yet the Starfallen is always the one gently looking after me..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19272,6 +19503,9 @@
           "en": "[AI]Maybe it's just my nature, but I waver easily, and sometimes I need my companions' support to keep going... Yet watching that person stride forward without a moment's hesitation, I couldn't help but think, 'I hope I can become someone the Starfallen can rely on'..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19290,6 +19524,9 @@
           "en": "[AI]The Floating Peaks of Yunhai are home to people who cultivate the path of immortality just like my Tushan clan... I've wondered about this before: if the foxes of Tushan eventually become fox immortals, do sapiens cultivators eventually become 'human immortals'?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19308,6 +19545,9 @@
           "en": "[AI]Although Qinghua's entrance is linked to the mirror in the Watermoon Abode, there's no 'spatial relationship' between them in any geographical sense. Conjuring a world within the mirror is an ability Lingze granted to the Tushan clan... Anyway, just think of it as a hidden paradise blessed by Lingze!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19326,6 +19566,9 @@
           "en": "[AI]Curiosity can forge bonds of fate too."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -19344,6 +19587,9 @@
           "en": "[AI]Jade boughs rest upon the treasured fan... A thousand threads amid the blossoms bind mortal fates—karma is sealed!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -19695,7 +19941,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -19712,7 +19958,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -19729,7 +19975,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -19752,7 +19998,7 @@
       "zh": "兰香子",
       "zh-tw": "蘭香子",
       "ja": "蘭香子",
-      "en": "Lan Xiangzi"
+      "en": "[AI]Lan Xiangzi"
     },
     "summary": {
       "zh": "那个，我是兰香子，会一点符箓术…至少，吓唬吓唬人…肯定没问题。我我我——会努力帮上大人您的忙，所以，请不要忘记我！拜托了…",
@@ -20519,12 +20765,21 @@
           "en": "[AI]When the Wooden Coffin is summoned, triggers 1 shockwave, dealing DMG equal to 150% of own ATK and increasing the party's Overlimit CRIT Rate by 15% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -20613,12 +20868,21 @@
           "en": "[AI]When Lan Xiangzi casts her Star Chime Skill, she directly summons Wooden Coffin: Form II and gains 1 additional Ice Sigil."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -20718,6 +20982,9 @@
           "en": "[AI]M-my feelings... I have never forgotten them... and I will never hide them from you."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -24195,6 +24462,9 @@
           "en": "[AI]H-hello, Lord Starfallen! I'm Lanxiangzi. As you can see, I should have died long, long ago, yet here I remain alive. It's a miracle, truly! A miracle... perhaps granted so I could continue my mission. But ever since you appeared... I seem to have sensed a different kind of meaning. Perhaps... by your side, I can discover more of what this 'miracle' itself truly means."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24213,6 +24483,9 @@
           "en": "[AI]Eh-eh-eh... whoa! Wuh... pardon me..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24231,6 +24504,9 @@
           "en": "[AI]Banish evil, bind the foul, still the breath and clear the heart."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24249,6 +24525,9 @@
           "en": "[AI]Staying here is where I feel most at ease..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24267,6 +24546,9 @@
           "en": "[AI]This talisman on my head—honestly, nothing would happen if I took it off. It's just that wearing it makes me feel at peace. It makes me feel... like many things haven't changed."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24285,6 +24567,9 @@
           "en": "[AI]Though in most people's minds, someone who came out of a coffin... is probably no different from a jiangshi... I don't intend to complain. Precisely because I survived, I've come to know more and see more... Just like meeting you, my lord—that too is a blessing it granted me."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24303,6 +24588,9 @@
           "en": "[AI]Had I not met you, Lord Starfallen, it might have taken me a very, very long time to take my next step. After spending such long years all alone, to welcome a new life in this way... I couldn't be more grateful."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24321,6 +24609,9 @@
           "en": "[AI]Memory loss? Though it may be shameless of me to say so, I would gladly serve as the vessel for Lord Starfallen's memories, helping to remember everything..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24339,6 +24630,9 @@
           "en": "[AI]Frith may be famous for its tolerance and openness, but my arrival... did cause quite a commotion, didn't it...? They see a coffin and call it 'for holding the dead'—so doesn't that make me the 'dead one' who crawled out of it...?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24357,6 +24651,9 @@
           "en": "[AI]That king who once battled Emperor Chen, and everything he built... A realm so vast, yet today nothing of it remains as it was. Even knowing this, I've wished more than once that the things around me would never change... Even for someone as insignificant as me, and our nameless little village."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24375,6 +24672,9 @@
           "en": "[AI]I have not forgotten... nor will I hide anything from you."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -24393,6 +24693,9 @@
           "en": "[AI]Eh... eh... waah! Spirit talisman, guard me! Banish evil, defend the true! Is it over now...?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -24666,7 +24969,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -24683,7 +24986,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -24700,7 +25003,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -24723,7 +25026,7 @@
       "zh": "莉莉",
       "zh-tw": "莉莉",
       "ja": "リリィ",
-      "en": "Lily"
+      "en": "[AI]Lily"
     },
     "summary": {
       "zh": "我是莉莉，目前还只是一名见习骑士。不介意的话，请允许我与你同行一阵子吧？",
@@ -24765,6 +25068,18 @@
       {
         "clothingId": "102001",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_102001.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_102001.png",
@@ -24772,12 +25087,6 @@
           "zh": "骑士的传说之旅，现在启程！",
           "zh-tw": "騎士的傳說之旅，現在啟程！",
           "ja": "騎士としての伝説の旅が、いまはじまるんだ！"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -25423,12 +25732,21 @@
           "en": "[AI]After Lily casts her Starpact Skill, the whole party's Wind damage dealt additionally increases by 15% for 10s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -25505,12 +25823,21 @@
           "en": "[AI]After Lily triggers a Perfect Defense Counter, the buffs she provides apply to the whole party.\nLily's Starchime Skill damage multiplier increases by 20%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -25598,6 +25925,9 @@
           "en": "[AI]Whenever I call for you, you always answer. So I'll show you both my armor and my weakness."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -29075,6 +29405,9 @@
           "en": "[AI]Ahem... I'm Lily, an apprentice knight, currently traveling on a training journey. My experience is still shallow, but I will carry out the Knight's Code to the very end! So if there's anything you need help with, please tell me — I'd be delighted to serve!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29093,6 +29426,9 @@
           "en": "[AI]Hiya, you came to see me~ So happy~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29111,6 +29447,9 @@
           "en": "[AI]What's next? Let me check my schedule!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29129,6 +29468,9 @@
           "en": "[AI]Apprentice knight Lily, at your service!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29147,6 +29489,9 @@
           "en": "[AI]My lancework has grown a little slowly, but I've gained some skill in healing... which means I should cherish that gift while training my lancework even harder! I'll become an excellent knight who can both stand before her companions and coolly fell monsters, and protect everyone from pain and injury!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29165,6 +29510,9 @@
           "en": "[AI]My reason to fight? Hehe, because a knight's lance just looks so cool! Eh? That reason won't convince you anymore? Hmm... I hope the road of training stretches on and on, and in the end we'll all arrive at the places we each want to reach. Until then, fighting is unavoidable, right?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29183,6 +29531,9 @@
           "en": "[AI]The Starfallen? Being around them is relaxing, so comfortable! And every time I need help, that person steps in right away... I truly hope that someday I can be the one helping them instead!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29201,6 +29552,9 @@
           "en": "[AI]That person's past is indeed mysterious, but I won't go digging to the bottom of it. After all, everyone has a few little secrets of their own."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29219,6 +29573,9 @@
           "en": "[AI]The \"Scars of the Final War\" in Fulis — only traces remain now, but you can still imagine how earth-shaking that great battle must have been... My heart pounds just thinking about it!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29237,6 +29594,9 @@
           "en": "[AI]If I get the chance, I'd love to travel through Edenland in the north. That's the birthplace of knighthood! Compared to what you learn in history books, witnessing it with your own eyes brings far more, don't you think?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29255,6 +29615,9 @@
           "en": "[AI]You like stories too? Great — this time, let me tell a few."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -29273,6 +29636,9 @@
           "en": "[AI]Time to face everything... O storm, kneel before me! Phew... I did it."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -29534,7 +29900,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -29551,7 +29917,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -29568,7 +29934,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -29591,7 +29957,7 @@
       "zh": "红宝石",
       "zh-tw": "紅寶石",
       "ja": "ルビーナ",
-      "en": "Ruby"
+      "en": "[AI]Ruby"
     },
     "summary": {
       "zh": "「焚尽罪恶、灼烧烈火，此战将以赤红的胜利告终，破开黑暗吧——Das feuer des ehrgeiz！」…怎么样？我新想的拔枪令是不是很帅！",
@@ -29634,6 +30000,18 @@
       {
         "clothingId": "103002",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_103002.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_103002.png",
@@ -29641,12 +30019,6 @@
           "zh": "为了回应你的召唤而来——",
           "zh-tw": "為了回應你的召喚而來——",
           "ja": "召喚に応じ、ここに顕現せり――"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -30163,12 +30535,21 @@
           "en": "[AI]After the final hit of Ruby's Star Verdict Skill strikes an enemy, increases her ATK by 10% for 30s.\nEach Sigil consumed by her Star Verdict Skill grants 2s more of Infinite Ammo."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -30257,12 +30638,21 @@
           "en": "[AI]「Overheat」can stack up to 9 times, and each stack additionally increases own DMG dealt by 2%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -30363,6 +30753,9 @@
           "en": "[AI]Today, you'll join me in figuring out how to design my next work! Hehe, I'm not some minor character who's easily satisfied, you know."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -33871,6 +34264,9 @@
           "en": "[AI]My name... once heard, it shall be eternally engraved upon your mind. Since you are so resolved, I shall speak it! Between magitech and magic, chanting the command of the future, the Federation's premier weapons artist, a radiant light illuminating the world—Ruby! Ah... why the blank stare? Ruby is my name!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33889,6 +34285,9 @@
           "en": "[AI]The spark of inspiration is flashing!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33907,6 +34306,9 @@
           "en": "[AI]My magitech craftsmanship is unmatched under heaven and earth!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33925,6 +34327,9 @@
           "en": "[AI]I'll be waiting for you in the God-forged sanctuary."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33943,6 +34348,9 @@
           "en": "[AI]All things in this world are born with a purpose. Even when lost, just believe in yourself and march straight ahead to the very end—the answer you seek surely awaits there! So—be it a weapon or a daily tool, it was made this way because fate willed it. Don't ask questions; just follow fate and use it!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33961,6 +34369,9 @@
           "en": "[AI]'Formless fate, flame-lit dawn, by this will I bear the supreme crown...' Hmm, something still feels off about this 'activation command'... Ah, you're here! Could you bring me all those books over there? Yes, all ten of them—it's time to drink in some inspiration!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33979,6 +34390,9 @@
           "en": "[AI]The Starfallen... just as I thought, sharper than any weapon, more precious than any artwork, shining with a brilliance no darkness in this world can hide—truly the 'Polar Star of the Night Sky'! Even without meaning to, my eyes are drawn to them."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -33997,6 +34411,9 @@
           "en": "[AI]Lately I've been reading 'Ultimate Reincarnation! I Descended Upon an Otherworldly Continent and Became a Legendary Hero?!' The hero's party had such a magnificent journey... Hm? For some reason, that person suddenly reminds me a bit of the book's protagonist..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -34015,6 +34432,9 @@
           "en": "[AI]When I was little, I visited a small island north of Qiyun with my parents. Its snowy scenery was gorgeous, and there were toasty hot springs to soak in... Ah, I should just find a chance to go back!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -34033,6 +34453,9 @@
           "en": "[AI]The Roginia Federation's magitech is the best in the world, and it's nothing like ordinary magic. You should find a chance to try it yourself. Don't worry—I'm also known as the 'Architect of Magitech,' and I'll teach you hands-on."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -34051,6 +34474,9 @@
           "en": "[AI]Want to hear the story of my artistic philosophy? Then we'll have to start from the very creation of heaven and earth~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -34069,6 +34495,9 @@
           "en": "[AI]O 'Demon Eye'—the shadows of sin have nowhere left to hide! Burn to ashes."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -34408,7 +34837,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -34425,7 +34854,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -34442,7 +34871,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -34465,7 +34894,7 @@
       "zh": "源千代",
       "zh-tw": "源千代",
       "ja": "源千代",
-      "en": "Minamoto Chiyo"
+      "en": "[AI]Minamoto Chiyo"
     },
     "summary": {
       "zh": "这场相遇虽不在计划之中，但也是必然的…你我目标一致的前提下，此身此刃，会与你相伴同行。",
@@ -35091,12 +35520,21 @@
           "ja": "源千代の最大までチャージしたチャージ攻撃がエネミーに命中した時、闇の刻印をさらに1つと「業火」を1スタック獲得する。\nその攻撃がエネミーに命中した後の通常攻撃は、3段目から始まる。\n通常攻撃の5段目に合わせた「鬼手」がエネミーに命中した後、「業火」を2スタック獲得する。\n源千代のチャージ攻撃のダメージ倍率が100%上昇する。"
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -35178,12 +35616,21 @@
           "ja": "「業火」を1スタック消費するたび、源千代の与える闇属性ダメージが8%増加する（最大6スタック、効果時間：15秒）。"
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -35275,6 +35722,9 @@
           "ja": "訓練を終えて、ひと息つき、ゆっくりと呼吸を整える。"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -38856,6 +39306,9 @@
           "en": "[AI]Acting proxy of the Minamoto clan, Minamoto Chiyo — at present, nothing more than a ronin. For the mission my family entrusted to me, I set out on a journey with this blade. Hm? Hobbies? That counts as part of a self-introduction too...? In that case, brewing tea or arranging flowers — they put the heart at ease."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38874,6 +39327,9 @@
           "en": "[AI]Calm thinking is my surest path to victory."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38892,6 +39348,9 @@
           "en": "[AI]Every blade has its edge; so does every person."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38910,6 +39369,9 @@
           "en": "[AI]I shall not disgrace the Minamoto name."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38928,6 +39390,9 @@
           "en": "[AI]I like an orderly life — not \"busy every day,\" but one where everything advances in good order. When plans are upset by accidents, calm thinking can guide events back onto the expected course — of course, if I fail afterward, I will reflect on it earnestly."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38946,6 +39411,9 @@
           "en": "[AI]As a daughter of the Minamoto, beyond the arts of battle, I was educated from childhood in etiquette and arithmetic. The former shaped my heart; the latter lets me perceive this world more rationally. The state of being immersed in study as a child — I miss it dearly even now."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38964,6 +39432,9 @@
           "en": "[AI]\"Setting out on an unknown journey with an uncertain purpose\" — in that, we are alike. I believe that even without companions at their side, that person can overcome whatever hardships they meet on their own... so I can't help feeling a kinship of shared circumstance. May both our journeys go smoothly."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -38982,6 +39453,9 @@
           "en": "[AI]When I draft the next step of my plans, that person's visage rises unbidden in my mind. It seems we truly have weathered much together as companions. Thanks to the Starfallen, after this journey there are many more things I wish to try. Fufu, what an unfathomable person — even an oni like me feels a touch of envy."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -39000,6 +39474,9 @@
           "en": "[AI]After leaving my homeland, I chose to head south through the Federation's territory. Passing the wood elves' dwelling place, the great tree that has watched over Loslance through the long ages left a deep impression on me — the elves' homeland forever watches over its children... but sadly, not every bird that flies away returns to the bough it once perched on."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -39018,6 +39495,9 @@
           "en": "[AI]I lived in Avalian for a time, and many amusing things happened in my exchanges with the high elves. For instance, they considered my attire's design most unique, a brand-new fashion style... This is what's called \"a different view brings a different feeling,\" yes?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -39036,6 +39516,9 @@
           "en": "[AI]As partners in cooperation, we ought to understand each other."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -39054,6 +39537,9 @@
           "en": "[AI]Impure filth... perish here! Scatter!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -39256,7 +39742,8 @@
         "name": {
           "zh": "斩尽妖影",
           "zh-tw": "斬盡妖影",
-          "ja": "妖影斬り"
+          "ja": "妖影斬り",
+          "en": ""
         },
         "rarity": 5,
         "isPrimary": true,
@@ -39267,7 +39754,8 @@
         "name": {
           "zh": "庭有时雨",
           "zh-tw": "庭有時雨",
-          "ja": "時雨降る庭"
+          "ja": "時雨降る庭",
+          "en": ""
         },
         "rarity": 4,
         "isPrimary": true,
@@ -39278,7 +39766,8 @@
         "name": {
           "zh": "不思议集市",
           "zh-tw": "不思議市集",
-          "ja": "ふしぎな妖ノ市"
+          "ja": "ふしぎな妖ノ市",
+          "en": ""
         },
         "rarity": 4,
         "isPrimary": true,
@@ -39369,7 +39858,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -39386,7 +39875,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -39403,7 +39892,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -39426,7 +39915,7 @@
       "zh": "西芙莉雅",
       "zh-tw": "西芙莉雅",
       "ja": "シンフォーリア",
-      "en": "Symphoria"
+      "en": "[AI]Sylphia"
     },
     "summary": {
       "zh": "我的名字是西芙莉雅。啊，这位是我的同伴…其他的事情，路上慢慢说吧。",
@@ -40100,12 +40589,21 @@
           "en": "[AI]Sylphia's moving shots during Normal Attacks can also stack the \"Windwhisper\" effect.\nWhen she gains the \"Windbreath\" effect, her Overlimit Power increases by 150 for 15s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -40182,12 +40680,21 @@
           "en": "[AI]When Sylphia's Starverdict Skill consumes a Wind Mark, she gains 1 Wood Mark and additionally triggers an area effect once: consume 1 Wood Mark to deal 1 instance of Overlimit damage."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -40276,6 +40783,9 @@
           "en": "[AI]Sometimes I wonder where the wind truly comes from. Now, what I care about is where I will accompany this wind. Hm... You're here? Let's go—time to set off."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -43775,6 +44285,9 @@
           "en": "[AI]I'm Siflia of Loslance, currently on an important long-term mission... Um, yes — traveling with you is part of that mission. So... could you not stray too far from me?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43793,6 +44306,9 @@
           "en": "[AI]Setting off again?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43811,6 +44327,9 @@
           "en": "[AI]I'm ready."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43829,6 +44348,9 @@
           "en": "[AI]The journey continues."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43847,6 +44369,9 @@
           "en": "[AI]My past? I'm sure it's nothing special, same as any other wood elf's... Eh, did Lumi say something to you? Um... most of what comes out of her mouth is exaggerated — please don't take it all as truth!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43865,6 +44390,9 @@
           "en": "[AI]Guided by the Queen's will, I took part in many missions. But this is the first time I've been away from Loslance so long... Forgive me — if even I grow uneasy, it would only worry you, wouldn't it? Hm? It's all right? That's good, then."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43883,6 +44411,9 @@
           "en": "[AI]When I first learned the foretold one would soon descend, I wondered what manner of being they would be. I know everyone views that person differently, but if I were to judge as I am now... hehe, the prophecy never mentioned the Starfallen would be someone so powerful yet so easygoing."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43901,6 +44432,9 @@
           "en": "[AI]The Starfallen... is of course a companion I can rely on. Yes — this has nothing to do with prophecies or missions. It's a judgment I made for myself."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43919,6 +44453,9 @@
           "en": "[AI]Though I'm often out and about, living directly inside a beastfolk settlement was a first. Charuru Village's customs differ from my homeland's like two entirely different trees... but the sincerity and warmth the villagers show in daily life are enough to move me deeply."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43937,6 +44474,9 @@
           "en": "[AI]Fulis's markets always turn up plenty of novelties — truly a city-state renowned for cultural diversity. That people of such different origins live together so amicably owes much to its stewards' efforts; may this harmony spread farther in the future."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43955,6 +44495,9 @@
           "en": "[AI]You'd like to hear about my experiences? That might take a while, you know."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -43973,6 +44516,9 @@
           "en": "[AI]The forest's— ultimatum! Scatter with the wind!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -44300,7 +44846,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -44317,7 +44863,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -44334,7 +44880,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -44357,7 +44903,7 @@
       "zh": "米砂",
       "zh-tw": "米砂",
       "ja": "メーツァ",
-      "en": "Metsa"
+      "en": "[AI]Misha"
     },
     "summary": {
       "zh": "叶片上的脉络预示了你我的相逢。我是米砂，一隅之地的守护者，旅途漫长，愿我能陪你行至繁花盛开的尽头。",
@@ -44400,6 +44946,18 @@
       {
         "clothingId": "107002",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
@@ -44407,12 +44965,6 @@
           "zh": "叶片上的脉络预示了你我的相逢。",
           "zh-tw": "葉片上的脈絡預示了你我的相逢。",
           "ja": "葉脈の巡りが教えてくれたわ。この出会いは必然だって……"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -45092,12 +45644,21 @@
           "en": "[AI]When Misha casts the fourth hit of her Basic Attack, a Heavy Attack, or a Perfect Guard Counter, increases the Wood and Wind DMG taken by the enemy by 15% for 24s.\nAfter Misha casts her Star Verdict Skill, she can quickly cast her next Heavy Attack."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -45186,12 +45747,21 @@
           "en": "[AI]Misha's Star Chime Skill DMG multiplier is increased by 10%.\nWhen Misha deals Overlimit DMG, the party's Wood and Wind DMG Bonus is increased to 30%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -45291,6 +45861,9 @@
           "en": "[AI]Good day to you. The weather is lovely, and the wind blows just right. A day like this is best spent together."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -48804,6 +49377,9 @@
           "en": "[AI]I'm Misha, guardian of the Evergreen Garden. Hm? The \"Crown of the Forest\"... That's a title granted me only when I left Loslance; few call me that — it feels rather strange. Just call me by my name. That... helps me remember days gone by."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48822,6 +49398,9 @@
           "en": "[AI]Ah, you've come."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48840,6 +49419,9 @@
           "en": "[AI]Sunlight through the leaves... it recalls the distant past..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48858,6 +49440,9 @@
           "en": "[AI]Come rest your feet in my garden."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48876,6 +49461,9 @@
           "en": "[AI]Branches of the World Tree are scattered across the world, and I am but one of its \"guardians.\" The elves' prosperity owes itself to the World Tree's grace — nothing given in return could ever suffice. To watch over one of its branches like this is my duty, and my honor."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48894,6 +49482,9 @@
           "en": "[AI]In the long years spent here, I have not merely waited in idleness — as you see, this garden is proof of my dream made real. Yes, that's right: I wished for a garden lively enough — grass and trees keep silent, yet they hold many thoughts of their own."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48912,6 +49503,9 @@
           "en": "[AI]That child — green as a newly sprouted leaf, yet with the resilience and bravery of seasoned wood — even saved the forest with that strength... Fufu, I'm sure the forest will repay them in the journeys to come."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48930,6 +49524,9 @@
           "en": "[AI]The more time I spend with that child, the more I feel no \"prophecy\" could encompass all they are... Every growth ring is a tree's one-of-a-kind testament, and so it is with the Starfallen's journey. The road ahead is bound to twist and turn — may they still remember their reason for setting out when they reach its end."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48948,6 +49545,9 @@
           "en": "[AI]When migratory birds fly toward Chen, they skirt a stretch of land outside Fulis. Two great heroes once warred there without end, I'm told — perhaps the shadow of those days lies so heavy that the land became a dreadful place no life dares tread."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48966,6 +49566,9 @@
           "en": "[AI]Long, long ago, beyond the forests and mountains, there stood a tall tower joining sky and earth... a story I heard from my elders as a child. Whether it's legend or history can no longer be verified, perhaps... Hm? I'm not curious about the truth — I merely find it a little regrettable."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -48984,6 +49587,9 @@
           "en": "[AI]Can you hear the whispers in the woods?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -49002,6 +49608,9 @@
           "en": "[AI]The wind threading the woods... shall blow the earth into green meadows. Let life spread—"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -49286,7 +49895,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -49303,7 +49912,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -49320,7 +49929,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -49343,7 +49952,7 @@
       "zh": "阿比",
       "zh-tw": "阿比",
       "ja": "アビィ",
-      "en": "Abby"
+      "en": "[AI]Abi"
     },
     "summary": {
       "zh": "阿比，肚子饿了。这边好像有，很好吃的味道…",
@@ -50000,12 +50609,21 @@
           "en": "[AI]After Abi deals Overlimit damage, her Starchime Skill cooldown is reduced by 3s (triggers at most once every 15s), and her damage dealt increases by 12% for 10s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -50093,12 +50711,21 @@
           "en": "[AI]After Abi's attack hits an enemy, she restores 15 Starverdict Charge (triggers at most once every 20s).\nAbi's Heavy Attack damage multiplier increases by 10%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -50199,6 +50826,9 @@
           "en": "[AI]How long was Abi asleep? Were you by Abi's side the whole time...?"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -53707,6 +54337,9 @@
           "en": "[AI]I'm Abi. Full name... that super long one? Can't say it... When I'm a dragon, I can. But everyone wouldn't understand."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53725,6 +54358,9 @@
           "en": "[AI]If I don't eat my fill, I can't fly."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53743,6 +54379,9 @@
           "en": "[AI]Do you want to play too?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53761,6 +54400,9 @@
           "en": "[AI]I think... I had a dream... What was it?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53779,6 +54421,9 @@
           "en": "[AI]Where I lived before had lots of trees. I liked sleeping in the trees — quiet, comfy. Later, the branch broke... Did I do something bad?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53797,6 +54442,9 @@
           "en": "[AI]I'm a dragon, and my mama and papa are dragons too. They always say Abi is different from everyone... Is it because my claws turn into hands? A-tummy-ism...? Don't get it."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53815,6 +54463,9 @@
           "en": "[AI]The Starfallen is nice. Has lots of yummy food, and plays with me. Also... also... ah! They smell really good."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53833,6 +54484,9 @@
           "en": "[AI]That person promised to play with me, but lately they're always busy with other things... Fine, I'm a good kid, I'll go help too! That way we can stay together, and then... the Starfallen won't get hurt."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53851,6 +54505,9 @@
           "en": "[AI]Meat is yummy, but the big sisters back home liked fruits more... Hm? I'm fine either way. There's a big, big... big-enough-to-live-in tree there, and the \"food\" that grows on that tree can fill me up."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53869,6 +54526,9 @@
           "en": "[AI]Big sister Misha's garden has lots of flowers I've never seen. She said she started collecting them after coming here, and it took a long, long time... And some of those seeds are \"nowhere to be found anymore\" — they've become the very last flowers, found only in her garden."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53887,6 +54547,9 @@
           "en": "[AI]I know — I have to be a good kid."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -53905,6 +54568,9 @@
           "en": "[AI]Hmph! Ha— Disappear right now!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -54277,7 +54943,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -54294,7 +54960,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -54311,7 +54977,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -54334,7 +55000,7 @@
       "zh": "忒拉拉",
       "zh-tw": "忒拉拉",
       "ja": "テララ",
-      "en": "Terara"
+      "en": "[AI]Telala"
     },
     "summary": {
       "zh": "呀！我叫忒拉拉！听说你遇到麻烦了？有我来了你就放一百个心吧！",
@@ -54377,6 +55043,18 @@
       {
         "clothingId": "108001",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_108001.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_108001.png",
@@ -54384,12 +55062,6 @@
           "zh": "好啦，打起精神来！总会有办法的！",
           "zh-tw": "好啦，打起精神來！總會有辦法的！",
           "ja": "ほら、元気出せって！\nアタシとアンタが力を合わせれば、なんとでもなる！"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -54930,12 +55602,21 @@
           "en": "[AI]When Telala casts her Starchime Skill, she gains 1 additional Wind Mark.\nWhen she gains the \"Blazesurge\" effect, her ATK increases by 8% for 15s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -55012,12 +55693,21 @@
           "en": "[AI]When each hit of the consecutive jabs from Telala's Derived Heavy Attack hits an enemy, she restores 1 additional Starverdict Charge.\nWhen the final hit lands, her DEF Penetration increases by 20% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -55106,6 +55796,9 @@
           "en": "[AI]Hehe, surprised? I snuck right up beside you before you knew it. That's a hunter's craft for you~"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -58601,6 +59294,9 @@
           "en": "[AI]I'm Telala, raised in Charuru Village, and the mightiest hunter in the village! Since we're partners now, I'll be looking out for you from here on! Well? Already starting to worship me?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58619,6 +59315,9 @@
           "en": "[AI]Yahoo! We meet again~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58637,6 +59336,9 @@
           "en": "[AI]It's so great to see you!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58655,6 +59357,9 @@
           "en": "[AI]I've got you covered!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58673,6 +59378,9 @@
           "en": "[AI]The secret to good health? \"Eat lots of meat, train hard,\" of course! Every day I circle the village outskirts three times, help the pack beasts haul cargo, hunt in the forest, then come back for a feast! Tell you what — starting tomorrow, you're training with me, and we'll make up for all the exercise you've missed!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58691,6 +59399,9 @@
           "en": "[AI]Impulsive? But to solve a problem, someone has to get moving first, right? Besides, if one person steps up, everyone else draws a bit of courage from it, no? Hey... what's with that look! Don't tell me you've always thought I'm just a big idiot?!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58709,6 +59420,9 @@
           "en": "[AI]When I first found them, I thought they'd fled from some famine! Collapsed alone in the forest, hurt and all... I didn't know what they were after back then, but I couldn't just leave them lying there!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58727,6 +59441,9 @@
           "en": "[AI]That one really is odd — they hadn't even figured out their own situation, yet they threw everything into protecting others. Even I can't help envying that courage a little. More importantly, meeting the Starfallen is what made me set my heart on going out to see the world... Guess change isn't always a bad thing!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58745,6 +59462,9 @@
           "en": "[AI]That giant thing in the valley — you can spot it the moment you leave the village! A huge, clear blue crystal, shining with light. I often take Uru hunting near there; the animals around the crystal are all so lively! Ah, right — if you ever want to try going in the water, you can call me along too!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58763,6 +59483,9 @@
           "en": "[AI]I'm not jealous of those winged types — as long as I jump high enough, I can see the same views they do."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58781,6 +59504,9 @@
           "en": "[AI]Eh, you want to know about me? Sure! Where should I start?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -58799,6 +59525,9 @@
           "en": "[AI]Anyone in the way gets sent flying... Feel the pain now?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -59126,7 +59855,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -59143,7 +59872,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -59160,7 +59889,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -59183,7 +59912,7 @@
       "zh": "璐璐卡",
       "zh-tw": "璐璐卡",
       "ja": "ルルカ",
-      "en": "Luruka"
+      "en": "[AI]Luluka"
     },
     "summary": {
       "zh": "那个…初次见面，你好，我是夏露露村的璐璐卡。如果有我能帮得上忙的事，请尽管跟我说吧！",
@@ -59226,6 +59955,18 @@
       {
         "clothingId": "108002",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_108002.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_108002.png",
@@ -59233,12 +59974,6 @@
           "zh": "希望这份祥和能一直持续下去，这就是我的心愿。",
           "zh-tw": "希望這份祥和能一直持續下去，這就是我的心願。",
           "ja": "穏やかな日々が続きますように……"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -59965,12 +60700,21 @@
           "en": "[AI]When Luluka casts a Heavy Attack, her DMG taken is reduced by 70%.\nThe controlled character healed by Luluka's Starpact Skill restores 5 Starverdict Charge."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -60059,12 +60803,21 @@
           "en": "[AI]For a period of time after Luluka casts her Starverdict Skill, she can directly cast the 2nd-stage charged attack of her Heavy Attack.\nEach time the \"Spirit of Vitality\" heals, Luluka herself restores 1 additional Starverdict Charge."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -60164,6 +60917,9 @@
           "en": "[AI]Ah... did I wake you? Today is the day we honor the Ancestral Spirits—we can't be late, okay? Mm-hm, fine. If you get up like a good kid, I'll give you a reward—naughty kids don't get one~"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -63677,6 +64433,9 @@
           "en": "[AI]I'm Luluka, of the wolf clan in Charuru Village, in charge of the village's rites. My experience is still shallow, but I'll keep working hard... Um, whenever you need to borrow my strength, I'll come as fast as I can! Yes — please take care of me."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63695,6 +64454,9 @@
           "en": "[AI]If something troubles you, you can confide in me anytime."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63713,6 +64475,9 @@
           "en": "[AI]To protect everyone, I'll give it my all."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63731,6 +64496,9 @@
           "en": "[AI]No matter when, our thoughts keep us connected..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63749,6 +64517,9 @@
           "en": "[AI]My pink hair... I was born this color. It's different from everyone in the village, but I don't think it's a bad thing. My sister said she loves this color — like the evening glow. Mm... she hesitated a little saying that, though. I bet what she was really picturing was something like medium-rare roast meat."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63767,6 +64538,9 @@
           "en": "[AI]My calling is shaman, and I also tend the villagers' ailments. As for where my herbal knowledge comes from... some is passed down in the village, some the valley's animals told me, and the rest is... what I worked out bit by bit. Thanks to my shamanic gifts, the herbs' mild toxins do me no harm."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63785,6 +64559,9 @@
           "en": "[AI]When we first met, I couldn't imagine what experiences could leave the Starfallen so covered in wounds... What astonished me more was that in just three days, that person passed out of danger. Thinking back, that unyielding tenacity may be the Starfallen's own wondrous power."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63803,6 +64580,9 @@
           "en": "[AI]With wondrous knowledge and ability, that person gave me the chance to clear the confusion in my heart. Thanks to their efforts, the problem that plagued us so long was finally solved. Lord Starfallen, please allow me to offer prayers for the road ahead of you — may your future shine like the stars."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63821,6 +64601,9 @@
           "en": "[AI]The spirits of all things have always walked this land. They too are part of nature, granting us courage and wisdom, teaching us to stay humble and respectful. Voice, dance steps, hand signs, heartfelt thoughts — all are languages for communing with them. Yes — there's no absolute right or wrong in how you commune; I'm accustomed to blessings and gestures. Would you like to try spirit-calling with drumbeats and dance?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63839,6 +64622,9 @@
           "en": "[AI]The village chief, Grandpa, says that in the far north stand three great mountain ranges, and on each range's highest peak dwells a dragon — and unlike the dragons we know, those of the ranges are dragonkind's rulers, mighty enough to shake the world... That's how the story goes, anyway, though only about half of Grandpa Chief's stories are believable, mm-hm."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63857,6 +64643,9 @@
           "en": "[AI]The heart will guide you to your true self."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -63875,6 +64664,9 @@
           "en": "[AI]Ancient spirits of the forest... lend me your strength! Guard the continuation of life!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -64159,7 +64951,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -64176,7 +64968,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -64193,7 +64985,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -64216,7 +65008,7 @@
       "zh": "米蒂",
       "zh-tw": "米蒂",
       "ja": "ミィティ",
-      "en": "Mitty"
+      "en": "[AI]Mitty"
     },
     "summary": {
       "zh": "哼，你就好好看着未来的翼人战士有多强吧！还有，我是因为你保护了山谷，作为回报才来帮忙的，你可别想太多了…！",
@@ -64258,6 +65050,18 @@
       {
         "clothingId": "108003",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_108003.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_108003.png",
@@ -64265,12 +65069,6 @@
           "zh": "要我出手也不是不行……",
           "zh-tw": "要我出手也不是不行……",
           "ja": "別に手を貸してあげてもいいけど……"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -64973,12 +65771,21 @@
           "en": "[AI]After Mitty's Starpact Skill hits an enemy, the Thunder damage they take increases by 8% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -65055,12 +65862,21 @@
           "en": "[AI]After Mitty casts her Starverdict Skill, the charge time of her next Heavy Attack is greatly reduced. After her next Charged Heavy Attack is cast, the whole party's Overlimit Power increases by 80 for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -65148,6 +65964,9 @@
           "en": "[AI]What! J-just you wait—I'll grow big and tall in no time! Then I'll definitely be the wingfolk's greatest warrior!"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -68629,6 +69448,9 @@
           "en": "[AI]I'm Midi. See these wings? That's right — I'm one of the Wingfolk, and no prey escapes our hunt. Let's get this straight: you can ask for my help, but I have no plans to get chummy with you."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68647,6 +69469,9 @@
           "en": "[AI]A Wingfolk warrior doesn't back down easily!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68665,6 +69490,9 @@
           "en": "[AI]Watch and learn!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68683,6 +69511,9 @@
           "en": "[AI]My bow is one in a hundred!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68701,6 +69532,9 @@
           "en": "[AI]Time to start today's hunt! Where's the prey? How would I know — that's why we go looking! Honestly, an amateur like you... has so much to learn. Just keep up."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68719,6 +69553,9 @@
           "en": "[AI]The wound on my wing? Hmph, just a scratch. What's the big deal — it healed ages ago... B-but I'll give you credit for noticing. All right, all right — no need to worry. I'm fine!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68737,6 +69574,9 @@
           "en": "[AI]Ever since that one showed up, the valley's gotten livelier. Sure, everyone was on guard at first — things were never that peaceful to begin with. But in the end, it wasn't all scary stuff. Ahh, how strange... why is everyone talking about them..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68755,6 +69595,9 @@
           "en": "[AI]No wings, but their head works well enough — they come up with plenty of ways to solve problems... T-that's not a compliment! I'm merely analyzing them as a subject of observation!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68773,6 +69616,9 @@
           "en": "[AI]The valley's winds are one of our ways of gathering intel. At different altitudes, the wind carries different tidings. The day you appeared in the valley, we naturally noticed the unusual ripple in the wind. Well? Wingfolk sharpness exceeds your imagination, doesn't it?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68791,6 +69637,9 @@
           "en": "[AI]Um, for your own good, one more word. Watch your step passing through the forest, especially in certain damp spots — the mushrooms there move! Ugh... just thinking about it gives me the creeps..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68809,6 +69658,9 @@
           "en": "[AI]W-why do you keep staring at me... I've got nothing to feel guilty about!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -68827,6 +69679,9 @@
           "en": "[AI]Catch this... a gift from the sky—! Lightning Assault!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -69088,7 +69943,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -69105,7 +69960,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -69122,7 +69977,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -69145,7 +70000,7 @@
       "zh": "卡塔露",
       "zh-tw": "卡塔露",
       "ja": "カタル",
-      "en": "Katalua"
+      "en": "[AI]Kataru"
     },
     "summary": {
       "zh": "伟大的祖灵们，如果星临者可以选择我…欸？我的许愿成功了吗？我我我、不是在做梦？星临者…我…我会珍惜，被你选择的这个时刻。",
@@ -69188,6 +70043,18 @@
       {
         "clothingId": "108005",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_108005.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_108005.png",
@@ -69195,12 +70062,6 @@
           "zh": "我会努力！应该…能做得到吧？呜哞…",
           "zh-tw": "我會努力！應該…能做得到吧？嗚哞…",
           "ja": "が、頑張る！わ、わたしだって、できる……はず？むうぅ……"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -69858,12 +70719,21 @@
           "en": "[AI]While shielded by Katalu's skills, the active character's DMG increases by 10%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -69940,12 +70810,21 @@
           "en": "[AI]While shielded by Katalu's skills, the active character takes 20% less DMG."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -70033,6 +70912,9 @@
           "en": "[AI]Moo... D-do I look as soft as a marshmallow? But I'm actually... actually really tough!"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -73546,6 +74428,9 @@
           "en": "[AI]A-a self-introduction? I'm so nervous... Mmoo... I'm Catalu, a member of the Charuru Village militia... I hope to one day grow into a warrior strong enough to protect Charuru Village... Was that too stiff an introduction? Did I... mess it up...?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73564,6 +74449,9 @@
           "en": "[AI]H-hello, long time... no see..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73582,6 +74470,9 @@
           "en": "[AI]Ah! I made eye contact... with the Starfallen..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73600,6 +74491,9 @@
           "en": "[AI]I-if you ever need me!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73618,6 +74512,9 @@
           "en": "[AI]I'm... a descendant of the 'Curvedhorn Clan,' and I should grow into a steadfast warrior. My body should stand tall like a great tree, my limbs... my limbs should be like boulders, heavy enough to shatter the earth, my will should burn like fire... When danger comes, a curved-horned beastfolk should stand before everyone, blocking the danger, never retreating... My family has been like this for generations... I'm just not there yet..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73636,6 +74533,9 @@
           "en": "[AI]Using just a shield as a weapon... that's rare, isn't it? I used to worry about it... whether always hiding behind a shield was weak and cowardly, whether I could only become truly strong by casting the shield aside... But everyone in Charuru Village accepted my timidity. Oh right! This shield has been passed down from Lord Kahoon through the generations, and finally my mother gave it to me. To me, it's the very embodiment of the Curvedhorn Clan's will, passed down through a hundred covenants! So... I'll treasure it, and together with it, I'll become Charuru Village's sturdiest line of defense."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73654,6 +74554,9 @@
           "en": "[AI]I trust Terara, Luluca... I trust everyone's judgment in Charuru Village—the Starfallen is someone worthy of trust, a friend of Charuru Village forever... Huh? You're asking what I think...? I... I... I felt a sense of closeness the first time I saw the Starfallen. The Starfallen is so considerate to me... and willing to listen to me finish what I'm saying... Mmoo... They really are a gentle person..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73672,6 +74575,9 @@
           "en": "[AI]Huh? The Starfallen fell from the sky? The ancestral spirits flew from the earth to the sky, and the Starfallen descended from the sky to the earth. Maybe... the Starfallen even met the ancestors of Charuru Village up in the clouds~ Wait a second... does that mean they met my grandpa and grandma too? Moooooooo..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73690,6 +74596,9 @@
           "en": "[AI]Everyone in the village knows that the lands north of Lake Karamana are a forbidden zone that must not be crossed, where the power of the ancestral spirits grows thin. But I... I can't stop thinking about that place... because that's where my mother left the valley. The village chief didn't dismiss my thoughts. He just said to me: 'If you wish to cross the forbidden zone, then keep training. Train until you become the strongest beastfolk warrior, strong enough that even beyond the ancestral spirits' protection, your own body can withstand sharp rubble and biting frost. When that day comes... you may choose your own path.'"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73708,6 +74617,9 @@
           "en": "[AI]There's something very important! It's written in Charuru Village's code of conduct: never, ever go to the beast pen at night to lick a Veggie Chick's leaves! A villager once did just that, all to get on a Veggie Chick's good side... Not only did the Veggie Chick peck at him all night, but he got publicly reprimanded before the whole village... Huh? You say no normal person would do that? W-well, I suppose you're right, haha..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73726,6 +74638,9 @@
           "en": "[AI]Huh, you're actually... curious about me...? Wuh..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -73744,6 +74659,9 @@
           "en": "[AI]The 'Curvedhorn Warrior'... will protect everyone! Hah—!!! I... I did it..."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -74005,7 +74923,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -74022,7 +74940,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -74039,7 +74957,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -74062,7 +74980,7 @@
       "zh": "末音",
       "zh-tw": "末音",
       "ja": "モーレン",
-      "en": "Morwyn"
+      "en": "[AI]Moyin"
     },
     "summary": {
       "zh": "阿瓦利安御座，哈库茵家族继承人，「聆剑之心」末音·哈库茵代表家族向你致以问候，在终焉之日来临前，让我们携手同行吧。",
@@ -74105,6 +75023,18 @@
       {
         "clothingId": "109001",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_109001.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_109001.png",
@@ -74112,12 +75042,6 @@
           "zh": "聆听剑舞掀起的潮流，那是前进之风。",
           "zh-tw": "聆聽劍舞掀起的潮流，那是前進之風。",
           "ja": "剣舞が巻き起こす風に耳を傾けなさい。\nそれこそが、前へ進む道標よ。"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -74658,12 +75582,21 @@
           "en": "[AI]When Moyin deals Overlimit damage, her Overlimit Power increases by 30% for 15s, and she restores 3 Starverdict Charge."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -74752,12 +75685,21 @@
           "en": "[AI]When Moyin consumes a Wind Mark or Thunder Mark, the corresponding Elemental DMG Bonus increases by 25% for 10s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -74858,6 +75800,9 @@
           "en": "[AI]Whenever I'm with you, I can't help but let my guard down. Why... is that?"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -78357,6 +79302,9 @@
           "en": "[AI]Heir of the Hakuyin sword-dance, the Blade-Listening Heart, born of wind and thunder — all of these are me, but I'd rather you call me Moyin, because we are kindred companions. House Hakuyin's agents span the world; wherever you are, you can receive aid. As for the price, I haven't decided — let's say you owe me three wishes for now."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78375,6 +79323,9 @@
           "en": "[AI]Listen to the sound of the sword's wind sweeping by."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78393,6 +79344,9 @@
           "en": "[AI]I am House Hakuyin's heir — and I am Moyin."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78411,6 +79365,9 @@
           "en": "[AI]As kindred companions, there's no harm in letting you know a little more."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78429,6 +79386,9 @@
           "en": "[AI]Avalian has four pinnacles of swordsmanship, and two of them are my parents. Father's swordplay is hard and ever-advancing; Mother's hides killing intent within lightness. But my twin blades are neither firm nor dormant — I walk my own path."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78447,6 +79407,9 @@
           "en": "[AI]Sometimes I speak too stiffly? Honestly... Do you know how many letters from all over Promilia I handle every day? Without full concentration, mistakes would slip in for sure. If anything, when are you going to agree to help me with some of the workload, Lord Starfallen?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78465,6 +79428,9 @@
           "en": "[AI]My kin are always fascinated by the unknown — I used to find them overly fervent... but after meeting that one, I can understand the feeling a little now. Faced with an existence that defies common sense and brings you novel experiences at every turn, how could anyone not be drawn in?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78483,6 +79449,9 @@
           "en": "[AI]In ability and in strategic thinking alike, they're unquestionably first-rate. If House Hakuyin could gain the Starfallen's aid, our family's strength would surely grow — that is the Starfallen's irreplaceability."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78501,6 +79470,9 @@
           "en": "[AI]Off Loslance's coast stretches a vast Golden Shore; they say only there can you drink the finest chilled beverages in the world. Those old-guard types may be behind in thinking, but they're quite inventive when it comes to wares like these. Though we hold greater knowledge, we must keep broadening our horizons."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78519,6 +79491,9 @@
           "en": "[AI]The family elders pass down an eerie tale about Tarsis: the truth of that red desert is said to be a cataclysmic final battle that erupted in the previous era — the traces left by countless lives dyed that desert red. But tales like this exist everywhere; they can't be wholly believed."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78537,6 +79512,9 @@
           "en": "[AI]You want to know about me? ...I suppose I can let you have a look."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -78555,6 +79533,9 @@
           "en": "[AI]Hear this— thunderblade rhapsody, until all fades away!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -78894,7 +79875,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -78911,7 +79892,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -78928,7 +79909,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -78951,7 +79932,7 @@
       "zh": "夏儿",
       "zh-tw": "夏兒",
       "ja": "シャル",
-      "en": "Shalle"
+      "en": "[AI]Xia'er"
     },
     "summary": {
       "zh": "赶上了…！我是夏儿。此后，请允许我与你同行，我一定…能成为你的力量。",
@@ -79611,12 +80592,21 @@
           "en": "[AI]Heavy Attack Type II damage multiplier increased by 15%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -79705,12 +80695,21 @@
           "en": "[AI]When Xia'er's Heavy Attack Type II hits an enemy, she restores 3 Starverdict Charge and reduces her Starchime Skill cooldown by 1s. Triggers at most once every 10s.\nXia'er's Heavy Attack damage increases by 10%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -79811,6 +80810,9 @@
           "en": "[AI]Awake? Did you sleep well? Hehe, with me here, of course you won't have nightmares. Sleep tight~"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -83395,6 +84397,9 @@
           "en": "[AI]Wait — Loirelai, don't fuss, whoa... good, good girl— Phew... I'm so sorry you had to see such an embarrassing scene... I'm Xiaer, of Avalian's Pegasus Knights. This child is my partner, Loirelai. May we both become strength you can rely on, Starfallen."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83413,6 +84418,9 @@
           "en": "[AI]Ah, I was just wondering when you'd come, Starfallen."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83431,6 +84439,9 @@
           "en": "[AI]You need me? Ready anytime!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83449,6 +84460,9 @@
           "en": "[AI]From Loirelai's reaction, I knew it was you."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83467,6 +84481,9 @@
           "en": "[AI]The elf children all yearn to join the Pegasus Knights, but our daily work isn't as dashing as they imagine. Patrols, inspections, mediations... sounds trivial, doesn't it? But however small it is, someone is surely helped by it... and that is exactly why I chose to join."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83485,6 +84502,9 @@
           "en": "[AI]Um, this is a bit embarrassing — people often say I eat a lot... B-but hear me out?! The lance I wield is really heavy! And I burn so much in training every day, so a hearty appetite is perfectly normal, right? I-it's only... about five times a normal portion... ooh."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83503,6 +84523,9 @@
           "en": "[AI]To judge whether someone is worth following, the first meeting's impression is enough. Just as Loirelai chose me, I chose that person... Entrusting my lance, my honor, and my fate, all of them, to the Starfallen — that is my decision."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83521,6 +84544,9 @@
           "en": "[AI]That person shines like a bright star, able to guide the way in the dark night sky... I hope that one day, I can walk hand in hand with them toward the future we both hope for... I believe that day isn't far away."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83539,6 +84565,9 @@
           "en": "[AI]Avalian's books record many wondrous tales from around the world believed to have truly happened. If I have the chance, I want to see the places written in those books with my own eyes — water droplets floating in midair, a tower of heaven stretching without end, a flower sea of eternal winter... Of course, some are pure fantasy, like a world without magic — if it truly exists somewhere, I'd like to feel it too — how do the people of that world live, and what do they think about?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83557,6 +84586,9 @@
           "en": "[AI]This may not be useful information... but at the end of the second street in Avalian's central district, there's a signless bakery that makes fresh fruit bread every day with a peculiar berry picked from their garden. They say that berry can only be found in Yidong up north, apart from that shop. And after eating it, you can't taste sour for a while... Most importantly, it's truly delicious! Baked soft and fluffy, blended with the berry's refreshing flavor — if you ever have the chance, please do try it!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83575,6 +84607,9 @@
           "en": "[AI]About me...? Mm, this is rather embarrassing — what would you like to know?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -83593,6 +84628,9 @@
           "en": "[AI]With this body, gather this world's light. Pierce through! This is my will!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -83944,7 +84982,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -83961,7 +84999,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -83978,7 +85016,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -84001,7 +85039,7 @@
       "zh": "法兰塔",
       "zh-tw": "法蘭塔",
       "ja": "ファランタ",
-      "en": "Faridah"
+      "en": "[AI]Falanta"
     },
     "summary": {
       "zh": "无需多言，需要力量的话，由我来成为你的羽翼。",
@@ -84044,6 +85082,18 @@
       {
         "clothingId": "111001",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_111001.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_111001.png",
@@ -84051,12 +85101,6 @@
           "zh": "天空会证明羽翼的成长，一定会。",
           "zh-tw": "天空會證明羽翼的成長，一定會。",
           "ja": "翼の成長を、空が証明してくれるだろう。"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -84621,12 +85665,21 @@
           "en": "[AI]When Falanta's follow-up attack hits an enemy, she gains a Shield equal to 10% of her Max HP (triggers at most once every 10s; gaining it again refreshes the Shield value). While the Shield persists, Falanta's Posture Break efficiency increases by 20%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -84714,12 +85767,21 @@
           "en": "[AI]After Falanta's Starverdict Skill hits an enemy, the DMG they take increases by 15% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -84820,6 +85882,9 @@
           "en": "[AI]No leave. The enemy won't call off an attack just because it's hot.\n...Fine. Given that humans and wingfolk are built differently, you're allowed to shelter under my wing for a moment. Just a moment!"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -88328,6 +89393,9 @@
           "en": "[AI]Seventeenth Hawkgar of Windscar Crag, Falanta. My kin are in your care — thank you. Anything else you wish to know? You want to know me better...? No, it's not that I'm unwilling; I just can't think of what to say right away. I recall people usually mention hobbies when introducing themselves... mm, I like spicy food... Forgive me — I truly am not good at this. But if you need my strength, you may come to me anytime."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88346,6 +89414,9 @@
           "en": "[AI]You seek me? Understood."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88364,6 +89435,9 @@
           "en": "[AI]Mm, I'm here."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88382,6 +89456,9 @@
           "en": "[AI]The wind carried your voice to me."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88400,6 +89477,9 @@
           "en": "[AI]About myself... Mm. My kin chose me as Hawkgar for my strength in battle, but only after taking this seat and shouldering the duty of decision did I truly feel the pressure my master bore back then. Forgive me — I go on about such things; you must find me a dull person."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88418,6 +89498,9 @@
           "en": "[AI]I used the bow for a while before switching to the lance. I'm fairly fast among my kin, after all, and a lance makes the most of my wings' mobility. As for close combat meaning easier injury... as Hawkgar, that is not something I should concern myself with."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88436,6 +89519,9 @@
           "en": "[AI]When that person fell into the valley, I felt an unusual wind. At the time I thought it was but a chance shiver of the forest... I never imagined the Starfallen would later raise a storm of change that swept the whole valley. A truly admirable power."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88454,6 +89540,9 @@
           "en": "[AI]O Starfallen One... those wondrous knowledge and abilities may well be the sky's blessing. But even setting that name aside, that person will surely, like the Eagle God, ride their own wings toward an ever higher, ever vaster world."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88472,6 +89561,9 @@
           "en": "[AI]You should know something of our coming-of-age rite... I hear other places beyond the valley have similar traditions. When they leap, they are still \"children\"; when they take wing, they are already \"adults.\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88490,6 +89582,9 @@
           "en": "[AI]The Wingfolk yearn for the sky, longing to spread their wings and soar above the clouds — legend says that is where the Eagle God dwells. Yet somehow, when the stars fell, I vaguely sensed... beyond the sky, shadows still linger."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88508,6 +89603,9 @@
           "en": "[AI]If there's something you want to know, ask. I won't hide anything from you."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -88526,6 +89624,9 @@
           "en": "[AI]You should fear the approaching storm... Fall! The sky does not belong to you."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -88898,7 +89999,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -88915,7 +90016,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -88932,7 +90033,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -88955,7 +90056,7 @@
       "zh": "姬瑟贝露",
       "zh-tw": "姬瑟貝露",
       "ja": "キャスベル",
-      "en": "Cathbelle"
+      "en": "[AI]Gisebelle"
     },
     "summary": {
       "zh": "为您扫清障碍是我的职责。",
@@ -88997,6 +90098,18 @@
       {
         "clothingId": "112001",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_112001.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_112001.png",
@@ -89004,12 +90117,6 @@
           "zh": "我只是命令的执行者，还请您对自己的言行负责。",
           "zh-tw": "我只是命令的執行者，也請您對自己的言行負責。",
           "ja": "私はご命令を忠実に遂行するのみ……\nご自分の言動に対する責任は、ご自身で負うようにお願いいたします。"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -89586,12 +90693,21 @@
           "en": "[AI]After Gisebelle's Starpact Skill, Perfect Parry, Starchime Skill, or Derived Heavy Attack hits an enemy, her Thunder damage increases by 9% and DMG taken is reduced by 25% for 15s, stacking up to 3 times."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -89679,12 +90795,21 @@
           "en": "[AI]Each time Gisebelle deals Overlimit damage, the rate at which the hit enemy's Posture is broken increases by 6% for 24s, stacking up to 3 times."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -89785,6 +90910,9 @@
           "en": "[AI]Pardon the impropriety, but could you help me with this? It's simply too fragile for me..."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -93304,6 +94432,9 @@
           "en": "[AI]My name is Giselle, a maid of the lord's manor. From the day of my dispatch, I shall provide you with professional service. Please rest assured, the chains on my wrists will not affect my work efficiency. They represent a past, unrelated to the present—that concludes my introduction. Is there anything else you require?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93322,6 +94453,9 @@
           "en": "[AI]Good day to you. My regards."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93340,6 +94474,9 @@
           "en": "[AI]Clearing obstacles from your path is my duty."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93358,6 +94495,9 @@
           "en": "[AI]How may I be of service?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93376,6 +94516,9 @@
           "en": "[AI]Room cleaning, tidying and storage, warehouse management, garden renovation... I am fully capable of all these tasks. Hm? As for cooking... unless you have some rather unusual tastes, I'd advise you to reconsider."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93394,6 +94537,9 @@
           "en": "[AI]Beyond my maid duties, I'm also skilled at farming. I was born in a village in the countryside of the Rogia Empire. My parents taught me how to sow seeds, harvest grain, and build barns. On scorching afternoons, they would spread dried hay over the wooden racks under the awning and hold me... My apologies, just tedious trifles."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93412,6 +94558,9 @@
           "en": "[AI]When too many old things pile up in a room, it becomes hard to clean. Dust gathers in the corners, and worms breed in the dark. Memories are the same. So, from my personal point of view, knowing nothing of the past is not necessarily a bad thing."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93430,6 +94579,9 @@
           "en": "[AI]If there truly existed a world where everyone stood united, where other races were no longer persecuted, where even the weak could live with dignity... Never mind. It seems I've spent too long around that person—my mind has started producing these fragile, fleeting ideas like soap bubbles."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93448,6 +94600,9 @@
           "en": "[AI]Frith is a tolerant enough city—you must think so too, yes? In truth, this harmony is extremely fragile; it takes a great deal of painstaking effort to maintain its order. Don't understand? Come visit the lord's manor sometime, and you'll see."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93466,6 +94621,9 @@
           "en": "[AI]I rarely pay attention to the Rogia Empire's political affairs. I only remember that the earliest scriptures contained nothing about rejecting or hating beastfolk. But none of that matters anymore. Fanaticism invites the thunder of destruction, and I need only wait in silence."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93484,6 +94642,9 @@
           "en": "[AI]You wish to know how heavy these shackles are, do you?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -93502,6 +94663,9 @@
           "en": "[AI]The storm approaches—pierce the dark clouds! Bound no more."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -93874,7 +95038,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -93891,7 +95055,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -93908,7 +95072,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -93931,7 +95095,7 @@
       "zh": "艾妮丝",
       "zh-tw": "艾妮絲",
       "ja": "アニス",
-      "en": "Anais"
+      "en": "[AI]Anise"
     },
     "summary": {
       "zh": "我是艾妮丝，来自卡尔侬疗养院，随时为您提供护理服务。哎、不用这么正式？",
@@ -93974,15 +95138,21 @@
       {
         "clothingId": "112002",
         "order": 1,
-        "rarity": 1,
-        "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_112002.png",
-        "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_112002.png",
         "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
-        }
+        },
+        "rarity": 1,
+        "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_112002.png",
+        "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_112002.png"
       }
     ],
     "skills": [
@@ -94627,12 +95797,21 @@
           "en": "[AI]After Anise casts her Star Chime Skill, she can follow up with Heavy Attack: Form II. When a Heavy Attack derived this way hits an enemy, increases the Light DMG taken by that enemy by 8% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -94710,12 +95889,21 @@
           "en": "[AI]When Anise's skills trigger a healing effect, increases the party's Heavy Attack DMG by 10% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -94804,6 +95992,9 @@
           "en": "[AI]It's a place where you can't help but feel at ease and worried at the same time."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -98317,6 +99508,9 @@
           "en": "[AI]I'm Anise, a caretaker at the Karnon Sanatorium. If anyone gets hurt, please tell me right away. I'll take good care of everyone."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98335,6 +99529,9 @@
           "en": "[AI]If you're feeling unwell, be sure to tell me right away."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98353,6 +99550,9 @@
           "en": "[AI]If you need help, just call for me."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98371,6 +99571,9 @@
           "en": "[AI]Even if nothing's wrong, feel free to drop by often."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98389,6 +99592,9 @@
           "en": "[AI]Everyone at the sanatorium is always thanking me, but I don't think I've done anything all that special. If I had to name something... well, the patients always say I'm particularly scary when I'm making sure they take their medicine."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98407,6 +99613,9 @@
           "en": "[AI]At the sanatorium, everyone calls me 'big sister,' and some patients even call me 'Mom.' If you'd like, you can call me that too. Mm, I'm not joking—I actually find it rather nice... Though I am a bit curious why everyone calls me that."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98425,6 +99634,9 @@
           "en": "[AI]The Starfallen is always exposed to countless dangers. If I could, I'd lock the Starfallen up in the sanatorium for a good long rest. Ah, I mean... invite them."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98443,6 +99655,9 @@
           "en": "[AI]The Starfallen is sometimes like a child, yet other times so dependable. I want to see even more sides of the Starfallen... Am I being greedy?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98461,6 +99676,9 @@
           "en": "[AI]Most people in Frith come from all over the world, so it's a very tolerant and friendly place. That's exactly why it took in my birth mother and me... I don't resent her for leaving me here alone. On the contrary, I love the city-state she chose for me."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98479,6 +99697,9 @@
           "en": "[AI]I've never left Frith. The old director once encouraged me to go find my birth mother, but I'd rather not disturb her. She's far away, living the life she wanted... Just thinking that is enough for me. Though, outside of my work at the sanatorium, I'd very much like to see the world together with you."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98497,6 +99718,9 @@
           "en": "[AI]Curious about me? Rather than reading these, just ask me directly."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -98515,6 +99739,9 @@
           "en": "[AI]Curious about me? Rather than reading these, just ask me directly. (To be revised)"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -98787,7 +100014,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -98804,7 +100031,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -98821,7 +100048,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -98844,13 +100071,13 @@
       "zh": "星临者",
       "zh-tw": "星臨者",
       "ja": "星臨者",
-      "en": "Starborn"
+      "en": "[AI]Starborne"
     },
     "summary": {
-      "zh": "星临者",
-      "zh-tw": "星臨者",
-      "ja": "星臨者",
-      "en": "Starborn"
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
     },
     "rarity": 4,
     "profession": "amplify",
@@ -98871,14 +100098,20 @@
       {
         "clothingId": "199001",
         "order": 1,
-        "rarity": 1,
-        "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_199001.png",
         "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
-        }
+        },
+        "rarity": 1,
+        "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_199001.png"
       }
     ],
     "skills": [
@@ -99550,12 +100783,21 @@
           "en": "[AI]After entering battle, restore 2 Starverdict Charge every 5s.\nAfter casting a Starchime Skill, gain the \"Starborne Moment\" effect: all-Element damage increased by 15% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -99642,12 +100884,21 @@
           "en": "[AI]The all-Element DMG Bonus provided by his Talent Skill is increased to 20%.\nThe party-wide DEF Penetration effect provided by Starchime Skill, Derived Heavy Attack, and Block Counter is increased to 15%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -99746,6 +100997,9 @@
           "en": "[AI]A meteor descended upon this land, just as foretold. Toward what ending does her road ahead lead?"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -103120,6 +104374,9 @@
           "en": "[AI]\"I'd long thought about leaving the village to see the world, but it was only after meeting that person that my wish truly came true... That one has a drive in them that no one can rein in. And of course! I'm not far behind!\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103138,6 +104395,9 @@
           "en": "[AI]\"Windwhisper Leaves have rather strict growing conditions — as expected of the Starfallen, to sprout them on the very first try... Whatever technique did they use...\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103156,6 +104416,9 @@
           "en": "[AI]\"Fufu, from a star in the boundless sky to a tiny life with feet on the ground... O Starfallen One, have you ever pondered the meaning of your name?\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103174,6 +104437,9 @@
           "en": "[AI]\"Where souls go after death, even I cannot know. After all, the living's fantasies of the realm of the dead are not the true reality — but if it's that person... perhaps they might just touch it...\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103192,6 +104458,9 @@
           "en": "[AI]\"They're great at fighting, make yummy food, will play games with Abi, and also... ah, they can quickly find places where you can sneak a nap without being found... Hm? I'm not supposed to say that?\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -103212,6 +104481,9 @@
           "en": "[AI]Mm~ Taking a break amid the busy work is important too."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103230,6 +104502,9 @@
           "en": "[AI]Let the 'stars' descend."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103248,6 +104523,9 @@
           "en": "[AI]The journey has yet to reach its end."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103266,6 +104544,9 @@
           "en": "[AI]From the moment I opened my eyes, people have flocked to me with all kinds of prophecies about my fate... No, I refuse to accept that as my destiny."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103284,6 +104565,9 @@
           "en": "[AI]'Meat tastes best in big bites,' 'Offer your game to the ancestors after a hunt'... Those I can understand, but why on earth must you 'declare your feelings through a duel'...?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -103302,6 +104586,9 @@
           "en": "[AI]Guided by the stars... Starlight, shine—answer my will!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -103371,7 +104658,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -103388,7 +104675,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -103405,7 +104692,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -103428,13 +104715,13 @@
       "zh": "星临者",
       "zh-tw": "星臨者",
       "ja": "星臨者",
-      "en": "Starborn"
+      "en": "[AI]Starborne"
     },
     "summary": {
-      "zh": "星临者",
-      "zh-tw": "星臨者",
-      "ja": "星臨者",
-      "en": "Starborn"
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
     },
     "rarity": 4,
     "profession": "amplify",
@@ -103455,14 +104742,20 @@
       {
         "clothingId": "199002",
         "order": 1,
-        "rarity": 1,
-        "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_199002.png",
         "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
-        }
+        },
+        "rarity": 1,
+        "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_199002.png"
       }
     ],
     "skills": [
@@ -104134,12 +105427,21 @@
           "en": "[AI]After entering battle, restore 2 Starverdict Charge every 5s.\nAfter casting a Starchime Skill, gain the \"Starborne Moment\" effect: all-Element damage increased by 15% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -104226,12 +105528,21 @@
           "en": "[AI]The all-Element DMG Bonus provided by his Talent Skill is increased to 20%.\nThe party-wide DEF Penetration effect provided by Starchime Skill, Derived Heavy Attack, and Block Counter is increased to 15%."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -104330,6 +105641,9 @@
           "en": "[AI]A meteor descended upon this land, just as foretold. Toward what ending does his road ahead lead?"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -107704,6 +109018,9 @@
           "en": "[AI]\"I'd long thought about leaving the village to see the world, but it was only after meeting that person that my wish truly came true... That one has a drive in them that no one can rein in. And of course! I'm not far behind!\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107722,6 +109039,9 @@
           "en": "[AI]\"Windwhisper Leaves have rather strict growing conditions — as expected of the Starfallen, to sprout them on the very first try... Whatever technique did they use...\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107740,6 +109060,9 @@
           "en": "[AI]\"Fufu, from a star in the boundless sky to a tiny life with feet on the ground... O Starfallen One, have you ever pondered the meaning of your name?\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107758,6 +109081,9 @@
           "en": "[AI]\"Where souls go after death, even I cannot know. After all, the living's fantasies of the realm of the dead are not the true reality — but if it's that person... perhaps they might just touch it...\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107776,6 +109102,9 @@
           "en": "[AI]\"They're great at fighting, make yummy food, will play games with Abi, and also... ah, they can quickly find places where you can sneak a nap without being found... Hm? I'm not supposed to say that?\""
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -107796,6 +109125,9 @@
           "en": "[AI]A little relaxation never hurts."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107814,6 +109146,9 @@
           "en": "[AI]Let the 'stars' descend."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107832,6 +109167,9 @@
           "en": "[AI]The journey has yet to reach its end."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107850,6 +109188,9 @@
           "en": "[AI]From the moment I opened my eyes, people have flocked to me with all kinds of prophecies about my fate... No, I refuse to accept that as my destiny."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107868,6 +109209,9 @@
           "en": "[AI]I'm gradually getting used to the customs here. Grilling meat together means sharing happiness; offering game to the ancestors shows gratitude for their protection; but the idea that fierce combat signifies acceptance of friendship... that one still baffles me."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -107886,6 +109230,9 @@
           "en": "[AI]Guided by the stars... Starlight, shine—answer my will!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -107955,7 +109302,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -107972,7 +109319,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -107989,7 +109336,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -108012,7 +109359,7 @@
       "zh": "诺诺",
       "zh-tw": "諾諾",
       "ja": "ノノ",
-      "en": "Nono"
+      "en": "[AI]Nono"
     },
     "summary": {
       "zh": "已经…打起精神来了。诺诺，没搞错方向…大概。",
@@ -108054,6 +109401,18 @@
       {
         "clothingId": "199003",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_199003.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_199003.png",
@@ -108061,12 +109420,6 @@
           "zh": "有宝物的味道…是这里？",
           "zh-tw": "有寶物的味道…是這裡？",
           "ja": "お宝のにおい……ここ？"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -108619,12 +109972,21 @@
           "en": "[AI]After Nono casts her Starpact Skill, she gains 2 Earth Marks, and her Posture Break efficiency increases by 20% for 15s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -108701,12 +110063,21 @@
           "en": "[AI]When Nono casts the 3rd-stage charged attack of her Heavy Attack, her Starchime Skill cooldown is reduced by 1s, and Heavy Attack damage increases by 15% for 15s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -108795,6 +110166,9 @@
           "en": "[AI]She has always believed that treasure will find its own way into her arms."
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -112303,6 +113677,9 @@
           "en": "[AI]Name's Nono. I want to find more sparkly treasures together with everyone in the treasure-hunting crew. Hm? Anything else to introduce... Ah — Nono hates acorns."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112321,6 +113698,9 @@
           "en": "[AI]Mm, wanna play together?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112339,6 +113719,9 @@
           "en": "[AI]Acorn Strike—! Mm, full marks."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112357,6 +113740,9 @@
           "en": "[AI]Treasure? Where?!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112375,6 +113761,9 @@
           "en": "[AI]This hammer smashes walls and digs dirt real fast. Super handy for treasure hunting. So... I keep it with me all the time."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112393,6 +113782,9 @@
           "en": "[AI]The game I'm best at is whack-a-mole. Last time we played, Nono went 'thunk—' and smashed all the holes into one giant pit... Huh? That's not how you play?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112411,6 +113803,9 @@
           "en": "[AI]The one everyone's looking for? Is that person... a treasure too?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112429,6 +113824,9 @@
           "en": "[AI]Brave, smart, and strong... It'd be great if they could join the treasure-hunting team."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112447,6 +113845,9 @@
           "en": "[AI]I want to go see Avalian. Titi says it's full of sparkly things everywhere... There must be tons of treasure there, probably."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112465,6 +113866,9 @@
           "en": "[AI]The folks in Charuru Village don't seem to travel far very often... But the barbecue they've come up with is delicious! Yeah, Nono likes Charuru Village."
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112483,6 +113887,9 @@
           "en": "[AI]Hm?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -112501,6 +113908,9 @@
           "en": "[AI]Enough! Wham-bam—mega hammer! Smash them all down...!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -112861,7 +114271,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -112878,7 +114288,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -112895,7 +114305,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [
@@ -112918,7 +114328,7 @@
       "zh": "枫糖",
       "zh-tw": "楓糖",
       "ja": "メイプル",
-      "en": "Maple"
+      "en": "[AI]Maple"
     },
     "summary": {
       "zh": "我是枫糖，请多多指教！",
@@ -112961,6 +114371,18 @@
       {
         "clothingId": "199008",
         "order": 1,
+        "name": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
+        "description": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
+          "en": "(감탄사)"
+        },
         "rarity": 1,
         "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_199008.png",
         "splashUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_199008.png",
@@ -112968,12 +114390,6 @@
           "zh": "来咯来咯~等很久了吗？",
           "zh-tw": "來囉來囉～等很久了嗎？",
           "ja": "【v1.0実装範囲外】"
-        },
-        "name": {
-          "en": "(감탄사)"
-        },
-        "description": {
-          "en": "(감탄사)"
         }
       }
     ],
@@ -113640,12 +115056,21 @@
           "en": "[AI]Characters with the 「Kitty Combo」effect gain increased ATK, equal to 10% of Maple's own ATK.\nWhen an enemy takes True DMG from the 「Kitty Combo」effect, they additionally take True DMG equal to 250% of Maple's own ATK. Triggers at most once every 10s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -113722,12 +115147,21 @@
           "en": "[AI]After Maple's Star Companion Skill hits an enemy, increases the Light DMG taken by that enemy by 12% for 24s."
         },
         "quoteTitle": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteBody": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -113815,6 +115249,9 @@
           "en": "[AI]Whoa! You're amazing! I've never met anyone who sets my heart racing like this. I love you!"
         },
         "quoteTag": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -117292,6 +118729,9 @@
           "en": "[AI]A self-introduction? Should it be formal? Ahem... Hello there! I'm Maple, the poster girl of the Adventurers' Guild, delighted to serve you! How may I help you today? ...Huh, that's not the kind of introduction you meant?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117310,6 +118750,9 @@
           "en": "[AI]Ready? Let's get started now!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117328,6 +118771,9 @@
           "en": "[AI]Meow-meow energy, injected~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117346,6 +118792,9 @@
           "en": "[AI]Mm-hm~ Was that cute enough for you?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117364,6 +118813,9 @@
           "en": "[AI]Eheh, are you interested in me, nya? My lucky color is blue, my favorite food is jelly, and my special skill is imitating the calls of floating clouds~ There's lots more, so chat with me lots and lots!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117382,6 +118834,9 @@
           "en": "[AI]Kibo battles? I love them! As a guide, as a spectator, and... well, I love it all. Training with Kibo, fighting together, building synergy, laughing together or crying together... It's an activity bursting with charm, don't you think?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117400,6 +118855,9 @@
           "en": "[AI]I spotted that person in the crowd right away—I was absolutely certain they were someone who could build a special bond with Kibo. They said they didn't have much experience with Kibo battles, yet showed enormous potential in real combat... So was that a joke back then, or just modesty?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117418,6 +118876,9 @@
           "en": "[AI]I mean, as a guide, I'm supposed to show equal patience and enthusiasm to everyone. But that person always manages to catch my attention more than anyone else... At this rate I won't be able to work properly, honestly, nya~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117436,6 +118897,9 @@
           "en": "[AI]Frith is such a pretty place, isn't it? The balloons at the stalls, the greenery along the streets... I love everything about it. Frith welcomes everyone forever, arms wide open to every person and every Kibo!"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117454,6 +118918,9 @@
           "en": "[AI]I hear that in a distant land, there are people called 'idols'! If I lived there, I'd definitely want to pursue such a dreamy career... After all—I'm cute! Right?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117472,6 +118939,9 @@
           "en": "[AI]Want to know more about me?"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       },
@@ -117490,6 +118960,9 @@
           "en": "[AI]Energy! Gather! Shine! All done~"
         },
         "unlockCondition": {
+          "zh": "",
+          "zh-tw": "",
+          "ja": "",
           "en": "(감탄사)"
         }
       }
@@ -117751,7 +119224,7 @@
           "zh": "新手推荐",
           "zh-tw": "新手推薦",
           "ja": "初心者",
-          "en": "Starter"
+          "en": "[AI]Beginner's Pick"
         },
         "recommendedLevel": 15,
         "equipmentIds": [
@@ -117768,7 +119241,7 @@
           "zh": "中期过度",
           "zh-tw": "中期過渡",
           "ja": "中級者",
-          "en": "Mid-Game"
+          "en": "[AI]Mid-Game Transition"
         },
         "recommendedLevel": 30,
         "equipmentIds": [
@@ -117785,7 +119258,7 @@
           "zh": "高级装备",
           "zh-tw": "高級裝備",
           "ja": "上級者",
-          "en": "Endgame"
+          "en": "[AI]High-Tier Gear"
         },
         "recommendedLevel": 45,
         "equipmentIds": [

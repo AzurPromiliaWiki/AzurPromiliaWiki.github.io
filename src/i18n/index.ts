@@ -15,7 +15,7 @@ export const MESSAGES: Record<Locale, TranslationSchema> = {
 /**
  * Multilingual text field used by Wiki content entries.
  * At build/dev time, the Vite string-table plugin replaces each object with a 1-based stringId
- * resolved against the active locale's string table (`0` represents empty text).
+ * resolved against the active locale's string table (`0` represents missing/null text).
  */
 export type LocalizedText =
   | number
@@ -29,13 +29,13 @@ export type LocalizedText =
 export function resolveLocalizedText(
   text: LocalizedText | undefined,
   locale: Locale = DEFAULT_LOCALE,
-): string {
-  if (!text) return ''
+): string | null {
+  if (text === undefined || text === null) return null
   if (typeof text === 'number') {
     return getStringFromTable(text, locale)
   }
   const value = text[locale]
-  return value && value.trim().length > 0 ? value : ''
+  return value === undefined ? null : value
 }
 
 export function formatMessage(template: string, params: Record<string, string | number>): string {

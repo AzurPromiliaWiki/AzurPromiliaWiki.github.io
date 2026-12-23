@@ -23,11 +23,11 @@ interface BuiltStringTables {
 
 function buildStringTables(dataDir: string): BuiltStringTables {
   const stringIdBySignature = new Map<string, number>()
-  const tables: Record<LocaleCode, string[]> = {
-    zh: [''],
-    'zh-tw': [''],
-    ja: [''],
-    en: [''],
+  const tables: Record<LocaleCode, Array<string | null>> = {
+    zh: [null],
+    'zh-tw': [null],
+    ja: [null],
+    en: [null],
   }
 
   let occurrenceCount = 0
@@ -52,11 +52,11 @@ function buildStringTables(dataDir: string): BuiltStringTables {
         keys.every((k) => LOCALE_SET.has(k) && typeof record[k] === 'string')
       ) {
         occurrenceCount++
-        const zh = (record.zh as string | undefined) ?? ''
-        const zhTw = (record['zh-tw'] as string | undefined) ?? ''
-        const ja = (record.ja as string | undefined) ?? ''
-        const en = (record.en as string | undefined) ?? ''
-        const sig = `${zh}\u0000${zhTw}\u0000${ja}\u0000${en}`
+        const zh = (record.zh as string | undefined) ?? null
+        const zhTw = (record['zh-tw'] as string | undefined) ?? null
+        const ja = (record.ja as string | undefined) ?? null
+        const en = (record.en as string | undefined) ?? null
+        const sig = JSON.stringify([zh, zhTw, ja, en])
         let id = stringIdBySignature.get(sig)
         if (id === undefined) {
           id = tables.zh.length

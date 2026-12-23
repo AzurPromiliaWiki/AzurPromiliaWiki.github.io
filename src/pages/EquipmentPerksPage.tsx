@@ -82,7 +82,10 @@ export function EquipmentPerksPage() {
           const previewText =
             commonDesc ??
             (firstLv
-              ? interpolateParams(resolveLocalizedText(firstLv.description, locale), firstLv.params)
+              ? interpolateParams(
+                  resolveLocalizedText(firstLv.description, locale) ?? '',
+                  firstLv.params,
+                )
               : undefined)
 
           return (
@@ -97,7 +100,7 @@ export function EquipmentPerksPage() {
                   {perk.iconUrl && (
                     <img
                       src={perk.iconUrl}
-                      alt={name}
+                      alt={name ?? ''}
                       loading="lazy"
                       style={{ width: 36, height: 36, objectFit: 'contain', flexShrink: 0 }}
                     />
@@ -123,12 +126,12 @@ export function EquipmentPerksPage() {
                 <div className="row muted" style={{ gap: 8, fontSize: 12 }}>
                   <span>
                     <strong className="mono">Lv.{firstLv.level}</strong>:{' '}
-                    {interpolateParams(resolveLocalizedText(firstLv.description, locale), firstLv.params)}
+                    {interpolateParams(resolveLocalizedText(firstLv.description, locale) ?? '', firstLv.params)}
                   </span>
                   <span>→</span>
                   <span>
                     <strong className="mono">Lv.{lastLv.level}</strong>:{' '}
-                    {interpolateParams(resolveLocalizedText(lastLv.description, locale), lastLv.params)}
+                    {interpolateParams(resolveLocalizedText(lastLv.description, locale) ?? '', lastLv.params)}
                   </span>
                 </div>
               )}

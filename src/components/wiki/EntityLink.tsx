@@ -77,7 +77,7 @@ function formatDungeonStageLabel(
   stage: DungeonStage,
   locale: Locale,
 ): string {
-  const dungeonName = resolveLocalizedText(dungeon.name, locale)
+  const dungeonName = resolveLocalizedText(dungeon.name, locale) ?? ''
   const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
   if (stage.code && stageName) {
     return `${dungeonName} ${stage.code} · ${stageName}`
@@ -103,7 +103,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `characters/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         rarity: entry.rarity,
         cover: true,
@@ -115,7 +115,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `kibo/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         cover: false,
         alignTop: false,
@@ -126,7 +126,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `soulessences/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         rarity: entry.rarity,
         cover: false,
@@ -138,7 +138,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `equipment/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         rarity: entry.rarity,
         cover: false,
@@ -150,7 +150,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `items/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         rarity: entry.rarity,
         cover: false,
@@ -162,7 +162,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `dungeons/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         cover: false,
         alignTop: false,
@@ -192,7 +192,7 @@ function resolveEntity(
       const label =
         typeLabel && bannerName && typeLabel !== bannerName
           ? `${typeLabel} · ${bannerName}`
-          : (bannerName || typeLabel)
+          : (bannerName || typeLabel || '')
       return {
         route: `gacha/${entry.slug}`,
         label,
@@ -206,7 +206,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `eggs/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         rarity: entry.rarity,
         cover: false,
@@ -218,7 +218,7 @@ function resolveEntity(
       if (!entry) return undefined
       return {
         route: `homestead/${entry.slug}`,
-        label: resolveLocalizedText(entry.name, locale),
+        label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         cover: false,
         alignTop: false,
@@ -229,7 +229,7 @@ function resolveEntity(
       if (!talent) return undefined
       return {
         route: undefined,
-        label: resolveLocalizedText(talent.name, locale),
+        label: resolveLocalizedText(talent.name, locale) ?? '',
         iconUrl: talent.iconUrl ?? talent.tagIconUrl,
         cover: false,
         alignTop: false,

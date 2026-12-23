@@ -19,14 +19,20 @@
     },
     "rarity": 5,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_diamond.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_diamond.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-2",
@@ -90,11 +96,14 @@
       "ja": "はじまりは海であり、すべての生命はここで育まれた。",
       "en": "[AI]In the beginning was the ocean, where all life was born."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_stamina.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_stamina.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-4",
@@ -122,11 +131,14 @@
       "ja": "雨雫のようにすこしずつ静かに注がれた好意が、やがて断ち切ることのできない絆になる。",
       "en": "[AI]Fondness silently accumulated bit by bit will one day crystallize into an unbreakable bond."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_herofavor.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_herofavor.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-5",
@@ -154,10 +166,13 @@
       "ja": "雨雫のようにすこしずつ静かに注がれた好意が、やがて断ち切ることのできない絆になる。",
       "en": "[AI]Fondness silently accumulated bit by bit will one day crystallize into an unbreakable bond."
     },
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-10",
@@ -185,11 +200,14 @@
       "ja": "星臨者がプロミリアを深く探索するにつれて、星啓経験値も蓄積されていく。冒険で得た星の知識のひとつひとつがまえに進むための力となる。がんばって探索しよう。",
       "en": "[AI]As the Starborne's exploration of Promilia deepens, Star Insight EXP accumulates—every point becomes a boost on your journey. Keep exploring!"
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_playerexp.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_playerexp.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-11",
@@ -211,14 +229,20 @@
     },
     "rarity": 3,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_heroexp.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_heroexp.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-13",
@@ -233,19 +257,26 @@
       "en": "[AI]Spirit EXP"
     },
     "summary": {
-      "zh": "灵子经验",
-      "ja": "アニマ経験値",
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "rarity": 3,
     "category": "currency",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-14",
@@ -267,14 +298,20 @@
     },
     "rarity": 3,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_petpoint.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_petpoint.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-21",
@@ -289,19 +326,26 @@
       "en": "[AI]Free Character EXP"
     },
     "summary": {
-      "zh": "自由角色经验",
-      "ja": "汎用キャラクター経験値",
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "rarity": 3,
     "category": "currency",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-22",
@@ -329,10 +373,13 @@
       "ja": "このプロミリアで、それはあなたと私を繋ぐ。これからは、共に歩んでいこう。",
       "en": "[AI]Upon this Promilia, it links you and me—companions from here on out."
     },
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-50",
@@ -360,11 +407,14 @@
       "ja": "パス経験値",
       "en": "[AI]Pass EXP"
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_home.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_home.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-101",
@@ -455,14 +505,20 @@
     },
     "rarity": 4,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_gongdou_ticket_type_02.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_gongdou_ticket_type_02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-150",
@@ -519,6 +575,12 @@
     },
     "rarity": 1,
     "category": "currency",
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "提升匠人心得熟练度获得",
       "zh-tw": "提升匠人心得熟練度獲得",
@@ -526,10 +588,7 @@
       "en": "[AI]Obtained by raising Artisan Insight proficiency."
     },
     "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_homescience_craft.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-202",
@@ -551,6 +610,12 @@
     },
     "rarity": 1,
     "category": "currency",
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "提升种植心得熟练度获得",
       "zh-tw": "提升種植心得熟練度獲得",
@@ -558,10 +623,7 @@
       "en": "[AI]Obtained by raising Planting Insight proficiency."
     },
     "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_homescience_plant.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-203",
@@ -583,6 +645,12 @@
     },
     "rarity": 1,
     "category": "currency",
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "提升采集心得熟练度获得",
       "zh-tw": "提升採集心得熟練度獲得",
@@ -590,10 +658,7 @@
       "en": "[AI]Obtained by raising Gathering Insight proficiency."
     },
     "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_homescience_collect.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-204",
@@ -615,6 +680,12 @@
     },
     "rarity": 1,
     "category": "currency",
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "提升牧场心得熟练度获得",
       "zh-tw": "提升牧場心得熟練度獲得",
@@ -622,10 +693,7 @@
       "en": "[AI]Obtained by raising Ranch Insight proficiency."
     },
     "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_homescience_ranch.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-205",
@@ -688,11 +756,14 @@
       "ja": "どこから来たのか謎めいた宝石。身につけると、変異したキボが張ったバリアを通り抜けることができ、ボスを倒したあとに出現する宝箱を開けることができるという。",
       "en": "[AI]A gem of mysterious origin. Wearing it is said to let you pass through barriers left by aberrant Kibos and open the chests left behind after defeating bosses."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_gongdou_ticket_type_01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_gongdou_ticket_type_01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-412",
@@ -720,11 +791,14 @@
       "ja": "通常の晶鍵石とは異なる輝きを放つ晶鍵石。身につけると、変異したキボが張ったバリアを通り抜けることができ、ボスを倒したあとに出現する宝箱を開けることができるという。",
       "en": "[AI]An iridescent crystal whose luster differs from ordinary Crystal Keystones. Wearing it is said to let you pass through barriers left by aberrant Kibos and open the chests left behind after defeating bosses."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_gongdou_ticket_type_02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_gongdou_ticket_type_02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-413",
@@ -787,11 +861,14 @@
       "ja": "各エリアの市場での注文と誠実な取引を通して、すこしずつ積み重ねられていく評価。誠意をもって接すれば、必ず信用が返ってくるものだ。",
       "en": "[AI]A good name gradually built through completed orders and honest dealing at the regional market. Treat others in good faith, and good faith will repay you."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_reputation_1.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_reputation_1.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-415",
@@ -819,11 +896,14 @@
       "ja": "各エリアの市場での注文と誠実な取引を通して、すこしずつ積み重ねられていく評価。誠意をもって接すれば、必ず信用が返ってくるものだ。",
       "en": "[AI]A good name gradually built through completed orders and honest dealing at the regional market. Treat others in good faith, and good faith will repay you."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_reputation_1.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_reputation_1.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-417",
@@ -886,11 +966,14 @@
       "ja": "各エリアの市場での注文と誠実な取引を通して、すこしずつ積み重ねられていく評価。誠意をもって接すれば、必ず信用が返ってくるものだ。",
       "en": "[AI]A good name gradually built through completed orders and honest dealing at the regional market. Treat others in good faith, and good faith will repay you."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_reputation_1.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_reputation_1.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-501",
@@ -912,14 +995,20 @@
     },
     "rarity": 3,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_kiboduelarealel_A.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_kiboduelarealel_A.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-502",
@@ -941,14 +1030,20 @@
     },
     "rarity": 3,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_kiboduelarealel_B.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_kiboduelarealel_B.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-601",
@@ -1344,11 +1439,14 @@
       "ja": "元素の力が集まった微粒子。",
       "en": "[AI]A mote gathering the power of the elements."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_particle_base.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_particle_base.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-901",
@@ -1370,14 +1468,20 @@
     },
     "rarity": 5,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_crystal.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_crystal.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-902",
@@ -1399,14 +1503,20 @@
     },
     "rarity": 5,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_crystal.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_crystal.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-1002",
@@ -1428,14 +1538,20 @@
     },
     "rarity": 3,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_cul101010_excurrency.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_cul101010_excurrency.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-1003",
@@ -1457,14 +1573,20 @@
     },
     "rarity": 3,
     "category": "currency",
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_homeexp.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_homeexp.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-1004",
@@ -1492,11 +1614,14 @@
       "ja": "『凶獣ハンター大会』に参加して獲得した狩猟ポイント。大会の途中で、千代は多くの良き師や友と出会った。",
       "en": "[AI]Hunting points earned in the 'Fierce Beast Hunter Grand Prix'. Over the course of the contest, Chiyo met many fine mentors and friends."
     },
-    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_cul104001_excurrency.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_cul104001_excurrency.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-2001",
@@ -1523,10 +1648,13 @@
       "ja": "幻域獣のスターリンク回数を追加で1回獲得できる。",
       "en": "(감탄사)"
     },
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "currency-10011",
@@ -1592,14 +1720,20 @@
       "ja": "開く",
       "en": "[AI]Open"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity_gift_001.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity_gift_001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-9001",
@@ -1648,14 +1782,20 @@
         "amount": 1
       }
     ],
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity_gift_010.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity_gift_010.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-9191",
@@ -1702,11 +1842,14 @@
       "ja": "ゾーラが翼人の友にことの次第を伝えると、翼人の友は星臨者の助力に感謝し、お礼に旅に役立つものを用意してくれた。",
       "en": "[AI]Zola told her Wingfolk friend the whole story. Deeply grateful for the Starborne's help, the friend prepared a gift useful for travels."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_randomhomematerials.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_randomhomematerials.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-100000",
@@ -1811,11 +1954,14 @@
       "ja": "特殊な技法で封じ込められた原初の雫。純粋ゆえに消えやすい。大切に使おう。",
       "en": "[AI]A Primal Droplet sealed with a special technique—pure but quick to dissipate. Use it wisely."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycarddroplet.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycarddroplet.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-100011",
@@ -1864,11 +2010,14 @@
       "ja": "特殊な技法で封じ込められた原初の雫。純粋ゆえに消えやすい。大切に使おう。",
       "en": "[AI]A Primal Droplet sealed with a special technique—pure but quick to dissipate. Use it wisely."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycarddroplet.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycarddroplet.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-100012",
@@ -1917,11 +2066,14 @@
       "ja": "特殊な技法で封じ込められた原初の雫。純粋ゆえに消えやすい。大切に使おう。",
       "en": "[AI]A Primal Droplet sealed with a special technique—pure but quick to dissipate. Use it wisely."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycarddroplet.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycarddroplet.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-100013",
@@ -1963,11 +2115,14 @@
       "ja": "秩序はときの流れのなかで損なわれ、星の律動は世界に散らばった。星の律動によって秩序を修復すれば、エネルギーの流れがスムーズになり、星臨者の能力を高めることができる。万物は均衡へと向かうものであり、星脈もまた同様である。",
       "en": "[AI]Order erodes with time, and the Star Laws scattered across the world. Mend order with these laws, and the flow of energy runs smooth again, raising the Starborne's power. All things tend toward balance—so too do the Starveins."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_astraxiom.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_astraxiom.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-100014",
@@ -2009,11 +2164,14 @@
       "ja": "秩序はときの流れのなかで損なわれ、星の律動は世界に散らばった。星の律動によって秩序を修復すれば、エネルギーの流れがスムーズになり、星臨者の能力を高めることができる。万物は均衡へと向かうものであり、星脈もまた同様である。",
       "en": "[AI]Order erodes with time, and the Star Laws scattered across the world. Mend order with these laws, and the flow of energy runs smooth again, raising the Starborne's power. All things tend toward balance—so too do the Starveins."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_astraxiom.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_astraxiom.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-110001",
@@ -2481,11 +2639,14 @@
       "ja": "エヴァーガーデンに生えている特別な蔓で編まれたハンモック。横たわれば清らかな香りがまるで船に揺られて眠るような安らぎをもたらし、深い瞑想へと導いてくれる。疲れたら青藤の抱擁に体を預け、穏やかなひとときをともに過ごそう。",
       "en": "[AI]A hammock woven from special vines of the Evergreen Court. Its fresh scent can draw one into a deep, slumber-like meditation. If you're feeling tired, why not share a moment of peace cradled in the green vines?"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-111002",
@@ -2513,11 +2674,14 @@
       "ja": "この竪琴は長い歳月を独り、森のなかで奏で続けてきた。だが、その音色を目のまえで聴いてくれる者はついぞ現れなかった……ある者が『彼女』を夢からそっと呼び覚ますまでは。",
       "en": "[AI]This harp played alone among the woodlands for countless days and nights, yet in all that long time no true listener ever came... until someone gently awakened \"her\" dream."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-111003",
@@ -2545,11 +2709,14 @@
       "ja": "素朴で飾り気のない鏡台。鏡面は森の祝福を受けていつでも朝露のように澄みわたり、曇ることはない。ウッドエルフにとって、身だしなみを整えることは自然への礼儀であり、美しくあることにとても気を使うという。",
       "en": "[AI]A simple, modest vanity mirror whose forest-blessed surface stays clear as morning dew. The wood elves believe that keeping a clean and proper appearance is a form of respect for nature, so they put considerable care into grooming."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-111004",
@@ -2577,11 +2744,14 @@
       "ja": "枯れない花が咲く籠型の盆栽。その意匠は、かつてロースランサで親しまれたものによく似ている。故郷を離れても、古い記憶はふとした瞬間に籠の隙間からそっと顔を覗かせる。",
       "en": "[AI]A cage-shaped bonsai blooming with never-withering flowers—a design that once seemed quite popular in Loslanser. Even for a homeland once bid farewell, the old memories it shelters slip unbidden through the railings."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_misha_04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-111005",
@@ -2609,11 +2779,14 @@
       "ja": "熱のない特殊な灯りは、木造建築の多い地域で火災を防ぐための知恵から生まれた。",
       "en": "[AI]A special lamp that gives light without heat—a clever design to prevent fires in buildings made mostly of wood."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_common_01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_common_01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-111006",
@@ -2641,11 +2814,14 @@
       "ja": "小さな水鏡。運命を左右するような予言はできないが、天気予報くらいならお手のもの。",
       "en": "[AI]A small water mirror. It can't make life-or-death prophecies, but it works at least as a weather forecast."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_common_02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_furniture_common_02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-112001",
@@ -5694,11 +5870,14 @@
       "ja": "ほのかなナッツの香りを放つ豆。外側はコクがあり、芯にはわずかな苦味がある。未成熟のホークルはこの微妙な苦味が理解できず、ひと口かじっては食べるのをやめ、角の欠けた豆だけが残されることが多い。これが『タカ豆』という名の由来となった。",
       "en": "[AI]A bean with a faint nutty aroma—rich and mellow on the outside, with a hint of bitterness at the core. Young Zephyr Eagles can't appreciate that subtle bitterness and often stop after a single bite, leaving notched beans behind—hence the name Eagle-Bite Bean."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_eaglebeans.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_eaglebeans.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-307000",
@@ -6976,6 +7155,12 @@
     "subTypeId": 33,
     "subId": 1,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -6983,10 +7168,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed01.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310002",
@@ -7024,6 +7206,12 @@
     "subTypeId": 33,
     "subId": 2,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7031,10 +7219,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed01.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310003",
@@ -7072,6 +7257,12 @@
     "subTypeId": 33,
     "subId": 3,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7079,10 +7270,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed01.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310004",
@@ -7120,6 +7308,12 @@
     "subTypeId": 33,
     "subId": 4,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7127,10 +7321,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed01.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310005",
@@ -7168,6 +7359,12 @@
     "subTypeId": 33,
     "subId": 5,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7175,10 +7372,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed01.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310006",
@@ -7216,6 +7410,12 @@
     "subTypeId": 33,
     "subId": 6,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -7223,10 +7423,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed02.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310007",
@@ -7264,6 +7461,12 @@
     "subTypeId": 33,
     "subId": 7,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7271,10 +7474,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed02.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310008",
@@ -7312,6 +7512,12 @@
     "subTypeId": 33,
     "subId": 8,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7319,10 +7525,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed02.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310009",
@@ -7360,6 +7563,12 @@
     "subTypeId": 33,
     "subId": 9,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7367,10 +7576,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed02.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310010",
@@ -7408,6 +7614,12 @@
     "subTypeId": 33,
     "subId": 10,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7415,10 +7627,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed02.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310011",
@@ -7456,6 +7665,12 @@
     "subTypeId": 33,
     "subId": 11,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -7463,10 +7678,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed05.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310012",
@@ -7504,6 +7716,12 @@
     "subTypeId": 33,
     "subId": 12,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7511,10 +7729,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed05.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310013",
@@ -7552,6 +7767,12 @@
     "subTypeId": 33,
     "subId": 13,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7559,10 +7780,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed05.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310014",
@@ -7600,6 +7818,12 @@
     "subTypeId": 33,
     "subId": 14,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7607,10 +7831,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed05.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310015",
@@ -7648,6 +7869,12 @@
     "subTypeId": 33,
     "subId": 15,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7655,10 +7882,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed05.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310016",
@@ -7696,6 +7920,12 @@
     "subTypeId": 33,
     "subId": 16,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -7703,10 +7933,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed07.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310017",
@@ -7744,6 +7971,12 @@
     "subTypeId": 33,
     "subId": 17,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7751,10 +7984,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed07.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310018",
@@ -7792,6 +8022,12 @@
     "subTypeId": 33,
     "subId": 18,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7799,10 +8035,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed07.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310019",
@@ -7840,6 +8073,12 @@
     "subTypeId": 33,
     "subId": 19,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7847,10 +8086,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed07.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310020",
@@ -7888,6 +8124,12 @@
     "subTypeId": 33,
     "subId": 20,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7895,10 +8137,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed07.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310021",
@@ -7936,6 +8175,12 @@
     "subTypeId": 33,
     "subId": 21,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -7943,10 +8188,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed08.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310022",
@@ -7984,6 +8226,12 @@
     "subTypeId": 33,
     "subId": 22,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -7991,10 +8239,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed08.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310023",
@@ -8032,6 +8277,12 @@
     "subTypeId": 33,
     "subId": 23,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8039,10 +8290,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed08.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310024",
@@ -8080,6 +8328,12 @@
     "subTypeId": 33,
     "subId": 24,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8087,10 +8341,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed08.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310025",
@@ -8128,6 +8379,12 @@
     "subTypeId": 33,
     "subId": 25,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8135,10 +8392,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed08.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310026",
@@ -8176,6 +8430,12 @@
     "subTypeId": 33,
     "subId": 26,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -8183,10 +8443,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed10.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310027",
@@ -8224,6 +8481,12 @@
     "subTypeId": 33,
     "subId": 27,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8231,10 +8494,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed10.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310028",
@@ -8272,6 +8532,12 @@
     "subTypeId": 33,
     "subId": 28,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8279,10 +8545,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed10.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310029",
@@ -8320,6 +8583,12 @@
     "subTypeId": 33,
     "subId": 29,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8327,10 +8596,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed10.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310030",
@@ -8368,6 +8634,12 @@
     "subTypeId": 33,
     "subId": 30,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8375,10 +8647,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed10.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310031",
@@ -8416,6 +8685,12 @@
     "subTypeId": 33,
     "subId": 103,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -8423,10 +8698,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed06.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310032",
@@ -8464,6 +8736,12 @@
     "subTypeId": 33,
     "subId": 104,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8471,10 +8749,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed06.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310033",
@@ -8512,6 +8787,12 @@
     "subTypeId": 33,
     "subId": 105,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8519,10 +8800,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed06.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310034",
@@ -8560,6 +8838,12 @@
     "subTypeId": 33,
     "subId": 106,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8567,10 +8851,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed06.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310035",
@@ -8608,6 +8889,12 @@
     "subTypeId": 33,
     "subId": 107,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8615,10 +8902,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed06.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310036",
@@ -8656,6 +8940,12 @@
     "subTypeId": 33,
     "subId": 93,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -8663,10 +8953,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed03.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310037",
@@ -8704,6 +8991,12 @@
     "subTypeId": 33,
     "subId": 94,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8711,10 +9004,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed03.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310038",
@@ -8752,6 +9042,12 @@
     "subTypeId": 33,
     "subId": 95,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8759,10 +9055,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed03.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310039",
@@ -8800,6 +9093,12 @@
     "subTypeId": 33,
     "subId": 96,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8807,10 +9106,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed03.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310040",
@@ -8848,6 +9144,12 @@
     "subTypeId": 33,
     "subId": 97,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8855,10 +9157,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed03.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310046",
@@ -8896,6 +9195,12 @@
     "subTypeId": 33,
     "subId": 108,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -8903,10 +9208,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed04.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310047",
@@ -8944,6 +9246,12 @@
     "subTypeId": 33,
     "subId": 109,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8951,10 +9259,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed04.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310048",
@@ -8992,6 +9297,12 @@
     "subTypeId": 33,
     "subId": 110,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -8999,10 +9310,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed04.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310049",
@@ -9040,6 +9348,12 @@
     "subTypeId": 33,
     "subId": 111,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -9047,10 +9361,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed04.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310050",
@@ -9088,6 +9399,12 @@
     "subTypeId": 33,
     "subId": 112,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -9095,10 +9412,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed04.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310901",
@@ -9135,6 +9449,12 @@
     },
     "subTypeId": 33,
     "subId": 31,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -9142,10 +9462,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed11.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310902",
@@ -9182,6 +9499,12 @@
     },
     "subTypeId": 33,
     "subId": 32,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -9189,10 +9512,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed12.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310970",
@@ -9287,11 +9607,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310972",
@@ -9335,11 +9658,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310973",
@@ -9383,11 +9709,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310974",
@@ -9431,11 +9760,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310975",
@@ -9530,11 +9862,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310977",
@@ -9578,11 +9913,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310978",
@@ -9626,11 +9964,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-310979",
@@ -9674,11 +10015,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311909",
@@ -9716,6 +10060,12 @@
     "subTypeId": 33,
     "subId": 98,
     "grade": 1,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "栗栗花小铺购买",
       "zh-tw": "栗栗花小舖購買",
@@ -9723,10 +10073,7 @@
       "en": "[AI]Purchased from Chestnutbloom's Shop"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed19.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311910",
@@ -9764,6 +10111,12 @@
     "subTypeId": 33,
     "subId": 99,
     "grade": 2,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -9771,10 +10124,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed19.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311911",
@@ -9812,6 +10162,12 @@
     "subTypeId": 33,
     "subId": 100,
     "grade": 3,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -9819,10 +10175,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed19.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311912",
@@ -9860,6 +10213,12 @@
     "subTypeId": 33,
     "subId": 101,
     "grade": 4,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -9867,10 +10226,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed19.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311913",
@@ -9908,6 +10264,12 @@
     "subTypeId": 33,
     "subId": 102,
     "grade": 5,
+    "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
+      "en": "(감탄사)"
+    },
     "obtainWay": {
       "zh": "家园种植作物时有概率获取",
       "zh-tw": "在家園種植作物時有機率獲得",
@@ -9915,10 +10277,7 @@
       "en": "[AI]Chance to obtain when growing crops at Home"
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seed19.png",
-    "updatedAt": "game-client-r35620693",
-    "specialDesc": {
-      "en": "(감탄사)"
-    }
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311914",
@@ -10013,11 +10372,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311916",
@@ -10061,11 +10423,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311917",
@@ -10109,11 +10474,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-311918",
@@ -10157,11 +10525,14 @@
       "ja": "小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。",
       "en": "[AI]Even a tiny seed dreams of becoming a fruit tree. Please witness the moment its dream comes true."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Chance to obtain when growing crops at Home"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_seedex04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-312001",
@@ -14757,10 +15128,13 @@
       "zh-tw": "可以根據星臨者選擇的焰哞哞、河狸仔、小芽狐，獲得對應奇波的迴響道具。",
       "ja": "星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの共鳴アイテムを獲得できる。"
     },
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-499001",
@@ -15760,11 +16134,14 @@
       "ja": "芽吹の谷でのみ見られる大型複葉植物。翼人はこれを「鷹神が天を翔けた際に落ちた羽根である」と神聖視している。葉に姿を変えてなお、嵐の力を宿している。",
       "en": "[AI]A large compound-leaf plant unique to Sprout Valley. The Wingfolk believe it originated from feathers the Eagle God shed while soaring the high heavens, and that even as leaves it still holds the power of storms above the clouds."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_fieldxysg04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_fieldxysg04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-605111",
@@ -15855,11 +16232,14 @@
       "ja": "一次処理済みの共通ベース素材。可塑性が非常に高く、各種装備を合成する際に欠かせない基本素材。",
       "en": "[AI]A pre-processed universal base material with superb plasticity—an essential foundation for synthesizing all kinds of equipment."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_accessory_material_02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_accessory_material_02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900011",
@@ -15901,11 +16281,14 @@
       "ja": "ほとんど文字が消えてしまった宝の地図。風化したぼろきれでしかない。",
       "en": "[AI]A map whose writing has mostly washed away—just a weathered scrap of cloth."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900012",
@@ -15947,11 +16330,14 @@
       "ja": "水底に生えるサボテン。びっしりと刺さった釣り針には、数えきれない物語が宿っているかのようである。",
       "en": "[AI]A cactus growing on the water's bottom—the hooks covering it seem to tell countless stories."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900013",
@@ -15993,11 +16379,14 @@
       "ja": "どこで流行ったものだろうか。センスに疑問を感じてしまう。",
       "en": "[AI]A fashion fad from who-knows-where, of questionable taste."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900014",
@@ -16039,11 +16428,14 @@
       "ja": "これを製作した者の技術はあまり熟練していないようだ。それが捨てられた理由なのだろう。",
       "en": "[AI]Its maker's skill was clearly lacking; maybe that's why it was abandoned."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900015",
@@ -16085,11 +16477,14 @@
       "ja": "新鮮なチシキの果汁を飲み終えたあと、殻をポイ捨てするのはマナー違反だ！",
       "en": "[AI]After drinking fresh juicestone juice, littering the shell is bad manners!"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish05.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_rubbish05.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900100",
@@ -16123,11 +16518,14 @@
       "ja": "よく使う素材が入っている袋。勇敢で勤勉な者に贈られる最上級の贈りもの。",
       "en": "[AI]A bag of useful materials—the best reward for the diligent and brave."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_randomhomematerials.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_randomhomematerials.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900101",
@@ -16169,11 +16567,14 @@
       "ja": "遥か遠くからきたオルゴール。表面の模様はすり減っているが、その精巧さと優雅さまでは色あせていない。",
       "en": "[AI]A music box from afar—worn patterns can't hide its exquisite elegance."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_randomhomematerials.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_randomhomematerials.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900106",
@@ -16209,14 +16610,20 @@
       "en": "[AI]Items"
     },
     "subTypeId": 31,
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_taskcollect01.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_taskcollect01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900107",
@@ -16247,14 +16654,20 @@
       "en": "[AI]Items"
     },
     "subTypeId": 31,
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_taskcollect02.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_taskcollect02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900108",
@@ -16290,14 +16703,20 @@
       "en": "[AI]Items"
     },
     "subTypeId": 31,
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_handbook.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_handbook.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900109",
@@ -16339,11 +16758,14 @@
       "ja": "星臨者がプレゼントを開けるとき、手元にハサミがありますように。買い物をするとき、決して品切れになりませんように。\nメイメイハウスに行っても決して並ばず、食べるエイプルがいつも一番甘いものでありますように。\n採集するときに100%の確率で追加ドロップが発生し、フィールドをすこし歩くだけで異彩キボばかりに出会えますように。\n出会う風がちょうど心地よい温度であり、毎回の『もう一度』がすべて良い結果になりますように。",
       "en": "[AI]May your scissors be at hand when unwrapping gifts; may your shopping never hit a stockout.\nMay you never queue at the Softshell Diner; may every redfruit you eat be the sweetest one.\nMay bonus drops trigger 100% when you gather; may every stroll be full of shiny Kibo.\nMay the wind you meet always be a comfortable temperature; may every \"one more try\" turn out well."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_player_birthday_cake_1.0.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_player_birthday_cake_1.0.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-900110",
@@ -16385,11 +16807,14 @@
       "ja": "大通りを歩くとき、ちょうどできたての桃花餅に出会えますように。\n夜の雨のなかで泊まった宿で、旅の疲れを洗い流すような、温かいお湯が用意されていますように。\n旅立ちのたびに、素敵な季節に恵まれますように。\n振り返れば常に帰るべき道があり、目のまえには常に新たな道が広がっていますように。",
       "en": "[AI]May fresh-baked peach crisps greet you as you pass the long street.\nMay warm water be ready to wash away the dust when you lodge on a rainy night.\nMay every departure fall in a perfect season.\nMay a road home always lie behind you, and new paths before your eyes."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_player_birthday_cake_1.1.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_player_birthday_cake_1.1.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-910000",
@@ -16422,11 +16847,14 @@
       "ja": "プロミリアでの星臨者の活躍度合いを記録したもの。",
       "en": "[AI]Records the Starcaller's activity across Promilia."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-911000",
@@ -16459,11 +16887,14 @@
       "ja": "星臨者の星旅の記録の進行度を記したもの。",
       "en": "[AI]Records the Starcaller's Star Travelogue progress."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_activity.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1000001",
@@ -17017,10 +17448,13 @@
       "ja": "集会所マルチクエストチケット",
       "en": "[AI]Guild Hall Multiplayer Dungeon Ticket"
     },
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100000",
@@ -17062,11 +17496,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101003.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101003.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100003",
@@ -17108,11 +17545,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101007.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101007.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100004",
@@ -17154,11 +17594,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101008.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101008.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100005",
@@ -17200,11 +17643,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101010.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101010.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100008",
@@ -17246,11 +17692,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101014.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_101014.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100010",
@@ -17292,11 +17741,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_102001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_102001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100012",
@@ -17338,11 +17790,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_103002.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_103002.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100013",
@@ -17384,11 +17839,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_104001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_104001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100014",
@@ -17430,11 +17888,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_107001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_107001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100015",
@@ -17476,11 +17937,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_107002.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_107002.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100016",
@@ -17522,11 +17986,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_107003.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_107003.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100017",
@@ -17568,11 +18035,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100018",
@@ -17614,11 +18084,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108002.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108002.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100019",
@@ -17660,11 +18133,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108003.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108003.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100020",
@@ -17706,11 +18182,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108005.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_108005.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100021",
@@ -17752,11 +18231,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_109001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_109001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100022",
@@ -17798,11 +18280,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_109002.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_109002.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100023",
@@ -17844,11 +18329,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_111001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_111001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100024",
@@ -17890,11 +18378,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_112001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_112001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100025",
@@ -17936,11 +18427,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_112002.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_112002.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100026",
@@ -17982,11 +18476,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_199002.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_199002.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100027",
@@ -18028,11 +18525,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_199003.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_199003.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1100029",
@@ -18074,11 +18574,14 @@
       "ja": "同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。",
       "en": "[AI]When the same timbre is confirmed again in the Starvein, its resonance condenses into a Resonance usable for Tuning—a credential for further calibrating fate."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_199008.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_hero_grade_199008.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1200001",
@@ -19201,14 +19704,20 @@
       "ja": "使用",
       "en": "[AI]Use"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycard_01.png",
-    "updatedAt": "game-client-r35620693",
     "specialDesc": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
     },
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_monthlycard_01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1202001",
@@ -19259,11 +19768,14 @@
       "ja": "すべての別れは、新たな再会のためにある。星臨者よ、おかえり！",
       "en": "[AI]Every parting is for a new reunion. Starcaller—welcome back!"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_battlepass_advanced.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_battlepass_advanced.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1203001",
@@ -19314,11 +19826,14 @@
       "ja": "星臨者よ、完全なる旅路もまた、紐解かれるときを待っている。さあ、出発せよ！",
       "en": "[AI]Starcaller, the complete journey awaits your opening—set off!"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_battlepass_luxury.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_battlepass_luxury.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1400101",
@@ -21044,11 +21559,14 @@
       "ja": "囁くような微かな輝きが、眠れる力をそっと呼び覚ます。",
       "en": "[AI]Radiance's faint glow whispers, quietly waking slumbering power."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520002",
@@ -21135,11 +21653,14 @@
       "ja": "降り注ぐ星の輝きが印を刻み、勇気が静かに芽吹き出す。",
       "en": "[AI]Starlight sheds shining marks, and courage quietly sprouts."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520003",
@@ -21246,11 +21767,14 @@
       "ja": "ひとつひとつの印が、成熟に至るまでの美しい変化を見届けてきた。",
       "en": "[AI]Every mark witnesses the beautiful metamorphosis from green to grown."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520004",
@@ -21337,11 +21861,14 @@
       "ja": "甘露のごとく貴重な輝きが、あらゆる希望と夢を潤していく。",
       "en": "[AI]Precious as sweet dew, nourishing all fine hopes and dreams."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520005",
@@ -21424,11 +21951,14 @@
       "ja": "遥かなる伝説の物語は、いまはもう遠くはない。",
       "en": "[AI]Distant tales of legend—distant no more."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520011",
@@ -21477,11 +22007,14 @@
       "ja": "旅立ちのときの助けとなるかもしれない。",
       "en": "[AI]At the journey's start, it may lend considerable help."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520012",
@@ -21530,11 +22063,14 @@
       "ja": "冒険の途上では、頼れる装備が心強い味方になる！",
       "en": "[AI]A trusty set of gear always steels your nerves on the road!"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520013",
@@ -21605,11 +22141,14 @@
       "ja": "霊精の輝きが流転し、星臨者のためにより強い力を生み出す。",
       "en": "[AI]Essence radiance flows, forging greater power for you."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520032",
@@ -21688,11 +22227,14 @@
       "ja": "珍しい星祝が収められた精巧なギフトボックス。指定のボス星祝アイテムを選択して獲得できる。",
       "en": "[AI]An exquisite box sealing rare Star Blessings—open to choose a designated Boss Star Blessing item."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520033",
@@ -21771,11 +22313,14 @@
       "ja": "珍しい星祝が収められた精巧なギフトボックス。指定のボス星祝アイテムを選択して獲得できる。",
       "en": "[AI]An exquisite box sealing rare Star Blessings—open to choose a designated Boss Star Blessing item."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_universalbox03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520101",
@@ -21846,11 +22391,14 @@
       "ja": "行商に出かけたティティが、追加のプレゼントをいくつか持ち帰ってきた。",
       "en": "[AI]Titi's trading trip brought back some extra gifts."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_exchange_randmonbox_04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_exchange_randmonbox_04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520900",
@@ -21921,11 +22469,14 @@
       "ja": "過去、現在、未来が目のまえで交錯する。記憶の糸緒は耳に響き続ける歌へと編み込まれ、プロミリアを旅するあなたに寄り添うだろう。",
       "en": "[AI]Past, present, and future intertwine before your eyes. Threads of memory weave into an endless song, accompanying your journey across Promilia."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_battlepass_soulessencecard01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_battlepass_soulessencecard01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520901",
@@ -22008,11 +22559,14 @@
       "ja": "過去、現在、未来を心に秘める。記憶の糸緒は、絶え間なく響く歌へと編み上げられ、プロミリアを巡る旅に寄り添うものとなるだろう。",
       "en": "[AI]Past, present, and future treasured in your heart. Threads of memory weave into an endless song, accompanying your journey across Promilia."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_journey_soulessencecard01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_journey_soulessencecard01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520902",
@@ -22103,11 +22657,14 @@
       "ja": "これはまだ未完成の招待状だ。あなたが彼女の名前を書き記すのを待っている。",
       "en": "[AI]An unfinished invitation, waiting for you to write her name."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_selected_srhero01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_selected_srhero01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1520903",
@@ -22198,11 +22755,14 @@
       "ja": "これはまだ未完成の招待状だ。あなたが彼女の名前を書き記すのを待っている。",
       "en": "[AI]An unfinished invitation, waiting for you to write her name."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_selected_ssrhero01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_selected_ssrhero01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1530001",
@@ -26195,11 +26755,14 @@
       "ja": "逸品のできまであとすこし運が足りないだけに見えるときは、発想を変えてみるのもいいだろう――実は、星臨者に必要なのは一度の選択だけなのだ。",
       "en": "[AI]When perfection seems just one stroke of luck away, think again—all you really need is a single choice."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_equipbox_select_changkongxiezou001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_equipbox_select_changkongxiezou001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1600041",
@@ -26248,11 +26811,14 @@
       "ja": "逸品のできまであとすこし運が足りないだけに見えるときは、発想を変えてみるのもいいだろう――実は、星臨者に必要なのは一度の選択だけなのだ。",
       "en": "[AI]When perfection seems just one stroke of luck away, think again—all you really need is a single choice."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_equipbox_select_cangfengposhi001.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_equipbox_select_cangfengposhi001.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1600050",
@@ -31458,11 +32024,14 @@
       "ja": "全能に近い因子の実。すべての金色の因子の実の根源であり、任意の金色の因子の実に変換できる。",
       "en": "[AI]A near-omnipotent Factor Fruit—the origin of all gold Factor Fruits. It can be converted into any gold Factor Fruit."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_origingold_fruit.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_origingold_fruit.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1800006",
@@ -32299,11 +32868,14 @@
       "ja": "無限の彼方に広がる記憶の海から引き上げられた断片の束。ありふれているが、どこか懐かしい気配が漂っている。",
       "en": "[AI]A bundle of fragments retrieved from the Sea of Memory at the edge of infinity, giving off an ordinary yet nostalgic air."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_soulessencecard01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_soulessencecard01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1820001",
@@ -32495,11 +33067,14 @@
       "ja": "携帯可能な工具箱。特定の建築物を修理できる。\nトントン、カンカンと叩けば、建築物は元通り！いざというときに備えて、いくつか持ち歩いておくと安心だ。",
       "en": "[AI]A portable toolbox that can repair certain kinds of structures.\nA little hammering and nailing, and the building's as good as new. Keep a few on hand, just in case."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool01.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Homestead - Workbench"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool01.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1900002",
@@ -32541,11 +33116,14 @@
       "ja": "携帯可能な工具箱。特定の建築物を修理できる。\nチクチク、コツコツ手入れすれば、建築物は元通り！いざというときに備えて、いくつか持ち歩いておくと安心だ。",
       "en": "[AI]A portable toolbox that can repair certain kinds of structures.\nA little stitching and patching, and the building's as good as new. Keep a few on hand, just in case."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool02.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Homestead - Workbench"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool02.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1900003",
@@ -32587,11 +33165,14 @@
       "ja": "携帯可能な工具箱。特定の建築物を修理できる。\n元素の神秘を内包しており、すこし操作するだけで建築物を修復できる。いざというときに備えて、いくつか持ち歩いておくと安心だ。",
       "en": "[AI]A portable toolbox that can repair certain kinds of structures.\nInfused with elemental mystery, a few deft touches and the building's as good as new. Keep a few on hand, just in case."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool03.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Homestead - Workbench"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool03.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-1900004",
@@ -32633,11 +33214,14 @@
       "ja": "携帯可能なトーテムの部品。芽吹の谷のフィールドにある、破損したソザンカのはしごを修復できる。\nかつて大いなる神霊と交信するために作られたソザンカのはしごは、芽吹の谷の一帯に点在していたが、手入れされることなく、次第に風化していった。ソザンカのトーテムでそれらのはしごを修復すれば、なにかよいことが起こるかもしれない……",
       "en": "[AI]A portable totem block that can repair broken Zuzanka Ladders out in the wilds of Newbud Valley.\nZuzanka Ladders once dotted all of Newbud Valley, used to commune with the Ancestral Spirits, but with no one to maintain them, they've gradually fallen into disrepair. Restore one with a Zuzanka Totem, and something good just might happen..."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool04.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "[AI]Homestead - Workbench"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_buildtool04.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-2020001",
@@ -37276,11 +37860,14 @@
       "ja": "ルビーナが提供した設計図を元に作られたレンズ。彼女はこれをどこに使うつもりなのだろうか？",
       "en": "[AI]A lens crafted from a blueprint provided by Ruby. Where will she use it, I wonder?"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_glasslenses.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_glasslenses.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100002",
@@ -37322,11 +37909,14 @@
       "ja": "素朴な見た目をした障害物だが、敵の進行を阻止・遅延させることができる。その鋭い棘は、見た目以上に危険だ。",
       "en": "[AI]A plain-looking obstacle that blocks and slows enemy movement. Its spikes pack more punch than they appear."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_barbedwire.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_barbedwire.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100003",
@@ -37368,11 +37958,14 @@
       "ja": "鋭い苦み、刺激的な甘み、思わず跳ね上がるほどの酸っぱさ、そして果実の香りが入り混じったお薬。精神的に疲れた者を、一瞬で目覚めさせることができる。",
       "en": "[AI]Sharp bitterness, aggressive sweetness, a sourness that makes you hop—this fruity brew snaps even the weariest soul wide awake in an instant."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_soberelixirs.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_soberelixirs.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100004",
@@ -37414,11 +38007,14 @@
       "ja": "虹色の光沢を放つお薬で、正式名称は『トタタッ胞子解毒剤』。巨大キノコの胞子毒を解毒できる。体が拒絶しても、勇気を出して飲み干そう！",
       "en": "[AI]A potion shimmering with rainbow luster, full name \"Hulala Spore-Be-Gone Antidote.\" It neutralizes giant mushroom spore toxins. Even if your body protests, drink it bravely!"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_antidotebottle.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_antidotebottle.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100005",
@@ -37460,11 +38056,14 @@
       "ja": "簡単に作れるが、効果は絶大！空を飛ぶ敵に対しては、特に致命的な一撃となる。",
       "en": "[AI]Simple to make, but astonishingly powerful! Especially deadly against enemies flying through the air."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_stickybomb.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_stickybomb.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100006",
@@ -37506,11 +38105,14 @@
       "ja": "荘厳な姿をした武器。それは汗と涙によって鋳造され、鍛造のたびにその意志は継承されていく。",
       "en": "[AI]This solemn weapon is forged from sweat and tears, passing down its wielders' will with every hammering."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_sacrificialsword.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_sacrificialsword.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100007",
@@ -37552,11 +38154,14 @@
       "ja": "『決して消えることのない』火を灯し、アウラとなった先祖たちを『ソガタール』へと導く。",
       "en": "[AI]Light the \"never-extinguishing\" flame to guide the ancestors, now spirits, along the road to \"Zugadar.\""
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_sacrificialbonfire.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_sacrificialbonfire.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100008",
@@ -37598,11 +38203,14 @@
       "ja": "イグドラシルの枝から彫り出されたお守り。聖樹はその木陰に入ったすべての生命を庇護する。レンに感謝を。",
       "en": "[AI]A talisman carved from a World Tree branch. The sacred tree shelters all life beneath its shade—praise be to Leane."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_worldtreetalisman.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_worldtreetalisman.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100009",
@@ -37644,11 +38252,14 @@
       "ja": "生命の枝から大地の杭を彫り出し、イグドラシルの根が伸びる方向を指し示す。それは、生気をもたらし、あらゆる昏迷、停滞、死の静寂を追い払う。",
       "en": "[AI]Nails of the earth carved from the branches of life, guiding the World Tree's roots as they spread—bringing vitality anew and driving away all gloom, stagnation, and deathly silence."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_holywedge.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_holywedge.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100010",
@@ -37690,11 +38301,14 @@
       "ja": "彼女の真摯な想いは伝わってくるが、毛の量が想像以上に多いような……？",
       "en": "[AI]You can feel her sincere affection... though isn't there a bit more fur than expected?"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_telalahair.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_telalahair.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100011",
@@ -37736,11 +38350,14 @@
       "ja": "丁寧に手入れされたしっぽの毛、精巧に彫られた狼の首、密かに込められた『ともにいたいという願い』――ただ……ほかのみんなよりひと足遅かったようだ。",
       "en": "[AI]Meticulously groomed tail fur, an intricately carved wolf's head, and a secretly made \"wish to stay by your side.\" It's just... she seems to have been a step behind the others."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_lulukaamulet.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_lulukaamulet.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100012",
@@ -37782,11 +38399,14 @@
       "ja": "薄い皮の内側には、ねっとりとした果肉が詰まっている。唯一これを食べた勇者は、口をベタベタに貼り付けられてしまい、結局その味を語ることができなかったという……",
       "en": "[AI]Beneath its thin skin lies a sticky, gooey pulp. The one brave soul who tasted it got his mouth glued shut and could never describe the flavor..."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_stickyberry.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_stickyberry.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100013",
@@ -37828,11 +38448,14 @@
       "ja": "成長の遅い耐陰性の樹種で、光がすくない環境でも生き延びることができる。幹が曲がっている方向から、エリア内の星脈エネルギーが集まる中心がどこか、おおよそ判断できる。伐採して集めた原木には、星脈エネルギーを宿す木目が見える。",
       "en": "[AI]A slow-growing, shade-tolerant tree that survives even in low light. The direction its trunk bends roughly indicates where Starvein energy converges in the region. Logs gathered from it bear patterns infused with Starvein energy."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_wood05.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_wood05.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100014",
@@ -37874,11 +38497,14 @@
       "ja": "微かな熱の源は、日光か、魔法か、それとも生命力だろうか。",
       "en": "[AI]Does its faint warmth come from sunlight, magic, or life force itself?"
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_fieryleaves.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_fieryleaves.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100015",
@@ -37920,11 +38546,14 @@
       "ja": "星脈に育まれて成長した。生命の最終的な答えは、もしかするとこの小さな枝にあるのかもしれない。",
       "en": "[AI]Nurtured into growth by the Starveins—perhaps life's ultimate answer lies in this one little bough."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_worldtreebranches.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_worldtreebranches.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-3100016",
@@ -37966,11 +38595,14 @@
       "ja": "知らぬまに形を成していた美しい水晶。その無垢な形に想いと記憶が宿るとされ、獣人はこれを魂の象徴と見なしている。",
       "en": "[AI]A beautiful crystal formed who-knows-when. Thoughts and memories dwell within its flawless form—the beastfolk regard it as a symbol of the soul."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_purecrystal.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_purecrystal.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-4000001",
@@ -38168,11 +38800,14 @@
       "ja": "謎めいたステラカード。なかにはキボが眠っており、相棒になるときを待っている。",
       "en": "[AI]A mysterious Starbind Card in which a Kibo slumbers, waiting to become your partner."
     },
-    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_mistery_kibo.png",
-    "updatedAt": "game-client-r35620693",
     "obtainWay": {
+      "zh": "",
+      "zh-tw": "",
+      "ja": "",
       "en": "(감탄사)"
-    }
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_mistery_kibo.png",
+    "updatedAt": "game-client-r35620693"
   },
   {
     "id": "item-9000000",

@@ -124,7 +124,7 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
                     {enemy.iconUrl && (
                       <img
                         src={enemy.iconUrl}
-                        alt={enemyName}
+                        alt={enemyName ?? ''}
                         loading="lazy"
                         style={{ width: 22, height: 22, borderRadius: 6, objectFit: 'cover', flexShrink: 0 }}
                       />
@@ -156,7 +156,7 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
                       {enemy.iconUrl && (
                         <img
                           src={enemy.iconUrl}
-                          alt={enemyName}
+                          alt={enemyName ?? ''}
                           loading="lazy"
                           style={{ width: 22, height: 22, borderRadius: 6, objectFit: 'cover', flexShrink: 0 }}
                         />
@@ -312,7 +312,7 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
   const dropDungeonSlugs = new Set(dropSources.map((s) => s.dungeon.slug))
   const obtainEntries = (() => {
     if (!entry.obtainWay) return []
-    const lines = resolveLocalizedText(entry.obtainWay, locale).split('\n')
+    const lines = (resolveLocalizedText(entry.obtainWay, locale) ?? '').split('\n')
     const result: Array<{ key: string; text: string; route?: string }> = []
     for (let idx = 0; idx < lines.length; idx++) {
       const text = lines[idx].trim()

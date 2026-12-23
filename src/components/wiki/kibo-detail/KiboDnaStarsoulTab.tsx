@@ -32,7 +32,7 @@ function DnaGroupSection({ title, items, dnaNameById }: DnaGroupSectionProps) {
           const fruitItem = dna.fruitItemId ? ITEM_BY_ID.get(dna.fruitItemId) : undefined
           const evoTarget = dna.evoDnaId ? dnaNameById.get(dna.evoDnaId) : undefined
           const desc = dna.description
-            ? stripUnityRichText(resolveLocalizedText(dna.description, locale))
+            ? stripUnityRichText(resolveLocalizedText(dna.description, locale) ?? '')
             : ''
           const rarityClass = getRarityClass(dna.rarity)
           return (
@@ -46,7 +46,7 @@ function DnaGroupSection({ title, items, dnaNameById }: DnaGroupSectionProps) {
                   {dna.typeIconUrl && (
                     <img
                       src={dna.typeIconUrl}
-                      alt={dna.typeName ? resolveLocalizedText(dna.typeName, locale) : ''}
+                      alt={resolveLocalizedText(dna.typeName, locale) ?? ''}
                       loading="lazy"
                       style={{ width: 20, height: 20, objectFit: 'contain', flexShrink: 0 }}
                     />
