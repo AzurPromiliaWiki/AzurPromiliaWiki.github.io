@@ -201,7 +201,7 @@ export function EquipmentPerkDetailPage() {
               onChange={(e) => {
                 if (typeof e.detail.value === 'string') setSelectedSlot(e.detail.value)
               }}
-              style={{ maxWidth: '100%', minWidth: 0 }}
+              style={{ width: 'auto', maxWidth: '100%', minWidth: 0 }}
             >
               <Chip
                 variant="filter"

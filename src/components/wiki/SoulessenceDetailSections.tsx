@@ -78,11 +78,12 @@ export function SoulessenceSkillTab({ entry }: SoulessenceSectionProps) {
               onChange={(e) => {
                 if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
               }}
-              style={{ maxWidth: '100%' }}
+              style={{ width: 'auto', maxWidth: '100%', minWidth: 0 }}
             >
               {ranks.map((rk, idx) => (
                 <Chip
                   key={rk.grade}
+                  variant="filter"
                   value={String(idx)}
                   label={formatMessage(t.detail.soulessenceRankLabel, { rank: rk.grade })}
                 />
@@ -159,10 +160,10 @@ export function SoulessenceStatsTab({ entry }: SoulessenceSectionProps) {
               onChange={(e) => {
                 if (typeof e.detail.value === 'string') setSelectedIdx(Number(e.detail.value))
               }}
-              style={{ maxWidth: '100%' }}
+              style={{ width: 'auto', maxWidth: '100%', minWidth: 0 }}
             >
               {stats.map((pt, idx) => (
-                <Chip key={pt.level} value={String(idx)} label={`Lv.${pt.level}`} />
+                <Chip key={pt.level} variant="filter" value={String(idx)} label={`Lv.${pt.level}`} />
               ))}
             </Chips>
           }

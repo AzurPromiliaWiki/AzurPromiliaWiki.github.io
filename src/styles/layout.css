@@ -401,6 +401,7 @@ a {
   align-items: center;
   gap: var(--wiki-space-2);
   flex-wrap: wrap;
+  min-width: 0;
   max-width: 100%;
 }
 
@@ -440,6 +441,23 @@ a {
   justify-content: space-between;
   gap: var(--wiki-space-3);
   flex-wrap: wrap;
+}
+.wiki-card-title-group {
+  display: flex;
+  align-items: center;
+  gap: var(--wiki-space-2);
+  flex-wrap: wrap;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.wiki-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
 }
 .wiki-card-media {
   display: flex;
@@ -615,6 +633,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  max-width: 100%;
   padding: 3px 10px;
   border-radius: 999px;
   font-size: var(--mtrl-sys-typescale-label-medium-font-size);
