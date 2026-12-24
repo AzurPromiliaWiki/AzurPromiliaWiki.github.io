@@ -28,7 +28,7 @@ export function Sidebar({
   const { pathname } = useLocation()
   const navigate = useNavigate()
 
-  const databaseModules = WIKI_MODULE_METAS.filter((m) => m.group === 'database')
+  const databaseModules = WIKI_MODULE_METAS.filter((m) => m.group === 'database' && m.key !== 'eggs')
 
   const activeValue = (() => {
     const dungeonSub = DUNGEON_SUB_PAGES.find((s) => pathname.includes(`/dungeons/${s.path}`))
@@ -37,8 +37,10 @@ export function Sidebar({
     if (itemSub) return `items/${itemSub.path}`
     const homesteadSub = HOMESTEAD_SUB_PAGES.find((s) => pathname.includes(`/homestead/${s.path}`))
     if (homesteadSub) return `homestead/${homesteadSub.path}`
+    if (pathname.includes('/kibo/eggs')) return 'kibo/eggs'
+    if (pathname.includes('/kibo/system')) return 'kibo/system'
     if (pathname.includes('/equipment/perks')) return 'equipment/perks'
-    return WIKI_MODULE_METAS.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
+    return databaseModules.find((m) => pathname.includes(`/${m.path}`))?.path ?? '__home__'
   })()
 
   const renderLink = (
@@ -72,6 +74,35 @@ export function Sidebar({
 
           <div className="stack-sm" style={{ gap: 2 }}>
             {databaseModules.map((mod) => {
+              if (mod.key === 'kibo') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        <NavLink
+                          to={localePath('kibo/eggs')}
+                          className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                          style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                        >
+                          <span className="truncate" style={{ flex: 1 }}>
+                            {t.nav.eggs}
+                          </span>
+                        </NavLink>
+                        <NavLink
+                          to={localePath('kibo/system')}
+                          className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                          style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                        >
+                          <span className="truncate" style={{ flex: 1 }}>
+                            {t.detail.kiboSystemRefTitle}
+                          </span>
+                        </NavLink>
+                      </div>
+                    )}
+                  </div>
+                )
+              }
               if (mod.key === 'equipment') {
                 return (
                   <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
@@ -202,6 +233,26 @@ export function Sidebar({
         <NavigationDrawerItem value="__home__" label={t.nav.home} icon={getModuleIconSvg('home')} />
         <NavigationDrawerItem type="divider" />
         {databaseModules.map((mod) => {
+          if (mod.key === 'kibo') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+              />,
+              <NavigationDrawerItem
+                key="kibo-eggs"
+                value="kibo/eggs"
+                label={`  ${t.nav.eggs}`}
+              />,
+              <NavigationDrawerItem
+                key="kibo-system"
+                value="kibo/system"
+                label={`  ${t.detail.kiboSystemRefTitle}`}
+              />,
+            ]
+          }
           if (mod.key === 'equipment') {
             return [
               <NavigationDrawerItem

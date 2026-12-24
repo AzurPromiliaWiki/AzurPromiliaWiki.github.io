@@ -5,6 +5,7 @@ import { useNavigate } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
 import { getDungeonSubPageForCategory } from '@/data/dungeonSections'
 import { getHomesteadSubPageForEntry } from '@/data/homesteadSections'
+import { getModulePath } from '@/data/modulesMeta'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
@@ -38,6 +39,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const { locale, t, localePath } = useI18n()
   const navigate = useNavigate()
   const moduleText = t.modules[module]
+  const modulePath = getModulePath(module)
   const title = resolveLocalizedText(entry.name, locale) ?? ''
   const summary = resolveLocalizedText(entry.summary, locale) ?? ''
   const seoImage =
@@ -45,16 +47,17 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
   const seoBreadcrumbs = useMemo(
     () => [
       { name: t.site.name, path: '' },
-      { name: moduleText.title, path: module },
-      { name: title, path: `${module}/${entry.slug}` },
+      ...(module === 'eggs' ? [{ name: t.modules.kibo.title, path: 'kibo' }] : []),
+      { name: moduleText.title, path: modulePath },
+      { name: title, path: `${modulePath}/${entry.slug}` },
     ],
-    [entry.slug, module, moduleText.title, t.site.name, title],
+    [entry.slug, module, modulePath, moduleText.title, t.modules.kibo.title, t.site.name, title],
   )
 
   usePageSeo({
     title: `${title} · ${moduleText.title}`,
     description: summary || moduleText.description,
-    path: `${module}/${entry.slug}`,
+    path: `${modulePath}/${entry.slug}`,
     image: seoImage,
     breadcrumbs: seoBreadcrumbs,
   })
@@ -170,7 +173,8 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
 
   const headerBreadcrumbs: BreadcrumbItem[] = [
     { label: t.nav.home, to: localePath() },
-    { label: moduleText.title, to: localePath(module) },
+    ...(module === 'eggs' ? [{ label: t.modules.kibo.title, to: localePath('kibo') }] : []),
+    { label: moduleText.title, to: localePath(modulePath) },
     ...(dungeonSubPage
       ? [
           {
@@ -220,8 +224,8 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
               if (!key) return
               navigate(
                 key === 'overview'
-                  ? localePath(`${module}/${entry.slug}`)
-                  : localePath(`${module}/${entry.slug}/${key}`),
+                  ? localePath(`${modulePath}/${entry.slug}`)
+                  : localePath(`${modulePath}/${entry.slug}/${key}`),
               )
             }}
           >
@@ -248,11 +252,12 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
 function DetailNotFoundState({ module, slug }: { module: WikiModuleKey; slug?: string }) {
   const { t, localePath } = useI18n()
   const navigate = useNavigate()
+  const modulePath = getModulePath(module)
 
   usePageSeo({
     title: t.detail.notFoundTitle,
     description: t.detail.notFoundDescription,
-    path: slug ? `${module}/${slug}` : module,
+    path: slug ? `${modulePath}/${slug}` : modulePath,
     noindex: true,
   })
 
@@ -262,7 +267,7 @@ function DetailNotFoundState({ module, slug }: { module: WikiModuleKey; slug?: s
       title={t.detail.notFoundTitle}
       description={`${t.detail.notFoundDescription}${slug ? ` (${slug})` : ''}`}
       action={
-        <Button variant="filled" onClick={() => navigate(localePath(module))}>
+        <Button variant="filled" onClick={() => navigate(localePath(modulePath))}>
           <span className="row-nowrap" style={{ gap: 6 }}>
             <ArrowLeft size={16} />
             <span>{t.detail.backToList}</span>

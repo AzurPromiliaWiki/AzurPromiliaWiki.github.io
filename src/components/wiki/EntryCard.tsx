@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { getModulePath } from '@/data/modulesMeta'
 import { useI18n } from '@/contexts/I18nContext'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry } from '@/types/wiki'
@@ -15,7 +16,7 @@ export function EntryCard({ entry }: EntryCardProps) {
   const { locale, t, localePath } = useI18n()
   const title = resolveLocalizedText(entry.name, locale)
   const summary = resolveLocalizedText(entry.summary, locale)
-  const to = localePath(`${entry.module}/${entry.slug}`)
+  const to = localePath(`${getModulePath(entry.module)}/${entry.slug}`)
 
   const previewText = (() => {
     if (entry.module === 'soulessences' && entry.skill) {

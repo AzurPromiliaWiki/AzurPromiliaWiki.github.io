@@ -28,6 +28,9 @@ const HomesteadHubPage = lazy(() =>
 const ItemsHubPage = lazy(() =>
   import('@/pages/ItemsHubPage').then((m) => ({ default: m.ItemsHubPage })),
 )
+const KiboSystemPage = lazy(() =>
+  import('@/pages/KiboSystemPage').then((m) => ({ default: m.KiboSystemPage })),
+)
 const ModuleDetailPage = lazy(() =>
   import('@/pages/ModuleDetailPage').then((m) => ({ default: m.ModuleDetailPage })),
 )
@@ -85,7 +88,7 @@ export function App() {
           <Route path="/:locale" element={<LocaleGate />}>
             <Route index element={<HomePage />} />
 
-            {WIKI_MODULE_METAS.map((mod) => (
+            {WIKI_MODULE_METAS.filter((mod) => mod.key !== 'eggs').map((mod) => (
               <Route key={mod.key} path={mod.path}>
                 {mod.key === 'dungeons' ? (
                   <>
@@ -119,6 +122,14 @@ export function App() {
                         element={withDataGate(<ModuleListPage module="homestead" homesteadSubPage={section.key} />)}
                       />
                     ))}
+                  </>
+                ) : mod.key === 'kibo' ? (
+                  <>
+                    <Route index element={withDataGate(<ModuleListPage module="kibo" />)} />
+                    <Route path="eggs" element={withDataGate(<ModuleListPage module="eggs" />)} />
+                    <Route path="eggs/:slug" element={withDataGate(<ModuleDetailPage module="eggs" />)} />
+                    <Route path="eggs/:slug/:tab" element={withDataGate(<ModuleDetailPage module="eggs" />)} />
+                    <Route path="system" element={withDataGate(<KiboSystemPage />)} />
                   </>
                 ) : mod.key === 'equipment' ? (
                   <>

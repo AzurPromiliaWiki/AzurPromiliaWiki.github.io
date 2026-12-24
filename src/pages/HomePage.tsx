@@ -44,7 +44,7 @@ export function HomePage() {
 
       <section>
         <div className="grid-3">
-          {WIKI_MODULE_METAS.map((mod) => {
+          {WIKI_MODULE_METAS.filter((mod) => mod.key !== 'eggs').map((mod) => {
             const copy = t.modules[mod.key]
             return (
               <InteractiveCard key={mod.key} to={localePath(mod.path)}>

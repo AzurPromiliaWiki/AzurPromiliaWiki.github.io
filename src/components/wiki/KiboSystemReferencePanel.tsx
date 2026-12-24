@@ -20,7 +20,7 @@ export function KiboSystemReferencePanel() {
   const sys = KIBO_SYSTEM
 
   return (
-    <WikiSection title={t.detail.kiboSystemRefTitle} level="major">
+    <div className="stack-lg">
       <WikiSection title={t.detail.kiboSysFavorability}>
         <DataTable>
           <thead>
@@ -187,7 +187,7 @@ export function KiboSystemReferencePanel() {
                   </td>
                   <td>
                     {kibo && cr.kiboId ? (
-                      <EntityLink kind="kibo" id={cr.kiboId} tone="accent" />
+                      <EntityLink kind="kibo" id={cr.kiboId} />
                     ) : (
                       <span className="muted">—</span>
                     )}
@@ -216,6 +216,6 @@ export function KiboSystemReferencePanel() {
           ))}
         </div>
       </WikiSection>
-    </WikiSection>
+    </div>
   )
 }

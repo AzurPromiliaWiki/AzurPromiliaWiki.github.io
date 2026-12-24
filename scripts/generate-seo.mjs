@@ -131,6 +131,8 @@ function loadLocaleStrings(localeFile) {
     homeDescription: extractStringField(homeBlock, 'description'),
     equipmentPerksTitle: extractStringField(detailBlock, 'equipmentPerksTitle'),
     equipmentPerksDescription: extractStringField(detailBlock, 'equipmentPerksDescription'),
+    kiboSystemRefTitle: extractStringField(detailBlock, 'kiboSystemRefTitle'),
+    kiboSystemRefDescription: extractStringField(detailBlock, 'kiboSystemRefDescription'),
     modules,
     dungeonSubPages: readSubPages('dungeonSubPages', extractSectionPaths('src/data/dungeonSections.ts')),
     itemSubPages: readSubPages('itemSubPages', extractSectionPaths('src/data/itemSections.ts')),
@@ -350,14 +352,16 @@ function main() {
   ]
 
   for (const mod of MODULES) {
+    const modPath = mod === 'eggs' ? 'kibo/eggs' : mod
     routeEntries.push({
-      path: mod,
+      path: modPath,
       priority: '0.8',
-      getTitle: (s) => s.modules[mod].title,
+      getTitle: (s) => (mod === 'eggs' ? `${s.modules.eggs.title} · ${s.modules.kibo.title}` : s.modules[mod].title),
       getDescription: (s) => s.modules[mod].description,
       getBreadcrumbs: (s) => [
         { name: s.siteName, path: '' },
-        { name: s.modules[mod].title, path: mod },
+        ...(mod === 'eggs' ? [{ name: s.modules.kibo.title, path: 'kibo' }] : []),
+        { name: s.modules[mod].title, path: modPath },
       ],
     })
   }
@@ -382,6 +386,18 @@ function main() {
   addSubPages('dungeons', 'src/data/dungeonSections.ts', 'dungeonSubPages')
   addSubPages('items', 'src/data/itemSections.ts', 'itemSubPages')
   addSubPages('homestead', 'src/data/homesteadSections.ts', 'homesteadSubPages')
+
+  routeEntries.push({
+    path: 'kibo/system',
+    priority: '0.8',
+    getTitle: (s) => `${s.kiboSystemRefTitle} · ${s.modules.kibo.title}`,
+    getDescription: (s) => s.kiboSystemRefDescription,
+    getBreadcrumbs: (s) => [
+      { name: s.siteName, path: '' },
+      { name: s.modules.kibo.title, path: 'kibo' },
+      { name: s.kiboSystemRefTitle, path: 'kibo/system' },
+    ],
+  })
 
   routeEntries.push({
     path: 'equipment/perks',
@@ -419,6 +435,7 @@ function main() {
   }
 
   for (const mod of MODULES) {
+    const modPath = mod === 'eggs' ? 'kibo/eggs' : mod
     const raw = readFileSync(path.join(DATA_DIR, `${mod}.json`), 'utf8')
     const entries = JSON.parse(raw)
     if (!Array.isArray(entries)) continue
@@ -427,7 +444,7 @@ function main() {
       const slug = entry?.slug ?? entry?.id
       if (typeof slug !== 'string' || slug.length === 0 || seen.has(slug)) continue
       seen.add(slug)
-      const fullPath = `${mod}/${slug}`
+      const fullPath = `${modPath}/${slug}`
       routeEntries.push({
         path: fullPath,
         priority: '0.6',
@@ -436,7 +453,8 @@ function main() {
         getDescription: (s, loc) => resolveLocalizedText(entry.summary, loc) || s.modules[mod].description,
         getBreadcrumbs: (s, loc) => [
           { name: s.siteName, path: '' },
-          { name: s.modules[mod].title, path: mod },
+          ...(mod === 'eggs' ? [{ name: s.modules.kibo.title, path: 'kibo' }] : []),
+          { name: s.modules[mod].title, path: modPath },
           { name: resolveLocalizedText(entry.name, loc), path: fullPath },
         ],
       })

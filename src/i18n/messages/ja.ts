@@ -313,6 +313,7 @@ export const ja: TranslationSchema = {
     kiboShinyBoxCard: '異彩ボックスカード',
     kiboSpecialForm: '特殊形態',
     kiboSystemRefTitle: 'キボ共通システム参考表',
+    kiboSystemRefDescription: 'キボの親密度、遺伝子チェーン、評価、必要経験値、捕獲カード、タマゴサイズ、星彩、絆入手などの共通システム・数値一覧。',
     kiboSystemRefToggle: '共通システム・数値表を表示（親密度 / 遺伝子チェーン / 評価 / 経験値 / カード / タマゴサイズ / 星彩 / 絆入手）',
     kiboSysFavorability: '親密度・ステータス継承',
     kiboSysInheritRatio: '継承率',

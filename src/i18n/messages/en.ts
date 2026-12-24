@@ -313,6 +313,7 @@ export const en: TranslationSchema = {
     kiboShinyBoxCard: 'Shiny Box Card Art',
     kiboSpecialForm: 'Special Form',
     kiboSystemRefTitle: 'Kibo System Reference',
+    kiboSystemRefDescription: 'Global reference tables for Kibo affinity, DNA chains, grades, level EXP curves, capture cards, egg sizes, star colors, and bond gifts.',
     kiboSystemRefToggle: 'Show global system tables (Affinity / DNA Chains / Grades / Level EXP / Cards / Egg Sizes / Star Colors / Bond Gifts)',
     kiboSysFavorability: 'Affinity & Stat Inheritance',
     kiboSysInheritRatio: 'Inherit Ratio',

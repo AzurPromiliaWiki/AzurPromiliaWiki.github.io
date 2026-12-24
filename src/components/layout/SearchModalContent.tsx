@@ -5,6 +5,7 @@ import { useNavigate } from 'react-router-dom'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { usesColorRarity } from '@/components/wiki/rarity'
 import { RarityThumb } from '@/components/wiki/WikiBadges'
+import { getModulePath } from '@/data/modulesMeta'
 import { useI18n } from '@/contexts/I18nContext'
 import { getAllEntries, WIKI_MODULES } from '@/data'
 import { resolveLocalizedText } from '@/i18n'
@@ -96,7 +97,7 @@ export function SearchModalContent({ onClose }: SearchModalContentProps) {
                 className="list-row"
                 style={{ width: '100%', background: 'none', borderLeft: 'none', borderRight: 'none', borderTop: 'none', cursor: 'pointer', textAlign: 'left' }}
                 onClick={() => {
-                  navigate(localePath(`${entry.module}/${entry.slug}`))
+                  navigate(localePath(`${getModulePath(entry.module)}/${entry.slug}`))
                   onClose()
                 }}
               >
