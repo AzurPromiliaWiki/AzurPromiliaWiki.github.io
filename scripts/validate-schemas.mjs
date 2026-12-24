@@ -17,8 +17,10 @@ const DATA_TARGETS = [
   { file: 'dungeons.json', schema: 'dungeon.schema.json', isArray: true },
   { file: 'gacha.json', schema: 'gacha.schema.json', isArray: true },
   { file: 'homestead.json', schema: 'homestead.schema.json', isArray: true },
+  { file: 'events.json', schema: 'event.schema.json', isArray: true },
   { file: 'kibo-system.json', schema: 'kibo-system.schema.json', isArray: false },
   { file: 'equipment-system.json', schema: 'equipment-system.schema.json', isArray: false },
+  { file: 'shop.json', schema: 'shop.schema.json', isArray: false },
 ]
 
 const IGNORED_DATA_FILES = new Set(['manifest.json'])

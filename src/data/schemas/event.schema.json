@@ -1,0 +1,340 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/event.schema.json",
+  "title": "EventEntry",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "module",
+    "name",
+    "summary",
+    "eventType",
+    "category",
+    "sort",
+    "show",
+    "isPermanent",
+    "rewardShow",
+    "battlePassTaskIds",
+    "tasks",
+    "attendanceDays",
+    "repeatStages",
+    "heroTrials",
+    "subItemMilestones",
+    "kiboSurveys",
+    "guideCards",
+    "followChannels"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "gameId": { "type": "integer" },
+    "slug": { "type": "string" },
+    "module": { "const": "events" },
+    "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "summary": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "iconUrl": { "type": "string" },
+    "coverUrl": { "type": "string" },
+    "sourceVersion": { "type": "string" },
+    "eventType": { "type": "integer" },
+    "category": {
+      "enum": [
+        "attendance",
+        "cultivation",
+        "challenge",
+        "progression",
+        "trial",
+        "companion",
+        "collection",
+        "community"
+      ]
+    },
+    "sort": { "type": "number" },
+    "show": { "type": "boolean" },
+    "isPermanent": { "type": "boolean" },
+    "timelimit": { "type": "integer" },
+    "fakeTime": { "type": "string" },
+    "loopType": { "type": "integer" },
+    "loopInterval": { "type": "integer" },
+    "loopTime": { "type": "integer" },
+    "tabBgUrl": { "type": "string" },
+    "tabImgUrl": { "type": "string" },
+    "typeIconUrl": { "type": "string" },
+    "bannerUrl": { "type": "string" },
+    "ptShopId": { "type": "integer" },
+    "ptCurrencyId": { "type": "integer" },
+    "ptCurrencyItemId": { "type": "string" },
+    "ptCurrencyName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "ptCurrencyIconUrl": { "type": "string" },
+    "ptCurrencyMax": { "type": "integer" },
+    "ptShopName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "taskName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+    "rewardShow": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+    "battlePassTaskIds": { "type": "array", "items": { "type": "integer" } },
+    "tasks": { "type": "array", "items": { "$ref": "#/$defs/rewardTask" } },
+    "attendanceDays": { "type": "array", "items": { "$ref": "#/$defs/attendanceDay" } },
+    "repeatStages": { "type": "array", "items": { "$ref": "#/$defs/repeatStage" } },
+    "cultivation": { "$ref": "#/$defs/cultivation" },
+    "heroTrials": { "type": "array", "items": { "$ref": "#/$defs/heroTrial" } },
+    "subItemMilestones": { "type": "array", "items": { "$ref": "#/$defs/subItemMilestone" } },
+    "kiboSurveys": { "type": "array", "items": { "$ref": "#/$defs/kiboSurvey" } },
+    "guideCards": { "type": "array", "items": { "$ref": "#/$defs/guideCard" } },
+    "followChannels": { "type": "array", "items": { "$ref": "#/$defs/followChannel" } }
+  },
+  "$defs": {
+    "itemRef": {
+      "type": "object",
+      "required": ["typeId", "id", "amount"],
+      "additionalProperties": false,
+      "properties": {
+        "typeId": { "type": "integer" },
+        "id": { "type": "integer" },
+        "amount": { "type": "integer", "minimum": 1 },
+        "itemId": { "type": "string" },
+        "entityModule": {
+          "enum": ["items", "characters", "kibo", "eggs", "equipment", "soulessences"]
+        },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rarity": { "type": "integer" },
+        "iconUrl": { "type": "string" }
+      }
+    },
+    "rewardTask": {
+      "type": "object",
+      "required": ["id", "groupId", "showType", "description", "rewards"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "groupId": { "type": "integer" },
+        "showType": { "type": "integer" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "finishCondition": { "type": "string" },
+        "param": { "type": "number" }
+      }
+    },
+    "attendanceDay": {
+      "type": "object",
+      "required": ["id", "eventId", "day", "rewards"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "eventId": { "type": "integer" },
+        "day": { "type": "integer" },
+        "special": { "type": "boolean" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } }
+      }
+    },
+    "repeatStage": {
+      "type": "object",
+      "required": [
+        "id",
+        "group",
+        "type",
+        "normalDungeonId",
+        "normalName",
+        "firstDrops",
+        "extraDrops"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "group": { "type": "integer" },
+        "type": { "type": "integer" },
+        "iconUrl": { "type": "string" },
+        "normalDungeonId": { "type": "integer" },
+        "normalName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "normalDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "firstDrops": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "extraDrops": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "extraDropCount": { "type": "integer" },
+        "isFreeChestNormal": { "type": "boolean" },
+        "isHardOpen": { "type": "boolean" },
+        "hardDungeonId": { "type": "integer" },
+        "hardName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "hardDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "hardExtraDrops": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "fightLimitNum": { "type": "integer" },
+        "isRankOpen": { "type": "boolean" }
+      }
+    },
+    "cultivation": {
+      "type": "object",
+      "required": [
+        "trainingDayNums",
+        "actionCount",
+        "expeditionCount",
+        "defaultStamina",
+        "maxStamina",
+        "maxAttr",
+        "maxArchiveCount",
+        "trials",
+        "startings",
+        "endings",
+        "shopItemCount",
+        "shopItems"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "trainingDayNums": { "type": "array", "items": { "type": "integer" } },
+        "actionCount": { "type": "integer" },
+        "expeditionCount": { "type": "integer" },
+        "defaultStamina": { "type": "integer" },
+        "maxStamina": { "type": "integer" },
+        "maxAttr": { "type": "integer" },
+        "maxArchiveCount": { "type": "integer" },
+        "defaultHeroId": { "type": "integer" },
+        "trials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "trialId",
+              "phase",
+              "difficulty",
+              "rankLevel",
+              "name",
+              "dungeonId",
+              "goals",
+              "goalDescriptions",
+              "finalScores"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "trialId": { "type": "integer" },
+              "phase": { "type": "integer" },
+              "difficulty": { "type": "integer" },
+              "rankLevel": { "type": "integer" },
+              "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "dungeonId": { "type": "integer" },
+              "goals": { "type": "array", "items": { "type": "integer" } },
+              "goalDescriptions": {
+                "type": "array",
+                "items": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+              },
+              "finalScores": { "type": "array", "items": { "type": "integer" } }
+            }
+          }
+        },
+        "startings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["startingId", "name", "difficulty"],
+            "additionalProperties": false,
+            "properties": {
+              "startingId": { "type": "integer" },
+              "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "difficulty": { "type": "integer" },
+              "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "unlockDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "initialCharacterId": { "type": "integer" },
+              "initialCharacterName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "bannerUrl": { "type": "string" }
+            }
+          }
+        },
+        "endings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["endingId", "name"],
+            "additionalProperties": false,
+            "properties": {
+              "endingId": { "type": "integer" },
+              "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "unlockDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "imageUrl": { "type": "string" }
+            }
+          }
+        },
+        "shopItemCount": { "type": "integer" },
+        "shopItems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "type", "goodsType", "name", "cost"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "integer" },
+              "type": { "type": "integer" },
+              "goodsType": { "type": "integer" },
+              "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+              "iconUrl": { "type": "string" },
+              "cost": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    "heroTrial": {
+      "type": "object",
+      "required": ["heroId"],
+      "additionalProperties": false,
+      "properties": {
+        "heroId": { "type": "integer" },
+        "heroEntryId": { "type": "string" },
+        "heroName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "heroRarity": { "type": "integer" },
+        "heroIconUrl": { "type": "string" },
+        "bannerUrl": { "type": "string" },
+        "trainTaskId": { "type": "integer" }
+      }
+    },
+    "subItemMilestone": {
+      "type": "object",
+      "required": ["id", "name", "unlockTime", "submitItems", "rewards"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "unlockTime": { "type": "integer" },
+        "submitItems": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "rewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } }
+      }
+    },
+    "kiboSurvey": {
+      "type": "object",
+      "required": ["id", "name", "unlockTime", "kiboIds", "rewardIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "unlockTime": { "type": "integer" },
+        "kiboIds": { "type": "array", "items": { "type": "integer" } },
+        "rewardIds": { "type": "array", "items": { "type": "integer" } }
+      }
+    },
+    "guideCard": {
+      "type": "object",
+      "required": ["id", "name", "sort", "rewards"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "sort": { "type": "number" },
+        "actId": { "type": "integer" },
+        "bannerUrl": { "type": "string" },
+        "rewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } }
+      }
+    },
+    "followChannel": {
+      "type": "object",
+      "required": ["id", "type", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "type": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "iconUrl": { "type": "string" }
+      }
+    }
+  }
+}

@@ -4,8 +4,10 @@ import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { EVENT_SUB_PAGES, getEventSubPagePath } from '@/data/eventSections'
 import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
+import { SHOP_SUB_PAGES } from '@/data/shopSections'
 import { WIKI_MODULE_METAS } from '@/data/modulesMeta'
 
 const EXPAND_SVG =
@@ -28,7 +30,9 @@ export function Sidebar({
   const { pathname } = useLocation()
   const navigate = useNavigate()
 
-  const databaseModules = WIKI_MODULE_METAS.filter((m) => m.group === 'database' && m.key !== 'eggs')
+  const databaseModules = WIKI_MODULE_METAS.filter(
+    (m) => m.group === 'database' && m.key !== 'eggs' && m.key !== 'gacha',
+  )
 
   const activeValue = (() => {
     const dungeonSub = DUNGEON_SUB_PAGES.find((s) => pathname.includes(`/dungeons/${s.path}`))
@@ -37,6 +41,12 @@ export function Sidebar({
     if (itemSub) return `items/${itemSub.path}`
     const homesteadSub = HOMESTEAD_SUB_PAGES.find((s) => pathname.includes(`/homestead/${s.path}`))
     if (homesteadSub) return `homestead/${homesteadSub.path}`
+    const shopSub = SHOP_SUB_PAGES.find((s) => pathname.includes(`/shop/${s.path}`))
+    if (shopSub) return `shop/${shopSub.path}`
+    const eventSub = EVENT_SUB_PAGES.find((s) =>
+      pathname.includes(`/events/${getEventSubPagePath(s.key)}`),
+    )
+    if (eventSub) return `events/${getEventSubPagePath(eventSub.key)}`
     if (pathname.includes('/kibo/eggs')) return 'kibo/eggs'
     if (pathname.includes('/kibo/system')) return 'kibo/system'
     if (pathname.includes('/equipment/perks')) return 'equipment/perks'
@@ -192,6 +202,52 @@ export function Sidebar({
                   </div>
                 )
               }
+              if (mod.key === 'events') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        {EVENT_SUB_PAGES.map((section) => (
+                          <NavLink
+                            key={section.key}
+                            to={localePath(`events/${getEventSubPagePath(section.key)}`)}
+                            className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                            style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                          >
+                            <span className="truncate" style={{ flex: 1 }}>
+                              {t.events.subPages[section.key].title}
+                            </span>
+                          </NavLink>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
+              if (mod.key === 'shop') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        {SHOP_SUB_PAGES.map((section) => (
+                          <NavLink
+                            key={section.key}
+                            to={localePath(`shop/${section.path}`)}
+                            className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                            style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                          >
+                            <span className="truncate" style={{ flex: 1 }}>
+                              {t.shopSubPages[section.key].title}
+                            </span>
+                          </NavLink>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
               return renderLink(localePath(mod.path), t.nav[mod.key], mod.key)
             })}
           </div>
@@ -315,6 +371,40 @@ export function Sidebar({
                   key={`${mod.key}-${section.key}`}
                   value={`homestead/${section.path}`}
                   label={`  ${t.homesteadSubPages[section.key].title}`}
+                />
+              )),
+            ]
+          }
+          if (mod.key === 'events') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+              />,
+              ...EVENT_SUB_PAGES.map((section) => (
+                <NavigationDrawerItem
+                  key={`${mod.key}-${section.key}`}
+                  value={`events/${getEventSubPagePath(section.key)}`}
+                  label={`  ${t.events.subPages[section.key].title}`}
+                />
+              )),
+            ]
+          }
+          if (mod.key === 'shop') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+              />,
+              ...SHOP_SUB_PAGES.map((section) => (
+                <NavigationDrawerItem
+                  key={`${mod.key}-${section.key}`}
+                  value={`shop/${section.path}`}
+                  label={`  ${t.shopSubPages[section.key].title}`}
                 />
               )),
             ]

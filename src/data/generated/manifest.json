@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-24T18:17:44.638Z",
+      "syncedAt": "2026-12-24T21:15:37.722Z",
       "tableVersion": "36073714",
       "assetVersion": "36073714"
     }
@@ -57,12 +57,12 @@
       "sha256": "608fe69187a9c5440e92b21ff153fec9d15699a3e1258c85ddaf5262bde758c0"
     },
     "items": {
-      "count": 1024,
-      "added": 0,
-      "updated": 76,
+      "count": 1124,
+      "added": 89,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 948,
-      "sha256": "ec336c9cc1ca3e29474ac26c5b1708aa89b9b75efe0ac7afff0542603d8e34c2"
+      "unchanged": 1035,
+      "sha256": "e26daf978ef1321fdd1486c29a9a52f792f290b87d58567e7a3d6165edb23f8f"
     },
     "equipment": {
       "count": 147,
@@ -87,6 +87,14 @@
       "removed": 0,
       "unchanged": 0,
       "sha256": "c4d6deac7c221cfc8b3bc2a0347e03222f96829dab372adab4a5d513e52dc080"
+    },
+    "events": {
+      "count": 23,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 23,
+      "sha256": "7d405d0aeb54520f35de4a8ec87adf778654da0d6c0c05fce7abdc89bc50de29"
     }
   }
 }

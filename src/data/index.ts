@@ -1,6 +1,7 @@
 import charactersData from './generated/characters.json'
 import dungeonsData from './generated/dungeons.json'
 import eggsData from './generated/eggs.json'
+import eventsData from './generated/events.json'
 import equipmentData from './generated/equipment.json'
 import equipmentSystemData from './generated/equipment-system.json'
 import gachaData from './generated/gacha.json'
@@ -8,6 +9,7 @@ import homesteadData from './generated/homestead.json'
 import itemsData from './generated/items.json'
 import kiboData from './generated/kibo.json'
 import kiboSystemData from './generated/kibo-system.json'
+import shopData from './generated/shop.json'
 import soulessencesData from './generated/soulessences.json'
 import type {
   AnyWikiEntry,
@@ -16,11 +18,13 @@ import type {
   EggEntry,
   EquipmentEntry,
   EquipmentSystemReference,
+  EventEntry,
   GachaEntry,
   HomesteadEntry,
   ItemEntry,
   KiboEntry,
   KiboSystemReference,
+  ShopData,
   SoulessenceEntry,
   WikiModuleKey,
   WikiNavGroup,
@@ -40,6 +44,8 @@ export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
 export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
 export const GACHA_LIST: GachaEntry[] = gachaData as GachaEntry[]
 export const HOMESTEAD_LIST: HomesteadEntry[] = homesteadData as HomesteadEntry[]
+export const EVENTS_LIST: EventEntry[] = eventsData as EventEntry[]
+export const SHOP_DATA: ShopData = shopData as ShopData
 
 export interface WikiModuleDefinition {
   key: WikiModuleKey
@@ -122,6 +128,14 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
     dataFile: 'src/data/index.ts → HOMESTEAD_LIST',
     supportsDetail: true,
     entries: HOMESTEAD_LIST,
+  },
+  {
+    key: 'events',
+    group: 'database',
+    path: 'events',
+    dataFile: 'src/data/index.ts → EVENTS_LIST',
+    supportsDetail: true,
+    entries: EVENTS_LIST,
   },
 ]
 
