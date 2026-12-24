@@ -4,6 +4,7 @@ import {
   EQUIPMENT_LIST,
   EQUIPMENT_SYSTEM,
   GACHA_LIST,
+  ITEMS_LIST,
   SOULESSENCES_LIST,
 } from '@/data'
 import type { EntityLinkKind } from '@/components/wiki/EntityLink'
@@ -17,6 +18,7 @@ import type {
   DungeonStage,
   EquipmentForgeRecipe,
   GachaEntry,
+  ItemEntry,
 } from '@/types/wiki'
 
 export type DropSourceKind = 'regular' | 'firstClear' | 'extra' | 'star' | 'milestone'
@@ -241,6 +243,7 @@ export type ItemUsageKind =
   | 'characterAscension'
   | 'characterSkill'
   | 'characterTalent'
+  | 'starGiftCompose'
   | 'equipmentUpgrade'
   | 'soulessenceDecompose'
   | 'gachaCost'
@@ -291,6 +294,7 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
         add(cost.itemId, { ...base, kind: 'characterTalent' })
       }
       for (const node of tr.nodes ?? []) {
+        if (node.runeItemId) add(node.runeItemId, { ...base, kind: 'characterTalent' })
         if (node.coinCost && node.coinCost > 0) add('currency-2', { ...base, kind: 'characterTalent' })
         for (const cost of node.particleCosts ?? []) {
           add(cost.itemId, { ...base, kind: 'characterTalent' })
@@ -337,6 +341,22 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
         name: gacha.name,
         iconUrl: gacha.iconUrl,
       })
+    }
+  }
+
+  for (const item of ITEMS_LIST) {
+    const materials = item.starGift?.compose?.materials
+    if (!materials?.length) continue
+    const base = {
+      kind: 'starGiftCompose' as const,
+      entityKind: 'item' as const,
+      route: `items/${item.slug}`,
+      id: item.id,
+      name: item.name,
+      iconUrl: item.iconUrl,
+    }
+    for (const mat of materials) {
+      add(mat.itemId, base)
     }
   }
 
@@ -450,6 +470,31 @@ export interface EquipmentForgeRecipeSource {
   outputWeight: number
   totalWeight: number
 }
+
+export const GIFT_BAG_SOURCES_BY_ITEM: Map<string, ItemEntry[]> = (() => {
+  const map = new Map<string, Map<string, ItemEntry>>()
+  for (const bag of ITEMS_LIST) {
+    if (!bag.giftBagRewards?.length) continue
+    for (const reward of bag.giftBagRewards) {
+      let bucket = map.get(reward.itemId)
+      if (!bucket) {
+        bucket = new Map()
+        map.set(reward.itemId, bucket)
+      }
+      if (!bucket.has(bag.id)) bucket.set(bag.id, bag)
+    }
+  }
+  const result = new Map<string, ItemEntry[]>()
+  for (const [itemId, bucket] of map.entries()) {
+    result.set(
+      itemId,
+      [...bucket.values()].sort(
+        (a, b) => (a.rarity ?? 0) - (b.rarity ?? 0) || (a.gameId ?? 0) - (b.gameId ?? 0),
+      ),
+    )
+  }
+  return result
+})()
 
 export const FORGE_RECIPES_BY_EQUIPMENT: Map<string, EquipmentForgeRecipeSource[]> = (() => {
   const map = new Map<string, EquipmentForgeRecipeSource[]>()

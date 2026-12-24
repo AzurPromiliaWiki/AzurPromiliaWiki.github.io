@@ -31,26 +31,78 @@ import {
 
 interface DungeonDropListProps {
   drops: DungeonDrop[]
+  showRecommendedCharacters?: boolean
 }
 
-export function DungeonDropList({ drops }: DungeonDropListProps) {
+function renderDropEntityLink(drop: DungeonDrop) {
+  const count: ItemCount | undefined =
+    drop.minAmount !== undefined && drop.maxAmount !== undefined
+      ? [drop.minAmount, drop.maxAmount]
+      : drop.amount
   return (
-    <div className="row" style={{ gap: 6 }}>
-      {drops.map((drop) => {
-        const count: ItemCount | undefined =
-          drop.minAmount !== undefined && drop.maxAmount !== undefined
-            ? [drop.minAmount, drop.maxAmount]
-            : drop.amount
-        return (
-          <EntityLink
-            key={`${drop.kind}:${drop.refId}`}
-            kind={drop.kind}
-            id={drop.refId}
-            count={count}
-            tone={drop.isMain ? 'accent' : 'neutral'}
-          />
-        )
-      })}
+    <EntityLink
+      key={`${drop.kind}:${drop.refId}`}
+      kind={drop.kind}
+      id={drop.refId}
+      count={count}
+      tone={drop.isMain ? 'accent' : 'neutral'}
+    />
+  )
+}
+
+export function DungeonDropList({
+  drops,
+  showRecommendedCharacters = false,
+}: DungeonDropListProps) {
+  const { t } = useI18n()
+
+  if (!showRecommendedCharacters) {
+    return <div className="row" style={{ gap: 6 }}>{drops.map(renderDropEntityLink)}</div>
+  }
+
+  const nonEquipmentDrops = drops.filter((drop) => drop.kind !== 'equipment')
+  const equipmentDrops = drops.filter((drop) => drop.kind === 'equipment')
+
+  if (equipmentDrops.length === 0) {
+    return <div className="row" style={{ gap: 6 }}>{drops.map(renderDropEntityLink)}</div>
+  }
+
+  return (
+    <div className="stack-sm">
+      {nonEquipmentDrops.length > 0 && (
+        <div className="row" style={{ gap: 6 }}>
+          {nonEquipmentDrops.map(renderDropEntityLink)}
+        </div>
+      )}
+      <div className="static-list">
+        <div
+          className="static-row inline"
+          style={{
+            background: 'var(--mtrl-sys-color-surface-container)',
+            paddingBlock: 'var(--wiki-space-2)',
+          }}
+        >
+          <span className="t-label-md muted">{t.modules.equipment.title}</span>
+          <span className="t-label-md muted">{t.detail.recommendedCharacters}</span>
+        </div>
+        {equipmentDrops.map((drop) => {
+          const matches = RECOMMENDED_CHARS_BY_EQUIPMENT.get(drop.refId) ?? []
+          return (
+            <div key={`${drop.kind}:${drop.refId}`} className="static-row inline">
+              <div style={{ flexShrink: 0 }}>{renderDropEntityLink(drop)}</div>
+              {matches.length > 0 ? (
+                <div className="row" style={{ gap: 6, flex: 1, minWidth: 0, justifyContent: 'flex-end' }}>
+                  {matches.map(({ character }) => (
+                    <EntityLink key={character.id} kind="character" id={character.id} />
+                  ))}
+                </div>
+              ) : (
+                <span className="t-body-sm muted">—</span>
+              )}
+            </div>
+          )
+        })}
+      </div>
     </div>
   )
 }
@@ -251,6 +303,8 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
         return t.detail.itemUsageCharacterSkill
       case 'characterTalent':
         return t.detail.itemUsageCharacterTalent
+      case 'starGiftCompose':
+        return t.detail.itemUsageStarGiftCompose
       case 'equipmentUpgrade':
         return t.detail.itemUsageEquipmentUpgrade
       case 'soulessenceDecompose':
@@ -266,6 +320,7 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
     'characterAscension',
     'characterSkill',
     'characterTalent',
+    'starGiftCompose',
     'equipmentUpgrade',
     'soulessenceDecompose',
     'gachaCost',
@@ -280,21 +335,19 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
     .filter((g) => g.entries.length > 0)
 
   return (
-    <WikiSection title={t.detail.itemUsageSources} description={t.detail.itemUsageSourcesHint}>
-      <SectionCard>
-        <div className="stack">
-          {grouped.map(({ kind, entries }) => (
-            <FieldGroup key={kind} label={`${usageLabel(kind)} (${entries.length})`}>
-              <div className="row" style={{ gap: 6 }}>
-                {entries.map((u) => (
-                  <EntityLink key={`${u.kind}:${u.id}`} kind={u.entityKind} id={u.id} />
-                ))}
-              </div>
-            </FieldGroup>
-          ))}
-        </div>
-      </SectionCard>
-    </WikiSection>
+    <div className="stack-lg">
+      {grouped.map(({ kind, entries }) => (
+        <WikiSection key={kind} title={`${usageLabel(kind)} (${entries.length})`}>
+          <SectionCard>
+            <div className="row" style={{ gap: 6 }}>
+              {entries.map((u) => (
+                <EntityLink key={`${u.kind}:${u.id}`} kind={u.entityKind} id={u.id} />
+              ))}
+            </div>
+          </SectionCard>
+        </WikiSection>
+      ))}
+    </div>
   )
 }
 

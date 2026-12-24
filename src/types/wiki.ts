@@ -910,6 +910,32 @@ export interface EquipmentEntry extends BaseWikiEntry {
   upgradeLevels?: EquipmentUpgradeLevel[]
 }
 
+export interface ItemStarGiftComposeUnlock {
+  dungeonId: string
+  entrustId: number
+  code?: string
+  name?: LocalizedText
+}
+
+export interface ItemStarGiftCompose {
+  materials: ItemStack[]
+  unlock?: ItemStarGiftComposeUnlock
+}
+
+export interface ItemStarGiftInfo {
+  runeId: number
+  runeTypeKey?: 'ATTRGIFT' | 'SKILLGIFT'
+  runeTypeName?: LocalizedText
+  coinCost?: number
+  particleCosts?: ItemStack[]
+  equipCosts?: ItemStack[]
+  statBonuses?: CharacterStatBonus[]
+  skillSlot?: number
+  skillLevelBonus?: number
+  isDrop?: boolean
+  compose?: ItemStarGiftCompose
+}
+
 export interface ItemEntry extends BaseWikiEntry {
   module: 'items'
   sourceTable?: ItemSourceTable
@@ -932,6 +958,7 @@ export interface ItemEntry extends BaseWikiEntry {
   rouletteTab?: number
   rouletteType?: number
   giftBagRewards?: ItemStack[]
+  starGift?: ItemStarGiftInfo
   specialDesc?: LocalizedText
   obtainWay?: LocalizedText
 }

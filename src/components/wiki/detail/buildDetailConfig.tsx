@@ -37,7 +37,15 @@ import { formatDuration } from '@/components/wiki/kibo-detail/shared'
 import { ElementBadge, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
 import { EQUIPMENT_SYSTEM } from '@/data'
 import { KIBO_BY_ID } from '@/data/indexes'
-import { DungeonStagesSection, ItemLoreSection } from './EntryDetailSections'
+import {
+  DungeonStagesSection,
+  hasItemLore,
+  hasItemSources,
+  hasItemUsages,
+  ItemLoreSection,
+  ItemSourcesSection,
+  ItemUsagesSection,
+} from './EntryDetailSections'
 import { resolveSoulessenceObtainWayLink } from './obtainWayLinks'
 import { FORGE_RECIPES_BY_EQUIPMENT, STAGE_DROP_SOURCES_BY_REF } from './reverseIndexes'
 
@@ -247,7 +255,15 @@ export function buildDetailConfig(
     if (entry.maxNum !== undefined) infoboxRows.push({ label: t.detail.maxNum, value: <span className="mono">{entry.maxNum.toLocaleString()}</span> })
     if (entry.holdLimit !== undefined) infoboxRows.push({ label: t.detail.itemHoldLimit, value: <span className="mono">{entry.holdLimit.toLocaleString()}</span> })
     if (entry.isQuickBar) infoboxRows.push({ label: t.detail.itemQuickBar, value: t.detail.yes })
-    tabs.push({ key: 'lore', label: t.detail.loreTab, content: <ItemLoreSection entry={entry} /> })
+    if (hasItemSources(entry)) {
+      tabs.push({ key: 'sources', label: t.detail.obtainWay, content: <ItemSourcesSection entry={entry} /> })
+    }
+    if (hasItemUsages(entry)) {
+      tabs.push({ key: 'usages', label: t.detail.itemUsageTab, content: <ItemUsagesSection entry={entry} /> })
+    }
+    if (hasItemLore(entry)) {
+      tabs.push({ key: 'lore', label: t.detail.itemLoreTab, content: <ItemLoreSection entry={entry} /> })
+    }
   } else if (entry.module === 'soulessences') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
     infoboxRows.push({
