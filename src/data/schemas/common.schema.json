@@ -357,13 +357,32 @@
         "potentialTrainingMaterial",
         "kiboFruit",
         "soulMaterial",
-        "mysteryStarSealCard"
+        "mysteryStarSealCard",
+        "avatarCosmetic",
+        "characterSkin",
+        "kiboSkin",
+        "playercardDress",
+        "vehicle",
+        "dormDecor",
+        "homeBuilding",
+        "libraryReading"
       ],
       "description": "Item category identifier matching the 43 client common_item.tag categories."
     },
     "ItemSourceTable": {
       "type": "string",
-      "enum": ["common_item", "currency"],
+      "enum": [
+        "common_item",
+        "currency",
+        "home_building",
+        "playercard_dress",
+        "library_series",
+        "clothing_item",
+        "pet_skin",
+        "hero_clothing",
+        "home_dorm_item",
+        "vehicle"
+      ],
       "description": "Origin game table for an item entry."
     },
     "ItemStack": {

@@ -1,5 +1,99 @@
 [
   {
+    "id": "clothing-item-10002",
+    "gameId": 10002,
+    "slug": "clothing-item-10002",
+    "module": "items",
+    "sourceTable": "clothing_item",
+    "category": "avatarCosmetic",
+    "name": {
+      "zh": "绮夜誓仪",
+      "zh-tw": "綺夜誓儀",
+      "ja": "煌めく夜の誓い"
+    },
+    "summary": {
+      "zh": "领饰、袖口与衣摆以细致纹样点缀，低调却不失庄重，无论是俯身致意，还是递上茶点，都显得无可挑剔",
+      "zh-tw": "領飾、袖口與衣擺以細緻紋樣點綴，低調卻不失莊重，無論是俯身致意，還是遞上茶點，都顯得無可挑剔",
+      "ja": "襟元、袖口、裾に細やかな模様があしらわれ、控えめながらも気品を感じさせる。一礼する姿も、お茶菓子を差し出す所作も、非の打ちどころがない"
+    },
+    "rarity": 4,
+    "typeName": {
+      "zh": "星临者装扮-服饰",
+      "zh-tw": "星臨者造型-服飾",
+      "ja": "星臨者スキン-服飾",
+      "en": "[AI]Starborne Outfit - Attire"
+    },
+    "obtainWay": {
+      "zh": "商城购买",
+      "zh-tw": "商城購買",
+      "ja": "ショップ購入"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_199001_cloth_02.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "clothing-item-40001",
+    "gameId": 40001,
+    "slug": "clothing-item-40001",
+    "module": "items",
+    "sourceTable": "clothing_item",
+    "name": {
+      "zh": "星辉之环",
+      "zh-tw": "星輝之環",
+      "ja": "星輝の環"
+    },
+    "summary": {
+      "zh": "群星之光于此交织",
+      "zh-tw": "群星之光於此交織",
+      "ja": "群星の光がここに交わる"
+    },
+    "rarity": 3,
+    "typeName": {
+      "zh": "星临者装扮-头饰",
+      "zh-tw": "星臨者造型-頭飾",
+      "ja": "星臨者スキン-ヘッドアクセサリー"
+    },
+    "obtainWay": {
+      "zh": "「新露的赠礼」中获取",
+      "zh-tw": "「新露的贈禮」中獲得",
+      "ja": "『朝露の贈りもの』で獲得"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_52006.png",
+    "updatedAt": "game-client-r36073714",
+    "category": "avatarCosmetic"
+  },
+  {
+    "id": "clothing-item-50002",
+    "gameId": 50002,
+    "slug": "clothing-item-50002",
+    "module": "items",
+    "sourceTable": "clothing_item",
+    "name": {
+      "zh": "「星临」",
+      "zh-tw": "「星臨」",
+      "ja": "『星降りの剣』"
+    },
+    "summary": {
+      "zh": "天星，化作锋刃",
+      "zh-tw": "天星，化作鋒刃",
+      "ja": "天星、刃と化す"
+    },
+    "rarity": 4,
+    "typeName": {
+      "zh": "星临者装扮-武器",
+      "zh-tw": "星臨者造型-武器",
+      "ja": "星臨者スキン-武器"
+    },
+    "obtainWay": {
+      "zh": "「新露的赠礼」中获取",
+      "zh-tw": "「新露的贈禮」中獲得",
+      "ja": "『朝露の贈りもの』で獲得"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_weapon_02.png",
+    "updatedAt": "game-client-r36073714",
+    "category": "avatarCosmetic"
+  },
+  {
     "id": "currency-1",
     "gameId": 1,
     "slug": "currency-1",
@@ -1685,6 +1779,441 @@
       "ja": "イベント-花逢ひの縁契りて\nイベント-刃鳴散る！狩猟の祭典\nイベント-御霊の戦歌"
     },
     "iconUrl": "/images/UI/Icon/Currency/tex_icon_currency_pt_shop_icon_10011.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "hero-clothing-1010101",
+    "gameId": 1010101,
+    "slug": "hero-clothing-1010101",
+    "module": "items",
+    "sourceTable": "hero_clothing",
+    "category": "characterSkin",
+    "name": {
+      "zh": "桃兔绮乐",
+      "zh-tw": "桃兔綺樂",
+      "ja": "桃色うさぎの宴",
+      "en": "[AI]Peach Bunny Revelry"
+    },
+    "summary": {
+      "zh": "灵动可爱的涂山小玉专属装扮。",
+      "zh-tw": "靈動可愛的塗山小玉專屬造型。",
+      "ja": "軽やかで愛らしい、塗山小玉専用の衣装。",
+      "en": "[AI]A lively, adorable outfit made especially for Tushan Xiaoyu."
+    },
+    "rarity": 4,
+    "obtainWay": {
+      "zh": "商城购买",
+      "zh-tw": "商城購買",
+      "ja": "ショップで購入"
+    },
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101029.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "hero-clothing-1040011",
+    "gameId": 1040011,
+    "slug": "hero-clothing-1040011",
+    "module": "items",
+    "sourceTable": "hero_clothing",
+    "category": "characterSkin",
+    "name": {
+      "zh": "绯夜潜行",
+      "zh-tw": "緋夜潛行",
+      "ja": "緋夜の潜行",
+      "en": "[AI]Scarlet Night Prowl"
+    },
+    "summary": {
+      "zh": "兼具优雅与危险的源千代特殊装扮。",
+      "zh-tw": "兼具優雅與危險的源千代特殊裝扮。",
+      "ja": "優雅さと危うさを兼ね備えた、源千代の特別な衣装。"
+    },
+    "rarity": 4,
+    "obtainWay": {
+      "zh": "商城购买",
+      "zh-tw": "商城購買",
+      "ja": "ショップで購入"
+    },
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_104001_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "hero-clothing-1070011",
+    "gameId": 1070011,
+    "slug": "hero-clothing-1070011",
+    "module": "items",
+    "sourceTable": "hero_clothing",
+    "name": {
+      "zh": "幽庭浮舟",
+      "zh-tw": "幽庭浮舟",
+      "ja": "幽庭の浮き舟",
+      "en": "[AI]Driftboat of the Hidden Garden"
+    },
+    "summary": {
+      "zh": "翩然梦幻的西芙莉雅专属装扮。",
+      "zh-tw": "翩然夢幻的西芙莉雅專屬造型。",
+      "ja": "優雅で幻想的な、シンフォーリア専用の衣装。",
+      "en": "[AI]An elegant, dreamlike outfit made especially for Sylphia."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107001_p1.png",
+    "updatedAt": "game-client-r36073714",
+    "category": "characterSkin"
+  },
+  {
+    "id": "hero-clothing-1070031",
+    "gameId": 1070031,
+    "slug": "hero-clothing-1070031",
+    "module": "items",
+    "sourceTable": "hero_clothing",
+    "category": "characterSkin",
+    "name": {
+      "zh": "羽梦颂歌",
+      "zh-tw": "羽夢頌歌",
+      "ja": "羽夢の頌歌",
+      "en": "(감탄사)"
+    },
+    "summary": {
+      "zh": "典雅却又不失可爱的阿比专属装扮。",
+      "zh-tw": "典雅卻又不失可愛的阿比專屬裝扮。",
+      "ja": "上品でありながら愛らしい、アビィ専用の衣装。",
+      "en": "(감탄사)"
+    },
+    "rarity": 4,
+    "obtainWay": {
+      "zh": "商城购买",
+      "zh-tw": "商城購買",
+      "ja": "ショップで購入"
+    },
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107003_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "hero-clothing-1090021",
+    "gameId": 1090021,
+    "slug": "hero-clothing-1090021",
+    "module": "items",
+    "sourceTable": "hero_clothing",
+    "category": "characterSkin",
+    "name": {
+      "zh": "星夜巡礼",
+      "zh-tw": "星夜巡禮",
+      "ja": "星夜の巡礼",
+      "en": "[AI]Starry Night Pilgrimage"
+    },
+    "summary": {
+      "zh": "充满星诞节氛围的夏儿装扮。",
+      "zh-tw": "充滿星誕節氛圍的夏兒裝扮。",
+      "ja": "星誕祭の雰囲気にあふれたシャルの衣装。"
+    },
+    "rarity": 4,
+    "obtainWay": {
+      "zh": "商城购买",
+      "zh-tw": "商城購買",
+      "ja": "ショップで購入"
+    },
+    "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_109002_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140001",
+    "gameId": 140001,
+    "slug": "home-building-140001",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "炽烈图腾",
+      "zh-tw": "熾烈圖騰",
+      "ja": "熾烈のトーテム",
+      "en": "[AI]Blazing Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「火属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「火屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『火属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Fire DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140002",
+    "gameId": 140002,
+    "slug": "home-building-140002",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "风语图腾",
+      "zh-tw": "風語圖騰",
+      "ja": "風語のトーテム",
+      "en": "[AI]Windwhisper Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「风属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「風屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『風属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Wind DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140003",
+    "gameId": 140003,
+    "slug": "home-building-140003",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "磐岩图腾",
+      "zh-tw": "磐岩圖騰",
+      "ja": "常盤のトーテム",
+      "en": "[AI]Bedrock Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「地属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「地屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『地属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Earth DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140004",
+    "gameId": 140004,
+    "slug": "home-building-140004",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "翠生图腾",
+      "zh-tw": "翠生圖騰",
+      "ja": "翠生のトーテム",
+      "en": "[AI]Verdant Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「木属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「木屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『木属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Wood DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140005",
+    "gameId": 140005,
+    "slug": "home-building-140005",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "霜冻图腾",
+      "zh-tw": "霜凍圖騰",
+      "ja": "霜凍のトーテム",
+      "en": "[AI]Frost Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「冰属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「冰屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『氷属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Ice DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140006",
+    "gameId": 140006,
+    "slug": "home-building-140006",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "浮波图腾",
+      "zh-tw": "浮波圖騰",
+      "ja": "波紋のトーテム",
+      "en": "[AI]Wavecrest Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「水属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「水屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『水属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Water DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140007",
+    "gameId": 140007,
+    "slug": "home-building-140007",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "惊霆图腾",
+      "zh-tw": "驚霆圖騰",
+      "ja": "迅雷のトーテム",
+      "en": "[AI]Thunderclap Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「雷属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「雷屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『雷属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Lightning DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140008",
+    "gameId": 140008,
+    "slug": "home-building-140008",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "流光图腾",
+      "zh-tw": "流光圖騰",
+      "ja": "流光のトーテム",
+      "en": "[AI]Lightstream Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「光属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「光屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『光属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Light DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140009",
+    "gameId": 140009,
+    "slug": "home-building-140009",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "幽邃图腾",
+      "zh-tw": "幽邃圖騰",
+      "ja": "深淵のトーテム",
+      "en": "[AI]Umbral Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「暗属性伤害增幅」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「暗屬性傷害增幅」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『闇属性ダメージ増幅』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Dark DMG Bonus」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-building-140010",
+    "gameId": 140010,
+    "slug": "home-building-140010",
+    "module": "items",
+    "sourceTable": "home_building",
+    "category": "homeBuilding",
+    "name": {
+      "zh": "活力图腾",
+      "zh-tw": "活力圖騰",
+      "ja": "生命のトーテム",
+      "en": "[AI]Vitality Totem"
+    },
+    "summary": {
+      "zh": "一座图腾柱，可以放置在家园中合适的区域，提供全队「最大生命值提升」。\n蕴藏神秘能量的图腾柱，传说如果对其虔诚地祈祷，就能唤醒其中不为人知的力量…",
+      "zh-tw": "一座圖騰柱，可放置於家園中適合的區域，提供全隊「最大生命值提升」。\n蘊藏神秘能量的圖騰柱，傳說只要虔誠地向其祈禱，就能喚醒其中不為人知的力量……",
+      "ja": "チーム全体に『最大HPアップ』を付与するトーテム。農園内の適切なエリアに設置可能。\n神秘的なエネルギーを秘めたトーテム。伝説では、敬虔な祈りを捧げれば、そこに眠る未知の力を呼び覚ますことができるという……",
+      "en": "[AI]A totem pole that can be placed in a suitable area of the homestead, granting the whole party 「Max HP Up」.\nA totem pole holding mysterious energy. Legend says that praying to it devoutly can awaken the unknown power within..."
+    },
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-dorm-item-10100801",
+    "gameId": 10100801,
+    "slug": "home-dorm-item-10100801",
+    "module": "items",
+    "sourceTable": "home_dorm_item",
+    "name": {
+      "zh": "佩佩·听竹小筑",
+      "zh-tw": "佩佩·聽竹小築",
+      "ja": "ペイペイ・聴竹の庵",
+      "en": "[AI]Peipei: Bamboo-Listening Cottage"
+    },
+    "summary": {
+      "zh": "竹影轻摇的小小住所，舒适与有趣是这里最重要的事。\n获得后可解锁佩佩专属宿舍和睡衣形象。",
+      "zh-tw": "竹影輕搖的小小住所，舒適與有趣是這裡最重要的事。\n獲得後可解鎖佩佩專屬宿舍和睡衣形象。",
+      "ja": "竹の影が揺れる小さな住処。ここでは快適さと楽しさがもっとも重要。\n獲得するとペイペイ専用の寮とパジャマ姿が解放されます。",
+      "en": "[AI]A little dwelling where bamboo shadows sway — comfort and fun are what matter most here.\nUnlocks Peipei's exclusive dormitory and pajama outfit."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_Home_Drom_101008.png",
+    "updatedAt": "game-client-r36073714",
+    "category": "dormDecor"
+  },
+  {
+    "id": "home-dorm-item-10101001",
+    "gameId": 10101001,
+    "slug": "home-dorm-item-10101001",
+    "module": "items",
+    "sourceTable": "home_dorm_item",
+    "category": "dormDecor",
+    "name": {
+      "zh": "涂山小玉·春归觅处",
+      "zh-tw": "塗山小玉·春歸覓處",
+      "ja": "塗山小玉・春還る花亭",
+      "en": "[AI]Tushan Xiaoyu: Where Spring Returns"
+    },
+    "summary": {
+      "zh": "「长恨春归无觅处，却在此处。」",
+      "zh-tw": "「長恨春歸無覓處，卻在此處。」",
+      "ja": "「去りゆく春はどこにもないと嘆いていたが、まさかここにあったとは」",
+      "en": "[AI]「Long I mourned that spring had gone beyond finding — and yet, here it is.」"
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_Home_Drom_101010.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-dorm-item-10400101",
+    "gameId": 10400101,
+    "slug": "home-dorm-item-10400101",
+    "module": "items",
+    "sourceTable": "home_dorm_item",
+    "category": "dormDecor",
+    "name": {
+      "zh": "源千代·月见堂",
+      "zh-tw": "源千代·月見堂",
+      "ja": "源千代・観月宮",
+      "en": "[AI]Yuan Chiyo: Moonview Hall"
+    },
+    "summary": {
+      "zh": "胧月映照，木香浮动。结束修习与挥刀之后，这里便成为她归藏心绪、安放日常的地方。",
+      "zh-tw": "朧月映照，木香浮動。結束脩習與揮刀之後，這裡便成為她歸藏心緒、安放日常的地方。",
+      "ja": "障子に月が映り、ほのかに木の香りが漂う。修行と刀の稽古を終えたあと、ここは彼女が心を休め、穏やかな日常を取り戻す場所となる。",
+      "en": "[AI]Paper screens reflect the moon; the scent of wood drifts by. After her training and blade-work, this becomes the place where she settles her heart and lays down her daily life."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_Home_Drom_104001.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "home-dorm-item-10700201",
+    "gameId": 10700201,
+    "slug": "home-dorm-item-10700201",
+    "module": "items",
+    "sourceTable": "home_dorm_item",
+    "category": "dormDecor",
+    "name": {
+      "zh": "米砂·青荫秘苑",
+      "zh-tw": "米砂·青蔭秘苑",
+      "ja": "メーツァ・翠緑の秘苑",
+      "en": "[AI]Misha: Verdant Hidden Garden"
+    },
+    "summary": {
+      "zh": "垂荫环抱的静谧秘苑，藏着只向专属之人开放的幽梦。",
+      "zh-tw": "垂蔭環抱的靜謐秘苑，藏著只向專屬之人開放的幽夢。",
+      "ja": "木陰に抱かれた静かな秘密の庭。選ばれた者にのみ開かれる密やかな夢が隠されている。",
+      "en": "[AI]A quiet hidden garden cradled in drooping shade, concealing a secret dream open only to its chosen one."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_Home_Drom_107002.png",
     "updatedAt": "game-client-r36073714"
   },
   {
@@ -56350,5 +56879,2091 @@
     },
     "iconUrl": "/images/UI/Icon/Item/tex_icon_item_dishes_milkbreadfast.png",
     "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-10001",
+    "gameId": 10001,
+    "slug": "library-series-10001",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "萨满的手札·与灵同行",
+      "zh-tw": "薩滿的手札·與靈同行",
+      "ja": "シャーマンの手記・アウラとともに",
+      "en": "[AI]The Shaman's Handbook - [AI]Walking with Spirits"
+    },
+    "summary": {
+      "zh": "萨满记录的关于灵以及自身职责的手札。\n以萨满的角度讲述对巫术、元素与灵的认知。\n萨满记录的关于塔娜火祀的手札。",
+      "zh-tw": "薩滿記錄的關於靈以及自身職責的手札。\n以薩滿的角度講述對巫術、元素與靈的認知。\n薩滿記錄的關於塔娜火祀的手札。",
+      "ja": "シャーマンが記したアウラとシャーマンの使命に関する記録。\nシャーマンが記した呪術、元素、そしてアウラに関する認識。\nシャーマンが記したタナの火祭りに関する記録。",
+      "en": "[AI]A handbook in which the shaman records the spirits and her own duties.\nIt recounts knowledge of witchcraft, the elements, and the spirits from a shaman's perspective.\nA handbook in which the shaman records the Tana Fire Rite."
+    },
+    "specialDesc": {
+      "zh": "……\n自世界诞生起，我们便与万灵一同行走在这片土地之上，灵与众生之间的联系从未断绝，而是随着山川、草木、流风不断传播着彼此的思念与声音。\n以虚和实为分界，萨满是一切与灵的仪式的主导，将以自身的力量超越有形的、无形的、自我的、他者的…并最终建立起生命与自然沟通的渠道，由此，「实」和「虚」便可以互相影响。\n萨满是灵与众生的信使，将人的祈愿与灵的意志相连，用精神感知生命形态的秘密和能力，传递预言、治愈疾病、抚慰精神，身负「知者」的责任，守护生命与自然的延续。\n我们与万灵一同行走在大地上。\n\n备版：《萨满的职责》\n一、定期举办仪式，祭祀先祖，传达祖灵的意志；\n二、帮助现世之人与灵沟通，献上祈愿；\n三、为族人治愈疾病、驱赶痛苦；\n四、指引迷途的灵魂回归本体，抚慰精神，驱散恶念；\n五、守护氏族的延续。",
+      "zh-tw": "……\n自世界誕生起，我們便與萬靈一同行走在這片土地之上，靈與眾生之間的聯繫從未斷絕，而是隨著山川、草木、流風不斷傳播著彼此的思念與聲音。\n以虛和實為分界，薩滿是一切與靈的儀式的主導，將以自身的力量超越有形的、無形的、自我的、他者的…並最終建立起生命與自然溝通的管道，由此，「實」和「虛」便可以互相影響。\n薩滿是靈與眾生的信使，將人的祈願與靈的意志相連，用精神感知生命形態的秘密和能力，傳遞預言、治癒疾病、撫慰精神，身負「知者」的責任，守護生命與自然的延續。\n我們與萬靈一同行走在大地上。\n\n備版：《薩滿的職責》\n一、定期舉辦儀式，祭祀先祖，傳達祖靈的意志；\n二、幫助現世之人與靈溝通，獻上祈願；\n三、為族人治癒疾病、驅趕痛苦；\n四、指引迷途的靈魂回歸本體，撫慰精神，驅散惡念；\n五、守護氏族的延續。",
+      "ja": "…… \n創世のときから、わたしたちは森羅万象のアウラとともにこの大地を歩んできました。アウラと生きとし生けるものは、山河のほとり、草木の息吹、風の流れのなかで繋がり、心と声を絶えず交わし続けてきたのです。 \n虚実の境目において、シャーマンはアウラに関するあらゆる儀式の導き手となります。自身の力で形あるもの、形なきもの、自己と他者の境界を超え……生命と自然が通じ合うための道を開き、かくして『虚なるもの』と『実なるもの』は影響を与えあうのです。 \nシャーマンはアウラと生命をつなぐ媒介。同胞の祈りと願いをアウラの意志に届け、魂で生命の秘密と力を感知し、予言を伝え、病を癒し、心を慰める……そして、『知者』としての責務を果たし、生命と自然が絶えず続くよう守っていくのです。\nわたしたちはいまもなお、アウラとともに大地を歩いています。 \n\nシャーマンの責務 \n1、定期的に儀式を執り行い、先祖を祀り、御霊の意志を媒介する \n2、同胞とアウラの交感を助け、祈りを捧げる \n3、同胞の病を癒し、苦痛を払う \n4、迷える魂をあるべき姿に戻し、心を安らげ、悪意を払う \n5、同胞の命を繋いでゆく",
+      "en": "[AI]......\nSince the world's birth, we have walked this land together with all spirits. The bond between spirits and all living things has never been severed—it travels on through mountains and rivers, grasses and trees, and flowing winds, carrying each other's thoughts and voices.\nWith the void and the real as the divide, the shaman presides over every rite of the spirits, using her own power to transcend the tangible and the intangible, the self and the other... until at last a channel is built through which life and nature may commune. From then on, the \"real\" and the \"void\" can influence one another.\nThe shaman is the messenger between spirits and all beings, joining human prayers with the will of the spirits. With her spirit she perceives the secrets and powers of living forms, delivers prophecies, heals sickness, and soothes troubled hearts—bearing the duty of the \"Knower\" and guarding the continuation of life and nature.\nWe walk the great earth together with all spirits.\n\nAppendix: \"Duties of the Shaman\"\n1. Hold rites regularly to honor the ancestors and convey the will of the ancestral spirits;\n2. Help the people of this world commune with spirits and offer up their prayers;\n3. Heal the clansfolk of illness and drive away their pain;\n4. Guide lost souls back to their bodies, soothe their spirits, and dispel wicked thoughts;\n5. Guard the continuation of the clan."
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_charlulu03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-10002",
+    "gameId": 10002,
+    "slug": "library-series-10002",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "萨满的手札·关于元素如何使世界运转",
+      "zh-tw": "薩滿的手札·關於元素如何使世界運轉",
+      "ja": "シャーマンの手記・『世界を巡る元素の理について』",
+      "en": "[AI]The Shaman's Handbook - [AI]On How the Elements Make the World Turn"
+    },
+    "summary": {
+      "zh": "萨满记录的关于灵以及自身职责的手札。\n以萨满的角度讲述对巫术、元素与灵的认知。\n萨满记录的关于塔娜火祀的手札。",
+      "zh-tw": "薩滿記錄的關於靈以及自身職責的手札。\n以薩滿的角度講述對巫術、元素與靈的認知。\n薩滿記錄的關於塔娜火祀的手札。",
+      "ja": "シャーマンが記したアウラとシャーマンの使命に関する記録。\nシャーマンが記した呪術、元素、そしてアウラに関する認識。\nシャーマンが記したタナの火祭りに関する記録。",
+      "en": "[AI]A handbook in which the shaman records the spirits and her own duties.\nIt recounts knowledge of witchcraft, the elements, and the spirits from a shaman's perspective.\nA handbook in which the shaman records the Tana Fire Rite."
+    },
+    "specialDesc": {
+      "zh": "我们生活的世界是实体与物质的世界，但神秘离我们并不遥远，比如昨夜和前夜对着塔娜的祈祷一定正发生在大地的某个角落，祖辈们口中虔诚的祈祷词仍作为一种顺势巫术不断流传…实际上这些依然无法触及真理的国度，作为万物根源中的根源，元素才是让一切得以运转的秘密。作为一种动态的能量，元素会不断地发生变化，有形的世界里正是依赖于元素的流通、转换、互相作用才打破了生命的沉寂，塑造了世界运转的规则。\n\n在和自然的、灵魂的、祖灵的沟通中，我们体察到了水、火、冰、大地、雷暴、风、草木的存在——草木缄默无言，用枝桠与根系抵御席卷而来的烈风；但却难以战胜冷冽的冰雪和燎原的野火；大地承载万物，地平线远端的山川丘陵毫不在意地吞没了来袭的雷暴和山火，却惮于抗衡飓风和洪水：毕竟前者卷土为尘，后者润土为泥；至于烈火的灼烧融化坚冰、消融的流水覆灭火焰…都足以证明大自然有着让元素在触碰、融合、分离、破碎中保持平衡的智慧，并慷慨地向我们展示其中的奥秘。\n\n至于光与暗，我们更愿意相信它们是另外的、不同于以上七种元素的有机力量，是自上而下的、无穷无尽的、互相指向彼此的双面体。\n\n还有一些自然的造物，它们的力量并不来自于任何一种已知元素，它们也并不被任何一种已知元素所克制。我们因此将它们归类为「无」元素。或许在某一天，我们终将破解它们力量的源泉，拨开它们神秘的面纱。",
+      "zh-tw": "我們生活的世界是實體與物質的世界，但神秘離我們並不遙遠，比如昨夜和前夜對著塔娜的祈禱一定正發生在大地的某個角落，祖輩們口中虔誠的祈禱詞仍作為一種順勢巫術不斷流傳……實際上這些依然無法觸及真理的國度，作為萬物根源中的根源，元素才是讓一切得以運轉的秘密。作為一種動態的能量，元素會不斷地發生變化，有形的世界裡正是依賴於元素的流通、轉換、互相作用才打破了生命的沉寂，塑造了世界運轉的規則。\n\n在和自然的、靈魂的、祖靈的溝通中，我們體察到了水、火、冰、大地、雷暴、風、草木的存在——草木緘默無言，用枝椏與根系抵禦席捲而來的烈風；但卻難以戰勝冷冽的冰雪和燎原的野火；大地承載萬物，地平線遠端的山川丘陵毫不在意地吞沒了來襲的雷暴和山火，卻憚於抗衡颶風和洪水：畢竟前者捲土為塵，後者潤土為泥；至於烈火的灼燒融化堅冰、消融的流水覆滅火焰……都足以證明大自然有著讓元素在觸碰、融合、分離、破碎中保持平衡的智慧，並慷慨地向我們展示其中的奧秘。\n\n至於光與暗，我們更願意相信它們是另外的、不同於以上七種元素的有機力量，是自上而下的、無窮無盡的、互相指向彼此的雙面體。\n\n還有一些自然的造物，它們的力量並不來自於任何一種已知元素，它們也並不被任何一種已知元素所克制。我們因此將它們歸類為「無」元素。或許在某一天，我們終將破解它們力量的源泉，撥開它們神秘的面紗。",
+      "ja": "わたしたちは『実なるもの』の世界に生きています。しかし、神秘は決して遠いものではありません。たとえば、昨夜やそのまえの夜にも、この大地のどこかではタナへの祈りが捧げられたことでしょう。先祖の祈りはいまも日常的な呪術として受け継がれています……ですが、これらは真なる領域へ届くことはありません。元素こそ万物の根源であり、世界を動かすものなのです。流転するエネルギーである元素は絶えず変化し続けています。形あるものの世界では、元素が流れ、流転し、相互に作用しあうことで生命の静寂を打ち破り、世界を巡る理を形作っているのです。\n\nわたしたちは自然や魂、御霊さまとの交感を通じて、水、火、氷、地、雷、風、草の元素を感じてきました。草木は口をきかず、枝葉と根で吹き荒れる風に抗います。しかし、厳しい氷雪や野を焼く炎には抗いきれません。大地は万物を支え、遠くの山や丘は襲い来る雷や山火事をものともせず飲み込みますが、暴風や洪水には抗いがたいのです。暴風は土を巻き上げて塵にし、洪水は土を濡らして泥に変えます。烈火は氷を溶かし、溶け出した水は炎を消す……こうした現象は、自然が元素の接触、融合、分離、破壊のなかで均衡を保つ知恵を持ち、その神秘を惜しみなく示している証なのです。\n\n光と闇に関しては、これら7つの元素とは異なる有機的な力だと考えられています。それは天より絶えず注がれ、相対する表裏一体の力です。\n\n自然界には、既知のどの元素にも由来せず、既知のどの元素にも弱点を持たない存在もあります。そこで、わたしたちはこれらを『無』元素に分類しました。いつかその力の源を解き明かし、神秘のベールを取り払う日が来るかもしれません。",
+      "en": "[AI]The world we live in is a world of substance and matter, yet mystery is never far from us. The prayers offered to Tana last night and the night before must be taking place somewhere on this great earth even now, and the devout incantations passed down by our ancestors still circulate as a form of sympathetic magic... Yet in truth, these still cannot touch the realm of truth. As the root of all roots, it is the elements that hold the secret that sets everything in motion. As a dynamic energy, the elements are forever changing; within the tangible world, it is their circulation, conversion, and interplay that broke life's silence and shaped the rules by which the world turns.\n\nIn our communion with nature, with souls, and with ancestral spirits, we have come to know water, fire, ice, earth, thunderstorm, wind, and plant. Wind is change—He sweeps forth currents of air and scatters the silence. Plants are tranquil—when the wind stirs, they can only sway, tremble, and tumble, so they root themselves deep in the earth, drink in the power of renewal, and grow in abundance. Earth brings gravity, a profound heaviness that fears no pressure, burying the sky's thunderstorms deep in the planet's core—yet it can be frozen solid by frigid ice. The searing of fierce flame melts hard ice, and the melted waters in turn extinguish the flame... Proof enough that nature holds the wisdom to keep the elements in balance through contact, fusion, separation, and shattering, and that it generously reveals these mysteries to us.\n\nAs for light and darkness, we prefer to believe they are something else—organic forces unlike the seven elements above: a top-down, boundless, endless duality, each side forever pointing toward the other."
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_charlulu03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-10003",
+    "gameId": 10003,
+    "slug": "library-series-10003",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "萨满的手札·塔娜火祀",
+      "zh-tw": "薩滿的手札·塔娜火祀",
+      "ja": "シャーマンの手記・タナの火祭り",
+      "en": "[AI]The Shaman's Handbook - [AI]The Tana Fire Rite"
+    },
+    "summary": {
+      "zh": "萨满记录的关于灵以及自身职责的手札。\n以萨满的角度讲述对巫术、元素与灵的认知。\n萨满记录的关于塔娜火祀的手札。",
+      "zh-tw": "薩滿記錄的關於靈以及自身職責的手札。\n以薩滿的角度講述對巫術、元素與靈的認知。\n薩滿記錄的關於塔娜火祀的手札。",
+      "ja": "シャーマンが記したアウラとシャーマンの使命に関する記録。\nシャーマンが記した呪術、元素、そしてアウラに関する認識。\nシャーマンが記したタナの火祭りに関する記録。",
+      "en": "[AI]A handbook in which the shaman records the spirits and her own duties.\nIt recounts knowledge of witchcraft, the elements, and the spirits from a shaman's perspective.\nA handbook in which the shaman records the Tana Fire Rite."
+    },
+    "specialDesc": {
+      "zh": "……\n在兽人的传统观念中，乌尔象征着「勇气和力量」，而塔娜则是「灵魂与精神」的代表。乌尔的威严将驱散一切黑暗，塔娜的光辉将拯救每一个迷途的灵魂。世界陷入混乱、大地布满荒蛮的时代里，兽人的先祖会在塔娜呈现圆满姿态的夜晚，召集同伴们，举办一场盛大的宴会。\n获得了力量、抚慰了精神、充满了勇气、涤荡了灵魂，塔娜火祀将同族们的信念与意志凝结一起，鼓励彼此互相支持，度过了最为黑暗和艰苦的时代。时至今日，我们依然能从塔娜的光辉中窥见自然之灵的指引，汲取力量。\n……",
+      "zh-tw": "……\n在獸人的傳統觀念中，烏爾象徵著「勇氣與力量」，而塔娜則是「靈魂與精神」的代表。烏爾的威嚴將驅散一切黑暗，塔娜的光輝將拯救每一個迷途的靈魂。世界陷入混亂、大地佈滿荒蠻的時代裡，獸人的先祖會在塔娜呈現圓滿姿態的夜晚，召集同伴們，舉辦一場盛大的宴會。\n獲得了力量、撫慰了精神、充滿了勇氣、滌蕩了靈魂，塔娜火祀將同族們的信念與意志凝結一起，鼓勵彼此互相支持，度過了最為黑暗和艱苦的時代。時至今日，我們依然能從塔娜的光輝中窺見自然之靈的指引，汲取力量。\n…",
+      "ja": "…… \n獣人の伝統的な信仰において、ウルは『勇気と力』の象徴であり、タナは『魂と精神』の具現とされています。ウルの威厳はあまねく闇を払い、タナの輝きはすべての迷える魂を救うのです。かつて世界が混乱に呑まれ、大地が荒廃した時代、我々の先祖はタナが満ちる夜に仲間を集めて盛大な宴を開きました。 \nそして力を得て、心を癒し、勇気を奮わせ、魂を清めたのです。タナの火祭りは同胞の信念と意志をひとつにまとめてくれます。そんなふうに先祖たちは支え合いながら最も暗く過酷な時代を乗り越えてきました。そしていまも変わらず、我々はタナの輝きのなかにアウラの導きを見て、力を得ることができるのです。\n……",
+      "en": "[AI]......\nIn the traditional beliefs of the beastfolk, Ur symbolizes \"courage and strength,\" while Tana stands for \"soul and spirit.\" Ur's majesty drives away all darkness, and Tana's radiance saves every lost soul. In the age when the world sank into chaos and the land lay wild and barren, the beastfolk ancestors would gather their companions on nights when Tana showed her full, round face, and hold a grand feast.\nGaining strength, soothing the spirit, filling hearts with courage, cleansing the soul—the Tana Fire Rite bound the kinsfolk's faith and will into one, urging them to support each other through the darkest and hardest of times. Even today, we can still glimpse the guidance of nature's spirit in Tana's light and draw strength from it.\n......"
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_charlulu03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-10009",
+    "gameId": 10009,
+    "slug": "library-series-10009",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "星结指导手册",
+      "zh-tw": "星結指導手冊",
+      "ja": "星絆（スターリンク）の手引き",
+      "en": "[AI]Starbond Guide Manual - (감탄사)"
+    },
+    "summary": {
+      "zh": "不知何人撰写的手册，里面讲述了关于「星结」的一切。",
+      "zh-tw": "不知何人撰寫的手冊，裡面講述了關於「星結」的一切。",
+      "ja": "何者かの筆による手引書。『星絆（スターリンク）』に関するあらゆることが記されている。",
+      "en": "[AI]A manual of unknown authorship covering everything about the \"Starbond.\""
+    },
+    "specialDesc": {
+      "zh": "<b>前言：</b>近期，前来咨询「如何与奇波星结」等相关问题的访客越来越多，为了向各界人士科普，帮助大家了解奇波，促进智慧种族与奇波之间的交流，特编写本指导手册，希望能以此打造更为和谐健康的星结环境。需要注意的是，本篇并非是正式对外公开版本，而是用于评审手册内容的样稿。\n\n以下为「如何与奇波星结」的指导内容：\n\n星结的本质是指在星脉力量的作用下，与奇波达成的精神连结。想要实现，还需要经历以下步骤：\n\n一、互相接触\n接触是产生联系的前提，也是一切星结的基础。可以是长年累月的互相陪伴，也可以是旅行途中的短暂偶遇，缘分到了的时候，哪怕只是一次无声的擦肩，或许都能促成最终的星结。所以，如果找到了想要与之星结的奇波，但又碍于关系疏远、彼此都非常陌生，不妨向奇波提出「决斗」吧！笔者认为，这是一种快速与奇波拉近距离的好办法，毕竟「不打不相识」。\n\n二、展示实力\n和奇波星结之后，彼此就会成为一同作战的伙伴。越是聪明强大的奇波，就越是会倾向于和能获得自己认可的对象星结。无论是亲和的性格、聪明的头脑、还是强大的战斗实力，都能成为被认可的契机。不过在笔者看来，展示强大的战斗实力或许是性价比最高的一种方法。所以，如果想要快速展示出自己可靠的一面，不妨向奇波提出「决斗」吧！\n\n三、建立星结\n双方获得了认可、彼此产生了共鸣，就会在星脉的作用下，进入建立星结的状态。此时，需要使用由星脉能源所构成的介质，加深奇波与自己之间的连结之力，直到完成「星结」。\n当然，缘分是很奇妙的，即便产生了联系，互相认可的智慧种族和奇波之间也不一定能实现星结。也许是时间不对、地点不对、亦或者是介质的纯度不对。但笔者相信，坚持可以翻越任何一座大山。所以，在建立星结的过程中失败了也无需失望，不妨过段时间再向奇波提出「决斗」吧！\n\n<b>评审人意见：</b>手册关于流程的部分没什么问题，但为什么动不动就要「决斗」啊呱！对外公开的正式版本请务必修改表述！时刻谨记奇波是我们的好朋友呱！",
+      "zh-tw": "<b>前言：</b>近期，前來諮詢「如何與奇波星結」等相關問題的訪客越來越多，為了向各界人士科普，幫助大家了解奇波，促進智慧種族與奇波之間的交流，特編寫本指導手冊，希望能以此打造更為和諧健康的星結環境。需要注意的是，本篇並非是正式對外公開版本，而是用於評審手冊內容的樣稿。\n\n以下為「如何與奇波星結」的指導內容：\n\n星結的本質是指在星脈力量的作用下，與奇波達成的精神連結。想要實現，還需要經歷以下步驟：\n\n一、互相接觸\n接觸是產生連結的前提，也是一切星結的基礎。可以是長年累月的互相陪伴，也可以是旅行途中的短暫偶遇，緣分到了的時候，哪怕只是一次無聲的擦肩，或許都能促成最終的星結。所以，如果找到了想要與之星結的奇波，但又礙於關係疏遠、彼此都非常陌生，不妨向奇波提出「決鬥」吧！筆者認為，這是一種快速與奇波拉近距離的好方法，畢竟「不打不相識」。\n\n二、展現實力\n和奇波星結之後，彼此就會成為一同作戰的夥伴。越是聰明強大的奇波，就越是會傾向於和能獲得自己認可的對象星結。無論是親和的個性、聰明的頭腦、還是強大的戰鬥實力，都能成為被認可的契機。不過在筆者看來，展現強大的戰鬥實力或許是性價比最高的一種方法。所以，如果想要快速展現出自己可靠的一面，不妨向奇波提出「決鬥」吧！\n\n三、建立星結\n雙方獲得了認可、彼此產生了共鳴，就會在星脈的作用下，進入建立星結的狀態。此時，需要使用由星脈能源所構成的介質，加深奇波與自己之間的連結之力，直到完成「星結」。\n當然，緣分是很奇妙的，即便產生了聯繫，互相認可的智慧種族和奇波之間也不一定能實現星結。也許是時間不對、地點不對、亦或者是介質的純度不對。但筆者相信，堅持可以翻越任何一座大山。所以，在建立星結的過程中失敗了也無需失望，不妨過段時間再向奇波提出「決鬥」吧！\n\n<b>評審人意見：</b>手冊關於流程的部分沒什麼問題，但為什麼動不動就要「決鬥」啊呱！對外公開的正式版本請務必修改表述！時時謹記奇波是我們的好朋友呱！",
+      "ja": "<b>はじめに</b>\n最近、『キボとスターリンクする方法』に関して、質問されることが増えた。そこで、各界への知識の普及、知的種族とキボの交流を促すために、この手引きを作成した。この手引書がより調和的で健全なスターリンクの礎となることを願う。※本稿は非公開の検討用草案であり、正式版ではない。\n\nスターリンクの手順\n\nスターリンクの本質は、星脈の力によってキボと精神的な繋がりを築くことにある。これを実現するには以下の手順を踏まなければならない。\n\n1、相手に接触する\n接触は繋がりを築く前提であり、あらゆるスターリンクの礎でもある。長い付き合いだろうと、旅先での偶然の短い出会いだろうと関係ない。絆が結ばれるときは、ほんのひとときの無言のすれ違いすらスターリンクのきっかけとなり得る。そのため、スターリンクしたいキボを見つけたものの、関わりがなく互いのことをまったく知らない場合には、キボに『決闘』を申し込むのがよいだろう！筆者はこれがキボとの距離を縮める効果的な方法だと考えている。『戦うことではじめてわかる』ことがあるのだ。\n\n2、おのれの実力を示す\nスターリンクすれば、キボとはともに戦う仲間となる。賢く強いキボほど、みずからが認めた相手とスターリンクする傾向が強い。親しみやすさ、賢さ、あるいは強さ――いずれも認められるきっかけとなる。筆者の意見では圧倒的な強さを見せつけるのが最も効率的な方法だ。手っ取りばやく頼れるところを示すために、キボに『決闘』を申し込むのもよいだろう！\n\n3、スターリンクする\nキボと互いを認め合い共鳴すると、星脈の力によってスターリンクできる状態になる。このとき、『スターリンク』を完成させるために、星脈エネルギーで構成された媒介を用いてキボとの繋がりを深める必要がある。\n絆とは不思議なもので、繋がりが生まれ互いに認め合った知的種族とキボ同士でも、必ずスターリンクが成功するとは限らない。タイミング、場所、あるいは媒介の純度が合っていないかもしれない。しかし、筆者は信じている。努力すればどんな山でも乗り越えられる。スターリンクに失敗しても落胆する必要はない。すこし時間を置いて、再びキボに『決闘』を申し込むとよいだろう！\n\n<b>査読者コメント：</b>手順に問題はないけど、どうしてしきりに『決闘』って言うんだケロ！外部に公開する正式版では必ず表現を修正して！キボは大切な仲間だってことをいつも心に留めておくケロ！",
+      "en": "[AI]<b>Foreword:</b> Recently, more and more visitors have come asking questions such as \"How do I Starbond with a Kibo?\" To spread knowledge to people from all walks of life, help everyone understand Kibo, and promote exchange between the intelligent races and Kibo, we have compiled this guidebook in the hope of fostering a more harmonious, healthy Starbonding environment. Please note: this is not the official public release, but a sample draft for reviewing the manual's content.\n\nThe following is the guidance for \"How to Starbond with a Kibo\":\n\nA Starbond is, in essence, a spiritual connection formed with a Kibo under the power of the Starveins. To achieve one, you must go through the following steps:\n\n1. Make Contact\nContact is the prerequisite for any connection, and the foundation of every Starbond. It can be years of companionship, or a brief encounter on the road. When fate arrives, even a single wordless brush past each other may lead to the final Starbond. So if you've found a Kibo you wish to Starbond with, but you're distant and complete strangers, why not challenge that Kibo to a \"duel\"? In the author's view, this is an excellent way to close the distance quickly—after all, \"no discord, no concord.\"\n\n2. Show Your Strength\nAfter Starbonding with a Kibo, you become partners who fight side by side. The smarter and stronger a Kibo is, the more inclined it will be to Starbond with someone who earns its approval. An affable nature, a keen mind, or formidable combat strength can all become the key to being acknowledged. In the author's view, though, demonstrating great combat strength may be the most cost-effective method. So if you want to quickly show your reliable side, why not challenge that Kibo to a \"duel\"?\n\n3. Forge the Starbond\nOnce both sides have won each other's approval and a resonance forms between you, you will enter the state of forging a Starbond under the Starveins' influence. At this point, you must use a medium composed of Starvein energy to deepen the bond between you and the Kibo until the \"Starbond\" is complete.\nOf course, fate works in mysterious ways—even once a connection forms, an intelligent being and a Kibo who acknowledge each other may not necessarily achieve a Starbond. Perhaps the time is wrong, the place is wrong, or the medium's purity is off. But the author believes perseverance can move mountains. So if you fail while forging a Starbond, don't be discouraged—just wait a while and challenge that Kibo to another \"duel\"!\n\n<b>Reviewer's Comments:</b> The process sections of the manual are fine, but why is everything solved with a \"duel,\" ribbit?! Please revise the wording for the official public release! Always remember that Kibo are our good friends, ribbit!"
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_charlulu02.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-10010",
+    "gameId": 10010,
+    "slug": "library-series-10010",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "斗技大会规则",
+      "zh-tw": "鬥技大會規則",
+      "ja": "闘技大会規則",
+      "en": "[AI]Grand Tourney Rules - (감탄사)"
+    },
+    "summary": {
+      "zh": "夏露露村斗技大会规则说明，每一位热血澎湃的兽人都应在此展现自己的实力与意志。",
+      "zh-tw": "夏露露村鬥技大會規則說明，每一位熱血澎湃的獸人都應在此展現自己的實力與意志。",
+      "ja": "シャルル村の闘技大会の規則説明。熱き血潮がたぎる獣人はここで実力と意志を示せ。",
+      "en": "[AI]The rules of Shalulu Village's Grand Tourney, where every hot-blooded beastfolk should display their strength and will."
+    },
+    "specialDesc": {
+      "zh": "<lbcenterDesc><b>总则</b></lbcenterDesc>作为夏露露村最为重要的集体活动之一，斗技大会是大家用来展示自身实力、交流战斗技巧的舞台。\n每三约一次，村中将举办一场为期五天的斗技大会。在此期间，选手将通过一对一战斗的方式决出胜负，胜者晋级，败者淘汰，直到选拔出最后一名获胜者。\n\n<b>场地</b>\n村中的训练场将作为斗技大会举办的指定场所。\n\n<b>分组</b>\n选手将分为三组参与比赛，分别是冠武组、战毅组和斗练组。\n战毅组和斗练组采取自愿报名的方式，选手可根据自身实力选择报名组别。\n冠武组的成员将通过以下两种方式选拔：\n- 在上一次大会中，各组拔得头筹的选手再次前来报名时，将强制加入冠武组；\n- 自身有一定功绩，得到村民的认可或推举的选手，将加入冠武组。\n\n<b>规则</b>\n一、可以使用任何手段进行战斗，但不能使用工具；\n二、让对手失去战斗能力（由裁判来决策）、或是对方主动认输或弃权即为胜利；\n三、在比赛过程中杀死对手、造成对手肢体残缺、或是有故意严重伤害行为的人，将被终身禁赛（但当次单局比赛成绩依然有效）。\n\n<b>得胜</b>\n冠武组的最终获胜者将获得「兽战王」的荣誉称号，在接下来的两约内，「兽战王」有权管理整个村落的狩猎调配。\n\n目前，夏露露村已经开展了七十六届斗技大会，每一位「兽战王」的光辉战绩都将被记录在村庄的历书上，如果你渴望展示实力、挑战自己，成为与「烈豪猛虎」、「夜行影狼」、「钢铁防线」…等诸位英雄前辈齐名的「兽战王」，就来报名参赛吧！\n——夏露露村斗技大会委员会 宣\n\n<s>「怎么没有「嗜血狂狮」的名字？那家伙不是打架很厉害吗？」</s>\n「都被终身禁赛驱逐出村了，还提那个讨厌的家伙干嘛？」",
+      "zh-tw": "<lbcenterDesc><b>總則</b></lbcenterDesc>作為夏露露村最為重要的集體活動之一，鬥技大會是大家用來展現自身實力、交流戰鬥技巧的舞台。\n每三約一次，村中將舉辦一場為期五天的鬥技大會。在此期間，選手將透過一對一戰鬥的方式決出勝負，勝者晉級，敗者淘汰，直到選拔出最後一名獲勝者。\n\n<b>場地</b>\n村中的訓練場將作為鬥技大會舉辦的指定場所。\n\n<b>分組</b>\n選手將分為三組參與比賽，分別是冠武組、戰毅組和鬥練組。\n戰毅組和鬥練組採取自願報名的方式，選手可依據自身實力選擇報名組別。\n冠武組的成員將透過以下兩種方式選拔：\n- 在上一次大會中，各組拔得頭籌的選手再次前來報名時，將強制加入冠武組；\n- 自身有一定功績，得到村民的認可或推舉的選手，將加入冠武組。\n\n<b>規則</b>\n一、可以使用任何手段進行戰鬥，但不能使用工具；\n二、讓對手失去戰鬥能力（由裁判來決策）、或是對方主動認輸或棄權即為勝利；\n三、在比賽過程中殺死對手、造成對手肢體殘缺、或是有故意嚴重傷害行為的人，將被終身禁賽（但當次單局比賽成績依然有效）。\n\n<b>得勝</b>\n冠武組的最終獲勝者將獲得「獸戰王」的榮譽稱號，在接下來的兩約內，「獸戰王」有權管理整個村落的狩獵調配。\n\n目前，夏露露村已經開展了七十六屆鬥技大會，每一位「獸戰王」的光輝戰績都將被記錄在村莊的曆書上，如果你渴望展現實力、挑戰自己，成為與「烈豪猛虎」、「夜行影狼」、「鋼鐵防線」…等諸位英雄前輩齊名的「獸戰王」，就來報名參賽吧！\n——夏露露村鬥技大會委員會 宣\n\n<s>「怎麼沒有「嗜血狂獅」的名字？那傢伙不是打架很厲害嗎？」</s>\n「都被終身禁賽驅逐出村了，還提那個討厭的傢伙幹嘛？」",
+      "ja": "<lbcenterDesc><b>総則</b></lbcenterDesc>シャルル村の最も重要な集団行事のひとつである闘技大会は、みずからの実力を示し、互いの戦闘技術を学び合うためのものである。\n大会は3朔おきに5日間開催される。期間中、選手は一対一の戦闘で勝敗を決め、勝者は勝ち上がり、敗者は脱落する。大会は勝者が最後のひとりになるまで続くものとする。\n\n<b>会場</b>\n村の訓練場が闘技大会の指定会場となる。\n\n<b>組分け</b>\n選手は『冠武組』、『戦毅組』、『闘練組』の3組に分かれる。戦毅組、闘練組は自由に参加可能。選手は自身の実力に応じて組を選択できる。\n冠武組の選手は、以下のふたつの観点から選抜される。\n・前回大会の各組の優勝者が再び出場する場合、強制的に冠武組に入る\n・一定の功績があり、村民から承認または推薦された者は冠武組に入る\n\n<b>規則</b>\n1、あらゆる手段での戦闘を認めるが、道具の使用は禁止する\n2、対戦相手が戦闘不能になる（審判が判定）、または対戦相手が降参・棄権した場合は勝利したと見なす\n3、試合中に相手を殺害したり、四肢を欠損させたり、故意に重傷を負わせたりした者は永久出場禁止とする（ただし、その試合の結果は有効）\n\n<b>優勝</b>\n冠武組の最終的な勝者には『獣戦王』の称号と、その後2朔にわたって村全体の狩猟の割り当てを管理する権限を与えられる。\n\nこれまでシャルル村では闘技大会が76回開催されてきた。歴代の『獣戦王』の輝かしい戦績は村誌にすべて記録されている。おのれの実力を示し、みずからの限界に挑戦したい者、『烈豪猛虎』『夜行影狼』『鋼鉄防衛線』などの名を轟かせた過去の英雄に並び立つ『獣戦王』になりたいと望む者は、いますぐ参加を申し込め！\n――シャルル村闘技大会委員会\n\n<s>『凶暴狂獅』って名前はないのか？あいつ、喧嘩がすごく強いじゃないか？</s>\n永久出場停止で村から追放されたやつだろ、あの厄介者を思い出させるな。",
+      "en": "[AI]<lbcenterDesc><b>General Rules</b></lbcenterDesc>As one of Shalulu Village's most important communal events, the Grand Tourney is a stage where everyone shows their strength and exchanges combat techniques.\nOnce every three cycles, the village holds a five-day Grand Tourney. During it, contestants battle one-on-one; winners advance and losers are eliminated, until a single final victor remains.\n\n<b>Venue</b>\nThe village training ground serves as the designated venue for the Grand Tourney.\n\n<b>Divisions</b>\nContestants are divided into three groups: the Crownmight Division, the Warvalor Division, and the Battletrain Division.\nThe Warvalor and Battletrain Divisions are open-entry; contestants may register for the division that suits their strength.\nCrownmight Division members are selected in the following two ways:\n- If the top finisher of any division from the previous tourney registers again, they are automatically placed in the Crownmight Division;\n- Contestants with notable achievements who are recognized or recommended by the villagers join the Crownmight Division.\n\n<b>Rules</b>\n1. Any means of fighting is allowed, but tools are forbidden;\n2. Victory is declared when the opponent loses the ability to fight (as judged by the referee), or when the opponent concedes or forfeits;\n3. Anyone who kills an opponent during a match, maims an opponent, or deliberately inflicts serious harm will be banned for life (though the results of that match still stand).\n\n<b>Victory</b>\nThe final winner of the Crownmight Division earns the honorary title of \"Beastwar King.\" For the following two cycles, the \"Beastwar King\" holds the right to manage hunting allocations for the entire village.\n\nShalulu Village has now held seventy-six Grand Tourneys, and the glorious record of every \"Beastwar King\" is inscribed in the village chronicle. If you long to show your strength and challenge yourself—to become a \"Beastwar King\" renowned alongside heroic forebears such as \"Fierce Tiger,\" \"Nightshadow Wolf,\" and \"Iron Bulwark\"... then come sign up!\n— The Shalulu Village Grand Tourney Committee\n\n<s>\"How come 'Bloodthirsty Lion' isn't on the list? Wasn't that guy an amazing fighter?\"</s>\n\"He got banned for life and driven out of the village. Why bring up that jerk?\""
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_s_charlulu01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-10018",
+    "gameId": 10018,
+    "slug": "library-series-10018",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "敦赫雷行记",
+      "zh-tw": "敦赫雷行記",
+      "ja": "ダンハレイ紀行",
+      "en": "[AI]Dunherre's Travels - (감탄사)"
+    },
+    "summary": {
+      "zh": "冒险家敦赫雷独立撰写的游记，成书于百约之前，历经数次再版。尽管学界普遍认为其中存在大量虚构与夸张的成分，却始终被奉为冒险者们的行动指南。",
+      "zh-tw": "冒險家敦赫雷獨立撰寫的遊記，成書於百約之前，歷經數次再版。儘管學界普遍認為其中存在大量虛構與誇張的成分，卻始終被奉為冒險者們的行動指南。",
+      "ja": "冒険家ダンハレイが独力で執筆した冒険記。百朔前に刊行され、その後なんども再版されている。内容には虚構や誇張が多く含まれると言われているが、いまもなお冒険者たちの行動の指針となっている。",
+      "en": "[AI]A travelogue independently written by the adventurer Dunherre, completed a hundred cycles ago and reprinted many times. Though academia generally agrees it contains heavy fabrication and exaggeration, it has always been regarded as a guide for adventurers."
+    },
+    "specialDesc": {
+      "zh": "<lbcenterDesc><b>寻找遗失的一脉</b></lbcenterDesc>…迄今为止，我的脚步已经遍及沙漠、大海、雪山与绿洲。\n既见识过岛屿连绵而成的城邦；亦见识过天空中的绝景——曼妙但危险的克雷弥提之流；也于丛林之中，众精灵生活的乐土之上，见到了高耸入云的世界树。\n那是极为壮观的景象，无数碧羽灵龙穿梭于世界树巨大的苍白枝干之间，层云在巨树面前也显得低矮。据精灵的大贤者说，世界树的枝干直达天际，根系则蔓延至世界各地，万识万知聚集于此，可谓是智慧、博识、全知的象征。\n他说这话的时候，我正在品尝木精灵的饮品，那甜得掉牙的蜜水让我既怀疑精灵的味觉，又担心他们的牙齿，但我还是露出了恰当的微笑，随声附和。\n \n然而即便如此，我也不敢狂言自己已探明世间所有奥妙，这意味着我的冒险不会就此止步。所以，当我听到酒馆老板认真的询问——「你不会想要停下来休息一下吗？」时，我难得露出了认真的表情。\n「冒险者的生命是随脚下道路延伸的，一旦道路走到了尽头，眼前不再有新的风景，生命自然也就结束了，我还想好好活着呢。」\n可他却摇摇头。\n「生命的延续方式可不只有一猛子闷头向前这一种，你已经游历过那么多地方、见识了那么多人了，还不明白吗？当你遇到该扎根的地方就会停下来的。」\n说着他为我端出了冒着热气的美食，我认得这几道菜——风拂麦田、秋日田园派和圆滚滚南瓜包，是来自弗利斯的美食。他说这是他家乡的料理，即使离开了那么多年，他也有绝对的自信，自己做出的菜肴味道不会改变。\n…这话多少有些逞强了，勒布出产的食材，即使属同类，也因为水土差异与弗利斯的味道有很大不同。但，或许是饭菜氤氲的热气所带来的温暖，我没有急着反驳他，而是「嗯啊」着把饭菜送到了嘴里。\n \n不过他的话也让我陷入了某种思考。\n我的旅行总是为了寻求新的东西，却从未回望过已经走过的路…恰在此时，曾与我一同探险的老朋友带来了一个消息。\n有一群兽人踏上了寻乡之路，他们似乎是在帝国的余威中侥幸存续下来的一脉，保留着兽人最原始的「祖赞卡与祖灵」信仰，不仅族群当中仍然存在着萨满，连几近失传的与星脉守护者沟通的仪式都保存了下来。\n对于一直独自生活的我而言…如果能找到他们，或许能更深刻地理解自己的过去以及那些蕴藏于血脉中的历史。\n我连夜收拾行囊，和我的小伙计——一只年幼的滚地犰，一同踏上了寻找同胞的旅程。我心中涌动着和每一次冒险前一样的激动，同样的热血沸腾、充满期待，好像这趟旅途和以往的并无不同。\n和同胞们相遇后，我加入了他们的寻乡之旅，一路上，我们并肩作战，携手前行，战胜各种艰难困苦，最终在一处山谷中停下了脚步。看着这片美丽富饶的土地和身边所剩无几的同伴，我脑海中不知为何，响起了那位酒馆老板说的话。\n「当你遇到该扎根的地方就会停下来。」",
+      "zh-tw": "<lbcenterDesc><b>尋找遺失的一脈</b></lbcenterDesc>……迄今為止，我的腳步已經遍及沙漠、大海、雪山與綠洲。\n既見識過島嶼連綿而成的城邦；亦見識過天空中的絕景——曼妙但危險的克雷彌提之流；也於叢林之中，眾精靈生活的樂土之上，見到了高聳入雲的世界樹。\n那是極為壯觀的景象，無數碧羽靈龍穿梭於世界樹巨大的蒼白枝幹之間，層雲在巨樹面前也顯得低矮。據精靈的大賢者說，世界樹的枝幹直達天際，根系則蔓延至世界各地，萬識萬知聚集於此，可謂是智慧、博識、全知的象徵。\n他說這話的時候，我正在品嘗木精靈的飲品，那甜得掉牙的蜜水讓我既懷疑精靈的味覺，又擔心他們的牙齒，但我還是露出了恰當的微笑，隨聲附和。\n \n然而即便如此，我也不敢狂言自己已探明世間所有奧妙，這意味著我的冒險不會就此止步。所以，當我聽到酒館老闆認真的詢問——「你不會想要停下來休息一下嗎？」時，我難得露出了認真的表情。\n「冒險者的生命是隨腳下道路延伸的，一旦道路走到了盡頭，眼前不再有新的風景，生命自然也就結束了，我還想好好活著呢。」\n但他卻搖搖頭。\n「生命的延續方式可不只有一猛子悶頭向前這一種，你已經遊歷過那麼多地方、見識了那麼多人了，還不明白嗎？當你遇到該紮根的地方就會停下來的。」\n說著他為我端出了冒著熱氣的美食，我認得這幾道菜——風拂麥田、秋日田園派和圓滾滾南瓜包，是來自弗利斯的美食。他說這是他家鄉的料理，即使離開了那麼多年，他也有絕對的自信，自己做出的菜餚味道不會改變。\n……這話多少有些逞強了，勒布出產的食材，即使屬同類，也因為水土差異與弗利斯的味道有很大不同。但，或許是飯菜氤氳的熱氣所帶來的溫暖，我沒有急著反駁他，而是「嗯啊」著把飯菜送到了嘴裡。\n \n不過他的話也讓我陷入了某種思考。\n我的旅行總是為了尋求新的東西，卻從未回望過已經走過的路……恰在此時，曾與我一同探險的老朋友帶來了一個消息。\n有一群獸人踏上了尋鄉之路，他們似乎是在帝國的餘威中僥倖存續下來的一脈，保留著獸人最原始的「祖贊卡與祖靈」信仰，不僅族群當中仍然存在著薩滿，連幾近失傳的與星脈守護者溝通的儀式都保存了下來。\n對於一直獨自生活的我而言……如果能找到他們，或許能更深刻地理解自己的過去以及那些蘊藏於血脈中的歷史。\n我連夜收拾行囊，和我的小夥計——一隻年幼的滾地犰，一同踏上了尋找同胞的旅程。我心中湧動著和每一次冒險前一樣的激動，同樣的熱血沸騰、充滿期待，好像這趟旅途和以往的並無不同。\n和同胞們相遇後，我加入了他們的尋鄉之旅，一路上，我們並肩作戰，攜手前行，戰勝各種艱難困苦，最終在一處山谷中停下了腳步。看著這片美麗富饒的土地和身邊所剩無幾的同伴，我腦海中不知為何，響起了那位酒館老闆說的話。\n「當你遇到該紮根的地方就會停下來。」",
+      "ja": "<lbcenterDesc><b>失われた一族を求めて</b></lbcenterDesc>……俺はこれまで、砂漠、大海、雪山、そしてオアシスに足跡を残してきた。\n島々が連なってできた都市や空に浮かぶ絶景――美しく危険な災波の蝕を見た。エルフたちが暮らす深い森の楽園で天を衝くイグドラシルも目の当たりにした。\nあれは非常に壮観だった。数多のアズドラーンがイグドラシルの巨大で蒼白い枝のあいだを舞い、その巨木のまえでは雲すらも霞んで見える。エルフの大賢者によれば、イグドラシルの枝は天を貫き、根は世界中に広がっている。森羅万象の英知が集まるこの大樹は、知恵、知識、全知の象徴であるという。\nそんなふうに彼が語るあいだ、俺はウッドエルフの飲みものを味わっていた。歯が溶けるほど甘い蜜水にエルフの味覚を疑い、彼らの歯を心配しながら、俺はその場に相応しい微笑みを浮かべ相槌を打っていた。\n \nそれでも俺は「この世のすべての秘密を解き明かした」などと豪語するつもりはない。俺の冒険はまだ終わっていないのだ。だから、酒場の店主が真剣に「休まないのか？」と聞いてきたとき、俺にしてはめずらしく真面目な顔で答えた。\n「冒険者の命はその足元に続く道とともにある。道が尽きて新たな風景がその目に映らなくなったとき、命も自然と尽きる。俺はまだ生きていたいんだ」\nしかし、彼は首を振ってこう言った。\n「命を繋ぐ方法はまえに進むことだけじゃない。これほど多くの場所を巡り、数え切れない者を見てきたのにまだわからないのか？根を下ろすべき場所に出会えば、自然と足は止まるものだ」\nそして彼は、湯気の立った料理を運んできた。俺はその料理のいくつかを知っていた――ウィンドフィールパイ、ハニーハーベスト、そしてうっとりカボチャパン。どれもフリスの郷土料理だ。フリスは彼の故郷で、長いあいだ離れていても自分が作る故郷の味は変わっていないと胸を張っている。\nそれは、少々無理があるように思えた。材料は同じでも、レーブ産の食材は風土の違いでフリスの味と大きく異なる。しかし、湯気の立つ料理の温もりに触れた俺は反論するのを止め、「そうだな」と呟きながら口に運んだ。\n \n彼の言葉は俺に自分を省みるきっかけを与えた。\nいつだって俺は新しいなにかを求めて旅をしてきた。そして、過去に歩んだ道を振り返ったことは一度もなかった……そんなときだ、かつてともに冒険をした古い友が知らせをくれたのは。\n帝国の支配の余波をかろうじて生き延びた獣人の部族が『故郷』を探す旅に出たという。彼らは獣人最古の『ソザンカと御霊』への信仰を守り続けており、部族にはシャーマンが存在し、とうに失われたと思われていた星脈の守護者と通じる儀式すら受け継いでいるという。\n長いときをひとりで生きてきたが……もしも彼らを見つけられれば、自分の過去や血脈に刻まれた歴史をより深く理解できるかもしれない。\n俺は夜を徹して荷物をまとめ、相棒である幼いグラゴとともに同胞を探す旅に出た。胸には冒険前にいつも感じる高揚感があった。血が騒ぎ、期待に満ちて、これまでの旅となんら変わることはなかった。\n同胞たちと出会ったあと、俺は彼らの旅に加わり、肩を並べて戦い、力を合わせてさまざまな困難を乗り越え、最後にある谷で足を止めた。この美しく豊かな土地と、残りわずかとなった仲間たちを眺めていると、なぜだかあの酒場の店主の言葉が頭から離れなかった。\n「根を下ろすべき場所に出会えば、自然と足は止まるものだ」",
+      "en": "[AI]<lbcenterDesc><b>In Search of a Lost Branch of Kin</b></lbcenterDesc>...To date, my footsteps have covered deserts, seas, snow-capped mountains, and oases.\nI have seen city-states strung across chains of islands; I have seen the sky's most perilous marvel—the graceful but deadly currents of Kremiti; and deep in the jungle, above the paradise where the elves dwell, I have seen the World Tree that towers into the clouds.\nIt was a magnificent sight: countless Jadeplume Spirit Dragons weaving between the World Tree's vast pale boughs, and even the layered clouds looking lowly before that giant tree. According to the elves' great sage, the World Tree's branches reach straight to the heavens, its roots spread to every corner of the world, and all knowledge and knowing gather there—truly a symbol of wisdom, erudition, and omniscience.\nAs he said this, I was sipping a wood-elf drink. That tooth-achingly sweet nectar made me question both elven taste buds and elven teeth, but I still offered a fitting smile and nodded along.\n \nEven so, I dared not boast that I had fathomed every mystery of the world—which meant my adventures would not end there. So when the tavern keeper earnestly asked, \"Don't you want to stop and rest for a while?\" I uncharacteristically put on a serious face.\n\"An adventurer's life stretches along the road beneath their feet. Once the road ends and no new scenery lies ahead, life is over—and I'd very much like to keep living.\"\nBut he shook his head.\n\"Roads aren't the only way a life continues. You've traveled so many places and met so many people—don't you understand yet? When you find the place where you should put down roots, you'll stop.\"\nWith that, he brought out steaming dishes I recognized—Windover Wheatfield, Autumn Pastoral Pie, and Roly-Poly Pumpkin Buns—delicacies from Flis. He said it was his hometown cooking, and that even after all these years away, he was absolutely confident its taste would never change.\n...That claim was a bit of a stretch. Ingredients from Lebu, even of the same kind, taste quite different from Flis's because of the soil and water. But perhaps it was the warmth of the rising steam—I didn't rush to argue, and simply hummed along as I ate.\n \nStill, his words set me thinking.\nMy travels have always chased something new, and I have never once looked back at the road behind me... Just then, an old friend who once adventured with me brought news.\nA band of beastfolk had set out on a journey to find their homeland. They seemed to be a branch that had survived by luck under the empire's lingering shadow, preserving the most primal beastfolk faith in \"Zuzanka and the ancestral spirits.\" Not only did a shaman still exist among them, even the nearly lost rites for communing with the Starvein Guardians had been preserved.\nFor someone like me, who has always lived alone... if I could find them, perhaps I could better understand my own past and the history hidden in my blood.\nThat very night I packed my bags and set off with my little partner—a young Roly-Poly Armadillo—to find my kin. My heart surged with the same excitement as before every adventure: the same boiling blood, the same anticipation, as if this journey were no different from the ones before.\nAfter meeting my kin, I joined their journey. We overcame countless hardships together and finally settled in a valley. Gazing at that beautiful, bountiful land and the few companions who remained, the tavern keeper's words circled in my mind for some reason.\n\"When you find the place where you should put down roots, you'll stop.\""
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_charlulu03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-20029",
+    "gameId": 20029,
+    "slug": "library-series-20029",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "在无名的冰川上默祈",
+      "zh-tw": "在無名的冰川上默祈",
+      "ja": "名もなき氷河にて黙祷する",
+      "en": "[AI]Silent Prayer on a Nameless Glacier - (감탄사)"
+    },
+    "summary": {
+      "zh": "一位名叫谢尔盖的年轻人犯下重罪，被宣判流放至伊冬边境。在广袤的冰川雪原之上，为了应对心中无限的痛苦和寂寥，谢尔盖开始了他终生的苦修。",
+      "zh-tw": "一位名叫謝爾蓋的年輕人犯下重罪，被宣判流放至伊冬邊境。在廣袤的冰河雪原之上，為了應付心中無限的痛苦和寂寥，謝爾蓋開始了他終生的苦修。",
+      "ja": "セルゲイという名の青年は重罪を犯し、イトーン辺境への流刑を宣告された。広大な氷河と雪原で、心にある果てなき苦痛と孤独に向き合うため、セルゲイは生涯にわたる苦行をはじめた。",
+      "en": "[AI]A young man named Sergei committed a grave crime and was sentenced to exile on Edong's border. Upon the vast glacier snowfield, to cope with the endless pain and loneliness in his heart, Sergei began his lifelong penance."
+    },
+    "specialDesc": {
+      "zh": "起先那些雪只有指甲盖大小，随即变得像飘散的羽毛一般，纷乱地落了下来，将积雪堆积成更厚的雪层。时值深冬，在这无人问津的边境雪原上，每一寸土地都结了冰，几乎没有生命能越过这片洁白的死域。奇波们早早陷入冬眠，或者迁徙到了更加温暖的国度，谢尔盖身边只剩下了一群加杜。加杜是他在这儿唯一的同伴，它们沉默而坚韧，耐心地承受着命运给予它们的一切重压。\n加杜从不抱怨。春天的时候，它们吃下冻土上长出的柔软青苔，秋天的时候它们吃谢尔盖储存的干草，而现在冬天到了，它们不吃不喝，只带着湿润的眼睛安静地依偎在谢尔盖身侧，空气中唯一温暖的白便是加杜和加多利呼出的水汽在寒风里凝结成冰。\n但有时，加杜也会流泪。\n谢尔盖冷眼瞧着外面愈演愈烈的暴雪，尽管现在依旧是白天，他却几乎看不清十步外的任何东西，除了自己所在的简陋木棚，世界上的一切似乎都不复存在，无论是他所背负的罪孽，还是他所无法企及的救赎。在晴朗的日子里，他会盯着雪原尽头那些起伏的低矮群山，就像他的目光能够越过这片痛苦的土地，一直飞到那温暖热闹的首都去似的。他会想，为什么我在这里受苦，而其他人就在舞厅里快快乐乐地跳着旋步舞？但一想到他的罪孽，谢尔盖就泄了气。他觉得那些死人就埋在雪下，只要他一出现，就会伸出青紫色的死人的手，将他拉进无尽的地狱。\n可我没什么好怕，谢尔盖想，毕竟这里已经是地狱了。\n有什么东西轻轻地触碰他的掌心。谢尔盖低头，发现是加杜的鼻尖。\n加杜看着他，黝黑的眸子里流出了一滴泪。为了防止双眼过度干燥，加杜有着发达的泪腺。谢尔盖告诉自己，奇波并不会伤心哭泣，这仅仅是一种条件反射。可在他心中的某个角落，他觉得是圣人正通过加杜的眼看着他，为他的罪而流泪。\n圣人啊，假如您真的存在。\n谢尔盖在心中低低地祈祷，请赐予我…",
+      "zh-tw": "起先那些雪只有指甲蓋大小，隨即變得像飄散的羽毛一般，紛亂地落了下來，將積雪堆積成更厚的雪層。時值深冬，在這無人問津的邊境雪原上，每一寸土地都結了冰，幾乎沒有生命能越過這片潔白的死域。奇波們早早陷入冬眠，或是遷徙到了更加溫暖的國度，謝爾蓋身邊只剩下了一群加杜。加杜是他在這裡唯一的同伴，它們沉默而堅韌，耐心地承受著命運給予它們的一切重壓。\n加杜從不抱怨。春天的時候，它們吃下凍土上長出的柔軟青苔，秋天的時候它們吃謝爾蓋儲存的乾草，而現在冬天到了，它們不吃不喝，只帶著濕潤的眼睛安靜地依偎在謝爾蓋身側，空氣中唯一溫暖的白便是加杜和加多利呼出的水汽在寒風裡凝結成冰。\n但有時，加杜也會流淚。\n謝爾蓋冷眼瞧著外面愈演愈烈的暴雪，儘管現在依舊是白天，他卻幾乎看不清十步外的任何東西，除了自己所在的簡陋木棚，世界上的一切似乎都不復存在，無論是他所背負的罪孽，還是他所無法企及的救贖。在晴朗的日子裡，他會盯著雪原盡頭那些起伏的低矮群山，就像他的目光能夠越過這片痛苦的土地，一直飛到那溫暖熱鬧的首都去似的。他會想，為什麼我在這裡受苦，而其他人就在舞廳裡快快樂樂地跳著旋步舞？但一想到他的罪孽，謝爾蓋就洩了氣。他覺得那些死人就埋在雪下，只要他一出現，就會伸出青紫色的死人的手，將他拉進無盡的地獄。\n可我沒什麼好怕，謝爾蓋想，畢竟這裡已經是地獄了。\n有什麼東西輕輕地觸碰他的掌心。謝爾蓋低頭，發現是加杜的鼻尖。\n加杜看著他，黝黑的眼眸裡流出了一滴淚。為了防止雙眼過度乾燥，加杜有著發達的淚腺。謝爾蓋告訴自己，奇波並不會傷心哭泣，這僅僅是一種條件反射。可在他心中的某個角落，他覺得是聖人正透過加杜的眼看著他，為他的罪而流淚。\n聖人啊，假如您真的存在。\n謝爾蓋在心中低低地祈禱，請賜予我…",
+      "ja": "最初は爪の先ほどの大きさだった雪が、やがて羽根のように舞い乱れ、積もった雪はさらに厚い層へとなっていった。季節は真冬、だれも訪れることのない辺境の雪原では、氷に覆われていない地面はほんのすこしも存在せず、この白き死の世界を生き延びられる生命はほとんど存在しない。キボたちは冬眠に入ったり、より温かい国へ移住したりしていた。セルゲイのそばに残っていたのは、ガヤックの群れだけだった。ガヤックは彼がここにいる唯一の仲間であり、彼らは黙々と、そして力強く、運命によって与えられるすべての重圧を耐え忍んでいた。\nガヤックは決して文句を言わない。春には凍土に生えた柔らかい苔を食べ、秋にはセルゲイが貯蔵した干し草を食べる。そして冬が来たいま、彼らは食べることも飲むこともせず、ただ潤んだ目を輝かせながら、静かにセルゲイのそばに寄り添う。空気のなかに漂う唯一の温かい『白』は、ガドリとガヤックが吐く息が寒風のなかで凍る『白い霧』だけだ。\nしかし時折、ガヤックも涙を流すことがある。\nセルゲイは外で激しさを増す吹雪を冷ややかに眺めていた。いまはまだ昼間なのに、十歩先にあるものさえほとんど見えない。自分がいる粗末な木小屋以外、この世のすべてが消え去ったかのように。彼が背負った罪も、手の届かない救いも、である。晴れた日には、彼は雪原の果てに連なる低くうねる山々をじっと見つめている。まるでその視線が、この苦痛に満ちた大地を越えて、賑やかで暖かい首都へと飛んでいけるかのように。彼は思う。なぜ自分はここで苦しんでいるのに、ほかの人々は舞踏会で楽しげにワルツを踊っているのだろう。だが自分の罪を思い出すと、セルゲイは気力を失っていく。彼には死者が雪の下に埋もれているように思えてならない。自分が現れれば、青黒い死者の手が伸びてきて、自分を果てしない地獄へ引きずり込むのだと。\nだが恐れるものなどない、とセルゲイは考える。ここはすでに地獄なのだ。\nそのとき、なにかがそっと彼の手のひらに触れた。セルゲイが下を見ると、それはガヤックの鼻先だった。\nガヤックは彼を見つめると、どす黒い瞳から一粒の涙をこぼした。目の過度な乾燥を防ぐため、ガヤックは発達した涙腺を持っていた。そう、キボは悲しんで泣くことはない、これは単なる条件反射に過ぎない。そうセルゲイは自分に言い聞かせた。しかし心の片隅で彼は感じていた。聖人がガヤックの目を通してこちらを見つめ、その罪のために涙を流しているのだと。\n聖なる方よ、もしあなたが本当に存在するのなら。\nセルゲイは胸の内で呟くように祈った。どうか僕に……",
+      "en": "[AI]At first the snow was only the size of fingernails; then it fell like drifting feathers, piling layer upon thicker layer of snow. It was deep winter. On this forsaken border snowfield, every inch of earth was frozen, and almost no life could cross this white dead zone. The Kibo had long since fallen into hibernation or migrated to warmer lands, leaving Sergei with only a herd of Gadu. The Gadu were his sole companions here—silent and stoic, patiently bearing every weight fate laid upon them.\nGadu never complain. In spring they eat the soft moss growing on the frozen earth; in autumn they eat the hay Sergei stored. And now that winter has come, they neither eat nor drink, only nestle quietly against Sergei's side with moist eyes—the only warm white in the air being the breath of Gadu and Gadolis freezing into ice in the cold wind.\nBut sometimes, Gadu weep.\nSergei coldly watched the blizzard rage outside. Though it was still daytime, he could barely see anything ten paces away; apart from the crude wooden shed he sat in, nothing in the world seemed to exist anymore—neither the sins he bore nor the redemption beyond his reach. On clear days, he would stare at the low rolling mountains at the snowfield's end, as if his gaze could fly over this land of pain all the way to the warm, bustling capital. He would wonder: why do I suffer here while others dance the waltz merrily in ballrooms? But the moment he remembered his sins, Sergei deflated. He felt the dead were buried beneath the snow, and that the moment he appeared, bluish-purple dead hands would stretch out and drag him into an endless hell.\nBut there's nothing for me to fear, Sergei thought. After all, this place is already hell.\nSomething gently touched his palm. Sergei looked down: a Gadu's nose-tip.\nThe Gadu looked at him, and a tear slid from its dark eyes. To keep their eyes from drying out, Gadu have well-developed tear glands. Sergei told himself that Kibo do not weep from sorrow; it was merely a reflex. Yet in some corner of his heart, he felt a saint was watching him through the Gadu's eyes, weeping for his sins.\nO saint, if you truly exist.\nSergei prayed low in his heart: please grant me..."
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_fleece03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-20031",
+    "gameId": 20031,
+    "slug": "library-series-20031",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "昨日的眼泪与未来的荆棘",
+      "zh-tw": "昨日的眼淚與未來的荊棘",
+      "ja": "昨日の涙と明日の茨",
+      "en": "[AI]Yesterday's Tears and Tomorrow's Thorns - (감탄사)"
+    },
+    "summary": {
+      "zh": "在一场政治变革中，退休教师尼古拉失去了自己的儿子与儿媳，只剩他与自己的孙女索菲亚相依为命。在祖孙两代人的相处中，二者逐渐理解了彼此，眼泪与荆棘交织成新生活的序曲。",
+      "zh-tw": "在一場政治變革中，退休教師尼古拉失去了自己的兒子與媳婦，只剩下他與自己的孫女索菲亞相依為命。在祖孫兩代人的相處中，二者逐漸了解彼此，眼淚與荊棘交織成新生活的序曲。",
+      "ja": "とあるクーデターの最中、退職した教師ニコライは息子とその嫁を失い、孫娘ソフィアとふたりきりで暮らすことになる。祖父と孫娘のふたりがともに過ごすなかで、互いを理解しあい、涙と茨が絡みあいながら新たな生活の序章を紡いでいく。",
+      "en": "[AI]Amid a political upheaval, the retired teacher Nikolai lost his son and daughter-in-law, leaving only him and his granddaughter Sofia to depend on each other. Across two generations living together, the two gradually come to understand one another, and tears and thorns weave the overture of a new life."
+    },
+    "specialDesc": {
+      "zh": "<lbcenterDesc><b>昨日的眼泪与未来的荆棘</b></lbcenterDesc><lbcenterDesc>四幕正剧</lbcenterDesc>\n<lbcenterDesc><b>人物</b></lbcenterDesc>尼古拉·安德烈耶维奇——退休教师。\n伊戈尔·尼古拉耶维奇——他的儿子，已故。\n艾琳娜·维克托罗夫娜——他的儿媳，已故。\n索菲亚·伊戈列夫娜——他的孙女，音乐学院学生，已辍学。\n\n<lbcenterDesc><b>第一幕</b></lbcenterDesc>起居室，可见一张老旧的木桌和两把椅子，烛光昏暗，壁炉中燃烧着微弱的火焰。桌面上有一杯茶，几张纸，一根羽毛笔，一瓶开了盖子的墨水。角落里有一只蜷缩起来睡觉的雪球。\n尼古拉戴着一副眼镜，正在坐在桌前翻看一沓信件。索菲亚在房里来回走动。\n\n<b>索菲亚</b> 爷爷！您别再看那些旧信了！自从…从那以后，还有人给您寄信吗？\n<b>尼古拉</b> 过去的回忆，并不会因为时间推移而失去光彩。\n<b>索菲亚</b> （冷笑）请您睁开眼看看吧，倘若您能行行好，就知道我们的壁炉快灭了，我们都会冻死在这里！您的那些旧日回忆，就让它们在火光中继续燃烧吧！\n<b>尼古拉</b> 再等等。我想把这些信记住…\n<b>索菲亚</b> 您的学生早把您忘了。\n<b>尼古拉</b> 我还记得他们每个人。\n<b>索菲亚</b> 那您记得您的学生亲手批示了那份通报吗？您的儿子，我的父亲，全都死在了那场动乱中，您以为您还是那个饱受尊敬的老教授吗？他们杀了我们的家人，把我们像燃尽的柴灰一样倒在世界的角落之中。我倒想像您一样沉浸在过去的旧梦之中，可我不得不睁着眼，好让咱们这个小木屋还能勉强支撑着！您知道那些人看我们的眼神吗？怜悯之中混杂着鄙夷，像是在说我们可怜，又觉得我们活该。天啊，我宁愿就像四月的雪一样彻底消失，不叫任何人看见我…\n[索菲亚站定，掩面哭泣。]\n<b>尼古拉</b> 索菲亚…好孩子，好好哭一场吧。\n<b>索菲亚</b> 您为什么不哭呢？我从来没见过您流泪…\n<b>尼古拉</b> 我的泪早就流尽了。拿着这些，让过去再温暖我们一回吧。\n[索菲亚接过尼古拉手中的信件，将它们丢进壁炉。壁炉的火光亮了一瞬，又渐渐微弱下去。]\n<b>索菲亚</b> 还有，我的谱子…我的谱子很厚，足足能烧一宿…\n<b>尼古拉</b> 留着你的谱子。\n<b>索菲亚</b> 我都记住了。\n<b>尼古拉</b> 留着吧。我们能扛过去。\n[角落里的雪球站了起来，朝索菲亚靠近。]\n<b>尼古拉</b> 好孩子，唱首歌吧。你的歌声总能让我们忘记一切烦恼。\n<b>索菲亚</b> 我几天没练嗓子了。\n<b>尼古拉</b> 你的歌声依旧美妙。\n[索菲亚抱起雪球，低声哼唱起来。雪球睡着了。]",
+      "zh-tw": "<lbcenterDesc><b>昨日的眼淚與未來的荊棘</b></lbcenterDesc><lbcenterDesc>四幕正劇</lbcenterDesc>\n<lbcenterDesc><b>人物</b></lbcenterDesc>尼古拉·安德烈耶維奇——退休教師。\n伊戈爾·尼古拉耶維奇——他的兒子，已故。\n艾琳娜·維克托羅夫娜——他的媳婦，已故。\n索菲亞·伊戈列夫娜——他的孫女，音樂學院學生，已輟學。\n\n<lbcenterDesc><b>第一幕</b></lbcenterDesc>起居室，可見一張老舊的木桌和兩把椅子，燭光昏暗，壁爐中燃燒著微弱的火焰。桌面上有一杯茶，幾張紙，一根羽毛筆，一瓶開了蓋子的墨水。角落裡有一隻蜷縮起來睡覺的雪球。\n尼古拉戴著一副眼鏡，正在坐在桌前翻看一沓信件。索菲亞在房裡來回走動。\n\n<b>索菲亞</b> 爺爺！您別再看那些舊信了！自從…從那以後，還有人寄信給您嗎？\n<b>尼古拉</b> 過去的回憶，並不會因為時間推移而失去光彩。\n<b>索菲亞</b> （冷笑）請您睜開眼看看吧，倘若您能行行好，就知道我們的壁爐快滅了，我們都會凍死在這裡！您的那些舊日回憶，就讓它們在火光中繼續燃燒吧！\n<b>尼古拉</b> 再等等。我想把這些信記住…\n<b>索菲亞</b> 您的學生早把您忘了。\n<b>尼古拉</b> 我還記得他們每個人。\n<b>索菲亞</b> 那您記得您的學生親手批示了那份通報嗎？您的兒子，我的父親，全都死在了那場動亂中，您以為您還是那個飽受尊敬的老教授嗎？他們殺了我們的家人，把我們像燃盡的柴灰一樣倒在世界的角落之中。我倒想像您一樣沉浸在過去的舊夢之中，可我不得不睜著眼，好讓咱們這個小木屋還能勉強支撐著！您知道那些人看我們的眼神嗎？憐憫之中混雜著鄙夷，像是在說我們可憐，又覺得我們活該。天啊，我寧願就像四月的雪一樣徹底消失，不叫任何人看見我…\n[索菲亞站定，掩面哭泣。]\n<b>尼古拉</b> 索菲亞…好孩子，好好哭一場吧。\n<b>索菲亞</b> 您為什麼不哭呢？我從來沒看過您流淚…\n<b>尼古拉</b> 我的淚早就流盡了。拿著這些，讓過去再溫暖我們一回吧。\n[索菲亞接過尼古拉手中的信件，將它們丟進壁爐。壁爐的火光亮了一瞬，又漸漸微弱下去。]\n<b>索菲亞</b> 還有，我的譜子…我的譜子很厚，足足能燒一宿…\n<b>尼古拉</b> 留著你的譜子。\n<b>索菲亞</b> 我都記住了。\n<b>尼古拉</b> 留著吧。我們能扛過去。\n[角落裡的雪球站了起來，朝索菲亞靠近。]\n<b>尼古拉</b> 好孩子，唱首歌吧。你的歌聲總能讓我們忘記一切煩惱。\n<b>索菲亞</b> 我幾天沒練嗓子了。\n<b>尼古拉</b> 你的歌聲依舊美妙。\n[索菲亞抱起雪球，低聲哼唱起來。雪球睡著了。]",
+      "ja": "<lbcenterDesc><b>昨日の涙と明日の茨</b></lbcenterDesc><lbcenterDesc>四幕劇 シリアスドラマ</lbcenterDesc>\n<lbcenterDesc><b>登場人物</b></lbcenterDesc>ニコライ・アンドレイェヴィチ――退職教師。\nイゴール・ニコライェヴィチ――彼の息子、故人。\nエレナ・ヴィクトロヴィナ――彼の息子の嫁、故人。\nソフィア・イゴールレヴナ――彼の孫娘、音楽院の学生で、学校を中退した。\n\n<lbcenterDesc><b>第一幕</b></lbcenterDesc>居間。古びた木製の机と二脚の椅子が置かれ、ろうそくの灯りは薄暗く光り、暖炉にはかすかな炎が燃えている。机の上には茶碗、数枚の紙、羽根ペン、蓋の開いたインク瓶がある。隅には丸まって眠るスノボウがいる。\n眼鏡をかけたニコライは、机に向かって手紙の束をめくっている。ソフィアが部屋を行き来している。\n\n<b>ソフィア</b> おじいちゃん！もう古い手紙を見ないで！あの日……あの日から、だれかが手紙を送ってくれたことはあったんでしょうか？\n\n<b>ニコライ</b> 過ぎ去った思い出は、ときが経っても色褪せないものだ。\n\n<b>ソフィア</b> （冷ややかに笑う）目を開けてごらんなさい！もしお心遣いがあれば、暖炉の火が消えかけていることに気づくはずです。おわかりになるでしょう、私たちが凍え死ぬところだと！あなたの昔の思い出は、炎のなかで燃やして、暖をとるくらいしか役に立たないんですよ！\n\n<b>ニコライ</b> もうすこし待ってくれ。これらの手紙を記憶に留めたい…… \n\n<b>ソフィア</b> あなたの教え子たちは、とっくにあなたを忘れています。 \n\n<b>ニコライ</b> 私は彼らひとりひとりを覚えている。 \n\n<b>ソフィア</b> では、覚えてますか？あなたの教え子があの通達にサインをしたことを。あなたの息子や私の父さんは、あの動乱で殺されてしまった。それなのに、あなたはまだ自分のことを教え子から尊敬される老教授だと思っているのですか？彼らは私たちの家族を殺し、私たちを燃え尽きた薪の灰のように扱い、世界の片隅に捨てたのです。もしできれば、私だってあなたみたく過去の夢に浸っていたいわ。でもこの小さな小屋での暮らしをなんとか維持するために、私は目を見開いていなければならないのです！あの者たちが私たちをどんな目で見るのを知っていますか？憐れみに軽蔑が混じっているんです。哀れだ、とかの建前を言っていて、本心では自業自得だと思っているのです。ああ、4月の雪のように消え去れれば……だれにも見られないように……\n［ソフィアは立ち止まり、顔を覆って泣いた。］\n<b>ニコライ</b> ソフィア……いい子だ、思いっきり泣いていいんだ。\n<b>ソフィア</b> あなたはどうして泣かないのですか？あなたの涙、一度も見たことないわ……\n<b>ニコライ</b> 私の涙はとうに枯れ果ててしまった。さあ、これを持って、過去にもう一度だけ温もりを与えてもらおう。\n［ソフィアはニコライの手から手紙の束を受け取り、暖炉に投げ込む。炎は一瞬明るく燃え上がり、そしてまたゆっくり弱まっていく。］\n<b>ソフィア</b> それと、私の楽譜……あれは分厚いから、一晩中燃やせるわ……\n<b>ニコライ</b> 楽譜は残しておけ。\n<b>ソフィア</b> 大丈夫、もう全部覚えたから。\n<b>ニコライ</b> 取っておくんだ。私たちはこれを乗り越えられるさ。\n［隅にいたスノボウが起き上がり、ソフィアに近づいていく。］\n<b>ニコライ</b> いい子よ、歌を聞かせてくれ。君の歌声はいつも私たちの悩みを忘れさせてくれる。\n<b>ソフィア</b> 何日も歌の練習をしていないの。\n<b>ニコライ</b> それでも君の声は相変わらず美しいんだ。\n［ソフィアはスノボウを抱き上げ、低く口ずさみはじめた。スノボウは眠りについた。］",
+      "en": "[AI]<lbcenterDesc><b>Yesterday's Tears and Tomorrow's Thorns</b></lbcenterDesc><lbcenterDesc>A Drama in Four Acts</lbcenterDesc>\n<lbcenterDesc><b>Characters</b></lbcenterDesc>Nikolai Andreyevich — a retired teacher.\nIgor Nikolayevich — his son, deceased.\nElena Viktorovna — his daughter-in-law, deceased.\nSofia Igorevna — his granddaughter, a music academy student, dropped out.\n\n<lbcenterDesc><b>Act One</b></lbcenterDesc>A living room. An old wooden table and two chairs; dim candlelight; a weak fire in the fireplace. On the table: a cup of tea, several sheets of paper, a quill, an open bottle of ink. In the corner, a Snowball sleeps curled up.\nNikolai, wearing glasses, sits at the table leafing through a stack of letters. Sofia paces the room.\n\n<b>Sofia</b> Grandpa! Stop reading those old letters! Since... since then, has anyone even written to you?\n<b>Nikolai</b> Memories of the past do not lose their luster with time.\n<b>Sofia</b> (cold laugh) Open your eyes and look, will you? If you'd do us the kindness, you'd know our fire is nearly out—we'll all freeze to death here! Let your old memories keep burning in the flames!\n<b>Nikolai</b> Wait a little longer. I want to commit these letters to memory...\n<b>Sofia</b> Your students forgot you long ago.\n<b>Nikolai</b> I still remember every one of them.\n<b>Sofia</b> Then do you remember that your own student signed off on that notice? Your son—my father—all of them died in that turmoil. Do you think you're still that respected old professor? They killed our family and dumped us in the world's corner like spent ashes. I'd love to drown in the old dream like you, but I have to keep my eyes open so this little wooden house of ours can barely hold up! Do you know how those people look at us? Pity mixed with contempt—as if to say we're pitiful, and that we deserved it. God, I'd rather vanish entirely like April snow, unseen by anyone...\n[Sofia stops, covers her face, and weeps.]\n<b>Nikolai</b> Sofia... good child, have a good cry.\n<b>Sofia</b> Why don't you cry? I've never once seen you shed a tear...\n<b>Nikolai</b> My tears ran dry long ago. Take these—let the past warm us one more time.\n[Sofia takes the letters from Nikolai and tosses them into the fireplace. The flames brighten for an instant, then slowly weaken.]\n<b>Sofia</b> Also, my sheet music... it's very thick, enough to burn all night...\n<b>Nikolai</b> Keep your sheet music.\n<b>Sofia</b> I've memorized it all.\n<b>Nikolai</b> Keep it anyway. We can endure.\n[The Snowball in the corner stands and approaches Sofia.]\n<b>Nikolai</b> Good child, sing a song. Your singing always makes us forget every trouble.\n<b>Sofia</b> I haven't practiced in days.\n<b>Nikolai</b> Your voice is as lovely as ever.\n[Sofia picks up the Snowball and hums softly. The Snowball falls asleep.]"
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_fleece03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "library-series-20035",
+    "gameId": 20035,
+    "slug": "library-series-20035",
+    "module": "items",
+    "sourceTable": "library_series",
+    "category": "libraryReading",
+    "name": {
+      "zh": "圣域王者",
+      "zh-tw": "聖域王者",
+      "ja": "聖域の王者",
+      "en": "[AI]King of the Sanctuary - (감탄사)"
+    },
+    "summary": {
+      "zh": "民间故事之一，希露波可作为「圣光的化身」出现在故事中。\n<i>希露波可可爱的外表与故事中所描述的危险的形象有很大出入，让人搞不明白究竟是故事作者对它畏惧，还是它真的深不可测</i>",
+      "zh-tw": "民間故事之一，希露波可作為「聖光的化身」出現在故事中。\n<i>希露波可可愛的外表與故事中所描述的危險的形象有很大出入，讓人搞不明白究竟是故事作者對牠畏懼，還是牠真的深不可測</i>",
+      "ja": "民間伝承のひとつ。シローポコが『聖光の化身』として物語に登場する。\n<i>シローポコの愛らしい見た目は、物語で描かれる危険な姿とは大きくかけ離れている。作者がシローポコを恐れていたのか、それとも本当に底知れない存在なのか、判断がつかない。</i>",
+      "en": "[AI]One of the folk tales, in which Hilupoco appears as the \"Incarnation of Holy Light.\""
+    },
+    "specialDesc": {
+      "zh": "遥远的圣湖之境，有一片被永恒晨光与水雾眷顾的圣域，那是希露波可的领地，一个闪烁着圣洁光辉却又隐藏着威慑之力的所在。\n希露波可，这个头上长着两个角、四只大耳朵在晨风中轻晃的奇波，每当黎明初现、水面泛起第一缕金光时，就会从朦胧的雾气中悄然显现。\n「在这片圣域里，希露波可是唯一的王者。」附近村落的老者总是这样提醒不安分的年轻人。\n\n老者曾听闻这样一件事——\n\n某日清晨，一位独行的画师来到湖边，他想记录黎明湖面的奇景，便支起画架，专注地描绘水波与初光的交错。\n他没察觉到，在他不远处，一团柔软的身影已悄然落在石头上，好奇地打量着他。\n希露波可眨着眼睛，轻轻抬头，学着画师的神态：一边挺胸抬头，一边眯眼凝视远方，甚至还用前爪模仿他握笔的姿势。\n那副「威风凛凛」的模样让它觉得自己更加接近「高位之光」。\n就在此时，湖畔的芦苇里钻出一只顽皮的小兽，发出尖锐的叫声！\n画师一惊，转头看见那团传说中应高悬天穹的「圣光化身」正蹲在他不远处，正用一脸骄傲的表情模仿自己。\n慌乱之间，画笔从他手中滑落，溅起几滴湖水，打湿了希露波可的绒毛。\n「波可——」一声低沉的颤音在水面荡开，希露波可眼中的光芒骤然变得凌厉。\n它全身的星点同时迸射出耀眼的金白色光辉，毛发根根竖起，如同细小而锋利的光矛。湖面被那股能量搅动，形成圈圈荡漾的水纹，晨雾被撕裂，露出一片刺目的金色。\n画师被突如其来的圣辉震得站立不稳，只能用双手遮住眼睛。而那只小兽早已慌不择路地逃进草丛。\n「波可！」希露波可的声音在风与水之间回响，既像低语，又如钟鸣，带着一种无法抗拒的威严，仿佛在警告世人，不可靠近它的圣域。\n它跃起，化作一抹蓝白的残影，直冲向天际，星点般的余辉洒落湖面。\n雾气慢慢重新笼罩湖面，光芒也逐渐消退，仿佛刚才的一切只是黎明时分的幻觉。\n画师怔怔望着湖水，只看见自己被惊扰的画布，和水面上仍在轻轻荡漾的波纹。\n他丧失了记忆。一切关于希露波可形象相关的记忆，他都无法再想起。\n\n「孩子们，你们要记住——」\n老者在篝火旁说，「若你在晨雾与湖光之间，听见一声轻柔却又震撼心神的「波可」，那不是微风，也不是水鸟，而是圣域的王者在宣告它的疆土。」",
+      "zh-tw": "遙遠的聖湖之境，有一片被永恆晨光與水霧眷顧的聖域，那是希露波可的領地，一個閃爍著聖潔光輝卻又隱藏著威懾之力的所在。\n希露波可，這個頭上長著兩個角、四隻大耳朵在晨風中輕晃的奇波，每當黎明初現、水面泛起第一縷金光時，就會從朦朧的霧氣中悄然顯現。\n「在這片聖域裡，希露波可是唯一的王者。」附近村落的老者總是這樣提醒不安分的年輕人。\n\n老者曾聽聞這樣一件事——\n\n某日清晨，一位獨行的畫師來到湖邊，他想記錄黎明湖面的奇景，便支起畫架，專注地描繪水波與初光的交錯。\n他沒察覺到，在他不遠處，一團柔軟的身影已悄然落在石頭上，好奇地打量著他。\n希露波可眨著眼睛，輕輕抬頭，學著畫師的神態：一邊挺胸抬頭，一邊瞇眼凝視遠方，甚至還用前爪模仿他握筆的姿勢。\n那副「威風凜凜」的模樣讓牠覺得自己更加接近「高位之光」。\n就在此時，湖畔的蘆葦裡鑽出一隻頑皮的小獸，發出尖銳的叫聲！\n畫師一驚，轉頭看見那團傳說中應高懸天穹的「聖光化身」正蹲在他不遠處，正用一臉驕傲的表情模仿自己。\n慌亂之間，畫筆從他手中滑落，濺起幾滴湖水，打濕了希露波可的絨毛。\n「波可——」一聲低沉的顫音在水面蕩開，希露波可眼中的光芒驟然變得凌厲。\n牠全身的星點同時迸射出耀眼的金白色光輝，毛髮根根豎起，如同細小而鋒利的光矛。湖面被那股能量攪動，形成圈圈蕩漾的水紋，晨霧被撕裂，露出一片刺目的金色。\n畫師被突如其來的聖輝震得站立不穩，只能用雙手遮住眼睛。而那隻小獸早已慌不擇路地逃進草叢。\n「波可！」希露波可的聲音在風與水之間迴響，既像低語，又如鐘鳴，帶著一種無法抗拒的威嚴，彷彿在警告世人，不可靠近牠的聖域。\n牠躍起，化作一抹藍白的殘影，直衝向天際，星點般的餘輝灑落湖面。\n霧氣慢慢重新籠罩湖面，光芒也逐漸消退，彷彿剛才的一切只是黎明時分的幻覺。\n畫師怔怔望著湖水，只看見自己被驚擾的畫布，和水面上仍在輕輕蕩漾的波紋。\n他喪失了記憶。一切關於希露波可形象相關的記憶，他都無法再想起。\n\n「孩子們，你們要記住——」\n老者在篝火旁說，「若你在晨霧與湖光之間，聽見一聲輕柔卻又震撼心神的「波可」，那不是微風，也不是水鳥，而是聖域的王者在宣告牠的疆土。」",
+      "ja": "遥か遠くの聖なる湖の境には、永遠の朝の光と水の霧に恵まれた聖域がある。そこはシローポコの領地であり、聖なる輝きを放ちながらも威圧的な力を秘めた場所だ。\nシローポコ。頭に2本の角を生やし、4つの大きな耳を朝風にそよがせるキボである。夜明けが訪れ、水面に最初の金色の光が揺らめくころ、いつもかすんだ霧のなかから静かに姿を現す。\n「この聖域において、シローポコは唯一の王者だ」と、近くの村の老人は、落ち着きのない若者たちにいつも言い聞かせていた。\n\n老人はかつてこんな話を耳にしたことがある――\n\nある朝、ひとりの画家が湖畔を訪れた。夜明けの湖面がみせる奇観を描こうと、イーゼルを立て、水の波と朝焼けの交差する光景を熱心に描きはじめた。\n彼は気づかなかった。すこし離れた石の上に、柔らかな影がそっと腰を下ろし、興味深そうに彼を見つめていることに。\nシローポコは瞬きをしながらそっと顔を上げ、画家の仕草を真似てみた。胸を張って首を伸ばし、目を細めて遠くを見つめ、前足で筆を持つ姿勢まで模倣した。\nその『威風堂々』とした姿は、みずからを『高位の光』に一層近づけた。シローポコはそう感じていた。\nそのとき、湖畔の葦原から一匹の悪戯な小さな獣が飛び出し、甲高い鳴き声を上げた！\n画家は驚いて振り返り、見てしまった。天の高みにこそあるはずの『聖光の化身』が、すぐそばでしゃがみ込み、誇らしげな表情で自分を真似しているのを。\n彼が慌てふためくうちに筆が手から滑り落ち、湖水がぱしゃっと跳ねて、シローポコの毛並みを濡らした。\n「ポコ」と低く震える声が水面を伝う。シローポコの瞳が鋭く光った。\n全身の星模様が金白のまばゆい光を放つと、毛の一本一本が逆立ち、細く鋭い光の槍のようになった。湖面はそのエネルギーで波紋を描き、朝霧は裂けて、まばゆい黄金色の光景が露わになった。\n画家は突然の聖なる輝きに震えた。立ち上がることができず、両手で目を覆うしかなかった。一方、あの小獣は慌てふためいて草むらへ逃げ込んでいた。\n「ポコ！」とシローポコの声が風と水の間で響き渡る。それは囁きにも鐘の音にも似て、抗いがたい威厳を帯び、まるでその聖域に近づくなと、人々に警告しているようだった。\nシローポコは跳び上がると、青白い残光となり、天へと一直線に駆け上がった。星屑のような残光が湖面に降り注いだ。\n霧がゆっくりと再び湖面を覆い、光も次第に薄れ、さきほどの出来事は夜明けの幻だったかのようだった。\n画家は呆然と湖水を見つめた。乱れたキャンバスと、水面にまだかすかに揺れる波紋しか見えなかった。\n彼は記憶を失っていた。シローポコの姿に関する記憶は、一切思い出せない。\n\n「子どもたちよ、よく覚えておけ」\n老人は焚き火のそばで言った。「もし君たちが朝霧と湖の光のなかで、柔らかく、心を震わせる『ポコ』という声を聞いたら、それはそよ風でも水鳥でもない。聖域の王者が、そこが領土であることを宣言しているのだ」と。",
+      "en": "[AI]In the distant realm of the Sacred Lake lies a sanctuary blessed by eternal dawn light and watery mist—the domain of Hilupoco, a place that glimmers with holy radiance while hiding a deterrent might.\nHilupoco, a Kibo with two horns on its head and four large ears swaying gently in the morning wind, quietly appears from the hazy mist whenever dawn first breaks and the water catches its first golden gleam.\n\"In this sanctuary, Hilupoco is the one and only king.\" The elders of nearby villages always warn restless youngsters this way.\n\nAn elder once heard of such a tale—\n\nOne morning, a lone painter came to the lakeshore. Wishing to record the wondrous sight of the lake at dawn, he set up his easel and focused on depicting the interplay of ripples and first light.\nHe did not notice that not far away, a soft little figure had alighted quietly on a rock, studying him with curiosity.\nHilupoco blinked, lifted its head gently, and imitated the painter's bearing: chest out, head high, eyes narrowed at the distance—even mimicking his brush-holding posture with a forepaw.\nThat \"majestic\" display made it feel a step closer to the \"exalted light.\"\nJust then, a naughty little beast burst from the lakeside reeds with a shrill cry!\nThe painter started and turned to see the \"incarnation of holy light\"—legend said it hung high in the firmament—crouching nearby, imitating him with a thoroughly smug expression.\nIn his fluster, the brush slipped from his hand, splashing up drops of lake water that dampened Hilupoco's fluff.\n\"Poco—\" A deep tremolo rolled across the water, and the light in Hilupoco's eyes abruptly turned sharp.\nEvery star-fleck on its body burst forth with dazzling gold-white radiance; its fur bristled root by root like tiny, keen spears of light. The lake's surface churned under that energy, forming ring upon ring of ripples, and the morning mist was torn apart, revealing a blinding stretch of gold.\nThe sudden holy radiance knocked the painter off balance; he could only shield his eyes with both hands. The little beast had long since fled into the grass in a panic.\n\"Poco!\" Hilupoco's voice echoed between wind and water—both whisper and bell chime, bearing an irresistible majesty, as if warning the world not to approach its sanctuary.\nIt leapt up, became a streak of blue-white afterimage, and shot straight toward the sky, stardust-like afterglow sprinkling down upon the lake.\nThe mist slowly closed over the lake again, and the light gradually faded, as if all that had happened was merely a dawn-time illusion.\nThe painter stared blankly at the lake water, seeing only his disturbed canvas and the ripples still gently spreading across the surface.\nHe had lost his memory. Everything about Hilupoco's appearance—he could recall none of it ever again.\n\n\"Children, you must remember—\"\nthe elder said by the bonfire, \"if, between the morning mist and the lake's glow, you hear a soft yet soul-shaking 'Poco,' that is no breeze and no waterbird, but the king of the sanctuary proclaiming its domain.\""
+    },
+    "iconUrl": "/images/UI/Icon/Readings/tex_icon_readings_fleece03.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200001",
+    "gameId": 200001,
+    "slug": "pet-skin-200001",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "穹顶翱翔",
+      "zh-tw": "穹頂翱翔",
+      "ja": "大空の飛翔",
+      "en": "[AI]Dome Soarer"
+    },
+    "summary": {
+      "zh": "每一处细节，都为高空而备。",
+      "zh-tw": "每一處細節，都為高空而備。",
+      "ja": "高く飛ぶために、細部までこだわって仕立てられている。",
+      "en": "[AI]Every detail, made for the high skies."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500024_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200002",
+    "gameId": 200002,
+    "slug": "pet-skin-200002",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "嬉意登场",
+      "zh-tw": "嬉意登場",
+      "ja": "愉快な登場",
+      "en": "[AI]Playful Debut"
+    },
+    "summary": {
+      "zh": "肆意取色涂抹而成的装扮，无一处不细究。",
+      "zh-tw": "肆意取色塗抹而成的造型，無一處不講究。",
+      "ja": "思いのまま色を選んで塗り上げた装い。細部にもこだわりが行き届いている。",
+      "en": "[AI]An outfit painted with freely chosen colors, every detail refined."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500185_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200003",
+    "gameId": 200003,
+    "slug": "pet-skin-200003",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "热力对抗",
+      "zh-tw": "熱力對抗",
+      "ja": "熱き対峙",
+      "en": "[AI]Heated Rivalry"
+    },
+    "summary": {
+      "zh": "拳与火，都在烧。",
+      "zh-tw": "拳與火，都在燃燒。",
+      "ja": "拳も炎も、燃え盛る。",
+      "en": "[AI]Fists and flames, both burning."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500246_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200004",
+    "gameId": 200004,
+    "slug": "pet-skin-200004",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "幽夜礼仪",
+      "zh-tw": "幽夜禮儀",
+      "ja": "幽夜の礼節",
+      "en": "[AI]Nightfall Etiquette"
+    },
+    "summary": {
+      "zh": "暗调绮思，织藏其间。",
+      "zh-tw": "暗調綺思，織藏其間。",
+      "ja": "暗い色調の幻想が、その内に織り込まれている。",
+      "en": "[AI]Dark-toned reveries, woven within."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500260_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200005",
+    "gameId": 200005,
+    "slug": "pet-skin-200005",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "跃动活力",
+      "zh-tw": "躍動活力",
+      "ja": "躍動する活力",
+      "en": "[AI]Bounding Vitality"
+    },
+    "summary": {
+      "zh": "劲头十足，活力满满，运动的不二选择。",
+      "zh-tw": "幹勁十足，活力滿滿，運動的不二選擇。",
+      "ja": "やる気満々、元気いっぱい。運動するのに最適だ。",
+      "en": "[AI]Full of drive and energy—the perfect choice for sports."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500263_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200006",
+    "gameId": 200006,
+    "slug": "pet-skin-200006",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "像素狂想",
+      "zh-tw": "像素狂想",
+      "ja": "ピクセルの奇想",
+      "en": "[AI]Pixel Rhapsody"
+    },
+    "summary": {
+      "zh": "使用了经典像素风格的装扮，独特，神秘。",
+      "zh-tw": "採用經典像素風格的造型，獨特又神秘。",
+      "ja": "クラシックなピクセル風の装い。独特で神秘的。",
+      "en": "[AI]An outfit in classic pixel style—unique and mysterious."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500070_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200007",
+    "gameId": 200007,
+    "slug": "pet-skin-200007",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "宵火巡游",
+      "zh-tw": "宵火巡遊",
+      "ja": "宵火のパレード"
+    },
+    "summary": {
+      "zh": "沿着灯火与欢呼前行，在花火绽放的夜晚，星云伊欧也拥有属于自己的巡游时刻。",
+      "zh-tw": "沿著燈火與歡呼前行，在煙火綻放的夜晚，星雲伊歐也擁有屬於自己的巡遊時刻。",
+      "ja": "灯りと歓声に沿って進む。花火が咲き誇る夜、ネビュリオンも自分だけのパレードを楽しむのだった。",
+      "en": "[AI]Marching on amid lanterns and cheers—on a night when fireworks bloom, Nebula Io has a parade moment of its own."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500220_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200015",
+    "gameId": 200015,
+    "slug": "pet-skin-200015",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "欢乐赠礼",
+      "zh-tw": "歡樂贈禮",
+      "ja": "歓待の贈りもの",
+      "en": ""
+    },
+    "summary": {
+      "zh": "许下愿望了吗?好好许下愿望,就会收到礼物,收到最合你心意的礼物!",
+      "zh-tw": "你許願了嗎？只要好好許願，就會收到禮物，收到最合你心意的禮物！",
+      "ja": "願いごとはしたかな？ちゃんと願えば、贈りものがもらえるはずだよ。きっと心に一番響く贈りものがね！",
+      "en": ""
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500313_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "pet-skin-200017",
+    "gameId": 200017,
+    "slug": "pet-skin-200017",
+    "module": "items",
+    "sourceTable": "pet_skin",
+    "category": "kiboSkin",
+    "name": {
+      "zh": "寒夜冰晶",
+      "zh-tw": "寒夜冰晶",
+      "ja": "寒夜の氷晶"
+    },
+    "summary": {
+      "zh": "美丽的身影,晶莹的雪花于宁静的夜空缓缓降落",
+      "zh-tw": "美麗的身影，晶瑩的雪花，於寧靜的夜空緩緩降落",
+      "ja": "美しいシルエット。きらめく雪の結晶が静かな夜空からゆっくりと舞い降りる。"
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_kiboskin_500360_01.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10127",
+    "gameId": 10127,
+    "slug": "playercard-dress-10127",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「嬉意登场」",
+      "zh-tw": "頭像「嬉意登場」",
+      "ja": "アイコン「愉快な登場」",
+      "en": "[AI]Avatar \"Playful Debut\""
+    },
+    "summary": {
+      "zh": "获取「森彩灵蝶·嬉意登场」装扮后解锁",
+      "zh-tw": "獲得「森彩靈蝶·嬉意登場」造型後解鎖",
+      "ja": "装飾「モルフォーレ・愉快な登場」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Forest Prism Butterfly: Playful Debut\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "肆意取色涂抹而成的装扮，无一处不细究。",
+      "zh-tw": "肆意取色塗抹而成的造型，無一處不講究。",
+      "ja": "思いのままに色を選んで塗り上げた装い。細部にもこだわりが行き届いている。",
+      "en": "[AI]An outfit painted with freely chosen colors, every detail refined."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500185_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10128",
+    "gameId": 10128,
+    "slug": "playercard-dress-10128",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「热力对抗」",
+      "zh-tw": "頭像「熱力對抗」",
+      "ja": "アイコン「熱き対峙」",
+      "en": "[AI]Avatar \"Heated Rivalry\""
+    },
+    "summary": {
+      "zh": "获取「烈焰角牛·热力对抗」装扮后解锁",
+      "zh-tw": "獲得「烈焰角牛·熱力對抗」造型後解鎖",
+      "ja": "装飾「タウリック・熱き対峙」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Infernohorn Bull: Heated Rivalry\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "拳与火，都在烧。",
+      "zh-tw": "拳與火，都在燃燒。",
+      "ja": "拳も炎も、燃え盛る。",
+      "en": "[AI]Fists and flames, both burning."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500246_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10129",
+    "gameId": 10129,
+    "slug": "playercard-dress-10129",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「幽夜礼仪」",
+      "zh-tw": "頭像「幽夜禮儀」",
+      "ja": "アイコン「幽夜の礼節」",
+      "en": "[AI]Avatar \"Nightfall Etiquette\""
+    },
+    "summary": {
+      "zh": "获取「萝冠灵狐·幽夜礼仪」装扮后解锁",
+      "zh-tw": "獲得「蘿冠靈狐·幽夜禮儀」造型後解鎖",
+      "ja": "装飾「クローネック・幽夜の礼節」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining the \"Rosecrown Fox: Nightfall Etiquette\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "暗调绮思，织藏其间。",
+      "zh-tw": "暗調綺思，織藏其間。",
+      "ja": "暗い色調の幻想が、その内に織り込まれている。",
+      "en": "[AI]Dark-toned reveries, woven within."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500260_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10130",
+    "gameId": 10130,
+    "slug": "playercard-dress-10130",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「跃动活力」",
+      "zh-tw": "頭像「躍動活力」",
+      "ja": "アイコン「躍動する活力」",
+      "en": "[AI]Avatar \"Bounding Vitality\""
+    },
+    "summary": {
+      "zh": "获取「河狸大师·跃动活力」装扮后解锁",
+      "zh-tw": "獲得「河狸大師·躍動活力」造型後解鎖",
+      "ja": "装飾「マスティーバ・躍動する活力」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Beaver Master: Bounding Vitality\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "劲头十足，活力满满，运动的不二选择。",
+      "zh-tw": "幹勁十足，活力滿滿，運動的不二選擇。",
+      "ja": "やる気満々、元気いっぱい。運動するのに最適だ。",
+      "en": "[AI]Full of drive and energy—the perfect choice for sports."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500263_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10131",
+    "gameId": 10131,
+    "slug": "playercard-dress-10131",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「像素狂想」",
+      "zh-tw": "頭像「像素狂想」",
+      "ja": "アイコン「ピクセルの奇想」",
+      "en": "[AI]Avatar \"Pixel Rhapsody\""
+    },
+    "summary": {
+      "zh": "获取「电锯螳·像素狂想」装扮后解锁",
+      "zh-tw": "獲得「電鋸螳·像素狂想」造型後解鎖",
+      "ja": "装飾「エレキカッター・ピクセルの奇想」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Chainsaw Mantis: Pixel Rhapsody\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "使用了经典像素风格的装扮，独特，神秘。",
+      "zh-tw": "採用經典像素風格的造型，獨特又神秘。",
+      "ja": "クラシックなピクセルスタイルの装飾。ユニークでミステリアス。",
+      "en": "[AI]An outfit in classic pixel style—unique and mysterious."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500070_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10132",
+    "gameId": 10132,
+    "slug": "playercard-dress-10132",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「桃兔绮乐」",
+      "zh-tw": "頭像「桃兔綺樂」",
+      "ja": "アイコン「桃色うさぎの宴」",
+      "en": "[AI]Avatar \"Peachbunny Frolic\""
+    },
+    "summary": {
+      "zh": "获取「涂山小玉·桃兔绮乐」装扮后解锁",
+      "zh-tw": "獲得「塗山小玉·桃兔綺樂」造型後解鎖",
+      "ja": "装飾「塗山小玉・桃色うさぎの宴」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Tushan Xiaoyu: Peachbunny Frolic\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "一只、两只、三只…唔，好多耳朵。",
+      "zh-tw": "一隻、兩隻、三隻……唔，好多耳朵。",
+      "ja": "ひとつ、ふたつ、みっつ……うーん、耳がいっぱい。",
+      "en": "[AI]One, two, three... Wow, so many ears."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_hero_clothing_101029.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10133",
+    "gameId": 10133,
+    "slug": "playercard-dress-10133",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「胧夜弥纱」",
+      "zh-tw": "頭像「朧夜彌紗」",
+      "ja": "アイコン「朧月夜のベール」",
+      "en": "[AI]Avatar \"Veil of Misty Night\""
+    },
+    "summary": {
+      "zh": "获取「米砂·青荫秘苑」后解锁",
+      "zh-tw": "獲得「米砂·青蔭秘苑」後解鎖",
+      "ja": "「メーツァ・翠緑の秘苑」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining \"Misha: Shaded Secret Garden\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "绕枝之风如树木的低语，婆娑之影似森林的告白，何不闭上双眼，沉入这永夜的静谧之怀。",
+      "zh-tw": "繞枝之風如樹木的低語，婆娑之影似森林的告白，何不閉上雙眼，沉入這永夜的靜謐之懷。",
+      "ja": "枝に絡みつく風は木々の囁きのよう。揺らめく影は森の告白のよう。目を閉じて、この終わらない夜の静寂の懐に飛び込んでみるのもよいだろう。",
+      "en": "[AI]The wind around the branches whispers like the trees; the swaying shadows confess like the forest. Why not close your eyes and sink into the tranquil embrace of this eternal night?"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_nightwear_107004.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10134",
+    "gameId": 10134,
+    "slug": "playercard-dress-10134",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「栖月流霓」",
+      "zh-tw": "頭像「棲月流霓」",
+      "ja": "アイコン「月に宿る流虹」",
+      "en": "[AI]Avatar \"Moonrest Shimmer\""
+    },
+    "summary": {
+      "zh": "获取「涂山小玉·春归觅处」后解锁",
+      "zh-tw": "獲得「塗山小玉·春歸覓處」後解鎖",
+      "ja": "「塗山小玉・春還る花亭」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining \"Tushan Xiaoyu: Where Spring Returns\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "夜露如星，小玉将珍藏的缘收入这一袭温柔，只邀心上人共度月下长梦。",
+      "zh-tw": "夜露如星，小玉將珍藏的緣收入這一襲溫柔，只邀心上人共度月下長夢。",
+      "ja": "夜露はまるで星のよう。小玉は大切にしてきた縁をこの優しい装いに込め、心に想う者だけを月下の長き夢へと誘う。",
+      "en": "[AI]Night dew like starlight—Xiaoyu folds her treasured bonds into this gown of tenderness, inviting only the one in her heart to share a long dream beneath the moon."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_nightwear_101019.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10159",
+    "gameId": 10159,
+    "slug": "playercard-dress-10159",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「桃夭」",
+      "zh-tw": "頭像「桃夭」",
+      "ja": "アイコン「桃花あでやかに」",
+      "en": "[AI]Avatar \"Peach Blossom\""
+    },
+    "summary": {
+      "zh": "「普罗米利亚游记」奖励",
+      "zh-tw": "「普羅米利亞遊記」獎勵",
+      "ja": "「プロミリア漫遊記」報酬",
+      "en": "[AI]\"Promilia Travelogue\" reward"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "桃枝染霞，朱符寄愿。\n一纸春心落花间，千缕红缘系梦边。",
+      "zh-tw": "桃枝染霞，朱符寄願。\n一紙春心落花間，千縷紅緣系夢邊。",
+      "ja": "桃の枝は夕霞に染まり、朱の符に願いを託す。\n一紙に綴る春の恋心は花の間に舞い降り、幾千もの赤い縁は夢のほとりで結ばれる。",
+      "en": "[AI]\"Promilia Travelogue\" reward"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_BP_Head_001.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10160",
+    "gameId": 10160,
+    "slug": "playercard-dress-10160",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「长夜私语」",
+      "zh-tw": "頭像「長夜私語」",
+      "ja": "アイコン「長夜の囁き」",
+      "en": "[AI]Avatar \"Whispers of the Long Night\""
+    },
+    "summary": {
+      "zh": "获取「源千代·月见堂」后解锁",
+      "zh-tw": "獲得「源千代·月見堂」後解鎖",
+      "ja": "「源千代・観月宮」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining \"Minamoto Chiyo: Moonview Hall\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "正值少女卸下锋芒后的片刻闲暇，风也愿意为此刻停驻。",
+      "zh-tw": "正值少女卸下鋒芒後的片刻閒暇，風也願意為此刻停駐。",
+      "ja": "少女が気を緩めたら、この束の間のひとときのために、風も留まってくれることだろう。",
+      "en": "[AI]A rare moment of leisure as the maiden lays down her edge; even the wind lingers to savor it."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_nightwear_104002.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10161",
+    "gameId": 10161,
+    "slug": "playercard-dress-10161",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「宵火巡游」",
+      "zh-tw": "頭像「宵火巡遊」",
+      "ja": "アイコン「宵火のパレード」",
+      "en": "[AI]Avatar \"Nightfire Parade\""
+    },
+    "summary": {
+      "zh": "获取「星云伊欧·宵火巡游」装扮后解锁",
+      "zh-tw": "獲得「星雲伊歐·宵火巡遊」造型後解鎖",
+      "ja": "「ネビュリオン・宵火のパレード」を獲得で解放",
+      "en": "[AI]Unlocked after obtaining \"Nebula Io: Nightfire Parade\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "沿着灯火与欢呼前行，在花火绽放的夜晚，星云伊欧也拥有属于自己的巡游时刻。",
+      "zh-tw": "沿著燈火與歡呼前行，在煙火綻放的夜晚，星雲伊歐也擁有屬於自己的巡遊時刻。",
+      "ja": "灯りと歓声に沿って進む。花火が咲き誇る夜、ネビュリオンも自分だけのパレードを楽しむのだった。",
+      "en": "[AI]Marching on amid lanterns and cheers—on a night when fireworks bloom, Nebula Io has a parade moment of its own."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500220_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10163",
+    "gameId": 10163,
+    "slug": "playercard-dress-10163",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「绯夜潜行」",
+      "zh-tw": "頭像「緋夜潛行」",
+      "ja": "アイコン「緋夜の潜行」",
+      "en": "[AI]Avatar \"Crimson Night Prowl\""
+    },
+    "summary": {
+      "zh": "获取「源千代·绯夜潜行」装扮后解锁",
+      "zh-tw": "獲得「源千代·緋夜潛行」造型後解鎖",
+      "ja": "装飾「源千代・緋夜の潜行」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining the \"Minamoto Chiyo: Crimson Night Prowl\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "刀锋隐于灯火之间，危险与魅力一同沉入夜色。",
+      "zh-tw": "刀鋒隱於燈火之間，危險與魅力一同沉入夜色。",
+      "ja": "刃は暗闇に潜み、危険と魅力が夜の帳へと溶け込んでいく。",
+      "en": "[AI]Her blade hidden in the dark, danger and allure sink together into the night."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_hero_clothing_104001_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10164",
+    "gameId": 10164,
+    "slug": "playercard-dress-10164",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「羽梦颂歌」",
+      "zh-tw": "頭像「羽夢頌歌」",
+      "ja": "アイコン「羽夢の頌歌」",
+      "en": "[AI]Avatar \"Featherdream Verses\""
+    },
+    "summary": {
+      "zh": "获取「阿比·羽梦颂歌」装扮后解锁",
+      "zh-tw": "獲得「阿比·羽夢頌歌」造型後解鎖",
+      "ja": "「アビィ・羽夢の頌歌」の装飾を獲得後に解放",
+      "en": "[AI]Unlocked after obtaining the \"Abi: Featherdream Ode\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "若将愿望折成羽毛、缀上晨露，大概便会变成这样的模样。",
+      "zh-tw": "若將願望折成羽毛、綴上晨露，大概便會變成這樣的模樣。",
+      "ja": "もしも願いを羽根の形に折り、朝露を飾ったなら、きっとこんな姿になるのだろう。",
+      "en": "[AI]If you folded a wish into feathers and adorned it with morning dew, it would surely look just like this."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_hero_clothing_107003_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10165",
+    "gameId": 10165,
+    "slug": "playercard-dress-10165",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「星夜巡礼」",
+      "zh-tw": "頭像「星夜巡禮」",
+      "ja": "アイコン「星夜の巡礼」"
+    },
+    "summary": {
+      "zh": "获取「夏儿·星夜巡礼」装扮后解锁",
+      "zh-tw": "獲得「夏兒·星夜巡禮」造型後解鎖",
+      "ja": "「シャル・星夜の巡礼」を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "每一份跨越长空而来的祝福，都终将在某人的掌心安然停驻。",
+      "zh-tw": "每一份跨越長空而來的祝福，都終將在某人的掌心安然停駐。",
+      "ja": "空を越えて届く祝福は、いつかだれかの手のひらにそっと舞い降りる。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_hero_clothing_109002_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10166",
+    "gameId": 10166,
+    "slug": "playercard-dress-10166",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「欢乐赠礼」",
+      "zh-tw": "頭像「歡樂贈禮」",
+      "ja": "アイコン「歓待の贈りもの」"
+    },
+    "summary": {
+      "zh": "获取「绒心布里尼·欢乐赠礼」装扮后解锁",
+      "zh-tw": "獲得「絨心布里尼·歡樂贈禮」造型後解鎖",
+      "ja": "「モフリーネ・歓待の贈りもの」の装飾を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "许下愿望了吗？好好许下愿望，就会收到礼物，收到最合你心意的礼物！",
+      "zh-tw": "你許願了嗎？只要好好許願，就會收到禮物，收到最合你心意的禮物！",
+      "ja": "お願いごとはした？しっかり願えば、プレゼントが届くよ。あなたにぴったりの、とっておきのプレゼントが！"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500313_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10167",
+    "gameId": 10167,
+    "slug": "playercard-dress-10167",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像「寒夜冰晶」",
+      "zh-tw": "頭像「寒夜冰晶」",
+      "ja": "アイコン「寒夜の氷晶」"
+    },
+    "summary": {
+      "zh": "获取「怯影之翼·寒夜冰晶」装扮后解锁",
+      "zh-tw": "獲得「怯影之翼·寒夜冰晶」造型後解鎖",
+      "ja": "「ナイトフォール・寒夜の氷晶」の装飾を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "美丽的身影，晶莹的雪花，于宁静的夜空缓缓降落。",
+      "zh-tw": "美麗的身影，晶瑩的雪花，於寧靜的夜空緩緩降落。",
+      "ja": "美しい姿と、きらめく雪の結晶が、静かな夜空からゆっくりと舞い降りる。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playercard_head_kiboskin_500360_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10204",
+    "gameId": 10204,
+    "slug": "playercard-dress-10204",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「跃动活力」",
+      "zh-tw": "頭像框「躍動活力」",
+      "ja": "アイコンフレーム「躍動する活力」",
+      "en": "[AI]Avatar Frame \"Bounding Vitality\""
+    },
+    "summary": {
+      "zh": "获取「河狸大师·跃动活力」装扮后解锁",
+      "zh-tw": "獲得「河狸大師·躍動活力」造型後解鎖",
+      "ja": "装飾「マスティーバ・躍動する活力」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Beaver Master: Bounding Vitality\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "劲头十足，活力满满，运动的不二选择。",
+      "zh-tw": "幹勁十足，活力滿滿，運動的不二選擇。",
+      "ja": "やる気満々、元気いっぱい。運動するのに最適だ。",
+      "en": "[AI]Full of drive and energy—the perfect choice for sports."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10204.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10205",
+    "gameId": 10205,
+    "slug": "playercard-dress-10205",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「幽夜礼仪」",
+      "zh-tw": "頭像框「幽夜禮儀」",
+      "ja": "アイコンフレーム「幽夜の礼節」",
+      "en": "[AI]Avatar Frame \"Nightfall Etiquette\""
+    },
+    "summary": {
+      "zh": "获取「萝冠灵狐·幽夜礼仪」装扮后解锁",
+      "zh-tw": "獲得「蘿冠靈狐·幽夜禮儀」造型後解鎖",
+      "ja": "装飾「クローネック・幽夜の礼節」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining the \"Rosecrown Fox: Nightfall Etiquette\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "暗调绮思，织藏其间。",
+      "zh-tw": "暗調綺思，織藏其間。",
+      "ja": "暗い色調の幻想が、その内に織り込まれている。",
+      "en": "[AI]Dark-toned reveries, woven within."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10205.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10207",
+    "gameId": 10207,
+    "slug": "playercard-dress-10207",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「嬉意登场」",
+      "zh-tw": "頭像框「嬉意登場」",
+      "ja": "アイコンフレーム「愉快な登場」",
+      "en": "[AI]Avatar Frame \"Playful Debut\""
+    },
+    "summary": {
+      "zh": "获取「森彩灵蝶·嬉意登场」装扮后解锁",
+      "zh-tw": "獲得「森彩靈蝶·嬉意登場」造型後解鎖",
+      "ja": "装飾「モルフォーレ・愉快な登場」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Forest Prism Butterfly: Playful Debut\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "肆意取色涂抹而成的装扮，无一处不细究。",
+      "zh-tw": "肆意取色塗抹而成的造型，無一處不講究。",
+      "ja": "思いのままに色を選んで塗り上げた装い。細部にもこだわりが行き届いている。",
+      "en": "[AI]An outfit painted with freely chosen colors, every detail refined."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10207.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10208",
+    "gameId": 10208,
+    "slug": "playercard-dress-10208",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「热力对抗」",
+      "zh-tw": "頭像框「熱力對抗」",
+      "ja": "アイコンフレーム「熱き対峙」",
+      "en": "[AI]Avatar Frame \"Heated Rivalry\""
+    },
+    "summary": {
+      "zh": "获取「烈焰角牛·热力对抗」装扮后解锁",
+      "zh-tw": "獲得「烈焰角牛·熱力對抗」造型後解鎖",
+      "ja": "装飾「タウリック・熱き対峙」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Infernohorn Bull: Heated Rivalry\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "拳与火，都在烧。",
+      "zh-tw": "拳與火，都在燃燒。",
+      "ja": "拳も炎も、燃え盛る。",
+      "en": "[AI]Fists and flames, both burning."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10208.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10214",
+    "gameId": 10214,
+    "slug": "playercard-dress-10214",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「像素狂想」",
+      "zh-tw": "頭像框「像素狂想」",
+      "ja": "アイコンフレーム「ピクセルの奇想」",
+      "en": "[AI]Avatar Frame \"Chainsaw Mantis - Pixel Rhapsody\""
+    },
+    "summary": {
+      "zh": "获取「电锯螳·像素狂想」装扮后解锁",
+      "zh-tw": "獲得「電鋸螳·像素狂想」造型後解鎖",
+      "ja": "装飾「エレキカッター・ピクセルの奇想」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Chainsaw Mantis: Pixel Rhapsody\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "使用了经典像素风格的装扮，独特，神秘。",
+      "zh-tw": "採用經典像素風格的造型，獨特又神秘。",
+      "ja": "クラシックなピクセルスタイルの装飾。ユニークでミステリアス。",
+      "en": "[AI]An outfit in classic pixel style—unique and mysterious."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10214.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10215",
+    "gameId": 10215,
+    "slug": "playercard-dress-10215",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「桃兔绮乐」",
+      "zh-tw": "頭像框「桃兔綺樂」",
+      "ja": "アイコンフレーム「桃色うさぎの宴」",
+      "en": "[AI]Avatar Frame \"Peachbunny Frolic\""
+    },
+    "summary": {
+      "zh": "获取「涂山小玉·桃兔绮乐」装扮后解锁",
+      "zh-tw": "獲得「塗山小玉·桃兔綺樂」造型後解鎖",
+      "ja": "装飾「塗山小玉・桃色うさぎの宴」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Tushan Xiaoyu: Peachbunny Frolic\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "一只、两只、三只…唔，好多耳朵。",
+      "zh-tw": "一隻、兩隻、三隻……唔，好多耳朵。",
+      "ja": "ひとつ、ふたつ、みっつ……うーん、耳がいっぱい。",
+      "en": "[AI]One, two, three... Wow, so many ears."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10215.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10216",
+    "gameId": 10216,
+    "slug": "playercard-dress-10216",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「胧夜弥纱」",
+      "zh-tw": "頭像框「朧夜彌紗」",
+      "ja": "アイコンフレーム「朧月夜のベール」",
+      "en": "[AI]Avatar Frame \"Veil of Misty Night\""
+    },
+    "summary": {
+      "zh": "获取「米砂·青荫秘苑」后解锁",
+      "zh-tw": "獲得「米砂·青蔭秘苑」後解鎖",
+      "ja": "「メーツァ・翠緑の秘苑」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining \"Misha: Shaded Secret Garden\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "绕枝之风如树木的低语，婆娑之影似森林的告白，何不闭上双眼，沉入这永夜的静谧之怀。",
+      "zh-tw": "繞枝之風如樹木的低語，婆娑之影似森林的告白，何不閉上雙眼，沉入這永夜的靜謐之懷。",
+      "ja": "枝に絡みつく風は木々の囁きのよう。揺らめく影は森の告白のよう。目を閉じて、この終わらない夜の静寂の懐に飛び込んでみるのもよいだろう。",
+      "en": "[AI]The wind around the branches whispers like the trees; the swaying shadows confess like the forest. Why not close your eyes and sink into the tranquil embrace of this eternal night?"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10216.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10217",
+    "gameId": 10217,
+    "slug": "playercard-dress-10217",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「栖月流霓」",
+      "zh-tw": "頭像框「棲月流霓」",
+      "ja": "アイコンフレーム「月に宿る流虹」",
+      "en": "[AI]Avatar Frame \"Moonrest Shimmer\""
+    },
+    "summary": {
+      "zh": "获取「涂山小玉·春归觅处」后解锁",
+      "zh-tw": "獲得「塗山小玉·春歸覓處」後解鎖",
+      "ja": "「塗山小玉・春還る花亭」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining \"Tushan Xiaoyu: Where Spring Returns\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "夜露如星，小玉将珍藏的缘收入这一袭温柔，只邀心上人共度月下长梦。",
+      "zh-tw": "夜露如星，小玉將珍藏的緣收入這一襲溫柔，只邀心上人共度月下長夢。",
+      "ja": "夜露はまるで星のよう。小玉は大切にしてきた縁をこの優しい装いに込め、心に想う者だけを月下の長き夢へと誘う。",
+      "en": "[AI]Night dew like starlight—Xiaoyu folds her treasured bonds into this gown of tenderness, inviting only the one in her heart to share a long dream beneath the moon."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10217.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10223",
+    "gameId": 10223,
+    "slug": "playercard-dress-10223",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「春日桃影」",
+      "zh-tw": "頭像框「春日桃影」",
+      "ja": "アイコンフレーム「春日の桃影」",
+      "en": "[AI]Avatar Frame \"Spring Peach Silhouettes\""
+    },
+    "summary": {
+      "zh": "「普罗米利亚游记」奖励",
+      "zh-tw": "「普羅米利亞遊記」獎勵",
+      "ja": "「プロミリア漫遊記」報酬",
+      "en": "[AI]\"Promilia Travelogue\" reward"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "狐尾拂过千年梦，少女笑问旧时缘。\n若君有意寻花处，此间桃枝为君开。",
+      "zh-tw": "狐尾拂過千年夢，少女笑問舊時緣。\n若君有意尋花處，此間桃枝為君開。",
+      "ja": "狐の尾が千年の夢を撫で、少女は微笑みながら昔日の縁を尋ねる。\nもし君が花咲く場所を求めるなら、ここの桃の花は君のために咲くだろう。",
+      "en": "[AI]\"Promilia Travelogue\" reward"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10223.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10238",
+    "gameId": 10238,
+    "slug": "playercard-dress-10238",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「长夜私语」",
+      "zh-tw": "頭像框「長夜私語」",
+      "ja": "アイコンフレーム「長夜の囁き」",
+      "en": "[AI]Avatar Frame \"Whispers of the Long Night\""
+    },
+    "summary": {
+      "zh": "获取「源千代·月见堂」后解锁",
+      "zh-tw": "獲得「源千代·月見堂」後解鎖",
+      "ja": "「源千代・観月宮」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining \"Minamoto Chiyo: Moonview Hall\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "正值少女卸下锋芒后的片刻闲暇，风也愿意为此刻停驻。",
+      "zh-tw": "正值少女卸下鋒芒後的片刻閒暇，風也願意為此刻停駐。",
+      "ja": "少女が気を緩めたら、この束の間のひとときのために、風も留まってくれることだろう。",
+      "en": "[AI]A rare moment of leisure as the maiden lays down her edge; even the wind lingers to savor it."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_104002.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10239",
+    "gameId": 10239,
+    "slug": "playercard-dress-10239",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「绯夜潜行」",
+      "zh-tw": "頭像框「緋夜潛行」",
+      "ja": "アイコンフレーム「緋夜の潜行」",
+      "en": "[AI]Avatar Frame \"Crimson Night Prowl\""
+    },
+    "summary": {
+      "zh": "获取「源千代·绯夜潜行」装扮后解锁",
+      "zh-tw": "獲得「源千代·緋夜潛行」造型後解鎖",
+      "ja": "装飾「源千代・緋夜の潜行」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining the \"Minamoto Chiyo: Crimson Night Prowl\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "刀锋隐于灯火之间，危险与魅力一同沉入夜色。",
+      "zh-tw": "刀鋒隱於燈火之間，危險與魅力一同沉入夜色。",
+      "ja": "刃は暗闇に潜み、危険と魅力が夜の帳へと溶け込んでいく。",
+      "en": "[AI]Her blade hidden in the dark, danger and allure sink together into the night."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_104001_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10240",
+    "gameId": 10240,
+    "slug": "playercard-dress-10240",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「宵火巡游」",
+      "zh-tw": "頭像框「宵火巡遊」",
+      "ja": "アイコンフレーム「宵火のパレード」",
+      "en": "[AI]Avatar Frame \"Nightfire Parade\""
+    },
+    "summary": {
+      "zh": "获取「星云伊欧·宵火巡游」装扮后解锁",
+      "zh-tw": "獲得「星雲伊歐·宵火巡遊」造型後解鎖",
+      "ja": "「ネビュリオン・宵火のパレード」を獲得で解放",
+      "en": "[AI]Unlocked after obtaining \"Nebula Io: Nightfire Parade\""
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "沿着灯火与欢呼前行，在花火绽放的夜晚，星云伊欧也拥有属于自己的巡游时刻。",
+      "zh-tw": "沿著燈火與歡呼前行，在煙火綻放的夜晚，星雲伊歐也擁有屬於自己的巡遊時刻。",
+      "ja": "灯りと歓声に沿って進む。花火が咲き誇る夜、ネビュリオンも自分だけのパレードを楽しむのだった。",
+      "en": "[AI]Marching on amid lanterns and cheers—on a night when fireworks bloom, Nebula Io has a parade moment of its own."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_10240.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10241",
+    "gameId": 10241,
+    "slug": "playercard-dress-10241",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「羽梦颂歌」",
+      "zh-tw": "頭像框「羽夢頌歌」",
+      "ja": "アイコンフレーム「羽夢の頌歌」",
+      "en": "[AI]Avatar Frame \"Featherdream Verses\""
+    },
+    "summary": {
+      "zh": "获取「阿比·羽梦颂歌」装扮后解锁",
+      "zh-tw": "獲得「阿比·羽夢頌歌」造型後解鎖",
+      "ja": "「アビィ・羽夢の頌歌」の装飾を獲得後に解放",
+      "en": "[AI]Unlocked after obtaining the \"Abi: Featherdream Ode\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "若将愿望折成羽毛、缀上晨露，大概便会变成这样的模样。",
+      "zh-tw": "若將願望折成羽毛、綴上晨露，大概便會變成這樣的模樣。",
+      "ja": "もしも願いを羽根の形に折り、朝露を飾ったなら、きっとこんな姿になるのだろう。",
+      "en": "[AI]If you folded a wish into feathers and adorned it with morning dew, it would surely look just like this."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_107003_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10246",
+    "gameId": 10246,
+    "slug": "playercard-dress-10246",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「欢乐赠礼」",
+      "zh-tw": "頭像框「歡樂贈禮」",
+      "ja": "アイコンフレーム「歓待の贈りもの」"
+    },
+    "summary": {
+      "zh": "获取「绒心布里尼·欢乐赠礼」装扮后解锁",
+      "zh-tw": "獲得「絨心布里尼·歡樂贈禮」造型後解鎖",
+      "ja": "「モフリーネ・歓待の贈りもの」の装飾を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "许下愿望了吗？好好许下愿望，就会收到礼物，收到最合你心意的礼物！",
+      "zh-tw": "你許願了嗎？只要好好許願，就會收到禮物，收到最合你心意的禮物！",
+      "ja": "お願いごとはした？しっかり願えば、プレゼントが届くよ。あなたにぴったりの、とっておきのプレゼントが！"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_500313_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10247",
+    "gameId": 10247,
+    "slug": "playercard-dress-10247",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「寒夜冰晶」",
+      "zh-tw": "頭像框「寒夜冰晶」",
+      "ja": "アイコンフレーム「寒夜の氷晶」"
+    },
+    "summary": {
+      "zh": "获取「怯影之翼·寒夜冰晶」装扮后解锁",
+      "zh-tw": "獲得「怯影之翼·寒夜冰晶」造型後解鎖",
+      "ja": "「ナイトフォール・寒夜の氷晶」の装飾を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "美丽的身影，晶莹的雪花，于宁静的夜空缓缓降落。",
+      "zh-tw": "美麗的身影，晶瑩的雪花，於寧靜的夜空緩緩降落。",
+      "ja": "美しい姿と、きらめく雪の結晶が、静かな夜空からゆっくりと舞い降りる。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_500360_d1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-10248",
+    "gameId": 10248,
+    "slug": "playercard-dress-10248",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "头像框「星夜巡礼」",
+      "zh-tw": "頭像框「星夜巡禮」",
+      "ja": "アイコンフレーム「星夜の巡礼」"
+    },
+    "summary": {
+      "zh": "获取「夏儿·星夜巡礼」装扮后解锁",
+      "zh-tw": "獲得「夏兒·星夜巡禮」造型後解鎖",
+      "ja": "「シャル・星夜の巡礼」を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "每一份跨越长空而来的祝福，都终将在某人的掌心安然停驻。",
+      "zh-tw": "每一份跨越長空而來的祝福，都終將在某人的掌心安然停駐。",
+      "ja": "空を越えて届く祝福は、いつかだれかの手のひらにそっと舞い降りる。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_109002_p1.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20102",
+    "gameId": 20102,
+    "slug": "playercard-dress-20102",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "底板「浅涧香」",
+      "zh-tw": "底板「淺澗香」",
+      "ja": "ベース「浅澗香」",
+      "en": "[AI]Base \"Scent of the Shallow Stream\""
+    },
+    "summary": {
+      "zh": "「普罗米利亚游记」奖励",
+      "zh-tw": "「普羅米利亞遊記」獎勵",
+      "ja": "「プロミリア漫遊記」報酬",
+      "en": "[AI]A pool of still water, brimming with the whispers of fallen petals."
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "一池静水，满盛落花低语。",
+      "zh-tw": "一池靜水，滿盛落花低語。",
+      "ja": "静かな池一面に、散った花々の囁きをたたえて。",
+      "en": "[AI]A pool of still water, brimming with the whispers of fallen petals."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20102.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20207",
+    "gameId": 20207,
+    "slug": "playercard-dress-20207",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "背板「缘栖枝」",
+      "zh-tw": "背板「緣棲枝」",
+      "ja": "バックボード「縁宿る枝」",
+      "en": "[AI]Backboard \"Bough of Bonds\""
+    },
+    "summary": {
+      "zh": "「普罗米利亚游记」奖励",
+      "zh-tw": "「普羅米利亞遊記」獎勵",
+      "ja": "「プロミリア漫遊記」報酬",
+      "en": "[AI]Every heartfelt wish finds its home."
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "所有的心意都有归处。",
+      "zh-tw": "所有的心意都有歸處。",
+      "ja": "すべての想いには、行き着く場所がある。",
+      "en": "[AI]Every heartfelt wish finds its home."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20207.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20307",
+    "gameId": 20307,
+    "slug": "playercard-dress-20307",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「桃兔绮乐」",
+      "zh-tw": "立牌「桃兔綺樂」",
+      "ja": "スタンド「桃色うさぎの宴」",
+      "en": "[AI]Standee \"Peach Bunny Revel\""
+    },
+    "summary": {
+      "zh": "获取「涂山小玉·桃兔绮乐」装扮后解锁",
+      "zh-tw": "獲得「塗山小玉·桃兔綺樂」造型後解鎖",
+      "ja": "装飾「塗山小玉・桃色うさぎの宴」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Tushan Xiaoyu: Peachbunny Frolic\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "一只、两只、三只…唔，好多耳朵。",
+      "zh-tw": "一隻、兩隻、三隻……唔，好多耳朵。",
+      "ja": "ひとつ、ふたつ、みっつ……うーん、耳がいっぱい。",
+      "en": "[AI]One, two, three... Wow, so many ears."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20307.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20308",
+    "gameId": 20308,
+    "slug": "playercard-dress-20308",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「绮夜誓仪」",
+      "zh-tw": "立牌「綺夜誓儀」",
+      "ja": "スタンド「煌めく夜の誓い」",
+      "en": "[AI]Standee \"Radiant Night Vow\""
+    },
+    "summary": {
+      "zh": "获取「星临者装扮·绮夜誓仪」装扮后解锁",
+      "zh-tw": "獲得「星臨者造型·綺夜誓儀」造型後解鎖",
+      "ja": "「星臨者スキン・煌めく夜の誓い」を獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Astral Envoy Outfit: Radiant Night Vow\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "优雅、从容、一丝不苟，亦是身为星临者的必要修养。",
+      "zh-tw": "優雅，從容，一絲不苟，亦是身為星臨者的必要修養。",
+      "ja": "優雅さ、落ち着き、そして一糸乱れぬ所作。これらもまた、星臨者たる者に必要な素養である。",
+      "en": "[AI]Elegance, composure, and meticulousness are also essential disciplines of an Astral Envoy."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20308.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20309",
+    "gameId": 20309,
+    "slug": "playercard-dress-20309",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「绮夜誓仪」",
+      "zh-tw": "立牌「綺夜誓儀」",
+      "ja": "スタンド「煌めく夜の誓い」",
+      "en": "[AI]Standee \"Radiant Night Vow\""
+    },
+    "summary": {
+      "zh": "获取「星临者装扮·绮夜誓仪」装扮后解锁",
+      "zh-tw": "獲得「星臨者造型·綺夜誓儀」造型後解鎖",
+      "ja": "「星臨者スキン・煌めく夜の誓い」を獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Astral Envoy Outfit: Radiant Night Vow\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "优雅、从容、一丝不苟，亦是身为星临者的必要修养。",
+      "zh-tw": "優雅，從容，一絲不苟，亦是身為星臨者的必要修養。",
+      "ja": "優雅さ、落ち着き、そして一糸乱れぬ所作。これらもまた、星臨者たる者に必要な素養である。",
+      "en": "[AI]Elegance, composure, and meticulousness are also essential disciplines of an Astral Envoy."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20309.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20333",
+    "gameId": 20333,
+    "slug": "playercard-dress-20333",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「绯夜潜行」",
+      "zh-tw": "立牌「緋夜潛行」",
+      "ja": "スタンド「緋夜の潜行」"
+    },
+    "summary": {
+      "zh": "获取「源千代·绯夜潜行」装扮后解锁",
+      "zh-tw": "獲得「源千代·緋夜潛行」造型後解鎖",
+      "ja": "装飾「源千代・緋夜の潜行」を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "刀锋隐于灯火之间，危险与魅力一同沉入夜色。",
+      "zh-tw": "刀鋒隱於燈火之間，危險與魅力一同沉入夜色。",
+      "ja": "刃は暗闇に潜み、危険と魅力が夜の帳へと溶け込んでいく。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_104001_p1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20334",
+    "gameId": 20334,
+    "slug": "playercard-dress-20334",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「羽梦颂歌」",
+      "zh-tw": "立牌「羽夢頌歌」",
+      "ja": "スタンド「羽夢の頌歌」"
+    },
+    "summary": {
+      "zh": "获取「阿比·羽梦颂歌」装扮后解锁",
+      "zh-tw": "獲得「阿比·羽夢頌歌」造型後解鎖",
+      "ja": "「アビィ・羽夢の頌歌」の装飾を獲得後に解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "若将愿望折成羽毛、缀上晨露，大概便会变成这样的模样。",
+      "zh-tw": "若將願望折成羽毛、綴上晨露，大概便會變成這樣的模樣。",
+      "ja": "もしも願いを羽根の形に折り、朝露を飾ったなら、きっとこんな姿になるのだろう。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_107003_p1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20335",
+    "gameId": 20335,
+    "slug": "playercard-dress-20335",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「星夜巡礼」",
+      "zh-tw": "立牌「星夜巡禮」",
+      "ja": "スタンド「星夜の巡礼」"
+    },
+    "summary": {
+      "zh": "获取「夏儿·星夜巡礼」装扮后解锁",
+      "zh-tw": "獲得「夏兒·星夜巡禮」造型後解鎖",
+      "ja": "「シャル・星夜の巡礼」を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "每一份跨越长空而来的祝福，都终将在某人的掌心安然停驻。",
+      "zh-tw": "每一份跨越長空而來的祝福，都終將在某人的掌心安然停駐。",
+      "ja": "空を越えて届く祝福は、いつかだれかの手のひらにそっと舞い降りる。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_109002_p1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20402",
+    "gameId": 20402,
+    "slug": "playercard-dress-20402",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「嬉意登场」",
+      "zh-tw": "立牌「嬉意登場」",
+      "ja": "スタンド「愉快な登場」",
+      "en": "[AI]Standee \"Playful Entrance\""
+    },
+    "summary": {
+      "zh": "获取「森彩灵蝶·嬉意登场」装扮后解锁",
+      "zh-tw": "獲得「森彩靈蝶·嬉意登場」造型後解鎖",
+      "ja": "装飾「モルフォーレ・愉快な登場」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Forest Prism Butterfly: Playful Debut\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "肆意取色涂抹而成的装扮，无一处不细究。",
+      "zh-tw": "肆意取色塗抹而成的造型，無一處不講究。",
+      "ja": "思いのままに色を選んで塗り上げた装い。細部にもこだわりが行き届いている。",
+      "en": "[AI]An outfit painted with freely chosen colors, every detail refined."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20402.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20403",
+    "gameId": 20403,
+    "slug": "playercard-dress-20403",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「热力对抗」",
+      "zh-tw": "立牌「熱力對抗」",
+      "ja": "スタンド「熱き対峙」",
+      "en": "[AI]Standee \"Heated Showdown\""
+    },
+    "summary": {
+      "zh": "获取「烈焰角牛·热力对抗」装扮后解锁",
+      "zh-tw": "獲得「烈焰角牛·熱力對抗」造型後解鎖",
+      "ja": "装飾「タウリック・熱き対峙」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Infernohorn Bull: Heated Rivalry\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "拳与火，都在烧。",
+      "zh-tw": "拳與火，都在燃燒。",
+      "ja": "拳も炎も、燃え盛る。",
+      "en": "[AI]Fists and flames, both burning."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20403.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20404",
+    "gameId": 20404,
+    "slug": "playercard-dress-20404",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「幽夜礼仪」",
+      "zh-tw": "立牌「幽夜禮儀」",
+      "ja": "スタンド「幽夜の礼節」",
+      "en": "[AI]Standee \"Nocturne Etiquette\""
+    },
+    "summary": {
+      "zh": "获取「萝冠灵狐·幽夜礼仪」装扮后解锁",
+      "zh-tw": "獲得「蘿冠靈狐·幽夜禮儀」造型後解鎖",
+      "ja": "装飾「クローネック・幽夜の礼節」を獲得すると解放",
+      "en": "[AI]Unlocked after obtaining the \"Rosecrown Fox: Nightfall Etiquette\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "暗调绮思，织藏其间。",
+      "zh-tw": "暗調綺思，織藏其間。",
+      "ja": "暗い色調の幻想が、その内に織り込まれている。",
+      "en": "[AI]Dark-toned reveries, woven within."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20404.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20405",
+    "gameId": 20405,
+    "slug": "playercard-dress-20405",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「跃动活力」",
+      "zh-tw": "立牌「躍動活力」",
+      "ja": "スタンド「躍動する活力」",
+      "en": "[AI]Standee \"Bounding Vitality\""
+    },
+    "summary": {
+      "zh": "获取「河狸大师·跃动活力」装扮后解锁",
+      "zh-tw": "獲得「河狸大師·躍動活力」造型後解鎖",
+      "ja": "装飾「マスティーバ・躍動する活力」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Beaver Master: Bounding Vitality\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "劲头十足，活力满满，运动的不二选择。",
+      "zh-tw": "幹勁十足，活力滿滿，運動的不二選擇。",
+      "ja": "やる気満々、元気いっぱい。運動するのに最適だ。",
+      "en": "[AI]Full of drive and energy—the perfect choice for sports."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_20405.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20406",
+    "gameId": 20406,
+    "slug": "playercard-dress-20406",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「像素狂想」",
+      "zh-tw": "立牌「像素狂想」",
+      "ja": "スタンド「ピクセルの奇想」",
+      "en": "[AI]Standee \"Pixel Rhapsody\""
+    },
+    "summary": {
+      "zh": "获取「电锯螳·像素狂想」装扮后解锁",
+      "zh-tw": "獲得「電鋸螳·像素狂想」造型後解鎖",
+      "ja": "装飾「エレキカッター・ピクセルの奇想」獲得で解放",
+      "en": "[AI]Unlocked after obtaining the \"Chainsaw Mantis: Pixel Rhapsody\" outfit"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "使用了经典像素风格的装扮，独特，神秘。",
+      "zh-tw": "採用經典像素風格的造型，獨特又神秘。",
+      "ja": "クラシックなピクセルスタイルの装飾。ユニークでミステリアス。",
+      "en": "[AI]An outfit in classic pixel style—unique and mysterious."
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_500070_d1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20407",
+    "gameId": 20407,
+    "slug": "playercard-dress-20407",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「宵火巡游」",
+      "zh-tw": "立牌「宵火巡遊」",
+      "ja": "スタンド「宵火のパレード」"
+    },
+    "summary": {
+      "zh": "获取「星云伊欧·宵火巡游」装扮后解锁",
+      "zh-tw": "獲得「星雲伊歐·宵火巡遊」造型後解鎖",
+      "ja": "「ネビュリオン・宵火のパレード」を獲得で解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "沿着灯火与欢呼前行，在花火绽放的夜晚，星云伊欧也拥有属于自己的巡游时刻。",
+      "zh-tw": "沿著燈火與歡呼前行，在煙火綻放的夜晚，星雲伊歐也擁有屬於自己的巡遊時刻。",
+      "ja": "灯りと歓声に沿って進む。花火が咲き誇る夜、ネビュリオンも自分だけのパレードを楽しむのだった。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_500220_d1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20408",
+    "gameId": 20408,
+    "slug": "playercard-dress-20408",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「欢乐赠礼」",
+      "zh-tw": "立牌「歡樂贈禮」",
+      "ja": "スタンド「歓待の贈りもの」"
+    },
+    "summary": {
+      "zh": "获取「绒心布里尼·欢乐赠礼」装扮后解锁",
+      "zh-tw": "獲得「絨心布里尼·歡樂贈禮」造型後解鎖",
+      "ja": "「モフリーネ・歓待の贈りもの」の装飾を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "许下愿望了吗？好好许下愿望，就会收到礼物，收到最合你心意的礼物！",
+      "zh-tw": "你許願了嗎？只要好好許願，就會收到禮物，收到最合你心意的禮物！",
+      "ja": "お願いごとはした？しっかり願えば、プレゼントが届くよ。あなたにぴったりの、とっておきのプレゼントが！"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_500313_d1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "playercard-dress-20409",
+    "gameId": 20409,
+    "slug": "playercard-dress-20409",
+    "module": "items",
+    "sourceTable": "playercard_dress",
+    "category": "playercardDress",
+    "name": {
+      "zh": "立牌「寒夜冰晶」",
+      "zh-tw": "立牌「寒夜冰晶」",
+      "ja": "スタンド「寒夜の氷晶」"
+    },
+    "summary": {
+      "zh": "获取「怯影之翼·寒夜冰晶」装扮后解锁",
+      "zh-tw": "獲得「怯影之翼·寒夜冰晶」造型後解鎖",
+      "ja": "「ナイトフォール・寒夜の氷晶」の装飾を獲得すると解放"
+    },
+    "rarity": 4,
+    "specialDesc": {
+      "zh": "美丽的身影，晶莹的雪花，于宁静的夜空缓缓降落。",
+      "zh-tw": "美麗的身影，晶瑩的雪花，於寧靜的夜空緩緩降落。",
+      "ja": "美しい姿と、きらめく雪の結晶が、静かな夜空からゆっくりと舞い降りる。"
+    },
+    "iconUrl": "/images/UI/Icon/Item/tex_icon_item_playerdress_500360_d1_std.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "vehicle-500927",
+    "gameId": 500927,
+    "slug": "vehicle-500927",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "category": "vehicle",
+    "name": {
+      "zh": "神辉圣蒜鸟",
+      "zh-tw": "神輝聖蒜鳥",
+      "ja": "神輝の聖蒜鳥",
+      "en": "[AI]Divine Radiance Garlicbird"
+    },
+    "summary": {
+      "zh": "黄金铸就的王座，散发着令人无法直视的尊贵光芒。据说，它拥有一种神秘的力量：任何坐上去的人，皆会如圣王一般，对世间万物展开永无止境的思考。",
+      "zh-tw": "黃金鑄就的王座，散發著令人無法直視的尊貴光芒。據說，它擁有一種神秘的力量：任何坐上去的人，皆會如聖王一般，對世間萬物展開永無止境的思考。",
+      "ja": "黄金で鋳造された王座。直視できないほど尊き光を放っている。神秘的な力が宿っているといわれ、座る者はみな聖王のごとく、世の万物について永遠の思考を巡らせるらしい。",
+      "en": "[AI]A throne forged of gold, radiating a regal brilliance too dazzling to behold. Legend says it holds a mysterious power: anyone who sits upon it will, like a holy king, contemplate all things in the world without end."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500927.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "vehicle-500928",
+    "gameId": 500928,
+    "slug": "vehicle-500928",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "category": "vehicle",
+    "name": {
+      "zh": "轻盈的初次邂逅",
+      "zh-tw": "輕盈的初次邂逅",
+      "ja": "軽やかな遭遇",
+      "en": "[AI]A Featherlight First Encounter"
+    },
+    "summary": {
+      "zh": "三个小伙伴，轻飘飘飞起来。和可爱的奇波一起，在天空中遨游，与云朵来一场轻飘飘的美妙邂逅。",
+      "zh-tw": "三個小夥伴，輕飄飄飛起來。和可愛的奇波一起，在天空中遨遊，與雲朵來一場輕飄飄的美妙邂逅。",
+      "ja": "3匹の仲間が、ふわりと舞いあがる。かわいいキボと一緒に空を駆けめぐり、雲と素敵な出会いを楽しもう。",
+      "en": "[AI]Three little companions, floating lightly into the sky. Soar through the heavens with adorable Qibo and enjoy a featherlight, wondrous encounter among the clouds."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500928.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "vehicle-500929",
+    "gameId": 500929,
+    "slug": "vehicle-500929",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "category": "vehicle",
+    "name": {
+      "zh": "砂糖面团号",
+      "zh-tw": "砂糖麵團號",
+      "ja": "シュガードウ号",
+      "en": "[AI]Sugar Dough"
+    },
+    "summary": {
+      "zh": "和小星喵一同在星辰的怀抱中徜徉，可爱的伴行星喵，弗利斯装潢的柔软沙发，无论何时，这具最畅销的载具，都能让使用者仿佛置身于星海之中。",
+      "zh-tw": "和小星喵一同在星辰的懷抱中徜徉，可愛的伴行星喵，弗利斯裝潢的柔軟沙發，無論何時，這具最暢銷的載具，都能讓使用者彷彿置身於星海之中。",
+      "ja": "キラミィと一緒に星々の懐をさまよおう。かわいい伴星キラミィ、フリス風の柔らかいソファ。このベストセラーのマウントは、いつだって星の海にいるような気分にさせてくれる。",
+      "en": "[AI]Drift through the embrace of the stars with the little Star Kittens. With adorable Star Kitten companions and a plush Fleiss-style sofa, this best-selling vehicle lets its rider feel adrift in a sea of stars anytime."
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500929.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "vehicle-500930",
+    "gameId": 500930,
+    "slug": "vehicle-500930",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "蹦蹦冒险者",
+      "zh-tw": "蹦蹦冒險者",
+      "ja": "ぴょこぴょこ冒険者",
+      "en": "[AI]Bouncy Adventurer"
+    },
+    "summary": {
+      "zh": "创作灵感源自帕米的载具。据其制造者所言，这个载具的原型是他所遇见过的最可爱的事物，于是他决定以自己擅长的方式，将这份记忆留存下来。但是似乎因为身高差的缘故，这份回忆看起来有些……扁了。",
+      "zh-tw": "創作靈感源自帕米的載具。據其製造者所言，這個載具的原型是他所遇見過的最可愛的事物，於是他決定以自己擅長的方式，將這份記憶留存下來。但是似乎因為身高差的緣故，這份回憶看起來有些……扁了。",
+      "ja": "パミーからインスピレーションを得て作られた乗りもの。製作者いわく、彼がいままで出会ったなかで一番かわいかったものがモデルらしく、自分の得意な方法でその記憶を残すことにしたのだとか。だが、身長差のせいなのか、その思い出はなんだかすこし……潰れているようだ。",
+      "en": "[AI]A vehicle inspired by Pami. According to its creator, the prototype was the cutest thing he had ever encountered, so he decided to preserve that memory in the way he knows best. But perhaps due to the height difference, that memory ended up looking a bit... squished."
+    },
+    "rarity": 3,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500930.png"
+  },
+  {
+    "id": "vehicle-500944",
+    "gameId": 500944,
+    "slug": "vehicle-500944",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "category": "vehicle",
+    "name": {
+      "zh": "星空奇蛋",
+      "zh-tw": "星空奇蛋",
+      "ja": "星空の不思議なタマゴ",
+      "en": "[AI]Starry Sky Wonder Egg"
+    },
+    "summary": {
+      "zh": "外型参考奇波蛋的载具。比起普通的飘浮奇蛋，星空奇蛋的涂装更为华丽，虽然从性能来说并没有质的飞跃，但谁又能拒绝一架闪闪发光的奇波蛋载具呢？",
+      "zh-tw": "外型參考奇波蛋設計的載具。比起普通的飄浮奇蛋，星空奇蛋的塗裝更為華麗，雖然性能並沒有大幅提升，但誰又能拒絕一架閃閃發光的奇波蛋載具呢？",
+      "ja": "外見はキボのタマゴを参考にした乗りもの。普通の浮遊する不思議なタマゴに比べ、星空の不思議なタマゴの塗装はより華やかである。性能面での飛躍的な向上はないものの、キラキラと輝くキボのタマゴの形をした乗りものを拒める者などいるだろうか？",
+      "en": "[AI]A vehicle modeled after a Qibo egg. Compared to the ordinary Floating Wonder Egg, the Starry Sky Wonder Egg sports a far flashier paint job. Its performance may not be a huge leap, but who could refuse a sparkling egg vehicle?"
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500944.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "vehicle-500945",
+    "gameId": 500945,
+    "slug": "vehicle-500945",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "普通的乌咪卡",
+      "zh-tw": "普通的烏咪卡",
+      "ja": "ウミィカー",
+      "en": "[AI]Common Umikart"
+    },
+    "summary": {
+      "zh": "外型参考星结卡的载具。起初，这张巨大的星结卡并不是作为载具被设计出来的，它源自于一位狂热的奇波爱好者，他坚信星结卡越大，星结卡里的空间就越宽广…虽然这个设计最后破产了，但是这个灵感被其他人吸收，最后演变成了现在各式的乌咪卡。",
+      "zh-tw": "外型參考星結卡的載具。起初，這張巨大的星結卡並不是作為載具被設計出來的，它源自於一位狂熱的奇波愛好者，他堅信星結卡越大，星結卡裡的空間就越寬廣……雖然這個設計最後破產了，但是這個靈感被其他人吸收，最後演變成了現在各式的烏咪卡。",
+      "ja": "ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。",
+      "en": "[AI]A vehicle modeled after a Star Bind Card. At first, this giant Star Bind Card was never designed to be a vehicle—it came from a zealous Qibo fan who firmly believed that the bigger the card, the roomier the space inside... Though the idea ultimately went bust, others picked up the inspiration, and it evolved into the Umikarts we see today."
+    },
+    "rarity": 3,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500945.png"
+  },
+  {
+    "id": "vehicle-500946",
+    "gameId": 500946,
+    "slug": "vehicle-500946",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "奇特的乌咪卡",
+      "zh-tw": "奇特的烏咪卡",
+      "ja": "特殊なウミィカー",
+      "en": "[AI]Odd Umikart"
+    },
+    "summary": {
+      "zh": "外型参考星结卡的载具。起初，这张巨大的星结卡并不是作为载具被设计出来的，它源自于一位狂热的奇波爱好者，他坚信星结卡越大，星结卡里的空间就越宽广…虽然这个设计最后破产了，但是这个灵感被其他人吸收，最后演变成了现在各式的乌咪卡。",
+      "zh-tw": "外型參考星結卡的載具。起初，這張巨大的星結卡並不是作為載具被設計出來的，它源自於一位狂熱的奇波愛好者，他堅信星結卡越大，星結卡裡的空間就越寬廣……雖然這個設計最後破產了，但是這個靈感被其他人吸收，最後演變成了現在各式的烏咪卡。",
+      "ja": "ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。",
+      "en": "[AI]A vehicle modeled after a Star Bind Card. At first, this giant Star Bind Card was never designed to be a vehicle—it came from a zealous Qibo fan who firmly believed that the bigger the card, the roomier the space inside... Though the idea ultimately went bust, others picked up the inspiration, and it evolved into the Umikarts we see today."
+    },
+    "rarity": 3,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500946.png"
+  },
+  {
+    "id": "vehicle-500947",
+    "gameId": 500947,
+    "slug": "vehicle-500947",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "珍贵的乌咪卡",
+      "zh-tw": "珍貴的烏咪卡",
+      "ja": "希少なウミィカー",
+      "en": "[AI]Precious Umikart"
+    },
+    "summary": {
+      "zh": "外型参考星结卡的载具。起初，这张巨大的星结卡并不是作为载具被设计出来的，它源自于一位狂热的奇波爱好者，他坚信星结卡越大，星结卡里的空间就越宽广…虽然这个设计最后破产了，但是这个灵感被其他人吸收，最后演变成了现在各式的乌咪卡。",
+      "zh-tw": "外型參考星結卡的載具。起初，這張巨大的星結卡並不是作為載具被設計出來的，它源自於一位狂熱的奇波愛好者，他堅信星結卡越大，星結卡裡的空間就越寬廣……雖然這個設計最後破產了，但是這個靈感被其他人吸收，最後演變成了現在各式的烏咪卡。",
+      "ja": "ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。",
+      "en": "[AI]A vehicle modeled after a Star Bind Card. At first, this giant Star Bind Card was never designed to be a vehicle—it came from a zealous Qibo fan who firmly believed that the bigger the card, the roomier the space inside... Though the idea ultimately went bust, others picked up the inspiration, and it evolved into the Umikarts we see today."
+    },
+    "rarity": 3,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500947.png"
+  },
+  {
+    "id": "vehicle-500948",
+    "gameId": 500948,
+    "slug": "vehicle-500948",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "闪耀的乌咪卡",
+      "zh-tw": "閃耀的烏咪卡",
+      "ja": "閃耀のウミィカー",
+      "en": "[AI]Shining Umikart"
+    },
+    "summary": {
+      "zh": "外型参考星结卡的载具。起初，这张巨大的星结卡并不是作为载具被设计出来的，它源自于一位狂热的奇波爱好者，他坚信星结卡越大，星结卡里的空间就越宽广…虽然这个设计最后破产了，但是这个灵感被其他人吸收，最后演变成了现在各式的乌咪卡。",
+      "zh-tw": "外型參考星結卡的載具。起初，這張巨大的星結卡並不是作為載具被設計出來的，它源自於一位狂熱的奇波愛好者，他堅信星結卡越大，星結卡裡的空間就越寬廣……雖然這個設計最後破產了，但是這個靈感被其他人吸收，最後演變成了現在各式的烏咪卡。",
+      "ja": "ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。",
+      "en": "[AI]A vehicle modeled after a Star Bind Card. At first, this giant Star Bind Card was never designed to be a vehicle—it came from a zealous Qibo fan who firmly believed that the bigger the card, the roomier the space inside... Though the idea ultimately went bust, others picked up the inspiration, and it evolved into the Umikarts we see today."
+    },
+    "rarity": 3,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500948.png"
+  },
+  {
+    "id": "vehicle-500949",
+    "gameId": 500949,
+    "slug": "vehicle-500949",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "极致的乌咪卡",
+      "zh-tw": "極致的烏咪卡",
+      "ja": "究極のウミィカー",
+      "en": "[AI]Ultimate Umikart"
+    },
+    "summary": {
+      "zh": "外型参考星结卡的载具。起初，这张巨大的星结卡并不是作为载具被设计出来的，它源自于一位狂热的奇波爱好者，他坚信星结卡越大，星结卡里的空间就越宽广…虽然这个设计最后破产了，但是这个灵感被其他人吸收，最后演变成了现在各式的乌咪卡。",
+      "zh-tw": "外型參考星結卡的載具。起初，這張巨大的星結卡並不是作為載具被設計出來的，它源自於一位狂熱的奇波愛好者，他堅信星結卡越大，星結卡裡的空間就越寬廣……雖然這個設計最後破產了，但是這個靈感被其他人吸收，最後演變成了現在各式的烏咪卡。",
+      "ja": "ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。",
+      "en": "[AI]A vehicle modeled after a Star Bind Card. At first, this giant Star Bind Card was never designed to be a vehicle—it came from a zealous Qibo fan who firmly believed that the bigger the card, the roomier the space inside... Though the idea ultimately went bust, others picked up the inspiration, and it evolved into the Umikarts we see today."
+    },
+    "rarity": 4,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500949.png"
+  },
+  {
+    "id": "vehicle-500953",
+    "gameId": 500953,
+    "slug": "vehicle-500953",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "category": "vehicle",
+    "name": {
+      "zh": "铃与愿驰",
+      "zh-tw": "鈴與願馳",
+      "ja": "鈴と願いを馳せて"
+    },
+    "summary": {
+      "zh": "一架在无数个飘雪之夜穿越星空的古老雪橇。每当雪橇划过夜空，身后便洒落一串细碎的金色星屑，而车厢里的礼物似乎永远也拿不完。\n至于这些礼物是给谁的……也许坐上去你会知道。",
+      "zh-tw": "一架在無數個飄雪之夜穿越星空的古老雪橇。每當雪橇劃過夜空，身後便灑落一串細碎的金色星屑，而車廂裏的禮物似乎永遠也拿不完。\n至於這些禮物是給誰的……也許坐上去你會知道。",
+      "ja": "無数の雪の夜に星空を越えてきた、古きソリ。夜空を駆け抜けるたび、後ろに細かな金色の星屑を振りまいていく。なかに積まれたプレゼントは永遠に尽きないかのようだ。\nいったいだれへのプレゼントなのか……それは乗ってみればわかるかもしれない。"
+    },
+    "rarity": 4,
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500953.png",
+    "updatedAt": "game-client-r36073714"
+  },
+  {
+    "id": "vehicle-500954",
+    "gameId": 500954,
+    "slug": "vehicle-500954",
+    "module": "items",
+    "sourceTable": "vehicle",
+    "name": {
+      "zh": "星彩的乌咪卡",
+      "zh-tw": "星彩的烏咪卡",
+      "ja": "星彩のウミィカー",
+      "en": "[AI]Prismatic Umikart"
+    },
+    "summary": {
+      "zh": "外型参考星结卡的载具。起初，这张巨大的星结卡并不是作为载具被设计出来的，它源自于一位狂热的奇波爱好者，他坚信星结卡越大，星结卡里的空间就越宽广…虽然这个设计最后破产了，但是这个灵感被其他人吸收，最后演变成了现在各式的乌咪卡。",
+      "zh-tw": "外型參考星結卡的載具。起初，這張巨大的星結卡並不是作為載具被設計出來的，它源自於一位狂熱的奇波愛好者，他堅信星結卡越大，星結卡裡的空間就越寬廣……雖然這個設計最後破產了，但是這個靈感被其他人吸收，最後演變成了現在各式的烏咪卡。",
+      "ja": "ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。",
+      "en": "[AI]A vehicle modeled after a Star Bind Card. At first, this giant Star Bind Card was never designed to be a vehicle—it came from a zealous Qibo fan who firmly believed that the bigger the card, the roomier the space inside... Though the idea ultimately went bust, others picked up the inspiration, and it evolved into the Umikarts we see today."
+    },
+    "rarity": 4,
+    "updatedAt": "game-client-r36073714",
+    "category": "vehicle",
+    "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500954.png"
   }
 ]

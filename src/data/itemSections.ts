@@ -6,6 +6,7 @@ export type ItemSubPageKey =
   | 'kibo'
   | 'food'
   | 'homestead'
+  | 'cosmetics'
   | 'gifts-misc'
 
 export interface ItemSubPageDefinition {
@@ -29,8 +30,6 @@ export const ITEM_SUB_PAGES: readonly ItemSubPageDefinition[] = [
       'resonance',
       'characterExp',
       'ascensionMaterial',
-      'soulMaterial',
-      'randomSoulItem',
     ],
   },
   {
@@ -65,6 +64,22 @@ export const ITEM_SUB_PAGES: readonly ItemSubPageDefinition[] = [
       'buildingTool',
       'textileCrop',
       'equipmentMaterial',
+      'soulMaterial',
+      'randomSoulItem',
+    ],
+  },
+  {
+    key: 'cosmetics',
+    path: 'cosmetics',
+    categories: [
+      'avatarCosmetic',
+      'characterSkin',
+      'kiboSkin',
+      'playercardDress',
+      'vehicle',
+      'dormDecor',
+      'homeBuilding',
+      'libraryReading',
     ],
   },
   {

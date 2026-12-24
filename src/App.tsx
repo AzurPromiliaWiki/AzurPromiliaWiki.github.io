@@ -1,10 +1,11 @@
 import { lazy, useEffect, type ReactNode } from 'react'
-import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import { DataReadyGate } from '@/components/layout/DataReadyGate'
 import { WikiLayout } from '@/components/layout/WikiLayout'
 import { I18nProvider } from '@/contexts/I18nContext'
 import { ThemeProvider } from '@/contexts/ThemeContext'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
+import { CURRENT_EVENT_VERSION } from '@/data/eventSections'
 import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
 import { WIKI_MODULE_METAS } from '@/data/modulesMeta'
@@ -36,6 +37,24 @@ const ModuleDetailPage = lazy(() =>
 )
 const ModuleListPage = lazy(() =>
   import('@/pages/ModuleListPage').then((m) => ({ default: m.ModuleListPage })),
+)
+const ShopHubPage = lazy(() =>
+  import('@/pages/ShopHubPage').then((m) => ({ default: m.ShopHubPage })),
+)
+const ShopCatalogPage = lazy(() =>
+  import('@/pages/ShopCatalogPage').then((m) => ({ default: m.ShopCatalogPage })),
+)
+const EventsArchivePage = lazy(() =>
+  import('@/pages/EventsArchivePage').then((m) => ({ default: m.EventsArchivePage })),
+)
+const EventsHubPage = lazy(() =>
+  import('@/pages/EventsHubPage').then((m) => ({ default: m.EventsHubPage })),
+)
+const EventsListPage = lazy(() =>
+  import('@/pages/EventsListPage').then((m) => ({ default: m.EventsListPage })),
+)
+const EventDetailPage = lazy(() =>
+  import('@/pages/EventDetailPage').then((m) => ({ default: m.EventDetailPage })),
 )
 
 function withDataGate(node: ReactNode) {
@@ -72,6 +91,11 @@ function LocaleGate() {
       <WikiLayout />
     </I18nProvider>
   )
+}
+
+function CurrentEventsRedirect() {
+  const { search } = useLocation()
+  return <Navigate to={`../${CURRENT_EVENT_VERSION}${search}`} replace />
 }
 
 function RootRedirect() {
@@ -137,10 +161,28 @@ export function App() {
                     <Route path="perks" element={withDataGate(<EquipmentPerksPage />)} />
                     <Route path="perks/:perkId" element={withDataGate(<EquipmentPerkDetailPage />)} />
                   </>
+                ) : mod.key === 'shop' ? (
+                  <>
+                    <Route index element={withDataGate(<ShopHubPage />)} />
+                    <Route path="mall" element={withDataGate(<ShopCatalogPage section="mall" />)} />
+                    <Route path="exchange" element={withDataGate(<ShopCatalogPage section="exchange" />)} />
+                    <Route path="world" element={withDataGate(<ShopCatalogPage section="world" />)} />
+                    <Route path="battle-pass" element={<Navigate to={`../events/${CURRENT_EVENT_VERSION}?tab=battle-pass`} replace />} />
+                  </>
+                ) : mod.key === 'events' ? (
+                  <>
+                    <Route index element={withDataGate(<EventsHubPage />)} />
+                    <Route path="permanent" element={withDataGate(<EventsListPage key="permanent" section="permanent" />)} />
+                    <Route path={CURRENT_EVENT_VERSION} element={withDataGate(<EventsListPage key="current" section="current" />)} />
+                    <Route path="current" element={<CurrentEventsRedirect />} />
+                    <Route path="archive" element={withDataGate(<EventsArchivePage />)} />
+                    <Route path="archive/:version" element={withDataGate(<EventsArchivePage />)} />
+                    <Route path=":slug" element={withDataGate(<EventDetailPage />)} />
+                  </>
                 ) : (
                   <Route index element={withDataGate(<ModuleListPage module={mod.key} />)} />
                 )}
-                {mod.supportsDetail && (
+                {mod.supportsDetail && mod.key !== 'events' && (
                   <>
                     <Route path=":slug" element={withDataGate(<ModuleDetailPage module={mod.key} />)} />
                     <Route path=":slug/:tab" element={withDataGate(<ModuleDetailPage module={mod.key} />)} />

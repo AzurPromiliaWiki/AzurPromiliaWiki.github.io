@@ -134,8 +134,26 @@ export type ItemCategoryKey =
   | 'kiboFruit'
   | 'soulMaterial'
   | 'mysteryStarSealCard'
+  | 'avatarCosmetic'
+  | 'characterSkin'
+  | 'kiboSkin'
+  | 'playercardDress'
+  | 'vehicle'
+  | 'dormDecor'
+  | 'homeBuilding'
+  | 'libraryReading'
 
-export type ItemSourceTable = 'common_item' | 'currency'
+export type ItemSourceTable =
+  | 'common_item'
+  | 'currency'
+  | 'home_building'
+  | 'playercard_dress'
+  | 'library_series'
+  | 'clothing_item'
+  | 'pet_skin'
+  | 'hero_clothing'
+  | 'home_dorm_item'
+  | 'vehicle'
 
 export type DungeonCategoryKey =
   | 'basicMaterial'
@@ -262,6 +280,8 @@ export type WikiModuleKey =
   | 'dungeons'
   | 'gacha'
   | 'homestead'
+  | 'shop'
+  | 'events'
 
 export type WikiNavGroup = 'overview' | 'database'
 
@@ -1221,6 +1241,366 @@ export interface HomesteadEntry extends BaseWikiEntry {
   linkedWorldBuildingIds?: string[]
 }
 
+export interface ShopItemRef {
+  typeId: number
+  id: number
+  amount: number
+  itemId?: string
+  name?: LocalizedText
+  rarity?: number
+  iconUrl?: string
+}
+
+export interface ShopSuperscript {
+  id: number
+  label: LocalizedText
+  secondLabel?: LocalizedText
+  color?: string
+}
+
+export interface ShopGood {
+  goodsId: number
+  source: 'goods' | 'mall_goods' | 'mall_pay_goods'
+  name: LocalizedText
+  description?: LocalizedText
+  rarity?: number
+  order?: number
+  iconUrl?: string
+  items: ShopItemRef[]
+  costs: ShopItemRef[]
+  purchaseSdkId?: number
+  sdkDiamondEquiv?: ShopItemRef[]
+  costPurchaseDiamondNum?: number
+  costDiamondOriginal?: number
+  limitCount?: number
+  limitText?: LocalizedText
+  refreshType?: number
+  refreshParam?: string
+  specialTips?: string
+  startTime?: string
+  endTime?: string
+  unlockDesc?: LocalizedText
+  giftType?: number
+  hostelTag?: LocalizedText
+  hostelDesc?: LocalizedText
+  heroId?: number
+}
+
+export interface ShopTab {
+  shopId: number
+  groupId: number
+  name: LocalizedText
+  order?: number
+  moduleType?: number
+  resourceBar: number[]
+  refreshType?: number
+  refreshParam?: string
+  startTime?: string
+  endTime?: string
+  unlockDesc?: LocalizedText
+  goods: ShopGood[]
+}
+
+export interface ShopGroupData {
+  groupId: number
+  name: LocalizedText
+  order?: number
+  isMall: boolean
+  shopType?: number
+  shops: ShopTab[]
+}
+
+export interface MonthlyCardData {
+  id: number
+  name: LocalizedText
+  purchaseSdkId: number
+  instantRewards: ShopItemRef[]
+  dailyRewards: ShopItemRef[]
+  durationDays: number
+  maxStackDays: number
+}
+
+export interface RechargeTierData {
+  purchaseSdkId: number
+  name: LocalizedText
+  diamondNum: number
+  firstRechargeBonus: number
+  rechargeBonus: number
+  order: number
+}
+
+export interface LoginGiftpackDay {
+  id: number
+  groupId: number
+  day: number
+  rewards: ShopItemRef[]
+}
+
+export interface BattlePassRewardTier {
+  level: number
+  commonRewards: ShopItemRef[]
+  advancedRewards: ShopItemRef[]
+  isSpecial?: boolean
+  isSoulessenceMark?: boolean
+}
+
+export interface BattlePassTask {
+  id: number
+  teamId: number
+  type: 1 | 2 | 3
+  description: LocalizedText
+  param: number
+  exp: number
+}
+
+export interface BattlePassSeason {
+  id: number
+  commonName: LocalizedText
+  advancedName: LocalizedText
+  luxuryName: LocalizedText
+  luxuryDesc?: LocalizedText
+  upgradeName?: LocalizedText
+  startTime?: string
+  endTime?: string
+  advancedSdkId?: number
+  luxurySdkId?: number
+  upgradeSdkId?: number
+  luxuryLevelReward?: number
+  advancedRewards: ShopItemRef[]
+  luxuryRewards: ShopItemRef[]
+  importantRewards: ShopItemRef[]
+  advancedRewardShow: ShopItemRef[]
+  levelUpExp?: number
+  shortTermLevelUpExp?: number
+  weeklyExpLimit?: number
+  buyLevelCost?: ShopItemRef[]
+  tier1PriceConst?: number
+  tier2PriceConst?: number
+  selectableSoulessenceIds: number[]
+  rewards: BattlePassRewardTier[]
+  tasks: BattlePassTask[]
+}
+
+export interface ShopData {
+  mallGroups: ShopGroupData[]
+  exchangeGroups: ShopGroupData[]
+  worldGroups: ShopGroupData[]
+  monthlyCards: MonthlyCardData[]
+  rechargeTiers: RechargeTierData[]
+  loginGiftpacks: LoginGiftpackDay[]
+  superscripts: ShopSuperscript[]
+  battlePasses: BattlePassSeason[]
+}
+
+export type EventCategoryKey =
+  | 'attendance'
+  | 'cultivation'
+  | 'challenge'
+  | 'progression'
+  | 'trial'
+  | 'companion'
+  | 'collection'
+  | 'community'
+
+export type EventRewardEntityModule =
+  | 'items'
+  | 'characters'
+  | 'kibo'
+  | 'eggs'
+  | 'equipment'
+  | 'soulessences'
+
+export interface EventItemRef {
+  typeId: number
+  id: number
+  amount: number
+  itemId?: string
+  entityModule?: EventRewardEntityModule
+  name?: LocalizedText
+  rarity?: number
+  iconUrl?: string
+}
+
+export interface EventRewardTask {
+  id: number
+  groupId: number
+  showType: number
+  description: LocalizedText
+  rewards: EventItemRef[]
+  finishCondition?: string
+  param?: number
+}
+
+export interface EventAttendanceDay {
+  id: number
+  eventId: number
+  day: number
+  special?: boolean
+  description?: LocalizedText
+  rewards: EventItemRef[]
+}
+
+export interface EventRepeatStage {
+  id: number
+  group: number
+  type: number
+  iconUrl?: string
+  normalDungeonId: number
+  normalName: LocalizedText
+  normalDesc?: LocalizedText
+  firstDrops: EventItemRef[]
+  extraDrops: EventItemRef[]
+  extraDropCount?: number
+  isFreeChestNormal?: boolean
+  isHardOpen?: boolean
+  hardDungeonId?: number
+  hardName?: LocalizedText
+  hardDesc?: LocalizedText
+  hardExtraDrops?: EventItemRef[]
+  fightLimitNum?: number
+  isRankOpen?: boolean
+}
+
+export interface EventCultivationTrial {
+  trialId: number
+  phase: number
+  difficulty: number
+  rankLevel: number
+  name: LocalizedText
+  dungeonId: number
+  goals: number[]
+  goalDescriptions: LocalizedText[]
+  finalScores: number[]
+}
+
+export interface EventCultivationStarting {
+  startingId: number
+  name: LocalizedText
+  difficulty: number
+  description?: LocalizedText
+  unlockDesc?: LocalizedText
+  initialCharacterId?: number
+  initialCharacterName?: LocalizedText
+  bannerUrl?: string
+}
+
+export interface EventCultivationEnding {
+  endingId: number
+  name: LocalizedText
+  description?: LocalizedText
+  unlockDesc?: LocalizedText
+  imageUrl?: string
+}
+
+export interface EventCultivationShopItem {
+  id: number
+  type: number
+  goodsType: number
+  name: LocalizedText
+  description?: LocalizedText
+  iconUrl?: string
+  cost: number
+}
+
+export interface EventCultivationConfig {
+  trainingDayNums: number[]
+  actionCount: number
+  expeditionCount: number
+  defaultStamina: number
+  maxStamina: number
+  maxAttr: number
+  maxArchiveCount: number
+  defaultHeroId?: number
+  trials: EventCultivationTrial[]
+  startings: EventCultivationStarting[]
+  endings: EventCultivationEnding[]
+  shopItemCount: number
+  shopItems: EventCultivationShopItem[]
+}
+
+export interface EventHeroTrialItem {
+  heroId: number
+  heroEntryId?: string
+  heroName?: LocalizedText
+  heroRarity?: number
+  heroIconUrl?: string
+  bannerUrl?: string
+  trainTaskId?: number
+}
+
+export interface EventSubItemMilestone {
+  id: number
+  name: LocalizedText
+  description?: LocalizedText
+  unlockTime: number
+  submitItems: EventItemRef[]
+  rewards: EventItemRef[]
+}
+
+export interface EventKiboSurveyItem {
+  id: number
+  name: LocalizedText
+  description?: LocalizedText
+  unlockTime: number
+  kiboIds: number[]
+  rewardIds: number[]
+}
+
+export interface EventGuideCard {
+  id: number
+  name: LocalizedText
+  description?: LocalizedText
+  sort: number
+  actId?: number
+  bannerUrl?: string
+  rewards: EventItemRef[]
+}
+
+export interface EventFollowChannel {
+  id: number
+  type: number
+  name: LocalizedText
+  iconUrl?: string
+}
+
+export interface EventEntry extends BaseWikiEntry {
+  module: 'events'
+  description?: LocalizedText
+  eventType: number
+  category: EventCategoryKey
+  sort: number
+  show: boolean
+  isPermanent: boolean
+  timelimit?: number
+  fakeTime?: string
+  loopType?: number
+  loopInterval?: number
+  loopTime?: number
+  tabBgUrl?: string
+  tabImgUrl?: string
+  typeIconUrl?: string
+  bannerUrl?: string
+  ptShopId?: number
+  ptCurrencyId?: number
+  ptCurrencyItemId?: string
+  ptCurrencyName?: LocalizedText
+  ptCurrencyIconUrl?: string
+  ptCurrencyMax?: number
+  ptShopName?: LocalizedText
+  taskName?: LocalizedText
+  rewardShow: EventItemRef[]
+  battlePassTaskIds: number[]
+  tasks: EventRewardTask[]
+  attendanceDays: EventAttendanceDay[]
+  repeatStages: EventRepeatStage[]
+  cultivation?: EventCultivationConfig
+  heroTrials: EventHeroTrialItem[]
+  subItemMilestones: EventSubItemMilestone[]
+  kiboSurveys: EventKiboSurveyItem[]
+  guideCards: EventGuideCard[]
+  followChannels: EventFollowChannel[]
+}
+
 export type AnyWikiEntry =
   | CharacterEntry
   | KiboEntry
@@ -1231,3 +1611,4 @@ export type AnyWikiEntry =
   | DungeonEntry
   | GachaEntry
   | HomesteadEntry
+  | EventEntry

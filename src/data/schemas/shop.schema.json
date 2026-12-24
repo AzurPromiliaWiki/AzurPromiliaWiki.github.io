@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/shop.schema.json",
+  "title": "ShopData",
+  "type": "object",
+  "required": [
+    "mallGroups",
+    "exchangeGroups",
+    "worldGroups",
+    "monthlyCards",
+    "rechargeTiers",
+    "loginGiftpacks",
+    "superscripts",
+    "battlePasses"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "mallGroups": { "type": "array", "items": { "$ref": "#/$defs/shopGroup" } },
+    "exchangeGroups": { "type": "array", "items": { "$ref": "#/$defs/shopGroup" } },
+    "worldGroups": { "type": "array", "items": { "$ref": "#/$defs/shopGroup" } },
+    "monthlyCards": { "type": "array", "items": { "$ref": "#/$defs/monthlyCard" } },
+    "rechargeTiers": { "type": "array", "items": { "$ref": "#/$defs/rechargeTier" } },
+    "loginGiftpacks": { "type": "array", "items": { "$ref": "#/$defs/loginGiftpack" } },
+    "superscripts": { "type": "array", "items": { "$ref": "#/$defs/superscript" } },
+    "battlePasses": { "type": "array", "items": { "$ref": "#/$defs/battlePass" } }
+  },
+  "$defs": {
+    "itemRef": {
+      "type": "object",
+      "required": ["typeId", "id", "amount"],
+      "additionalProperties": false,
+      "properties": {
+        "typeId": { "type": "integer" },
+        "id": { "type": "integer" },
+        "amount": { "type": "integer", "minimum": 1 },
+        "itemId": { "type": "string" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rarity": { "type": "integer" },
+        "iconUrl": { "type": "string" }
+      }
+    },
+    "shopGood": {
+      "type": "object",
+      "required": ["goodsId", "source", "name", "items", "costs"],
+      "additionalProperties": false,
+      "properties": {
+        "goodsId": { "type": "integer" },
+        "source": { "enum": ["goods", "mall_goods", "mall_pay_goods"] },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rarity": { "type": "integer" },
+        "order": { "type": "number" },
+        "iconUrl": { "type": "string" },
+        "items": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "costs": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "purchaseSdkId": { "type": "integer" },
+        "sdkDiamondEquiv": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "costPurchaseDiamondNum": { "type": "number" },
+        "costDiamondOriginal": { "type": "number" },
+        "limitCount": { "type": "integer" },
+        "limitText": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "refreshType": { "type": "integer" },
+        "refreshParam": { "type": "string" },
+        "specialTips": { "type": "string" },
+        "startTime": { "type": "string" },
+        "endTime": { "type": "string" },
+        "unlockDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "giftType": { "type": "integer" },
+        "hostelTag": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "hostelDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "heroId": { "type": "integer" }
+      }
+    },
+    "shopTab": {
+      "type": "object",
+      "required": ["shopId", "groupId", "name", "resourceBar", "goods"],
+      "additionalProperties": false,
+      "properties": {
+        "shopId": { "type": "integer" },
+        "groupId": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "order": { "type": "number" },
+        "moduleType": { "type": "integer" },
+        "resourceBar": { "type": "array", "items": { "type": "integer" } },
+        "refreshType": { "type": "integer" },
+        "refreshParam": { "type": "string" },
+        "startTime": { "type": "string" },
+        "endTime": { "type": "string" },
+        "unlockDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "goods": { "type": "array", "items": { "$ref": "#/$defs/shopGood" } }
+      }
+    },
+    "shopGroup": {
+      "type": "object",
+      "required": ["groupId", "name", "isMall", "shops"],
+      "additionalProperties": false,
+      "properties": {
+        "groupId": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "order": { "type": "number" },
+        "isMall": { "type": "boolean" },
+        "shopType": { "type": "integer" },
+        "shops": { "type": "array", "items": { "$ref": "#/$defs/shopTab" } }
+      }
+    },
+    "monthlyCard": {
+      "type": "object",
+      "required": ["id", "name", "purchaseSdkId", "instantRewards", "dailyRewards", "durationDays", "maxStackDays"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "purchaseSdkId": { "type": "integer" },
+        "instantRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "dailyRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "durationDays": { "type": "integer" },
+        "maxStackDays": { "type": "integer" }
+      }
+    },
+    "rechargeTier": {
+      "type": "object",
+      "required": ["purchaseSdkId", "name", "diamondNum", "firstRechargeBonus", "rechargeBonus", "order"],
+      "additionalProperties": false,
+      "properties": {
+        "purchaseSdkId": { "type": "integer" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "diamondNum": { "type": "integer" },
+        "firstRechargeBonus": { "type": "integer" },
+        "rechargeBonus": { "type": "integer" },
+        "order": { "type": "number" }
+      }
+    },
+    "loginGiftpack": {
+      "type": "object",
+      "required": ["id", "groupId", "day", "rewards"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "groupId": { "type": "integer" },
+        "day": { "type": "integer" },
+        "rewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } }
+      }
+    },
+    "superscript": {
+      "type": "object",
+      "required": ["id", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "label": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "secondLabel": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "color": { "type": "string" }
+      }
+    },
+    "bpRewardTier": {
+      "type": "object",
+      "required": ["level", "commonRewards", "advancedRewards"],
+      "additionalProperties": false,
+      "properties": {
+        "level": { "type": "integer" },
+        "commonRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "advancedRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "isSpecial": { "type": "boolean" },
+        "isSoulessenceMark": { "type": "boolean" }
+      }
+    },
+    "bpTask": {
+      "type": "object",
+      "required": ["id", "teamId", "type", "description", "param", "exp"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "teamId": { "type": "integer" },
+        "type": { "enum": [1, 2, 3] },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "param": { "type": "integer" },
+        "exp": { "type": "integer" }
+      }
+    },
+    "battlePass": {
+      "type": "object",
+      "required": [
+        "id",
+        "commonName",
+        "advancedName",
+        "luxuryName",
+        "advancedRewards",
+        "luxuryRewards",
+        "importantRewards",
+        "advancedRewardShow",
+        "selectableSoulessenceIds",
+        "rewards",
+        "tasks"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "integer" },
+        "commonName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "advancedName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "luxuryName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "luxuryDesc": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "upgradeName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "startTime": { "type": "string" },
+        "endTime": { "type": "string" },
+        "advancedSdkId": { "type": "integer" },
+        "luxurySdkId": { "type": "integer" },
+        "upgradeSdkId": { "type": "integer" },
+        "luxuryLevelReward": { "type": "integer" },
+        "advancedRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "luxuryRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "importantRewards": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "advancedRewardShow": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "levelUpExp": { "type": "integer" },
+        "shortTermLevelUpExp": { "type": "integer" },
+        "weeklyExpLimit": { "type": "integer" },
+        "buyLevelCost": { "type": "array", "items": { "$ref": "#/$defs/itemRef" } },
+        "tier1PriceConst": { "type": "integer" },
+        "tier2PriceConst": { "type": "integer" },
+        "selectableSoulessenceIds": { "type": "array", "items": { "type": "integer" } },
+        "rewards": { "type": "array", "items": { "$ref": "#/$defs/bpRewardTier" } },
+        "tasks": { "type": "array", "items": { "$ref": "#/$defs/bpTask" } }
+      }
+    }
+  }
+}

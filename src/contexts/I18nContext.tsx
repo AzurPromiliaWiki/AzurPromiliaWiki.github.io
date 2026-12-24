@@ -39,8 +39,12 @@ export function I18nProvider({ locale, children }: I18nProviderProps) {
 
   const localePath = useCallback(
     (path = '') => {
-      const normalized = path.replace(/^\/+|\/+$/g, '')
-      return normalized ? `/${locale}/${normalized}/` : `/${locale}/`
+      const match = path.match(/^([^?#]*)(\?[^#]*)?(#.*)?$/)
+      const pathname = (match?.[1] ?? path).replace(/^\/+|\/+$/g, '')
+      const search = match?.[2] ?? ''
+      const hash = match?.[3] ?? ''
+      const base = pathname ? `/${locale}/${pathname}/` : `/${locale}/`
+      return `${base}${search}${hash}`
     },
     [locale],
   )

@@ -17,6 +17,8 @@ export const WIKI_MODULE_METAS: readonly WikiModuleMeta[] = [
   { key: 'dungeons', group: 'database', path: 'dungeons', supportsDetail: true },
   { key: 'gacha', group: 'database', path: 'gacha', supportsDetail: true },
   { key: 'homestead', group: 'database', path: 'homestead', supportsDetail: true },
+  { key: 'events', group: 'database', path: 'events', supportsDetail: true },
+  { key: 'shop', group: 'database', path: 'shop', supportsDetail: false },
 ] as const
 
 export function getModulePath(key: WikiModuleKey): string {

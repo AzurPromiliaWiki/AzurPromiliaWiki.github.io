@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
-import type { Plugin } from 'vite'
+import type { Plugin, ViteDevServer } from 'vite'
 
 const LOCALES = ['zh', 'zh-tw', 'ja', 'en'] as const
 type LocaleCode = (typeof LOCALES)[number]
@@ -120,6 +120,37 @@ export function stringTablePlugin(): Plugin {
     return built
   }
 
+  function isGeneratedDataJson(file: string): boolean {
+    if (!dataDir) return false
+    const resolved = path.resolve(file)
+    return (
+      path.dirname(resolved) === dataDir &&
+      resolved.endsWith('.json') &&
+      path.basename(resolved) !== 'manifest.json'
+    )
+  }
+
+  function invalidateDataModules(server: ViteDevServer): void {
+    const prevPaths = built ? [...built.strippedByPath.keys()] : []
+    built = buildStringTables(dataDir)
+    const { moduleGraph } = server
+
+    const virtualMod = moduleGraph.getModuleById(RESOLVED_VIRTUAL_ID)
+    if (virtualMod) {
+      moduleGraph.invalidateModule(virtualMod)
+    }
+
+    const pathsToInvalidate = new Set([...prevPaths, ...built.strippedByPath.keys()])
+    for (const filePath of pathsToInvalidate) {
+      const mods = moduleGraph.getModulesByFile(filePath)
+      if (mods) {
+        for (const mod of mods) {
+          moduleGraph.invalidateModule(mod)
+        }
+      }
+    }
+  }
+
   return {
     name: 'ap-wiki-string-table',
     enforce: 'pre',
@@ -163,6 +194,14 @@ export function stringTablePlugin(): Plugin {
     },
 
     configureServer(server) {
+      const handleFsEvent = (file: string) => {
+        if (!isGeneratedDataJson(file)) return
+        invalidateDataModules(server)
+        server.ws.send({ type: 'full-reload', path: '*' })
+      }
+      server.watcher.on('add', handleFsEvent)
+      server.watcher.on('unlink', handleFsEvent)
+
       server.middlewares.use((req, res, next) => {
         const urlPath = req.url?.split('?')[0]
         if (!urlPath || !urlPath.startsWith('/data/strings/')) {
@@ -180,6 +219,13 @@ export function stringTablePlugin(): Plugin {
         }
         next()
       })
+    },
+
+    handleHotUpdate({ file, server }) {
+      if (!isGeneratedDataJson(file)) return
+      invalidateDataModules(server)
+      server.ws.send({ type: 'full-reload', path: '*' })
+      return []
     },
 
     generateBundle() {
