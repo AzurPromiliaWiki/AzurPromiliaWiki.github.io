@@ -311,6 +311,7 @@ export const zh = {
     kiboShinyBoxCard: '异色卡盒立绘',
     kiboSpecialForm: '特殊形态',
     kiboSystemRefTitle: '奇波系统参考表',
+    kiboSystemRefDescription: '收录奇波亲密度、基因链、评级、升级经验、捕获卡、蛋体型、星彩与羁绊赠送等通用机制与数值参考表。',
     kiboSystemRefToggle: '展开通用机制与数值表（亲密度 / 基因链 / 评级 / 升级经验 / 捕获卡 / 蛋体型 / 星彩 / 羁绊赠送）',
     kiboSysFavorability: '奇波亲密度与继承',
     kiboSysInheritRatio: '属性继承',

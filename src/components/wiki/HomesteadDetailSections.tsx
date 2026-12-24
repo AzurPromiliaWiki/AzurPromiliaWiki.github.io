@@ -223,7 +223,7 @@ export function HomesteadOverviewBlocks({ entry }: HomesteadOverviewBlocksProps)
               <Egg size={16} className="muted" />
               <span className="t-body-md">{t.detail.homesteadHatchingLinkHint}</span>
             </div>
-            <Link to={localePath('eggs')} className="md-pill accent">
+            <Link to={localePath('kibo/eggs')} className="md-pill accent">
               <span>{t.modules.eggs.title}</span>
               <span className="mono num">{EGGS_LIST.length}</span>
             </Link>

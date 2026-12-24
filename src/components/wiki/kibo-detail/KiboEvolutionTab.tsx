@@ -69,7 +69,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
     evoItems.push({
       label: t.detail.evolvesFrom,
       value: fromKibo ? (
-        <EntityLink kind="kibo" id={evo.fromId} tone="accent" />
+        <EntityLink kind="kibo" id={evo.fromId} />
       ) : (
         <span className="muted">{evo.fromId}</span>
       ),
@@ -82,7 +82,7 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
         <div className="row" style={{ gap: 6 }}>
           {nextKibos.map(({ id, kibo }) =>
             kibo ? (
-              <EntityLink key={id} kind="kibo" id={id} tone="accent" />
+              <EntityLink key={id} kind="kibo" id={id} />
             ) : (
               <span key={id} className="muted">
                 {id}

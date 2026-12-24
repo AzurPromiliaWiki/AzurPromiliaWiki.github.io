@@ -313,6 +313,7 @@ export const zhTw: TranslationSchema = {
     kiboShinyBoxCard: '異色卡盒立繪',
     kiboSpecialForm: '特殊形態',
     kiboSystemRefTitle: '奇波系統參考表',
+    kiboSystemRefDescription: '收錄奇波親密度、基因鏈、評級、升級經驗、捕獲卡、蛋體型、星彩與羈絆贈送等通用機制與數值參考表。',
     kiboSystemRefToggle: '展開通用機制與數值表（親密度 / 基因鏈 / 評級 / 升級經驗 / 捕獲卡 / 蛋體型 / 星彩 / 羈絆贈送）',
     kiboSysFavorability: '奇波親密度與繼承',
     kiboSysInheritRatio: '屬性繼承',

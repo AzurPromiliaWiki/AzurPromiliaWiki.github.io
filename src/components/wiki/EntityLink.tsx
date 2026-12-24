@@ -205,7 +205,7 @@ function resolveEntity(
       const entry = EGG_BY_ID.get(id)
       if (!entry) return undefined
       return {
-        route: `eggs/${entry.slug}`,
+        route: `kibo/eggs/${entry.slug}`,
         label: resolveLocalizedText(entry.name, locale) ?? '',
         iconUrl: entry.iconUrl,
         rarity: entry.rarity,

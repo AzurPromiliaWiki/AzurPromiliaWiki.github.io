@@ -70,7 +70,7 @@ export const WIKI_MODULES: WikiModuleDefinition[] = [
   {
     key: 'eggs',
     group: 'database',
-    path: 'eggs',
+    path: 'kibo/eggs',
     dataFile: 'src/data/index.ts → EGGS_LIST',
     supportsDetail: true,
     entries: EGGS_LIST,

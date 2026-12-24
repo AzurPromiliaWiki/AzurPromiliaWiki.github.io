@@ -2,7 +2,6 @@ import { useMemo, useState } from 'react'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
-import { KiboSystemReferencePanel } from '@/components/wiki/KiboSystemReferencePanel'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
 import { SubPageNavChips, type SubPageNavChipItem } from '@/components/wiki/SubPageNavChips'
@@ -107,8 +106,17 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
         : definition.path
   const seoTitle = activeDungeonSection || activeItemSection || activeHomesteadSection
     ? `${headerTitle} · ${copy.title}`
-    : copy.title
+    : module === 'eggs'
+      ? `${copy.title} · ${t.modules.kibo.title}`
+      : copy.title
   const breadcrumbs = useMemo(() => {
+    if (module === 'eggs') {
+      return [
+        { name: t.site.name, path: '' },
+        { name: t.modules.kibo.title, path: 'kibo' },
+        { name: copy.title, path: definition.path },
+      ]
+    }
     const items = [
       { name: t.site.name, path: '' },
       { name: copy.title, path: definition.path },
@@ -117,7 +125,7 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
       items.push({ name: headerTitle, path: seoPath })
     }
     return items
-  }, [activeDungeonSection, activeHomesteadSection, activeItemSection, copy.title, definition.path, headerTitle, seoPath, t.site.name])
+  }, [activeDungeonSection, activeHomesteadSection, activeItemSection, copy.title, definition.path, headerTitle, module, seoPath, t.modules.kibo.title, t.site.name])
 
   usePageSeo({
     title: seoTitle,
@@ -465,13 +473,19 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
   ])
 
   const hasSubSection = Boolean(activeDungeonSection || activeItemSection || activeHomesteadSection)
-  const headerBreadcrumbs = hasSubSection
+  const headerBreadcrumbs = module === 'eggs'
     ? [
         { label: t.nav.home, to: localePath() },
-        { label: copy.title, to: localePath(definition.path) },
-        { label: headerTitle },
+        { label: t.modules.kibo.title, to: localePath('kibo') },
+        { label: copy.title },
       ]
-    : undefined
+    : hasSubSection
+      ? [
+          { label: t.nav.home, to: localePath() },
+          { label: copy.title, to: localePath(definition.path) },
+          { label: headerTitle },
+        ]
+      : undefined
 
   const subPageNavItems = useMemo<SubPageNavChipItem[]>(() => {
     if (module === 'dungeons') {
@@ -535,8 +549,6 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
           ))}
         </div>
       )}
-
-      {module === 'kibo' && <KiboSystemReferencePanel />}
     </div>
   )
 }

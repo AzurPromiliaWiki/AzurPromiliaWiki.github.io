@@ -10,7 +10,7 @@ export interface WikiModuleMeta {
 export const WIKI_MODULE_METAS: readonly WikiModuleMeta[] = [
   { key: 'characters', group: 'database', path: 'characters', supportsDetail: true },
   { key: 'kibo', group: 'database', path: 'kibo', supportsDetail: true },
-  { key: 'eggs', group: 'database', path: 'eggs', supportsDetail: true },
+  { key: 'eggs', group: 'database', path: 'kibo/eggs', supportsDetail: true },
   { key: 'soulessences', group: 'database', path: 'soulessences', supportsDetail: true },
   { key: 'equipment', group: 'database', path: 'equipment', supportsDetail: true },
   { key: 'items', group: 'database', path: 'items', supportsDetail: true },
@@ -18,3 +18,7 @@ export const WIKI_MODULE_METAS: readonly WikiModuleMeta[] = [
   { key: 'gacha', group: 'database', path: 'gacha', supportsDetail: true },
   { key: 'homestead', group: 'database', path: 'homestead', supportsDetail: true },
 ] as const
+
+export function getModulePath(key: WikiModuleKey): string {
+  return WIKI_MODULE_METAS.find((m) => m.key === key)?.path ?? key
+}
