@@ -10,7 +10,7 @@ import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, WikiModuleKey } from '@/types/wiki'
 import type { BreadcrumbItem } from './Breadcrumbs'
 import { buildDetailConfig, type DetailTabSection } from './detail/buildDetailConfig'
-import { DropSourcesBlock, GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
+import { EquipmentSourcesBlock, GachaSourcesBlock, RecommendedCharactersSection } from './detail/SourceBlocks'
 import { DetailHeader } from './DetailHeader'
 import { EquipmentOverviewBlocks } from './EquipmentDetailSections'
 import { GachaOverviewTab } from './GachaDetailSections'
@@ -145,9 +145,7 @@ function DetailPageContent({ module, entry, tab }: DetailPageContentProps) {
 
       {entry.module === 'equipment' && <EquipmentOverviewBlocks entry={entry} />}
 
-      {entry.module === 'equipment' && (
-        <DropSourcesBlock refId={entry.id} obtainWay={entry.obtainWay} />
-      )}
+      {entry.module === 'equipment' && <EquipmentSourcesBlock entry={entry} />}
 
       {(entry.module === 'soulessences' || entry.module === 'kibo' || entry.module === 'equipment') && (
         <RecommendedCharactersSection entry={entry} />
