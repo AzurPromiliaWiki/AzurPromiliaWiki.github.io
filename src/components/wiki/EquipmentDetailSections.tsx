@@ -3,11 +3,16 @@ import { Chip, Chips } from 'material/react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { DataTable } from '@/components/wiki/DataTable'
+import {
+  getDropSourceKindLabel,
+  sortStageSources,
+  STAGE_DROP_SOURCES_BY_REF,
+} from '@/components/wiki/detail/reverseIndexes'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { formatDuration } from '@/components/wiki/kibo-detail/shared'
 import { SectionCard } from '@/components/wiki/SectionCard'
 import { InlineEmpty } from '@/components/wiki/StatePanel'
-import { ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
+import { ElementBadge, ItemStackList, RarityPill, StatIcon, TagPill } from '@/components/wiki/WikiBadges'
 import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { EQUIPMENT_LIST, EQUIPMENT_SYSTEM } from '@/data'
@@ -519,24 +524,13 @@ function ForgeRecipeCard({
   )
 }
 
-function EquipmentForgeMechanicsBlock() {
-  const { locale, t } = useI18n()
+export function HomesteadForgeMechanicsTab() {
+  const { t } = useI18n()
 
   return (
-    <WikiSection title={t.detail.equipmentForgeMechanics} level="major">
-      <div className="grid-2">
-        <SectionCard title={t.detail.equipmentQualityScale}>
-          <div className="row" style={{ gap: 6 }}>
-            {EQUIPMENT_SYSTEM.qualities.map((q) => (
-              <span key={q.id} className="md-pill">
-                <strong>{resolveLocalizedText(q.name, locale)}</strong>
-                <span className="mono num muted">{Math.round(q.value / 100)}%</span>
-              </span>
-            ))}
-          </div>
-        </SectionCard>
-
-        <SectionCard title={t.detail.equipmentForgeScoreRange}>
+    <div className="stack-lg">
+      <WikiSection title={t.detail.equipmentForgeScoreRange}>
+        <SectionCard>
           <div className="row" style={{ gap: 6 }}>
             {EQUIPMENT_SYSTEM.rarityScores.map((rs) => (
               <span key={rs.rarity} className="md-pill">
@@ -548,56 +542,69 @@ function EquipmentForgeMechanicsBlock() {
             ))}
           </div>
         </SectionCard>
-      </div>
+      </WikiSection>
 
       {EQUIPMENT_SYSTEM.petRarityProducts.length > 0 && (
-        <DataTable>
-          <thead>
-            <tr>
-              <th>{t.detail.equipmentForgeLaborScore}</th>
-              {[0, 1, 2, 3, 4].map((rar) => (
-                <th key={rar}>
-                  <RarityPill rarity={rar + 1} />
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {EQUIPMENT_SYSTEM.petRarityProducts.map((row) => {
-              const byRar = new Map(row.weights.map((w) => [w.rarity, w.weight]))
-              return (
-                <tr key={row.id}>
-                  <td className="mono num" style={{ fontWeight: 600 }}>
-                    {row.minLaborScore}–{row.maxLaborScore}
-                  </td>
-                  {[0, 1, 2, 3, 4].map((rar) => {
-                    const w = byRar.get(rar) ?? 0
-                    return (
-                      <td key={rar} className="mono num">
-                        {w > 0 ? w : '—'}
-                      </td>
-                    )
-                  })}
-                </tr>
-              )
-            })}
-          </tbody>
-        </DataTable>
+        <WikiSection title={t.detail.equipmentForgeLaborScore}>
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.detail.equipmentForgeLaborScore}</th>
+                {[0, 1, 2, 3, 4].map((rar) => (
+                  <th key={rar}>
+                    <RarityPill rarity={rar + 1} />
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {EQUIPMENT_SYSTEM.petRarityProducts.map((row) => {
+                const byRar = new Map(row.weights.map((w) => [w.rarity, w.weight]))
+                return (
+                  <tr key={row.id}>
+                    <td className="mono num" style={{ fontWeight: 600 }}>
+                      {row.minLaborScore}–{row.maxLaborScore}
+                    </td>
+                    {[0, 1, 2, 3, 4].map((rar) => {
+                      const w = byRar.get(rar) ?? 0
+                      return (
+                        <td key={rar} className="mono num">
+                          {w > 0 ? w : '—'}
+                        </td>
+                      )
+                    })}
+                  </tr>
+                )
+              })}
+            </tbody>
+          </DataTable>
+        </WikiSection>
       )}
-    </WikiSection>
+    </div>
   )
 }
 
-interface EquipmentForgeTabProps {
+interface EquipmentSourcesTabProps {
   entry: EquipmentEntry
 }
 
-export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
+export function EquipmentSourcesTab({ entry }: EquipmentSourcesTabProps) {
   const { t } = useI18n()
   const { hash } = useLocation()
   const targetRecipeId = hash.startsWith('#forge-recipe-')
     ? hash.slice('#forge-recipe-'.length)
     : undefined
+
+  const dropSources = useMemo(
+    () => sortStageSources(STAGE_DROP_SOURCES_BY_REF.get(entry.id) ?? []),
+    [entry.id],
+  )
+
+  const hasRecommendedLevel = dropSources.some((s) => s.stage.recommendedLevel !== undefined)
+  const hasRecommendedElements = dropSources.some(
+    (s) => (s.stage.recommendedElements ?? s.dungeon.recommendedElements)?.length,
+  )
+  const hasStaminaCost = dropSources.some((s) => Boolean(s.stage.staminaCost ?? s.dungeon.staminaCost))
 
   const matchingRecipes = useMemo(
     () =>
@@ -620,34 +627,102 @@ export function EquipmentForgeTab({ entry }: EquipmentForgeTabProps) {
     }
   }, [targetRecipeId, entry.id])
 
-  if (matchingRecipes.length === 0) {
+  if (dropSources.length === 0 && matchingRecipes.length === 0) {
     return <InlineEmpty />
   }
 
   return (
     <div className="stack-lg">
-      <WikiSection
-        title={t.detail.equipmentForgeTab}
-        actions={
-          <FieldGroup label={t.detail.homesteadCraftStation} layout="inline">
-            {buildingIds.map((buildingId) => (
-              <EntityLink key={buildingId} kind="homestead" id={buildingId} />
+      {dropSources.length > 0 && (
+        <WikiSection title={t.detail.dropSources} description={t.detail.dropSourcesHint}>
+          <DataTable>
+            <thead>
+              <tr>
+                <th>{t.detail.dropSourceStage}</th>
+                <th>{t.detail.dungeonCategory}</th>
+                {hasRecommendedLevel && <th>{t.detail.levelRange}</th>}
+                {hasRecommendedElements && <th>{t.detail.recommendedElements}</th>}
+                {hasStaminaCost && <th>{t.detail.staminaCost}</th>}
+                <th>{t.detail.dropSourceType}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {dropSources.map((src) => {
+                const elements = src.stage.recommendedElements ?? src.dungeon.recommendedElements
+                const stamina = src.stage.staminaCost ?? src.dungeon.staminaCost
+                return (
+                  <tr key={src.key}>
+                    <td>
+                      <EntityLink
+                        kind="dungeonStage"
+                        id={src.stage.id}
+                        dungeonId={src.dungeon.id}
+                      />
+                    </td>
+                    <td>
+                      <TagPill label={t.dungeonCategories[src.dungeon.category]} />
+                    </td>
+                    {hasRecommendedLevel && (
+                      <td className="mono num" style={{ whiteSpace: 'nowrap' }}>
+                        {src.stage.recommendedLevel !== undefined
+                          ? `Lv.${src.stage.recommendedLevel}`
+                          : '—'}
+                      </td>
+                    )}
+                    {hasRecommendedElements && (
+                      <td>
+                        {elements && elements.length > 0 ? (
+                          <div className="row" style={{ gap: 4 }}>
+                            {elements.map((el) => (
+                              <ElementBadge key={el} element={el} />
+                            ))}
+                          </div>
+                        ) : (
+                          '—'
+                        )}
+                      </td>
+                    )}
+                    {hasStaminaCost && (
+                      <td>{stamina ? <ItemStackList items={[stamina]} /> : '—'}</td>
+                    )}
+                    <td>
+                      <div className="row" style={{ gap: 4 }}>
+                        {src.kinds.map((kind) => (
+                          <TagPill key={kind} label={getDropSourceKindLabel(kind, t)} />
+                        ))}
+                      </div>
+                    </td>
+                  </tr>
+                )
+              })}
+            </tbody>
+          </DataTable>
+        </WikiSection>
+      )}
+
+      {matchingRecipes.length > 0 && (
+        <WikiSection
+          title={t.detail.equipmentForgeTab}
+          actions={
+            <FieldGroup label={t.detail.homesteadCraftStation} layout="inline">
+              {buildingIds.map((buildingId) => (
+                <EntityLink key={buildingId} kind="homestead" id={buildingId} />
+              ))}
+            </FieldGroup>
+          }
+        >
+          <div className="stack">
+            {matchingRecipes.map((recipe) => (
+              <ForgeRecipeCard
+                key={recipe.id}
+                recipe={recipe}
+                highlightEquipmentId={entry.id}
+                isTargeted={targetRecipeId === String(recipe.id)}
+              />
             ))}
-          </FieldGroup>
-        }
-      >
-        <div className="stack">
-          {matchingRecipes.map((recipe) => (
-            <ForgeRecipeCard
-              key={recipe.id}
-              recipe={recipe}
-              highlightEquipmentId={entry.id}
-              isTargeted={targetRecipeId === String(recipe.id)}
-            />
-          ))}
-        </div>
-      </WikiSection>
-      <EquipmentForgeMechanicsBlock />
+          </div>
+        </WikiSection>
+      )}
     </div>
   )
 }
@@ -674,7 +749,6 @@ export function HomesteadForgeRecipesTab({ buildingId }: HomesteadForgeRecipesTa
           ))}
         </div>
       </WikiSection>
-      <EquipmentForgeMechanicsBlock />
     </div>
   )
 }

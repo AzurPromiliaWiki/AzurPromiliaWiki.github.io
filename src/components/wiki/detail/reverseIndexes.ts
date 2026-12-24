@@ -7,7 +7,8 @@ import {
   SOULESSENCES_LIST,
 } from '@/data'
 import type { EntityLinkKind } from '@/components/wiki/EntityLink'
-import type { LocalizedText } from '@/i18n'
+import { resolveLocalizedText, type Locale, type LocalizedText } from '@/i18n'
+import type { TranslationSchema } from '@/i18n/messages/zh'
 import type {
   CharacterEntry,
   DungeonCategoryKey,
@@ -20,6 +21,21 @@ import type {
 
 export type DropSourceKind = 'regular' | 'firstClear' | 'extra' | 'star' | 'milestone'
 
+export function getDropSourceKindLabel(kind: DropSourceKind, t: TranslationSchema): string {
+  switch (kind) {
+    case 'regular':
+      return t.detail.dropSourceRegular
+    case 'firstClear':
+      return t.detail.dropSourceFirstClear
+    case 'extra':
+      return t.detail.dropSourceExtra
+    case 'star':
+      return t.detail.dropSourceStar
+    case 'milestone':
+      return t.detail.dropSourceMilestone
+  }
+}
+
 export interface ReverseDropSource {
   dungeon: DungeonEntry
   stageCodes: string[]
@@ -31,6 +47,51 @@ export interface StageDropSource {
   dungeon: DungeonEntry
   stage: DungeonStage
   kinds: DropSourceKind[]
+}
+
+const DUNGEON_CATEGORY_ORDER: Record<DungeonCategoryKey, number> = {
+  equipmentDomain: 0,
+  crisisCrusade: 1,
+  basicMaterial: 2,
+  bossChallenge: 3,
+  weeklyBoss: 4,
+  mainCommission: 5,
+  abyss: 6,
+  training: 7,
+  repeatEvent: 8,
+}
+
+export function sortStageSources(sources: StageDropSource[]): StageDropSource[] {
+  return [...sources].sort((a, b) => {
+    const orderDiff =
+      (DUNGEON_CATEGORY_ORDER[a.dungeon.category] ?? 99) -
+      (DUNGEON_CATEGORY_ORDER[b.dungeon.category] ?? 99)
+    if (orderDiff !== 0) return orderDiff
+    const dDiff = a.dungeon.id.localeCompare(b.dungeon.id)
+    if (dDiff !== 0) return dDiff
+    return (
+      (a.stage.difficulty ?? a.stage.recommendedLevel ?? 0) -
+      (b.stage.difficulty ?? b.stage.recommendedLevel ?? 0)
+    )
+  })
+}
+
+export function formatStageLabel(source: StageDropSource, locale: Locale): string {
+  const dungeonName = resolveLocalizedText(source.dungeon.name, locale) ?? ''
+  const stageName = source.stage.name ? resolveLocalizedText(source.stage.name, locale) : ''
+  const code = source.stage.code ?? ''
+
+  if (stageName) {
+    const stagePart = code ? `${code} ${stageName}` : stageName
+    return `${dungeonName} · ${stagePart}`
+  }
+  if (code) {
+    return `${dungeonName} ${code}`
+  }
+  if (source.stage.recommendedLevel !== undefined) {
+    return `${dungeonName} Lv.${source.stage.recommendedLevel}`
+  }
+  return dungeonName
 }
 
 const SOURCE_LOOKUP_DUNGEON_CATEGORIES: ReadonlySet<DungeonCategoryKey> = new Set([

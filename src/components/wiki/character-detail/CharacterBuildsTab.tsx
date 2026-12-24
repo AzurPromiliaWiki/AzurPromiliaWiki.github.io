@@ -1,11 +1,6 @@
 import { Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import {
-  FORGE_RECIPES_BY_EQUIPMENT,
-  STAGE_DROP_SOURCES_BY_REF,
-  type EquipmentForgeRecipeSource,
-  type StageDropSource,
-} from '@/components/wiki/detail/reverseIndexes'
+import { EquipmentSourcesGroups } from '@/components/wiki/detail/SourceBlocks'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { InteractiveCard, SectionCard } from '@/components/wiki/SectionCard'
@@ -16,25 +11,12 @@ import { useI18n } from '@/contexts/I18nContext'
 import {
   EGG_BY_ID,
   EQUIPMENT_BY_ID,
-  HOMESTEAD_BY_ID,
   KIBO_BY_ID,
   SOULESSENCE_BY_ID,
 } from '@/data/indexes'
 import { formatMessage, resolveLocalizedText, type Locale } from '@/i18n'
-import type { CharacterRecommendedEquipmentBuild, DungeonCategoryKey, KiboEntry } from '@/types/wiki'
+import type { CharacterRecommendedEquipmentBuild, KiboEntry } from '@/types/wiki'
 import type { CharacterSectionProps } from './shared'
-
-const DUNGEON_CATEGORY_ORDER: Record<DungeonCategoryKey, number> = {
-  equipmentDomain: 0,
-  crisisCrusade: 1,
-  basicMaterial: 2,
-  bossChallenge: 3,
-  weeklyBoss: 4,
-  mainCommission: 5,
-  abyss: 6,
-  training: 7,
-  repeatEvent: 8,
-}
 
 interface KiboEggSource {
   id: string
@@ -106,45 +88,12 @@ function resolveKiboSourceTags(kibo: KiboEntry, locale: Locale): KiboSourceTags 
   }
 }
 
-function formatStageLabel(source: StageDropSource, locale: Locale): string {
-  const dungeonName = resolveLocalizedText(source.dungeon.name, locale) ?? ''
-  const stageName = source.stage.name ? resolveLocalizedText(source.stage.name, locale) : ''
-  const code = source.stage.code ?? ''
-
-  if (stageName) {
-    const stagePart = code ? `${code} ${stageName}` : stageName
-    return `${dungeonName} · ${stagePart}`
-  }
-  if (code) {
-    return `${dungeonName} ${code}`
-  }
-  if (source.stage.recommendedLevel !== undefined) {
-    return `${dungeonName} Lv.${source.stage.recommendedLevel}`
-  }
-  return dungeonName
-}
-
-function sortStageSources(sources: StageDropSource[]): StageDropSource[] {
-  return [...sources].sort((a, b) => {
-    const orderDiff =
-      (DUNGEON_CATEGORY_ORDER[a.dungeon.category] ?? 99) -
-      (DUNGEON_CATEGORY_ORDER[b.dungeon.category] ?? 99)
-    if (orderDiff !== 0) return orderDiff
-    const dDiff = a.dungeon.id.localeCompare(b.dungeon.id)
-    if (dDiff !== 0) return dDiff
-    return (
-      (a.stage.difficulty ?? a.stage.recommendedLevel ?? 0) -
-      (b.stage.difficulty ?? b.stage.recommendedLevel ?? 0)
-    )
-  })
-}
-
 interface EquipmentDropRowProps {
   eqId: string
 }
 
 function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
-  const { locale, localePath, t } = useI18n()
+  const { locale, localePath } = useI18n()
   const eq = EQUIPMENT_BY_ID.get(eqId)
 
   if (!eq) {
@@ -168,29 +117,6 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
   }
 
   const eqName = resolveLocalizedText(eq.name, locale)
-  const allStages = sortStageSources(STAGE_DROP_SOURCES_BY_REF.get(eqId) ?? [])
-
-  const groupedStages: Array<{ category: DungeonCategoryKey; stages: StageDropSource[] }> = []
-  for (const src of allStages) {
-    const last = groupedStages[groupedStages.length - 1]
-    if (last && last.category === src.dungeon.category) {
-      last.stages.push(src)
-    } else {
-      groupedStages.push({ category: src.dungeon.category, stages: [src] })
-    }
-  }
-
-  const forgeSources = FORGE_RECIPES_BY_EQUIPMENT.get(eqId) ?? []
-  const groupedForgeRecipes: Array<{ buildingId: string; recipes: EquipmentForgeRecipeSource[] }> =
-    []
-  for (const src of forgeSources) {
-    const existing = groupedForgeRecipes.find((g) => g.buildingId === src.recipe.buildingId)
-    if (existing) {
-      existing.recipes.push(src)
-    } else {
-      groupedForgeRecipes.push({ buildingId: src.recipe.buildingId, recipes: [src] })
-    }
-  }
 
   return (
     <div
@@ -210,58 +136,7 @@ function EquipmentDropRow({ eqId }: EquipmentDropRowProps) {
         <span className="truncate t-title-sm">{eqName}</span>
       </Link>
 
-      {(groupedStages.length > 0 || groupedForgeRecipes.length > 0) && (
-        <div className="stack-sm" style={{ gap: 6, paddingLeft: 4 }}>
-          {groupedStages.map((group) => (
-            <FieldGroup key={group.category} label={t.dungeonCategories[group.category]}>
-              <div className="row" style={{ gap: 6 }}>
-                {group.stages.map((src) => (
-                  <EntityLink
-                    key={src.key}
-                    kind="dungeonStage"
-                    id={src.stage.id}
-                    dungeonId={src.dungeon.id}
-                    label={formatStageLabel(src, locale)}
-                  />
-                ))}
-              </div>
-            </FieldGroup>
-          ))}
-          {groupedForgeRecipes.map((group) => {
-            const building = HOMESTEAD_BY_ID.get(group.buildingId)
-            const buildingName = building ? resolveLocalizedText(building.name, locale) : ''
-            const groupLabel = buildingName
-              ? `${t.detail.equipmentForgeTab} · ${buildingName}`
-              : t.detail.equipmentForgeTab
-            return (
-              <FieldGroup key={group.buildingId} label={groupLabel}>
-                <div className="row" style={{ gap: 6 }}>
-                  {group.recipes.map((src) => {
-                    const recipeName = resolveLocalizedText(src.recipe.name, locale)
-                    const diffLabel = formatMessage(t.detail.equipmentForgeDifficulty, {
-                      level: src.recipe.difficulty,
-                    })
-                    const pct =
-                      src.totalWeight > 0
-                        ? `${Number(((src.outputWeight / src.totalWeight) * 100).toFixed(1))}%`
-                        : undefined
-                    return (
-                      <EntityLink
-                        key={src.recipe.id}
-                        kind="homestead"
-                        id={src.recipe.buildingId}
-                        route={`equipment/${eq.slug}/forge#forge-recipe-${src.recipe.id}`}
-                        label={`${recipeName} · ${diffLabel}`}
-                        suffix={pct}
-                      />
-                    )
-                  })}
-                </div>
-              </FieldGroup>
-            )
-          })}
-        </div>
-      )}
+      <EquipmentSourcesGroups equipment={eq} compact />
     </div>
   )
 }

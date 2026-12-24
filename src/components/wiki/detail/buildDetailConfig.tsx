@@ -10,8 +10,9 @@ import { CharacterResonanceTab } from '@/components/wiki/character-detail/Charac
 import { CharacterSkillsTab } from '@/components/wiki/character-detail/CharacterSkillsTab'
 import { EggHatchTab } from '@/components/wiki/EggDetailSections'
 import {
-  EquipmentForgeTab,
   EquipmentProgressionTab,
+  EquipmentSourcesTab,
+  HomesteadForgeMechanicsTab,
   HomesteadForgeRecipesTab,
 } from '@/components/wiki/EquipmentDetailSections'
 import { GachaPoolTab, GachaRewardsTab } from '@/components/wiki/GachaDetailSections'
@@ -38,6 +39,7 @@ import { EQUIPMENT_SYSTEM } from '@/data'
 import { KIBO_BY_ID } from '@/data/indexes'
 import { DungeonStagesSection, ItemLoreSection } from './EntryDetailSections'
 import { resolveSoulessenceObtainWayLink } from './obtainWayLinks'
+import { FORGE_RECIPES_BY_EQUIPMENT, STAGE_DROP_SOURCES_BY_REF } from './reverseIndexes'
 
 export interface InfoboxRow {
   label: string
@@ -227,8 +229,11 @@ export function buildDetailConfig(
     if (entry.maxLevel !== undefined) infoboxRows.push({ label: t.detail.maxLevel, value: <span className="mono">+{entry.maxLevel}</span> })
     if (entry.smeltPoint !== undefined) infoboxRows.push({ label: t.detail.smeltPoint, value: <span className="mono">{entry.smeltPoint}</span> })
     tabs.push({ key: 'progression', label: t.detail.equipmentUpgradeTab, content: <EquipmentProgressionTab entry={entry} /> })
-    if (EQUIPMENT_SYSTEM.forgeRecipes.some((r) => r.outputs.some((o) => o.equipmentId === entry.id))) {
-      tabs.push({ key: 'forge', label: t.detail.equipmentForgeTab, content: <EquipmentForgeTab entry={entry} /> })
+    if (
+      (STAGE_DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0 ||
+      (FORGE_RECIPES_BY_EQUIPMENT.get(entry.id)?.length ?? 0) > 0
+    ) {
+      tabs.push({ key: 'sources', label: t.detail.equipmentSourcesTab, content: <EquipmentSourcesTab entry={entry} /> })
     }
   } else if (entry.module === 'items') {
     if (entry.rarity !== undefined) infoboxRows.push({ label: t.detail.rarity, value: <RarityPill rarity={entry.rarity} /> })
@@ -421,6 +426,13 @@ export function buildDetailConfig(
         key: 'recipes',
         label: t.detail.homesteadRecipesTab,
         content: <HomesteadForgeRecipesTab buildingId={entry.id} />,
+      })
+    }
+    if (forgeRecipeCount > 0) {
+      tabs.push({
+        key: 'mechanics',
+        label: t.detail.equipmentForgeMechanics,
+        content: <HomesteadForgeMechanicsTab />,
       })
     }
     if (entry.gatheringDrops?.length) {

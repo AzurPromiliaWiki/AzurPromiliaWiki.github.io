@@ -3,18 +3,30 @@ import { InteractiveCard, SectionCard } from '@/components/wiki/SectionCard'
 import { ElementBadge, RarityThumb, TagPill } from '@/components/wiki/WikiBadges'
 import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
-import { resolveLocalizedText, type LocalizedText } from '@/i18n'
-import type { AnyWikiEntry, DungeonDrop, ItemCount } from '@/types/wiki'
-import { resolveHomesteadObtainWayIds } from './obtainWayLinks'
+import { HOMESTEAD_BY_ID } from '@/data/indexes'
+import { formatMessage, resolveLocalizedText } from '@/i18n'
+import type {
+  AnyWikiEntry,
+  DungeonCategoryKey,
+  DungeonDrop,
+  EquipmentEntry,
+  ItemCount,
+} from '@/types/wiki'
 import {
   DROP_SOURCES_BY_REF,
+  FORGE_RECIPES_BY_EQUIPMENT,
+  formatStageLabel,
   GACHA_SOURCES_BY_TARGET,
+  getDropSourceKindLabel,
   ITEM_USAGES_BY_ID,
   RECOMMENDED_CHARS_BY_EQUIPMENT,
   RECOMMENDED_CHARS_BY_KIBO,
   RECOMMENDED_CHARS_BY_SOULESSENCE,
-  type DropSourceKind,
+  sortStageSources,
+  STAGE_DROP_SOURCES_BY_REF,
+  type EquipmentForgeRecipeSource,
   type ItemUsageKind,
+  type StageDropSource,
 } from './reverseIndexes'
 
 interface DungeonDropListProps {
@@ -81,26 +93,11 @@ export function DropSourcesList({ refId, homesteadIds = [] }: DropSourcesListPro
   const sources = DROP_SOURCES_BY_REF.get(refId) ?? []
   if (sources.length === 0 && homesteadIds.length === 0) return null
 
-  const kindLabel = (kind: DropSourceKind) => {
-    switch (kind) {
-      case 'regular':
-        return t.detail.dropSourceRegular
-      case 'firstClear':
-        return t.detail.dropSourceFirstClear
-      case 'extra':
-        return t.detail.dropSourceExtra
-      case 'star':
-        return t.detail.dropSourceStar
-      case 'milestone':
-        return t.detail.dropSourceMilestone
-    }
-  }
-
   return (
     <div className="row" style={{ gap: 6 }}>
       {sources.map(({ dungeon, stageCodes, kinds }) => {
         const codes = stageCodes.length > 0 ? ` (${stageCodes.join(' / ')})` : ''
-        const kindText = kinds.map(kindLabel).join(' / ')
+        const kindText = kinds.map((kind) => getDropSourceKindLabel(kind, t)).join(' / ')
         return (
           <EntityLink
             key={dungeon.id}
@@ -122,26 +119,116 @@ export function DropSourcesList({ refId, homesteadIds = [] }: DropSourcesListPro
   )
 }
 
-interface DropSourcesBlockProps {
-  refId: string
-  obtainWay?: LocalizedText
+interface EquipmentSourcesGroupsProps {
+  equipment: EquipmentEntry
+  compact?: boolean
 }
 
-export function DropSourcesBlock({ refId, obtainWay }: DropSourcesBlockProps) {
+export function EquipmentSourcesGroups({
+  equipment,
+  compact = false,
+}: EquipmentSourcesGroupsProps) {
   const { locale, t } = useI18n()
-  const sources = DROP_SOURCES_BY_REF.get(refId) ?? []
-  const homesteadIds = resolveHomesteadObtainWayIds(obtainWay, locale)
-  if (sources.length === 0 && homesteadIds.length === 0) return null
+  const allStages = sortStageSources(STAGE_DROP_SOURCES_BY_REF.get(equipment.id) ?? [])
 
-  const hasHomestead = homesteadIds.length > 0
+  const groupedStages: Array<{ category: DungeonCategoryKey; stages: StageDropSource[] }> = []
+  for (const src of allStages) {
+    const last = groupedStages[groupedStages.length - 1]
+    if (last && last.category === src.dungeon.category) {
+      last.stages.push(src)
+    } else {
+      groupedStages.push({ category: src.dungeon.category, stages: [src] })
+    }
+  }
+
+  const forgeSources = FORGE_RECIPES_BY_EQUIPMENT.get(equipment.id) ?? []
+  const groupedForgeRecipes: Array<{ buildingId: string; recipes: EquipmentForgeRecipeSource[] }> =
+    []
+  for (const src of forgeSources) {
+    const existing = groupedForgeRecipes.find((g) => g.buildingId === src.recipe.buildingId)
+    if (existing) {
+      existing.recipes.push(src)
+    } else {
+      groupedForgeRecipes.push({ buildingId: src.recipe.buildingId, recipes: [src] })
+    }
+  }
+
+  if (groupedStages.length === 0 && groupedForgeRecipes.length === 0) return null
+
+  return (
+    <div
+      className={compact ? 'stack-sm' : 'stack'}
+      style={compact ? { gap: 6, paddingLeft: 4 } : undefined}
+    >
+      {groupedStages.map((group) => (
+        <FieldGroup key={group.category} label={t.dungeonCategories[group.category]}>
+          <div className="row" style={{ gap: 6 }}>
+            {group.stages.map((src) => (
+              <EntityLink
+                key={src.key}
+                kind="dungeonStage"
+                id={src.stage.id}
+                dungeonId={src.dungeon.id}
+                label={formatStageLabel(src, locale)}
+              />
+            ))}
+          </div>
+        </FieldGroup>
+      ))}
+      {groupedForgeRecipes.map((group) => {
+        const building = HOMESTEAD_BY_ID.get(group.buildingId)
+        const buildingName = building ? resolveLocalizedText(building.name, locale) : ''
+        const groupLabel = buildingName
+          ? `${t.detail.equipmentForgeTab} · ${buildingName}`
+          : t.detail.equipmentForgeTab
+        return (
+          <FieldGroup key={group.buildingId} label={groupLabel}>
+            <div className="row" style={{ gap: 6 }}>
+              {group.recipes.map((src) => {
+                const recipeName = resolveLocalizedText(src.recipe.name, locale)
+                const diffLabel = formatMessage(t.detail.equipmentForgeDifficulty, {
+                  level: src.recipe.difficulty,
+                })
+                const pct =
+                  src.totalWeight > 0
+                    ? `${Number(((src.outputWeight / src.totalWeight) * 100).toFixed(1))}%`
+                    : undefined
+                return (
+                  <EntityLink
+                    key={src.recipe.id}
+                    kind="homestead"
+                    id={src.recipe.buildingId}
+                    route={`equipment/${equipment.slug}/sources#forge-recipe-${src.recipe.id}`}
+                    label={`${recipeName} · ${diffLabel}`}
+                    suffix={pct}
+                  />
+                )
+              })}
+            </div>
+          </FieldGroup>
+        )
+      })}
+    </div>
+  )
+}
+
+interface EquipmentSourcesBlockProps {
+  entry: EquipmentEntry
+}
+
+export function EquipmentSourcesBlock({ entry }: EquipmentSourcesBlockProps) {
+  const { t } = useI18n()
+  const hasStages = (STAGE_DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0
+  const hasForge = (FORGE_RECIPES_BY_EQUIPMENT.get(entry.id)?.length ?? 0) > 0
+  if (!hasStages && !hasForge) return null
 
   return (
     <WikiSection
-      title={hasHomestead ? t.detail.obtainWay : t.detail.dropSources}
-      description={hasHomestead ? t.detail.dropAndCraftSourcesHint : t.detail.dropSourcesHint}
+      title={hasForge ? t.detail.obtainWay : t.detail.dropSources}
+      description={hasForge ? t.detail.dropAndCraftSourcesHint : t.detail.dropSourcesHint}
     >
       <SectionCard>
-        <DropSourcesList refId={refId} homesteadIds={homesteadIds} />
+        <EquipmentSourcesGroups equipment={entry} />
       </SectionCard>
     </WikiSection>
   )
