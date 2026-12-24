@@ -107,6 +107,55 @@
       },
       "description": "Parsed contents of gift bag / bundle items (common_item.giftBagReward)."
     },
+    "starGift": {
+      "type": "object",
+      "description": "Star gift (talent_rune) metadata, equip costs, bonuses, and synthesis recipe (talent_rune_compose).",
+      "properties": {
+        "runeId": { "type": "integer", "minimum": 1 },
+        "runeTypeKey": { "type": "string", "enum": ["ATTRGIFT", "SKILLGIFT"] },
+        "runeTypeName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "coinCost": { "type": "integer", "minimum": 0 },
+        "particleCosts": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "equipCosts": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/StatBonus" }
+        },
+        "skillSlot": { "type": "integer", "minimum": 0 },
+        "skillLevelBonus": { "type": "integer", "minimum": 1 },
+        "isDrop": { "type": "boolean" },
+        "compose": {
+          "type": "object",
+          "properties": {
+            "materials": {
+              "type": "array",
+              "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+            },
+            "unlock": {
+              "type": "object",
+              "properties": {
+                "dungeonId": { "type": "string", "minLength": 1 },
+                "entrustId": { "type": "integer", "minimum": 1 },
+                "code": { "type": "string", "minLength": 1 },
+                "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+              },
+              "required": ["dungeonId", "entrustId"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["materials"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["runeId"],
+      "additionalProperties": false
+    },
     "specialDesc": {
       "$ref": "./common.schema.json#/$defs/LocalizedText",
       "description": "Additional flavor or lore description (common_item.specialDesc)."

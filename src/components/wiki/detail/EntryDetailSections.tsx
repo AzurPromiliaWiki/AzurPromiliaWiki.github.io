@@ -1,7 +1,7 @@
 import { ChevronRight } from 'lucide-react'
-import { Divider } from 'material/react'
 import { useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { StatBonusPills } from '@/components/wiki/character-detail/shared'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { SectionCard } from '@/components/wiki/SectionCard'
 import { InlineEmpty } from '@/components/wiki/StatePanel'
@@ -10,10 +10,15 @@ import { FieldGroup, WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { CHARACTER_BY_ID, ITEM_BY_ID, SOULESSENCE_BY_ID } from '@/data/indexes'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
-import type { DungeonEntry, DungeonStage, ItemEntry } from '@/types/wiki'
+import type { DungeonCategoryKey, DungeonEntry, DungeonStage, ItemEntry } from '@/types/wiki'
 import { resolveObtainWayRoute } from './obtainWayLinks'
-import { DROP_SOURCES_BY_REF, ITEM_USAGES_BY_ID } from './reverseIndexes'
-import { DropSourcesList, DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
+import {
+  DROP_SOURCES_BY_REF,
+  getDropSourceKindLabel,
+  GIFT_BAG_SOURCES_BY_ITEM,
+  ITEM_USAGES_BY_ID,
+} from './reverseIndexes'
+import { DungeonDropList, ItemUsageSourcesBlock } from './SourceBlocks'
 
 interface DungeonStagesSectionProps {
   entry: DungeonEntry
@@ -34,8 +39,11 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
 
   if (entry.stages.length === 0) return <InlineEmpty />
 
-  const hasSurprise = entry.stages.some((s) => s.isSurprise)
-  const hasMixed = hasSurprise && entry.stages.some((s) => !s.isSurprise)
+  const showEquipmentRecommendedChars =
+    entry.category === 'equipmentDomain' || entry.category === 'crisisCrusade'
+  const orderedStages = [...entry.stages].reverse()
+  const hasSurprise = orderedStages.some((s) => s.isSurprise)
+  const hasMixed = hasSurprise && orderedStages.some((s) => !s.isSurprise)
   const renderStageCard = (stage: DungeonStage) => {
     const isTargeted = targetStageId === stage.id
     const stageName = stage.name ? resolveLocalizedText(stage.name, locale) : undefined
@@ -48,6 +56,11 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
         ? `${stage.code} · ${stageName}`
         : `${resolveLocalizedText(entry.name, locale)} ${stage.code}`
       : (stageName ?? resolveLocalizedText(entry.name, locale))
+    const hasStarRewards = Boolean(stage.starRewards?.some((rewards) => rewards.length > 0))
+    const starCount = Math.max(
+      stage.challengeDescriptions?.length ?? 0,
+      stage.starRewards?.length ?? 0,
+    )
 
     return (
       <SectionCard
@@ -204,33 +217,56 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
           </div>
         )}
 
-        {stage.challengeDescriptions && stage.challengeDescriptions.length > 0 && (
-          <FieldGroup label={t.detail.challengeObjectives}>
-            <div className="row" style={{ gap: 6 }}>
-              {stage.challengeDescriptions.map((ch, idx) => (
-                <span key={`${stage.id}-ch-${idx}`} className="md-pill">
-                  <span
-                    className="mono num"
-                    style={{ fontWeight: 600, color: 'var(--mtrl-sys-color-warning)' }}
-                  >
-                    {formatMessage(t.detail.starsUnit, { count: idx + 1 })}
-                  </span>
-                  <span>{resolveLocalizedText(ch, locale)}</span>
-                </span>
-              ))}
+        {starCount > 0 && (
+          <FieldGroup
+            label={
+              hasStarRewards ? t.detail.starObjectivesAndRewards : t.detail.challengeObjectives
+            }
+          >
+            <div className="stack-sm">
+              {Array.from({ length: starCount }, (_, idx) => {
+                const challenge = stage.challengeDescriptions?.[idx]
+                const rewards = stage.starRewards?.[idx]
+                return (
+                  <SectionCard key={`${stage.id}-star-${idx + 1}`} sub compact>
+                    <div className="row-between">
+                      <div className="row" style={{ gap: 8 }}>
+                        <span
+                          className="mono num t-label-md"
+                          style={{ color: 'var(--mtrl-sys-color-warning)' }}
+                        >
+                          {formatMessage(t.detail.starsUnit, { count: idx + 1 })}
+                        </span>
+                        {challenge && (
+                          <span className="t-body-sm">
+                            {resolveLocalizedText(challenge, locale)}
+                          </span>
+                        )}
+                      </div>
+                      {rewards && rewards.length > 0 && <DungeonDropList drops={rewards} />}
+                    </div>
+                  </SectionCard>
+                )
+              })}
             </div>
           </FieldGroup>
         )}
 
         {stage.drops.length > 0 && (
           <FieldGroup label={t.detail.clearDrops}>
-            <DungeonDropList drops={stage.drops} />
+            <DungeonDropList
+              drops={stage.drops}
+              showRecommendedCharacters={showEquipmentRecommendedChars}
+            />
           </FieldGroup>
         )}
 
         {stage.firstClearDrops && stage.firstClearDrops.length > 0 && (
           <FieldGroup label={t.detail.firstClearDrops}>
-            <DungeonDropList drops={stage.firstClearDrops} />
+            <DungeonDropList
+              drops={stage.firstClearDrops}
+              showRecommendedCharacters={showEquipmentRecommendedChars}
+            />
           </FieldGroup>
         )}
 
@@ -242,31 +278,11 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
                 : t.detail.extraDrops
             }
           >
-            <DungeonDropList drops={stage.extraDrops} />
+            <DungeonDropList
+              drops={stage.extraDrops}
+              showRecommendedCharacters={showEquipmentRecommendedChars}
+            />
           </FieldGroup>
-        )}
-
-        {stage.starRewards && stage.starRewards.length > 0 && (
-          <>
-            <Divider />
-            <FieldGroup label={t.detail.firstClearStars}>
-              <div className="row" style={{ gap: 6 }}>
-                {stage.starRewards.map((rewards, idx) => (
-                  <SectionCard key={`${stage.id}-star-${idx + 1}`} sub compact>
-                    <div className="row" style={{ gap: 6 }}>
-                      <span
-                        className="mono num t-label-md"
-                        style={{ color: 'var(--mtrl-sys-color-warning)' }}
-                      >
-                        {idx + 1}★
-                      </span>
-                      <DungeonDropList drops={rewards} />
-                    </div>
-                  </SectionCard>
-                ))}
-              </div>
-            </FieldGroup>
-          </>
         )}
       </SectionCard>
     )
@@ -325,8 +341,8 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
     ) : null
 
   if (hasMixed) {
-    const regular = entry.stages.filter((s) => !s.isSurprise)
-    const surprise = entry.stages.filter((s) => s.isSurprise)
+    const regular = orderedStages.filter((s) => !s.isSurprise)
+    const surprise = orderedStages.filter((s) => s.isSurprise)
     const groups = [
       { key: 'regular', label: t.detail.regularStages, items: regular },
       { key: 'surprise', label: t.detail.surpriseStages, items: surprise },
@@ -347,30 +363,93 @@ export function DungeonStagesSection({ entry }: DungeonStagesSectionProps) {
   return (
     <div className="stack-lg">
       {extrasBlock}
-      <div className="stack">{entry.stages.map(renderStageCard)}</div>
+      <div className="stack">{orderedStages.map(renderStageCard)}</div>
     </div>
   )
 }
 
-interface ItemLoreSectionProps {
+const REDUNDANT_COMPOSE_LINES = new Set([
+  '星赐合成',
+  '星賜合成',
+  '星祝の合成',
+  '[AI]Star Blessing Synthesis',
+])
+
+const REDUNDANT_GIFT_BAG_LINES = new Set([
+  '开启星赐礼盒',
+  '開啟星賜禮盒',
+  '星祝ボックスを開ける',
+  '[AI]Open Pack',
+])
+
+const ITEM_DROP_CATEGORY_ORDER: Record<DungeonCategoryKey, number> = {
+  mainCommission: 0,
+  bossChallenge: 1,
+  weeklyBoss: 2,
+  basicMaterial: 3,
+  equipmentDomain: 4,
+  crisisCrusade: 5,
+  abyss: 6,
+  training: 7,
+  repeatEvent: 8,
+}
+
+export function hasItemSources(entry: ItemEntry): boolean {
+  if ((DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0) return true
+  if ((GIFT_BAG_SOURCES_BY_ITEM.get(entry.id)?.length ?? 0) > 0) return true
+  if (entry.obtainWay && Object.values(entry.obtainWay).some((v) => v && v.trim())) return true
+  return Boolean(entry.starGift?.compose)
+}
+
+export function hasItemUsages(entry: ItemEntry): boolean {
+  if ((ITEM_USAGES_BY_ID.get(entry.id)?.length ?? 0) > 0) return true
+  return Boolean(entry.starGift)
+}
+
+export function hasItemLore(entry: ItemEntry): boolean {
+  if (entry.specialDesc && Object.values(entry.specialDesc).some((v) => v && v.trim())) return true
+  return Boolean(entry.giftBagRewards && entry.giftBagRewards.length > 0)
+}
+
+interface ItemSectionProps {
   entry: ItemEntry
 }
 
-export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
+export function ItemSourcesSection({ entry }: ItemSectionProps) {
   const { locale, t, localePath } = useI18n()
   const dropSources = DROP_SOURCES_BY_REF.get(entry.id) ?? []
-  const hasDropSources = dropSources.length > 0
-  const hasUsages = (ITEM_USAGES_BY_ID.get(entry.id)?.length ?? 0) > 0
-  const hasRewards = Boolean(entry.giftBagRewards && entry.giftBagRewards.length > 0)
+  const giftBagSources = GIFT_BAG_SOURCES_BY_ITEM.get(entry.id) ?? []
+  const compose = entry.starGift?.compose
+
+  const groupedDrops = (() => {
+    const groups: Array<{ category: DungeonCategoryKey; items: typeof dropSources }> = []
+    const sorted = [...dropSources].sort(
+      (a, b) =>
+        (ITEM_DROP_CATEGORY_ORDER[a.dungeon.category] ?? 99) -
+          (ITEM_DROP_CATEGORY_ORDER[b.dungeon.category] ?? 99) ||
+        a.dungeon.id.localeCompare(b.dungeon.id),
+    )
+    for (const src of sorted) {
+      const existing = groups.find((g) => g.category === src.dungeon.category)
+      if (existing) {
+        existing.items.push(src)
+      } else {
+        groups.push({ category: src.dungeon.category, items: [src] })
+      }
+    }
+    return groups
+  })()
 
   const dropDungeonSlugs = new Set(dropSources.map((s) => s.dungeon.slug))
-  const obtainEntries = (() => {
+  const otherObtainEntries = (() => {
     if (!entry.obtainWay) return []
     const lines = (resolveLocalizedText(entry.obtainWay, locale) ?? '').split('\n')
     const result: Array<{ key: string; text: string; route?: string }> = []
     for (let idx = 0; idx < lines.length; idx++) {
       const text = lines[idx].trim()
       if (!text) continue
+      if (compose && REDUNDANT_COMPOSE_LINES.has(text)) continue
+      if (giftBagSources.length > 0 && REDUNDANT_GIFT_BAG_LINES.has(text)) continue
       const route = resolveObtainWayRoute(text, locale)
       if (route) {
         const slug = route.split('#')[0].replace(/^dungeons\//, '')
@@ -381,8 +460,189 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
     return result
   })()
 
-  const hasObtainSection = hasDropSources || obtainEntries.length > 0
-  if (!entry.specialDesc && !hasObtainSection && !hasRewards && !hasUsages) {
+  if (!compose && groupedDrops.length === 0 && giftBagSources.length === 0 && otherObtainEntries.length === 0) {
+    return <InlineEmpty />
+  }
+
+  return (
+    <div className="stack-lg">
+      {compose && (
+        <WikiSection title={t.detail.itemStarGiftCompose}>
+          <SectionCard>
+            <div className="stack">
+              <FieldGroup label={t.detail.itemStarGiftComposeMaterials} layout="inline">
+                <ItemStackList items={compose.materials} />
+              </FieldGroup>
+              <FieldGroup label={t.detail.itemStarGiftComposeUnlock} layout="inline">
+                {compose.unlock ? (
+                  <EntityLink
+                    kind="dungeon"
+                    id={compose.unlock.dungeonId}
+                    label={[
+                      compose.unlock.code,
+                      compose.unlock.name
+                        ? resolveLocalizedText(compose.unlock.name, locale)
+                        : undefined,
+                    ]
+                      .filter(Boolean)
+                      .join(' ')}
+                  />
+                ) : (
+                  <TagPill label={t.detail.itemStarGiftComposeNoCondition} />
+                )}
+              </FieldGroup>
+            </div>
+          </SectionCard>
+        </WikiSection>
+      )}
+
+      {groupedDrops.length > 0 && (
+        <WikiSection title={t.detail.itemDropSourcesTitle}>
+          <SectionCard>
+            <div className="stack">
+              {groupedDrops.map((group) => (
+                <FieldGroup
+                  key={group.category}
+                  label={`${t.dungeonCategories[group.category]} (${group.items.length})`}
+                >
+                  <div className="row" style={{ gap: 6 }}>
+                    {group.items.map(({ dungeon, stageCodes, kinds }) => {
+                      const codes = stageCodes.length > 0 ? ` (${stageCodes.join(' / ')})` : ''
+                      const kindText = kinds.map((kind) => getDropSourceKindLabel(kind, t)).join(' / ')
+                      return (
+                        <EntityLink
+                          key={dungeon.id}
+                          kind="dungeon"
+                          id={dungeon.id}
+                          suffix={`${kindText}${codes}`}
+                        />
+                      )
+                    })}
+                  </div>
+                </FieldGroup>
+              ))}
+            </div>
+          </SectionCard>
+        </WikiSection>
+      )}
+
+      {giftBagSources.length > 0 && (
+        <WikiSection title={t.detail.itemGiftBagSources}>
+          <SectionCard>
+            <div className="row" style={{ gap: 6 }}>
+              {giftBagSources.map((bag) => (
+                <EntityLink key={bag.id} kind="item" id={bag.id} />
+              ))}
+            </div>
+          </SectionCard>
+        </WikiSection>
+      )}
+
+      {otherObtainEntries.length > 0 && (
+        <WikiSection title={t.detail.itemOtherObtainWays}>
+          <div className="static-list">
+            {otherObtainEntries.map(({ key, text, route }) => (
+              <div key={key} className="static-row inline t-body-md">
+                {route ? (
+                  <Link
+                    to={localePath(route)}
+                    className="row-nowrap"
+                    style={{
+                      display: 'inline-flex',
+                      gap: 4,
+                      color: 'var(--mtrl-sys-color-primary)',
+                      textDecoration: 'underline',
+                      textUnderlineOffset: 3,
+                    }}
+                  >
+                    <span>{text}</span>
+                    <ChevronRight size={14} style={{ flexShrink: 0 }} />
+                  </Link>
+                ) : (
+                  <span>{text}</span>
+                )}
+              </div>
+            ))}
+          </div>
+        </WikiSection>
+      )}
+    </div>
+  )
+}
+
+export function ItemUsagesSection({ entry }: ItemSectionProps) {
+  const { locale, t } = useI18n()
+  const hasUsages = (ITEM_USAGES_BY_ID.get(entry.id)?.length ?? 0) > 0
+  const starGift = entry.starGift
+
+  if (!hasUsages && !starGift) {
+    return <InlineEmpty />
+  }
+
+  const talentSlotLabels = t.talentSkillSlots as Record<number, string>
+  const skillBonusLabel =
+    starGift?.skillLevelBonus !== undefined
+      ? (() => {
+          const slotLabel =
+            starGift.skillSlot !== undefined ? talentSlotLabels[starGift.skillSlot] : undefined
+          return slotLabel
+            ? `${slotLabel} +${starGift.skillLevelBonus}`
+            : formatMessage(t.detail.skillLevelBonus, { bonus: starGift.skillLevelBonus })
+        })()
+      : undefined
+
+  return (
+    <div className="stack-lg">
+      {starGift && (
+        <WikiSection title={t.detail.itemStarGiftTitle}>
+          <SectionCard>
+            <div className="stack">
+              {(starGift.runeTypeName || skillBonusLabel) && (
+                <div className="row" style={{ gap: 8 }}>
+                  {starGift.runeTypeName && (
+                    <TagPill
+                      label={resolveLocalizedText(starGift.runeTypeName, locale)}
+                      tone="accent"
+                    />
+                  )}
+                  {skillBonusLabel && <TagPill label={skillBonusLabel} tone="accent" />}
+                </div>
+              )}
+
+              {starGift.statBonuses && starGift.statBonuses.length > 0 && (
+                <StatBonusPills bonuses={starGift.statBonuses} />
+              )}
+
+              {(starGift.coinCost !== undefined ||
+                (starGift.particleCosts && starGift.particleCosts.length > 0) ||
+                (starGift.equipCosts && starGift.equipCosts.length > 0)) && (
+                <FieldGroup label={t.detail.itemStarGiftEquipCost} layout="inline">
+                  <ItemStackList
+                    items={[
+                      ...(starGift.coinCost
+                        ? [{ itemId: 'currency-2', amount: starGift.coinCost }]
+                        : []),
+                      ...(starGift.particleCosts ?? []),
+                      ...(starGift.equipCosts ?? []),
+                    ]}
+                  />
+                </FieldGroup>
+              )}
+            </div>
+          </SectionCard>
+        </WikiSection>
+      )}
+
+      <ItemUsageSourcesBlock itemId={entry.id} />
+    </div>
+  )
+}
+
+export function ItemLoreSection({ entry }: ItemSectionProps) {
+  const { locale, t } = useI18n()
+  const hasRewards = Boolean(entry.giftBagRewards && entry.giftBagRewards.length > 0)
+
+  if (!entry.specialDesc && !hasRewards) {
     return <InlineEmpty />
   }
 
@@ -392,40 +652,6 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
         <WikiSection title={t.detail.specialDesc}>
           <SectionCard>
             <p className="t-body-md pre-line">{resolveLocalizedText(entry.specialDesc, locale)}</p>
-          </SectionCard>
-        </WikiSection>
-      )}
-
-      {hasObtainSection && (
-        <WikiSection title={t.detail.obtainWay}>
-          <SectionCard>
-            {hasDropSources && <DropSourcesList refId={entry.id} />}
-            {obtainEntries.length > 0 && (
-              <div className="stack-sm t-body-md" style={{ gap: 4 }}>
-                {obtainEntries.map(({ key, text, route }) =>
-                  route ? (
-                    <div key={key}>
-                      <Link
-                        to={localePath(route)}
-                        className="row-nowrap"
-                        style={{
-                          display: 'inline-flex',
-                          gap: 4,
-                          color: 'var(--mtrl-sys-color-primary)',
-                          textDecoration: 'underline',
-                          textUnderlineOffset: 3,
-                        }}
-                      >
-                        <span>{text}</span>
-                        <ChevronRight size={14} style={{ flexShrink: 0 }} />
-                      </Link>
-                    </div>
-                  ) : (
-                    <div key={key}>{text}</div>
-                  ),
-                )}
-              </div>
-            )}
           </SectionCard>
         </WikiSection>
       )}
@@ -479,8 +705,6 @@ export function ItemLoreSection({ entry }: ItemLoreSectionProps) {
           </SectionCard>
         </WikiSection>
       )}
-
-      <ItemUsageSourcesBlock itemId={entry.id} />
     </div>
   )
 }
