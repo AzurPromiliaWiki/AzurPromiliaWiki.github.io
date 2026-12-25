@@ -4952,7 +4952,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-101007",
@@ -9896,7 +9896,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-101008",
@@ -14912,7 +14912,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-101010",
@@ -19987,7 +19987,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-101014",
@@ -25015,7 +25015,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-102001",
@@ -29946,7 +29946,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-103002",
@@ -34883,7 +34883,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-104001",
@@ -35709,7 +35709,7 @@
         "description": {
           "zh": "源千代施放星决技并消耗全部「业火」后，立即获得6层「业火」，施放星决技后点击普攻，视为从普攻第三段开始。\n源千代普攻的第三、第四、第五段伤害倍率提高100%。",
           "zh-tw": "源千代施放星決技並消耗全部「業火」後，立即獲得6層「業火」，施放星決技後點擊普攻，視為從普攻第三段開始。\n源千代普攻的第三、第四、第五段傷害倍率提高100%。",
-          "ja": "源千代が星極スキルを発動して「業火」を全部消費した後、すぐに「業火」を6スタック獲得する。星極スキルの発動後に攻撃ボタンを押すと、通常攻撃は3段目から始まる。\n源千代の通常攻撃の3段目、4段目、5段目のダメージ倍率が100%上昇する。"
+          "ja": "源千代が星極スキルを発動して「業火」を全部消費した後、すぐに「業火」を6スタック獲得する。\n星極スキルがエネミーに命中した直後に続けて放つ通常攻撃は、3段目から始まる。\n源千代の通常攻撃の3段目、4段目、5段目のダメージ倍率が100%上昇する。"
         },
         "quoteTitle": {
           "zh": "训练后的休憩",
@@ -39904,7 +39904,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-107001",
@@ -44892,7 +44892,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-107002",
@@ -49941,7 +49941,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-107003",
@@ -54989,7 +54989,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-108001",
@@ -59901,7 +59901,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-108002",
@@ -64997,7 +64997,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-108003",
@@ -65812,7 +65812,7 @@
         "quoteBody": {
           "zh": "我是前霍克加尔的女儿…不许用怜悯的目光看我！",
           "zh-tw": "我是前霍克加爾的女兒……不許用憐憫的目光看我！",
-          "ja": "アタシは先代の<ruby=ホークガル>鷹主</ruby>の娘……哀れむような目で見るのはやめて！",
+          "ja": "アタシは先代の鷹主の娘……哀れむような目で見るのはやめて！",
           "en": "[AI]I'm the daughter of the former Hawkgar... Don't you dare look at me with pity!"
         },
         "quoteTag": {
@@ -69989,7 +69989,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-108005",
@@ -74969,7 +74969,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-109001",
@@ -79921,7 +79921,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-109002",
@@ -85028,7 +85028,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-111001",
@@ -90045,7 +90045,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-112001",
@@ -95084,7 +95084,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-112002",
@@ -100060,7 +100060,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-199001",
@@ -104704,7 +104704,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-199002",
@@ -109348,7 +109348,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-199003",
@@ -114317,7 +114317,7 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "hero-199008",
@@ -119270,6 +119270,6 @@
         ]
       }
     ],
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   }
 ]

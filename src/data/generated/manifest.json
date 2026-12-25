@@ -9,8 +9,8 @@
       "jpResourceVersion": "35107083"
     },
     "game-client": {
-      "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-25T20:28:07.431Z",
+      "baseUrl": "local://game-client",
+      "syncedAt": "2026-12-25T21:00:32.700Z",
       "tableVersion": "36073714",
       "assetVersion": "36073714"
     }
@@ -19,50 +19,50 @@
     "characters": {
       "count": 24,
       "added": 0,
-      "updated": 24,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
-      "sha256": "0589f79d08d4d2ee5d24133e818b48e4709aef7f68f14eb1dc9a1d70982866d0"
+      "unchanged": 24,
+      "sha256": "ce76bd3f594c7ff05bca2cfcee0830f86453c48129ab4248176e5d0994fb3557"
     },
     "soulessences": {
       "count": 80,
       "added": 0,
-      "updated": 35,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 45,
-      "sha256": "642a01d0b9f8bd9af0234668bf509a9f958ae3f7aab06cb994fb4f7adc5021c0"
+      "unchanged": 80,
+      "sha256": "021d2746f55c46bb0e4e4362cf21f5c13c1d204b30c641d4ede69bd4e4cc574c"
     },
     "gacha": {
       "count": 7,
       "added": 0,
-      "updated": 7,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
-      "sha256": "71ebff934f0a261e5d0b73997a41580f9ca2b8932798be9a9e7bab315f5f5ad5"
+      "unchanged": 7,
+      "sha256": "f0f44294f8f584085548eadbb7291467b6485baac330cfb2ed89a8146e887504"
     },
     "kibo": {
       "count": 216,
       "added": 0,
-      "updated": 175,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 41,
-      "sha256": "b81ec2ff2426fd5414cb4588ab42e4103f12ed52f8cdc0058f04bcc83286ddbe"
+      "unchanged": 216,
+      "sha256": "6ee08f29f5a533a0929375137390b656daebea7e8d28fe1c965685db36a4cb84"
     },
     "dungeons": {
       "count": 76,
       "added": 0,
-      "updated": 3,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 73,
-      "sha256": "608fe69187a9c5440e92b21ff153fec9d15699a3e1258c85ddaf5262bde758c0"
+      "unchanged": 76,
+      "sha256": "216b537c442a095f0b6528c168daba559caef011def988dadbe213b70a118d7e"
     },
     "items": {
       "count": 1124,
-      "added": 89,
+      "added": 0,
       "updated": 0,
       "removed": 0,
-      "unchanged": 1035,
-      "sha256": "e26daf978ef1321fdd1486c29a9a52f792f290b87d58567e7a3d6165edb23f8f"
+      "unchanged": 1124,
+      "sha256": "7c2172d26a5788e38a72a2296210b59207e5bf4c0e624be12a69c30ec436f6e4"
     },
     "equipment": {
       "count": 147,
@@ -78,15 +78,15 @@
       "updated": 0,
       "removed": 0,
       "unchanged": 94,
-      "sha256": "115780d2f19a5997a654209f85dbccb19dd5355f61be490302a14631d3ac443c"
+      "sha256": "f16de870752f8097e5c0ed29b52dab6e7ed23a3b7889e9108d795744c0d8b59b"
     },
     "homestead": {
       "count": 63,
       "added": 0,
-      "updated": 63,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
-      "sha256": "c4d6deac7c221cfc8b3bc2a0347e03222f96829dab372adab4a5d513e52dc080"
+      "unchanged": 63,
+      "sha256": "b5eb134ff08d82f2ee7ab567e7a704b0a2f1d352a68b8247e9a8f855ea3ff93a"
     },
     "events": {
       "count": 23,
@@ -94,7 +94,15 @@
       "updated": 0,
       "removed": 0,
       "unchanged": 23,
-      "sha256": "7d405d0aeb54520f35de4a8ec87adf778654da0d6c0c05fce7abdc89bc50de29"
+      "sha256": "fc42adab2d7daa0d9787d1fdfb8aa933d1077658230b7a9b4e55c938f3b81f64"
+    },
+    "enemies": {
+      "count": 390,
+      "added": 0,
+      "updated": 46,
+      "removed": 0,
+      "unchanged": 344,
+      "sha256": "eaa9b69c89bcc5caa4c50ed28ac65cfebb4c787d882dfcbe720ee981f0781e40"
     }
   }
 }
