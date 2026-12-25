@@ -43,6 +43,7 @@ export function Sidebar({
     if (itemSub) return `items/${itemSub.path}`
     const homesteadSub = HOMESTEAD_SUB_PAGES.find((s) => pathname.includes(`/homestead/${s.path}`))
     if (homesteadSub) return `homestead/${homesteadSub.path}`
+    if (pathname.includes('/homestead/shop')) return 'homestead/shop'
     const shopSub = SHOP_SUB_PAGES.find((s) => pathname.includes(`/shop/${s.path}`))
     if (shopSub) return `shop/${shopSub.path}`
     const eventSub = EVENT_SUB_PAGES.find((s) =>
@@ -203,6 +204,15 @@ export function Sidebar({
                             </span>
                           </NavLink>
                         ))}
+                        <NavLink
+                          to={localePath('homestead/shop')}
+                          className={({ isActive }) => `nav-item${isActive ? ' active' : ''}`}
+                          style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                        >
+                          <span className="truncate" style={{ flex: 1 }}>
+                            {t.homesteadShop.title}
+                          </span>
+                        </NavLink>
                       </div>
                     )}
                   </div>
@@ -438,6 +448,11 @@ export function Sidebar({
                   label={`  ${t.homesteadSubPages[section.key].title}`}
                 />
               )),
+              <NavigationDrawerItem
+                key="homestead-shop"
+                value="homestead/shop"
+                label={`  ${t.homesteadShop.title}`}
+              />,
             ]
           }
           if (mod.key === 'events') {

@@ -26,6 +26,9 @@ const EquipmentPerksPage = lazy(() =>
 const HomesteadHubPage = lazy(() =>
   import('@/pages/HomesteadHubPage').then((m) => ({ default: m.HomesteadHubPage })),
 )
+const HomesteadShopPage = lazy(() =>
+  import('@/pages/HomesteadShopPage').then((m) => ({ default: m.HomesteadShopPage })),
+)
 const ItemsHubPage = lazy(() =>
   import('@/pages/ItemsHubPage').then((m) => ({ default: m.ItemsHubPage })),
 )
@@ -158,6 +161,7 @@ export function App() {
                         element={withDataGate(<ModuleListPage module="homestead" homesteadSubPage={section.key} />)}
                       />
                     ))}
+                    <Route path="shop" element={withDataGate(<HomesteadShopPage />)} />
                   </>
                 ) : mod.key === 'kibo' ? (
                   <>
@@ -178,7 +182,6 @@ export function App() {
                     <Route index element={withDataGate(<ShopHubPage />)} />
                     <Route path="mall" element={withDataGate(<ShopCatalogPage section="mall" />)} />
                     <Route path="exchange" element={withDataGate(<ShopCatalogPage section="exchange" />)} />
-                    <Route path="world" element={withDataGate(<ShopCatalogPage section="world" />)} />
                     <Route path="battle-pass" element={<Navigate to={`../events/${CURRENT_EVENT_VERSION}?tab=battle-pass`} replace />} />
                   </>
                 ) : mod.key === 'explore' ? (

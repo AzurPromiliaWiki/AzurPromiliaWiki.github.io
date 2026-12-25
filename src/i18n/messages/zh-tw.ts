@@ -888,10 +888,6 @@ export const zhTw: TranslationSchema = {
       title: '兌換商店',
       description: '星軌兌換、資源交換、星光商店（PT）與特殊兌換全部商品。',
     },
-    world: {
-      title: '大世界與家園商店',
-      description: '城鎮商店、水果商店、雲遊商店、伊冬書鋪、栗栗花/呱呱小鋪與家園商店。',
-    },
     'battle-pass': {
       title: '戰令 / 遊記',
       description: '當期遊記檔位獎勵、Lv.1–70 雙軌進度表、自選靈子及日常/週常/本期任務。',
@@ -1059,6 +1055,10 @@ export const zhTw: TranslationSchema = {
     difficultyLabel: '難度 {level}',
     kiboIdListLabel: '奇波 ID',
   },
+  homesteadShop: {
+    title: '家園商店',
+    description: '栗栗花小鋪、呱呱小鋪與家園商店全部商品清單。',
+  },
   explore: {
     searchPlaceholder: '搜尋點位、奇波、Boss 或區域名稱…',
     visibleCount: '當前顯示 {count} 個點位',
@@ -1102,6 +1102,7 @@ export const zhTw: TranslationSchema = {
     chipInfo: '區域資料',
     chipObjectives: '探索目標',
     tabPois: '探索點位',
+    tabStores: '商店',
     colFirstClearRewards: '首通掉落',
     colObjectiveType: '目標類型',
     colObjectiveExp: '探索經驗',

@@ -886,10 +886,6 @@ export const zh = {
       title: '兑换商店',
       description: '星轨兑换、资源交换、星光商店（PT）与特殊兑换全部商品。',
     },
-    world: {
-      title: '大世界与家园商店',
-      description: '城镇商店、水果商店、云游商店、伊冬书铺、栗栗花/呱呱小铺与家园商店。',
-    },
     'battle-pass': {
       title: '战令 / 游记',
       description: '当期游记档位奖励、Lv.1–70 双轨进度表、自选灵子及日常/周常/本期任务。',
@@ -1057,6 +1053,10 @@ export const zh = {
     difficultyLabel: '难度 {level}',
     kiboIdListLabel: '奇波 ID',
   },
+  homesteadShop: {
+    title: '家园商店',
+    description: '栗栗花小铺、呱呱小铺与家园商店全部商品清单。',
+  },
   explore: {
     searchPlaceholder: '搜索点位、奇波、Boss 或区域名称…',
     visibleCount: '当前显示 {count} 个点位',
@@ -1100,6 +1100,7 @@ export const zh = {
     chipInfo: '区域资料',
     chipObjectives: '探索目标',
     tabPois: '探索点位',
+    tabStores: '商店',
     colFirstClearRewards: '首通掉落',
     colObjectiveType: '目标类型',
     colObjectiveExp: '探索经验',

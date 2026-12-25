@@ -888,10 +888,6 @@ export const en: TranslationSchema = {
       title: 'Exchange Shops',
       description: 'Starlight/orbit exchange, resource exchange, PT event shop, and special exchange inventories.',
     },
-    world: {
-      title: 'World & Homestead Shops',
-      description: 'Town, fruit, traveling merchant, bookstore, seed, ingredient, and homestead shop inventories.',
-    },
     'battle-pass': {
       title: 'Battle Pass / Travelogue',
       description: 'Season tiers, Lv.1–70 dual-track rewards, selectable Soul Essences, and daily/weekly/season tasks.',
@@ -1059,6 +1055,10 @@ export const en: TranslationSchema = {
     difficultyLabel: 'Difficulty {level}',
     kiboIdListLabel: 'Kibo IDs',
   },
+  homesteadShop: {
+    title: 'Homestead Shops',
+    description: 'Seed shop, ingredient shop, and homestead shop inventories.',
+  },
   explore: {
     searchPlaceholder: 'Search markers, Kibo, bosses, or areas…',
     visibleCount: 'Showing {count} markers',
@@ -1102,6 +1102,7 @@ export const en: TranslationSchema = {
     chipInfo: 'Area Info',
     chipObjectives: 'Objectives',
     tabPois: 'POIs',
+    tabStores: 'Shops',
     colFirstClearRewards: 'First Clear Drops',
     colObjectiveType: 'Type',
     colObjectiveExp: 'Explore EXP',

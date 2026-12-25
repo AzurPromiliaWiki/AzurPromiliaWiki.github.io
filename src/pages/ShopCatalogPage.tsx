@@ -14,12 +14,13 @@ import { SubPageNavChips } from '@/components/wiki/SubPageNavChips'
 import { WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
 import { STARLIGHT_SHOP_GROUP_ID } from '@/data/eventSections'
+import { ALL_EXPLORE_SHOP_GROUP_IDS } from '@/data/shopSections'
 import { SHOP_DATA } from '@/data'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 
 interface ShopCatalogPageProps {
-  section: 'mall' | 'exchange' | 'world'
+  section: 'mall' | 'exchange'
 }
 
 export function ShopCatalogPage({ section }: ShopCatalogPageProps) {
@@ -53,9 +54,9 @@ export function ShopCatalogPage({ section }: ShopCatalogPageProps) {
   const groups =
     section === 'mall'
       ? SHOP_DATA.mallGroups
-      : section === 'exchange'
-        ? SHOP_DATA.exchangeGroups.filter((g) => g.groupId !== STARLIGHT_SHOP_GROUP_ID)
-        : SHOP_DATA.worldGroups
+      : SHOP_DATA.exchangeGroups.filter(
+          (g) => g.groupId !== STARLIGHT_SHOP_GROUP_ID && !ALL_EXPLORE_SHOP_GROUP_IDS.has(g.groupId),
+        )
 
   return (
     <div className="stack-lg">
