@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/character-talent-runes.schema.json",
+  "title": "Character Talent Runes Dictionary",
+  "type": "object",
+  "$defs": {
+    "CharacterTalentNode": {
+      "type": "object",
+      "properties": {
+        "runeId": { "type": "integer", "minimum": 1 },
+        "runeItemId": { "type": "string", "minLength": 1 },
+        "coinCost": { "type": "integer", "minimum": 0 },
+        "particleCosts": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
+        },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "./character.schema.json#/$defs/CharacterStatBonus" }
+        },
+        "skillSlot": { "type": "integer", "minimum": 0 },
+        "skillLevelBonus": { "type": "integer", "minimum": 1 }
+      },
+      "required": ["runeId", "runeItemId"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/CharacterTalentNode" }
+}

@@ -1,0 +1,4242 @@
+{
+  "532038": {
+    "id": 532038,
+    "name": {
+      "zh": "勇敢·普通",
+      "zh-tw": "勇敢·普通",
+      "ja": "勇敢・普通",
+      "en": "[AI]Brave·Normal"
+    },
+    "description": {
+      "zh": "自身奇波特技的暴击率提高10%。",
+      "zh-tw": "自身奇波特技的暴擊率提升10%。",
+      "ja": "自身のキボ特殊スキルの会心率が10%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532039
+  },
+  "532039": {
+    "id": 532039,
+    "name": {
+      "zh": "勇敢·优良",
+      "zh-tw": "勇敢·優良",
+      "ja": "勇敢・優良",
+      "en": "[AI]Brave·Superior"
+    },
+    "description": {
+      "zh": "自身奇波特技的暴击率提高15%。",
+      "zh-tw": "自身奇波特技的暴擊率提升15%。",
+      "ja": "自身のキボ特殊スキルの会心率が15%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532040
+  },
+  "532040": {
+    "id": 532040,
+    "name": {
+      "zh": "勇敢·卓越",
+      "zh-tw": "勇敢·卓越",
+      "ja": "勇敢・卓越",
+      "en": "[AI]Brave·Exceptional"
+    },
+    "description": {
+      "zh": "自身奇波特技的暴击率提高20%。",
+      "zh-tw": "自身奇波特技的暴擊率提升20%。",
+      "ja": "自身のキボ特殊スキルの会心率が20%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532041": {
+    "id": 532041,
+    "name": {
+      "zh": "奋发·普通",
+      "zh-tw": "奮發·普通",
+      "ja": "闘志・普通",
+      "en": "[AI]Driven·Normal"
+    },
+    "description": {
+      "zh": "自身造成伤害后，攻击力提高0.4%，至多提高8%，持续16秒。",
+      "zh-tw": "自身造成傷害後，攻擊力提升0.4%，最多提升8%，持續16秒。",
+      "ja": "自身がダメージを与えた後、攻撃力が0.4%上昇する。最大8%まで上昇する（効果時間：16秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532042
+  },
+  "532042": {
+    "id": 532042,
+    "name": {
+      "zh": "奋发·优良",
+      "zh-tw": "奮發·優良",
+      "ja": "闘志・優良",
+      "en": "[AI]Driven·Superior"
+    },
+    "description": {
+      "zh": "自身造成伤害后，攻击力提高0.6%，至多提高12%，持续16秒。",
+      "zh-tw": "自身造成傷害後，攻擊力提升0.6%，最多提升12%，持續16秒。",
+      "ja": "自身がダメージを与えた後、攻撃力が0.6%上昇する。最大12%まで上昇する（効果時間：16秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532043
+  },
+  "532043": {
+    "id": 532043,
+    "name": {
+      "zh": "奋发·卓越",
+      "zh-tw": "奮發·卓越",
+      "ja": "闘志・卓越",
+      "en": "[AI]Driven·Exceptional"
+    },
+    "description": {
+      "zh": "自身造成伤害后，攻击力提高0.8%，至多提高16%，持续16秒。",
+      "zh-tw": "自身造成傷害後，攻擊力提升0.8%，最多提升16%，持續16秒。",
+      "ja": "自身がダメージを与えた後、攻撃力が0.8%上昇する。最大16%まで上昇する（効果時間：16秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532044": {
+    "id": 532044,
+    "name": {
+      "zh": "愉快·普通",
+      "zh-tw": "愉快·普通",
+      "ja": "愉快・普通",
+      "en": "[AI]Cheerful·Normal"
+    },
+    "description": {
+      "zh": "敌方架势被破坏时，自身造成的超限伤害提高50%。",
+      "zh-tw": "敵方架勢被破壞時，自身造成的超限傷害提升50%。",
+      "ja": "エネミーがブレイクした時、自身のEXダメージが50%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532045
+  },
+  "532045": {
+    "id": 532045,
+    "name": {
+      "zh": "愉快·优良",
+      "zh-tw": "愉快·優良",
+      "ja": "愉快・優良",
+      "en": "[AI]Cheerful·Superior"
+    },
+    "description": {
+      "zh": "敌方架势被破坏时，自身造成的超限伤害提高75%。",
+      "zh-tw": "敵方架勢被破壞時，自身造成的超限傷害提升75%。",
+      "ja": "エネミーがブレイクした時、自身のEXダメージが75%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532046
+  },
+  "532046": {
+    "id": 532046,
+    "name": {
+      "zh": "愉快·卓越",
+      "zh-tw": "愉快·卓越",
+      "ja": "愉快・卓越",
+      "en": "[AI]Cheerful·Exceptional"
+    },
+    "description": {
+      "zh": "敌方架势被破坏时，自身造成的超限伤害提高100%。",
+      "zh-tw": "敵方架勢被破壞時，自身造成的超限傷害提升100%。",
+      "ja": "エネミーがブレイクした時、自身のEXダメージが100%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532047": {
+    "id": 532047,
+    "name": {
+      "zh": "胆识·普通",
+      "zh-tw": "膽識·普通",
+      "ja": "胆力・普通",
+      "en": "[AI]Bold·Normal"
+    },
+    "description": {
+      "zh": "自身奇波特技的暴击率提高5%，造成的暴击伤害提高11.3%。",
+      "zh-tw": "自身奇波特技的暴擊率提升5%，造成的暴擊傷害提升11.3%。",
+      "ja": "自身のキボ特殊スキルの会心率が5%上昇し、会心ダメージが11.3%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532048
+  },
+  "532048": {
+    "id": 532048,
+    "name": {
+      "zh": "胆识·优良",
+      "zh-tw": "膽識·優良",
+      "ja": "胆力・優良",
+      "en": "[AI]Bold·Superior"
+    },
+    "description": {
+      "zh": "自身奇波特技的暴击率提高8%，造成的暴击伤害提高17%。",
+      "zh-tw": "自身奇波特技的暴擊率提升8%，造成的暴擊傷害提升17%。",
+      "ja": "自身のキボ特殊スキルの会心率が8%上昇し、会心ダメージが17%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532049
+  },
+  "532049": {
+    "id": 532049,
+    "name": {
+      "zh": "胆识·卓越",
+      "zh-tw": "膽識·卓越",
+      "ja": "胆力・卓越",
+      "en": "[AI]Bold·Exceptional"
+    },
+    "description": {
+      "zh": "自身奇波特技的暴击率提高10%，造成的暴击伤害提高22.7%。",
+      "zh-tw": "自身奇波特技的暴擊率提升10%，造成的暴擊傷害提升22.7%。",
+      "ja": "自身のキボ特殊スキルの会心率が10%上昇し、会心ダメージが22.7%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532050": {
+    "id": 532050,
+    "name": {
+      "zh": "凌厉·普通",
+      "zh-tw": "凌厲·普通",
+      "ja": "猛烈・普通",
+      "en": "[AI]Fierce·Normal"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，攻击力提高10%，持续8秒。",
+      "zh-tw": "自身施放奇波特技時，攻擊力提升10%，持續8秒。",
+      "ja": "自身がキボ特殊スキルを発動した時、攻撃力が10%上昇する（効果時間：8秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532051
+  },
+  "532051": {
+    "id": 532051,
+    "name": {
+      "zh": "凌厉·优良",
+      "zh-tw": "凌厲·優良",
+      "ja": "猛烈・優良",
+      "en": "[AI]Fierce·Superior"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，攻击力提高15%，持续8秒。",
+      "zh-tw": "自身施放奇波特技時，攻擊力提升15%，持續8秒。",
+      "ja": "自身がキボ特殊スキルを発動した時、攻撃力が15%上昇する（効果時間：8秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532052
+  },
+  "532052": {
+    "id": 532052,
+    "name": {
+      "zh": "凌厉·卓越",
+      "zh-tw": "凌厲·卓越",
+      "ja": "猛烈・卓越",
+      "en": "[AI]Fierce·Exceptional"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，攻击力提高20%，持续8秒。",
+      "zh-tw": "自身施放奇波特技時，攻擊力提升20%，持續8秒。",
+      "ja": "自身がキボ特殊スキルを発動した時、攻撃力が20%上昇する（効果時間：8秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532053": {
+    "id": 532053,
+    "name": {
+      "zh": "专注·普通",
+      "zh-tw": "專注·普通",
+      "ja": "集中・普通",
+      "en": "[AI]Focused·Normal"
+    },
+    "description": {
+      "zh": "获得印记后，自身的超限强度提高15.6%，持续15秒，不可叠加。",
+      "zh-tw": "獲得印記後，自身的超限強度提高15.6%，持續15秒，不可疊加。",
+      "ja": "刻印を獲得した後、自身のEXダメージが15.6%増加する（スタック不可、効果時間：15秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532054
+  },
+  "532054": {
+    "id": 532054,
+    "name": {
+      "zh": "专注·优良",
+      "zh-tw": "專注·優良",
+      "ja": "集中・優良",
+      "en": "[AI]Focused·Superior"
+    },
+    "description": {
+      "zh": "获得印记后，自身的超限强度提高23.4%，持续15秒，不可叠加。",
+      "zh-tw": "獲得印記後，自身的超限強度提高23.4%，持續15秒，不可疊加。",
+      "ja": "刻印を獲得した後、自身のEXダメージが23.4%増加する（スタック不可、効果時間：15秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532055
+  },
+  "532055": {
+    "id": 532055,
+    "name": {
+      "zh": "专注·卓越",
+      "zh-tw": "專注·卓越",
+      "ja": "集中・卓越",
+      "en": "[AI]Focused·Exceptional"
+    },
+    "description": {
+      "zh": "获得印记后，自身的超限强度提高31.2%，持续15秒，不可叠加。",
+      "zh-tw": "獲得印記後，自身的超限強度提高31.2%，持續15秒，不可疊加。",
+      "ja": "刻印を獲得した後、自身のEXダメージが31.2%増加する（スタック不可、効果時間：15秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532056": {
+    "id": 532056,
+    "name": {
+      "zh": "利落·普通",
+      "zh-tw": "俐落·普通",
+      "ja": "手際・普通",
+      "en": "[AI]Deft·Normal"
+    },
+    "description": {
+      "zh": "战斗开始15秒内，自身攻击力提高5%，防御力提高5%。",
+      "zh-tw": "戰鬥開始15秒內，自身攻擊力提高5%，防禦力提高5%。",
+      "ja": "戦闘開始時、自身の攻撃力と防御力がそれぞれ5%上昇する（効果時間：15秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532057
+  },
+  "532057": {
+    "id": 532057,
+    "name": {
+      "zh": "利落·优良",
+      "zh-tw": "俐落·優良",
+      "ja": "手際・優良",
+      "en": "[AI]Deft·Superior"
+    },
+    "description": {
+      "zh": "战斗开始15秒内，自身攻击力提高7.5%，防御力提高7.5%。",
+      "zh-tw": "戰鬥開始15秒內，自身攻擊力提高7.5%，防禦力提高7.5%。",
+      "ja": "戦闘開始時、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：15秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532058
+  },
+  "532058": {
+    "id": 532058,
+    "name": {
+      "zh": "利落·卓越",
+      "zh-tw": "俐落·卓越",
+      "ja": "手際・卓越",
+      "en": "[AI]Deft·Exceptional"
+    },
+    "description": {
+      "zh": "战斗开始15秒内，自身攻击力提高10%，防御力提高10%。",
+      "zh-tw": "戰鬥開始15秒內，自身攻擊力提高10%，防禦力提高10%。",
+      "ja": "戦闘開始時、自身の攻撃力と防御力がそれぞれ10%上昇する（効果時間：15秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532059": {
+    "id": 532059,
+    "name": {
+      "zh": "行动派·普通",
+      "zh-tw": "行動派·普通",
+      "ja": "行動派・普通",
+      "en": "[AI]Proactive·Normal"
+    },
+    "description": {
+      "zh": "每造成10次伤害，自身攻击力提高8.7%，持续8秒，不可叠加。",
+      "zh-tw": "每造成10次傷害，自身攻擊力提高8.7%，持續8秒，不可疊加。",
+      "ja": "自身が10回ダメージを与えるごとに、攻撃力が8.7%上昇する（スタック不可、効果時間：8秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532060
+  },
+  "532060": {
+    "id": 532060,
+    "name": {
+      "zh": "行动派·优良",
+      "zh-tw": "行動派·優良",
+      "ja": "行動派・優良",
+      "en": "[AI]Proactive·Superior"
+    },
+    "description": {
+      "zh": "每造成10次伤害，自身攻击力提高13.1%，持续8秒，不可叠加。",
+      "zh-tw": "每造成10次傷害，自身攻擊力提高13.1%，持續8秒，不可疊加。",
+      "ja": "自身が10回ダメージを与えるごとに、攻撃力が13.1%上昇する（スタック不可、効果時間：8秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532061
+  },
+  "532061": {
+    "id": 532061,
+    "name": {
+      "zh": "行动派·卓越",
+      "zh-tw": "行動派·卓越",
+      "ja": "行動派・卓越",
+      "en": "[AI]Proactive·Exceptional"
+    },
+    "description": {
+      "zh": "每造成10次伤害，自身攻击力提高17.5%，持续8秒，不可叠加。",
+      "zh-tw": "每造成10次傷害，自身攻擊力提高17.5%，持續8秒，不可疊加。",
+      "ja": "自身が10回ダメージを与えるごとに、攻撃力が17.5%上昇する（スタック不可、効果時間：8秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532062": {
+    "id": 532062,
+    "name": {
+      "zh": "稳健·普通",
+      "zh-tw": "穩健·普通",
+      "ja": "堅実・普通",
+      "en": "[AI]Steady·Normal"
+    },
+    "description": {
+      "zh": "每10秒，自身攻击力提高5%，防御力提高5%，持续5秒。",
+      "zh-tw": "每10秒，自身攻擊力提高5%，防禦力提高5%，持續5秒。",
+      "ja": "10秒ごとに、自身の攻撃力と防御力がそれぞれ5%上昇する（効果時間：5秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532063
+  },
+  "532063": {
+    "id": 532063,
+    "name": {
+      "zh": "稳健·优良",
+      "zh-tw": "穩健·優良",
+      "ja": "堅実・優良",
+      "en": "[AI]Steady·Superior"
+    },
+    "description": {
+      "zh": "每10秒，自身攻击力提高7.5%，防御力提高7.5%，持续5秒。",
+      "zh-tw": "每10秒，自身攻擊力提高7.5%，防禦力提高7.5%，持續5秒。",
+      "ja": "10秒ごとに、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：5秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532064
+  },
+  "532064": {
+    "id": 532064,
+    "name": {
+      "zh": "稳健·卓越",
+      "zh-tw": "穩健·卓越",
+      "ja": "堅実・卓越",
+      "en": "[AI]Steady·Exceptional"
+    },
+    "description": {
+      "zh": "每10秒，自身攻击力提高10%，防御力提高10%，持续5秒。",
+      "zh-tw": "每10秒，自身攻擊力提高10%，防禦力提高10%，持續5秒。",
+      "ja": "10秒ごとに、自身の攻撃力と防御力がそれぞれ10%上昇する（効果時間：5秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532065": {
+    "id": 532065,
+    "name": {
+      "zh": "无私·普通",
+      "zh-tw": "無私·普通",
+      "ja": "無私・普通",
+      "en": "[AI]Selfless·Normal"
+    },
+    "description": {
+      "zh": "自身暴击率及超限会心率降低2%，友方全体架势破坏效率提高3%。",
+      "zh-tw": "自身暴擊率及超限會心率降低2%，友方全體架勢破壞效率提升3%。",
+      "ja": "自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が3%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532066
+  },
+  "532066": {
+    "id": 532066,
+    "name": {
+      "zh": "无私·优良",
+      "zh-tw": "無私·優良",
+      "ja": "無私・優良",
+      "en": "[AI]Selfless·Superior"
+    },
+    "description": {
+      "zh": "自身暴击率及超限会心率降低2%，友方全体架势破坏效率提高4.5%。",
+      "zh-tw": "自身暴擊率及超限會心率降低2%，友方全體架勢破壞效率提升4.5%。",
+      "ja": "自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が4.5%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532067
+  },
+  "532067": {
+    "id": 532067,
+    "name": {
+      "zh": "无私·卓越",
+      "zh-tw": "無私·卓越",
+      "ja": "無私・卓越",
+      "en": "[AI]Selfless·Exceptional"
+    },
+    "description": {
+      "zh": "自身暴击率及超限会心率降低2%，友方全体架势破坏效率提高6%。",
+      "zh-tw": "自身暴擊率及超限會心率降低2%，友方全體架勢破壞效率提升6%。",
+      "ja": "自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が6%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532068": {
+    "id": 532068,
+    "name": {
+      "zh": "节俭·普通",
+      "zh-tw": "節儉·普通",
+      "ja": "質素・普通",
+      "en": "[AI]Thrifty·Normal"
+    },
+    "description": {
+      "zh": "施放奇波技能后，自身恢复能量上限0.6%的能量。",
+      "zh-tw": "施放奇波技能後，自身恢復0.6%能量上限的能量。",
+      "ja": "キボスキルを発動した後、自身のエネルギーをエネルギー上限の0.6%回復する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532069
+  },
+  "532069": {
+    "id": 532069,
+    "name": {
+      "zh": "节俭·优良",
+      "zh-tw": "節儉·優良",
+      "ja": "質素・優良",
+      "en": "[AI]Thrifty·Superior"
+    },
+    "description": {
+      "zh": "施放奇波技能后，自身恢复能量上限0.9%的能量。",
+      "zh-tw": "施放奇波技能後，自身恢復0.9%能量上限的能量。",
+      "ja": "キボスキルを発動した後、自身のエネルギーをエネルギー上限の0.9%回復する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532070
+  },
+  "532070": {
+    "id": 532070,
+    "name": {
+      "zh": "节俭·卓越",
+      "zh-tw": "節儉·卓越",
+      "ja": "質素・卓越",
+      "en": "[AI]Thrifty·Exceptional"
+    },
+    "description": {
+      "zh": "施放奇波技能后，自身恢复能量上限1.2%的能量。",
+      "zh-tw": "施放奇波技能後，自身恢復1.2%能量上限的能量。",
+      "ja": "キボスキルを発動した後、自身のエネルギーをエネルギー上限の1.2%回復する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1
+  },
+  "532071": {
+    "id": 532071,
+    "name": {
+      "zh": "开心果·普通",
+      "zh-tw": "開心果·普通",
+      "ja": "快活・普通",
+      "en": "[AI]Moodmaker·Normal"
+    },
+    "description": {
+      "zh": "战斗开始后，友方全体暴击率提高3%，持续10秒。",
+      "zh-tw": "戰鬥開始後，友方全體暴擊率提升3%，持續10秒。",
+      "ja": "戦闘開始後、味方全員の会心率が3%上昇する（効果時間：10秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532072
+  },
+  "532072": {
+    "id": 532072,
+    "name": {
+      "zh": "开心果·优良",
+      "zh-tw": "開心果·優良",
+      "ja": "快活・優良",
+      "en": "[AI]Moodmaker·Superior"
+    },
+    "description": {
+      "zh": "战斗开始后，友方全体暴击率提高4%，持续10秒。",
+      "zh-tw": "戰鬥開始後，友方全體暴擊率提升4%，持續10秒。",
+      "ja": "戦闘開始後、味方全員の会心率が4%上昇する（効果時間：10秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532073
+  },
+  "532073": {
+    "id": 532073,
+    "name": {
+      "zh": "开心果·卓越",
+      "zh-tw": "開心果·卓越",
+      "ja": "快活・卓越",
+      "en": "[AI]Moodmaker·Exceptional"
+    },
+    "description": {
+      "zh": "战斗开始后，友方全体暴击率提高5%，持续10秒。",
+      "zh-tw": "戰鬥開始後，友方全體暴擊率提升5%，持續10秒。",
+      "ja": "戦闘開始後、味方全員の会心率が5%上昇する（効果時間：10秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532074": {
+    "id": 532074,
+    "name": {
+      "zh": "协调·普通",
+      "zh-tw": "協調·普通",
+      "ja": "協調・普通",
+      "en": "[AI]Harmonious·Normal"
+    },
+    "description": {
+      "zh": "自身施放奇波特技后，友方全体的超限强度提高2%，至多提高6%，持续30秒。",
+      "zh-tw": "自身施放奇波特技後，友方全體的超限強度提高2%，至多提高6%，持續30秒。",
+      "ja": "自身がキボ特殊スキルを発動した後、味方全員のEXダメージが2%増加する。最大6%まで増加する（効果時間：30秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532075
+  },
+  "532075": {
+    "id": 532075,
+    "name": {
+      "zh": "协调·优良",
+      "zh-tw": "協調·優良",
+      "ja": "協調・優良",
+      "en": "[AI]Harmonious·Superior"
+    },
+    "description": {
+      "zh": "自身施放奇波特技后，友方全体的超限强度提高3%，至多提高9%，持续30秒。",
+      "zh-tw": "自身施放奇波特技後，友方全體的超限強度提高3%，至多提高9%，持續30秒。",
+      "ja": "自身がキボ特殊スキルを発動した後、味方全員のEXダメージが3%増加する。最大9%まで増加する（効果時間：30秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532076
+  },
+  "532076": {
+    "id": 532076,
+    "name": {
+      "zh": "协调·卓越",
+      "zh-tw": "協調·卓越",
+      "ja": "協調・卓越",
+      "en": "[AI]Harmonious·Exceptional"
+    },
+    "description": {
+      "zh": "自身施放奇波特技后，友方全体的超限强度提高4%，至多提高12%，持续30秒。",
+      "zh-tw": "自身施放奇波特技後，友方全體的超限強度提高4%，至多提高12%，持續30秒。",
+      "ja": "自身がキボ特殊スキルを発動した後、味方全員のEXダメージが4%増加する。最大12%まで増加する（効果時間：30秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532077": {
+    "id": 532077,
+    "name": {
+      "zh": "从容·普通",
+      "zh-tw": "從容·普通",
+      "ja": "悠然・普通",
+      "en": "[AI]Composed·Normal"
+    },
+    "description": {
+      "zh": "自身每20秒获得4点能量。",
+      "zh-tw": "自身每20秒獲得4點能量。",
+      "ja": "自身は20秒ごとにエネルギーを4獲得する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532078
+  },
+  "532078": {
+    "id": 532078,
+    "name": {
+      "zh": "从容·优良",
+      "zh-tw": "從容·優良",
+      "ja": "悠然・優良",
+      "en": "[AI]Composed·Superior"
+    },
+    "description": {
+      "zh": "自身每20秒获得6点能量。",
+      "zh-tw": "自身每20秒獲得6點能量。",
+      "ja": "自身は20秒ごとにエネルギーを6獲得する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532079
+  },
+  "532079": {
+    "id": 532079,
+    "name": {
+      "zh": "从容·卓越",
+      "zh-tw": "從容·卓越",
+      "ja": "悠然・卓越",
+      "en": "[AI]Composed·Exceptional"
+    },
+    "description": {
+      "zh": "自身每20秒获得8点能量。",
+      "zh-tw": "自身每20秒獲得8點能量。",
+      "ja": "自身は20秒ごとにエネルギーを8獲得する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1
+  },
+  "532080": {
+    "id": 532080,
+    "name": {
+      "zh": "开朗·普通",
+      "zh-tw": "開朗·普通",
+      "ja": "明朗・普通",
+      "en": "[AI]Sunny·Normal"
+    },
+    "description": {
+      "zh": "友方全体攻击力提高1%，暴击率提高1%，造成暴击伤害提高1.5%。",
+      "zh-tw": "友方全體攻擊力提高1%，暴擊率提高1%，造成的暴擊傷害提高1.5%。",
+      "ja": "味方全員の攻撃力が1%上昇し、会心率が1%上昇し、会心ダメージが1.5%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532081
+  },
+  "532081": {
+    "id": 532081,
+    "name": {
+      "zh": "开朗·优良",
+      "zh-tw": "開朗·優良",
+      "ja": "明朗・優良",
+      "en": "[AI]Sunny·Superior"
+    },
+    "description": {
+      "zh": "友方全体攻击力提高2%，暴击率提高1.5%，造成暴击伤害提高2%。",
+      "zh-tw": "友方全體攻擊力提高2%，暴擊率提高1.5%，造成的暴擊傷害提高2%。",
+      "ja": "味方全員の攻撃力が2%上昇し、会心率が1.5%上昇し、会心ダメージが2%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532082
+  },
+  "532082": {
+    "id": 532082,
+    "name": {
+      "zh": "开朗·卓越",
+      "zh-tw": "開朗·卓越",
+      "ja": "明朗・卓越",
+      "en": "[AI]Sunny·Exceptional"
+    },
+    "description": {
+      "zh": "友方全体攻击力提高2%，暴击率提高2%，造成暴击伤害提高3%。",
+      "zh-tw": "友方全體攻擊力提高2%，暴擊率提高2%，造成的暴擊傷害提高3%。",
+      "ja": "味方全員の攻撃力が2%上昇し、会心率が2%上昇し、会心ダメージが3%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532083": {
+    "id": 532083,
+    "name": {
+      "zh": "啦啦队·普通",
+      "zh-tw": "啦啦隊·普通",
+      "ja": "応援上手・普通",
+      "en": "[AI]Cheerleader·Normal"
+    },
+    "description": {
+      "zh": "自身施放奇波特技后，友方全体的超限强度提高3%，超限会心率提高2%，持续10秒，不可叠加。",
+      "zh-tw": "自身施放奇波特技後，友方全體的超限強度提升3%，超限會心率提升2%，持續10秒，不可疊加。",
+      "ja": "自身がキボ特殊スキルを発動した後、味方全員のEX強度が3%、EX会心率が2%上昇する（スタック不可、効果時間：10秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532084
+  },
+  "532084": {
+    "id": 532084,
+    "name": {
+      "zh": "啦啦队·优良",
+      "zh-tw": "啦啦隊·優良",
+      "ja": "応援上手・優良",
+      "en": "[AI]Cheerleader·Superior"
+    },
+    "description": {
+      "zh": "自身施放奇波特技后，友方全体的超限强度提高4%，超限会心率提高4%，持续10秒，不可叠加。",
+      "zh-tw": "自身施放奇波特技後，友方全體的超限強度提升4%，超限會心率提升4%，持續10秒，不可疊加。",
+      "ja": "自身がキボ特殊スキルを発動した後、味方全員のEX強度が4%、EX会心率が4%上昇する（スタック不可、効果時間：10秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532085
+  },
+  "532085": {
+    "id": 532085,
+    "name": {
+      "zh": "啦啦队·卓越",
+      "zh-tw": "啦啦隊·卓越",
+      "ja": "応援上手・卓越",
+      "en": "[AI]Cheerleader·Exceptional"
+    },
+    "description": {
+      "zh": "自身施放奇波特技后，友方全体的超限强度提高5%，超限会心率提高6%，持续10秒，不可叠加。",
+      "zh-tw": "自身施放奇波特技後，友方全體的超限強度提升5%，超限會心率提升6%，持續10秒，不可疊加。",
+      "ja": "自身がキボ特殊スキルを発動した後、味方全員のEX強度が5%、EX会心率が6%上昇する（スタック不可、効果時間：10秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "532086": {
+    "id": 532086,
+    "name": {
+      "zh": "温柔·普通",
+      "zh-tw": "溫柔·普通",
+      "ja": "慈愛・普通",
+      "en": "[AI]Gentle·Normal"
+    },
+    "description": {
+      "zh": "自身施放奇波特技进行治疗时，造成的治疗效果提高10%。",
+      "zh-tw": "自身施放奇波特技進行治療時，造成的治療效果提高10%。",
+      "ja": "自身がキボ特殊スキルで回復する時、回復効果が10%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532087
+  },
+  "532087": {
+    "id": 532087,
+    "name": {
+      "zh": "温柔·优良",
+      "zh-tw": "溫柔·優良",
+      "ja": "慈愛・優良",
+      "en": "[AI]Gentle·Superior"
+    },
+    "description": {
+      "zh": "自身施放奇波特技进行治疗时，造成的治疗效果提高15%。",
+      "zh-tw": "自身施放奇波特技進行治療時，造成的治療效果提升15%。",
+      "ja": "自身がキボ特殊スキルで回復する時、回復効果が15%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532088
+  },
+  "532088": {
+    "id": 532088,
+    "name": {
+      "zh": "温柔·卓越",
+      "zh-tw": "溫柔·卓越",
+      "ja": "慈愛・卓越",
+      "en": "[AI]Gentle·Exceptional"
+    },
+    "description": {
+      "zh": "自身施放奇波特技进行治疗时，造成的治疗效果提高20%。",
+      "zh-tw": "自身施放奇波特技進行治療時，造成的治療效果提高20%。",
+      "ja": "自身がキボ特殊スキルで回復する時、回復効果が20%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "532089": {
+    "id": 532089,
+    "name": {
+      "zh": "理性·普通",
+      "zh-tw": "理性·普通",
+      "ja": "理性・普通",
+      "en": "[AI]Rational·Normal"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，友方全体恢复3.3%生命值上限的生命值。每场战斗仅可触发1次。",
+      "zh-tw": "自身生命值低於50%時，友方全體恢復3.3%生命值上限的生命值。每場戰鬥僅可觸發1次。",
+      "ja": "自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の3.3%回復する（戦闘中1回限り）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532090
+  },
+  "532090": {
+    "id": 532090,
+    "name": {
+      "zh": "理性·优良",
+      "zh-tw": "理性·優良",
+      "ja": "理性・優良",
+      "en": "[AI]Rational·Superior"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，友方全体恢复4.9%生命值上限的生命值。每场战斗仅可触发1次。",
+      "zh-tw": "自身生命值低於50%時，友方全體恢復4.9%生命值上限的生命值。每場戰鬥僅可觸發1次。",
+      "ja": "自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の4.9%回復する（戦闘中1回限り）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532091
+  },
+  "532091": {
+    "id": 532091,
+    "name": {
+      "zh": "理性·卓越",
+      "zh-tw": "理性·卓越",
+      "ja": "理性・卓越",
+      "en": "[AI]Rational·Exceptional"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，友方全体恢复6.6%生命值上限的生命值。每场战斗仅可触发1次。",
+      "zh-tw": "自身生命值低於50%時，友方全體恢復6.6%生命值上限的生命值。每場戰鬥僅可觸發1次。",
+      "ja": "自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の6.6%回復する（戦闘中1回限り）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "532092": {
+    "id": 532092,
+    "name": {
+      "zh": "坚韧·普通",
+      "zh-tw": "堅韌·普通",
+      "ja": "粘り強い・普通",
+      "en": "[AI]Tenacious·Normal"
+    },
+    "description": {
+      "zh": "友方全体受治疗效果提高1.6%。",
+      "zh-tw": "友方全體受治療效果提高1.6%。",
+      "ja": "味方全員の被回復効果が1.6%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532093
+  },
+  "532093": {
+    "id": 532093,
+    "name": {
+      "zh": "坚韧·优良",
+      "zh-tw": "堅韌·優良",
+      "ja": "粘り強い・優良",
+      "en": "[AI]Tenacious·Superior"
+    },
+    "description": {
+      "zh": "友方全体受治疗效果提高2.5%。",
+      "zh-tw": "友方全體受治療效果提高2.5%。",
+      "ja": "味方全員の被回復効果が2.5%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532094
+  },
+  "532094": {
+    "id": 532094,
+    "name": {
+      "zh": "坚韧·卓越",
+      "zh-tw": "堅韌·卓越",
+      "ja": "粘り強い・卓越",
+      "en": "[AI]Tenacious·Exceptional"
+    },
+    "description": {
+      "zh": "友方全体受治疗效果提高3.2%。",
+      "zh-tw": "友方全體受治療效果提高3.2%。",
+      "ja": "味方全員の被回復効果が3.2%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "532095": {
+    "id": 532095,
+    "name": {
+      "zh": "不屈不挠·普通",
+      "zh-tw": "不屈不撓·普通",
+      "ja": "不撓・普通",
+      "en": "[AI]Indomitable·Normal"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，造成的治疗效果提高20%。",
+      "zh-tw": "自身生命值低於50%時，造成的治療效果提升20%。",
+      "ja": "自身のHPが50%未満の時、回復効果が20%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532096
+  },
+  "532096": {
+    "id": 532096,
+    "name": {
+      "zh": "不屈不挠·优良",
+      "zh-tw": "不屈不撓·優良",
+      "ja": "不撓・優良",
+      "en": "[AI]Indomitable·Superior"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，造成的治疗效果提高30%。",
+      "zh-tw": "自身生命值低於50%時，造成的治療效果提升30%。",
+      "ja": "自身のHPが50%未満の時、回復効果が30%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532097
+  },
+  "532097": {
+    "id": 532097,
+    "name": {
+      "zh": "不屈不挠·卓越",
+      "zh-tw": "不屈不撓·卓越",
+      "ja": "不撓・卓越",
+      "en": "[AI]Indomitable·Exceptional"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，造成的治疗效果提高40%。",
+      "zh-tw": "自身生命值低於50%時，造成的治療效果提升40%。",
+      "ja": "自身のHPが50%未満の時、回復効果が40%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "532098": {
+    "id": 532098,
+    "name": {
+      "zh": "耐心·普通",
+      "zh-tw": "耐心·普通",
+      "ja": "忍耐・普通",
+      "en": "[AI]Patient·Normal"
+    },
+    "description": {
+      "zh": "自身每施放1次技能，自身造成的治疗效果提高2.6%，至多可叠加5层，持续10秒。",
+      "zh-tw": "自身每施放1次技能，自身造成的治療效果提升2.6%，最多可疊加5層，持續10秒。",
+      "ja": "自身がスキルを1回発動するごとに、回復効果が2.6%上昇する（最大5スタック、効果時間：10秒）。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532099
+  },
+  "532099": {
+    "id": 532099,
+    "name": {
+      "zh": "耐心·优良",
+      "zh-tw": "耐心·優良",
+      "ja": "忍耐・優良",
+      "en": "[AI]Patient·Superior"
+    },
+    "description": {
+      "zh": "自身每施放1次技能，自身造成的治疗效果提高4%，至多可叠加5层，持续10秒。",
+      "zh-tw": "自身每施放1次技能，自身造成的治療效果提升4%，最多可疊加5層，持續10秒。",
+      "ja": "自身がスキルを1回発動するごとに、回復効果が4%上昇する（最大5スタック、効果時間：10秒）。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532100
+  },
+  "532100": {
+    "id": 532100,
+    "name": {
+      "zh": "耐心·卓越",
+      "zh-tw": "耐心·卓越",
+      "ja": "忍耐・卓越",
+      "en": "[AI]Patient·Exceptional"
+    },
+    "description": {
+      "zh": "自身每施放1次技能，自身造成的治疗效果提高5.3%，至多可叠加5层，持续10秒。",
+      "zh-tw": "自身每施放1次技能，自身造成的治療效果提升5.3%，最多可疊加5層，持續10秒。",
+      "ja": "自身がスキルを1回発動するごとに、回復効果が5.3%上昇する（最大5スタック、効果時間：10秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "532101": {
+    "id": 532101,
+    "name": {
+      "zh": "博爱·普通",
+      "zh-tw": "博愛·普通",
+      "ja": "博愛・普通",
+      "en": "[AI]Compassionate·Normal"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，恢复友方全体各自生命值上限1%的生命值。",
+      "zh-tw": "自身施放奇波特技時，恢復友方全體各自生命值上限1%的生命值。",
+      "ja": "自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の1%回復する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532102
+  },
+  "532102": {
+    "id": 532102,
+    "name": {
+      "zh": "博爱·优良",
+      "zh-tw": "博愛·優良",
+      "ja": "博愛・優良",
+      "en": "[AI]Compassionate·Superior"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，恢复友方全体各自生命值上限1.5%的生命值。",
+      "zh-tw": "自身施放奇波特技時，恢復友方全體各自生命值上限1.5%的生命值。",
+      "ja": "自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の1.5%回復する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1,
+    "evoDnaId": 532103
+  },
+  "532103": {
+    "id": 532103,
+    "name": {
+      "zh": "博爱·卓越",
+      "zh-tw": "博愛·卓越",
+      "ja": "博愛・卓越",
+      "en": "[AI]Compassionate·Exceptional"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，恢复友方全体各自生命值上限2%的生命值。",
+      "zh-tw": "自身施放奇波特技時，恢復友方全體各自生命值上限2%的生命值。",
+      "ja": "自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の2%回復する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "533001": {
+    "id": 533001,
+    "name": {
+      "zh": "机敏·普通",
+      "zh-tw": "機敏·普通",
+      "ja": "機敏・普通",
+      "en": "[AI]Sharp·Normal"
+    },
+    "description": {
+      "zh": "自身暴击率提高6.7%。",
+      "zh-tw": "自身暴擊率提升6.7%。",
+      "ja": "自身の会心率が6.7%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750001"
+  },
+  "533002": {
+    "id": 533002,
+    "name": {
+      "zh": "机敏·优良",
+      "zh-tw": "機敏·優良",
+      "ja": "機敏・優良",
+      "en": "[AI]Sharp·Superior"
+    },
+    "description": {
+      "zh": "自身暴击率提高10%。",
+      "zh-tw": "自身暴擊率提升10%。",
+      "ja": "自身の会心率が10%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750035"
+  },
+  "533003": {
+    "id": 533003,
+    "name": {
+      "zh": "机敏·卓越",
+      "zh-tw": "機敏·卓越",
+      "ja": "機敏・卓越",
+      "en": "[AI]Sharp·Exceptional"
+    },
+    "description": {
+      "zh": "自身暴击率提高13.4%。",
+      "zh-tw": "自身暴擊率提升13.4%。",
+      "ja": "自身の会心率が13.4%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750069"
+  },
+  "533010": {
+    "id": 533010,
+    "name": {
+      "zh": "好胜·普通",
+      "zh-tw": "好勝·普通",
+      "ja": "勝気・普通",
+      "en": "[AI]Competitive·Normal"
+    },
+    "description": {
+      "zh": "自身攻击力提高100点。",
+      "zh-tw": "自身攻擊力增加100點。",
+      "ja": "自身の攻撃力が100上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750004"
+  },
+  "533011": {
+    "id": 533011,
+    "name": {
+      "zh": "好胜·优良",
+      "zh-tw": "好勝·優良",
+      "ja": "勝気・優良",
+      "en": "[AI]Competitive·Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高200点。",
+      "zh-tw": "自身攻擊力增加200點。",
+      "ja": "自身の攻撃力が200上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750038"
+  },
+  "533012": {
+    "id": 533012,
+    "name": {
+      "zh": "好胜·卓越",
+      "zh-tw": "好勝·卓越",
+      "ja": "勝気・卓越",
+      "en": "[AI]Competitive·Exceptional"
+    },
+    "description": {
+      "zh": "自身攻击力提高300点。",
+      "zh-tw": "自身攻擊力增加300點。",
+      "ja": "自身の攻撃力が300上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750072"
+  },
+  "533013": {
+    "id": 533013,
+    "name": {
+      "zh": "稳重·普通",
+      "zh-tw": "穩重·普通",
+      "ja": "貫禄・普通",
+      "en": "[AI]Dependable·Normal"
+    },
+    "description": {
+      "zh": "自身防御力提高50点。",
+      "zh-tw": "自身防禦力提高50點。",
+      "ja": "自身の防御力が50上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750005"
+  },
+  "533014": {
+    "id": 533014,
+    "name": {
+      "zh": "稳重·优良",
+      "zh-tw": "穩重·優良",
+      "ja": "貫禄・優良",
+      "en": "[AI]Dependable·Superior"
+    },
+    "description": {
+      "zh": "自身防御力提高75点。",
+      "zh-tw": "自身防禦力提高75點。",
+      "ja": "自身の防御力が75上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750039"
+  },
+  "533015": {
+    "id": 533015,
+    "name": {
+      "zh": "稳重·卓越",
+      "zh-tw": "穩重·卓越",
+      "ja": "貫禄・卓越",
+      "en": "[AI]Dependable·Exceptional"
+    },
+    "description": {
+      "zh": "自身防御力提高100点。",
+      "zh-tw": "自身防禦力提高100點。",
+      "ja": "自身の防御力が100上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750073"
+  },
+  "533016": {
+    "id": 533016,
+    "name": {
+      "zh": "实干家·普通",
+      "zh-tw": "實幹家·普通",
+      "ja": "勤勉・普通",
+      "en": "[AI]Go-Getter·Normal"
+    },
+    "description": {
+      "zh": "自身防御力提高5%。",
+      "zh-tw": "自身防禦力提高5%。",
+      "ja": "自身の防御力が5%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750006"
+  },
+  "533017": {
+    "id": 533017,
+    "name": {
+      "zh": "实干家·优良",
+      "zh-tw": "實幹家·優良",
+      "ja": "勤勉・優良",
+      "en": "[AI]Go-Getter·Superior"
+    },
+    "description": {
+      "zh": "自身防御力提高7.5%。",
+      "zh-tw": "自身防禦力提高7.5%。",
+      "ja": "自身の防御力が7.5%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750040"
+  },
+  "533018": {
+    "id": 533018,
+    "name": {
+      "zh": "实干家·卓越",
+      "zh-tw": "實幹家·卓越",
+      "ja": "勤勉・卓越",
+      "en": "[AI]Go-Getter·Exceptional"
+    },
+    "description": {
+      "zh": "自身防御力提高10%。",
+      "zh-tw": "自身防禦力提高10%。",
+      "ja": "自身の防御力が10%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750074"
+  },
+  "533019": {
+    "id": 533019,
+    "name": {
+      "zh": "正直·普通",
+      "zh-tw": "正直·普通",
+      "ja": "誠実・普通",
+      "en": "[AI]Righteous·Normal"
+    },
+    "description": {
+      "zh": "自身造成的光属性伤害提高10%。",
+      "zh-tw": "自身造成的光屬性傷害提高10%。",
+      "ja": "自身の光属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "light",
+    "fruitItemId": "item-1750007"
+  },
+  "533020": {
+    "id": 533020,
+    "name": {
+      "zh": "正直·优良",
+      "zh-tw": "正直·優良",
+      "ja": "誠実・優良",
+      "en": "[AI]Righteous·Superior"
+    },
+    "description": {
+      "zh": "自身造成的光属性伤害提高15%。",
+      "zh-tw": "自身造成的光屬性傷害提高15%。",
+      "ja": "自身の光属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "light",
+    "fruitItemId": "item-1750041"
+  },
+  "533021": {
+    "id": 533021,
+    "name": {
+      "zh": "正直·卓越",
+      "zh-tw": "正直·卓越",
+      "ja": "誠実・卓越",
+      "en": "[AI]Righteous·Exceptional"
+    },
+    "description": {
+      "zh": "自身造成的光属性伤害提高20%。",
+      "zh-tw": "自身造成的光屬性傷害提高20%。",
+      "ja": "自身の光属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "light",
+    "fruitItemId": "item-1750075"
+  },
+  "533022": {
+    "id": 533022,
+    "name": {
+      "zh": "孤傲·普通",
+      "zh-tw": "孤傲·普通",
+      "ja": "孤高・普通",
+      "en": "[AI]Aloof·Normal"
+    },
+    "description": {
+      "zh": "自身造成的暗属性伤害提高10%。",
+      "zh-tw": "自身造成的暗屬性傷害提高10%。",
+      "ja": "自身の闇属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "dark",
+    "fruitItemId": "item-1750008"
+  },
+  "533023": {
+    "id": 533023,
+    "name": {
+      "zh": "孤傲·优良",
+      "zh-tw": "孤傲·優良",
+      "ja": "孤高・優良",
+      "en": "[AI]Aloof·Superior"
+    },
+    "description": {
+      "zh": "自身造成的暗属性伤害提高15%。",
+      "zh-tw": "自身造成的暗屬性傷害提高15%。",
+      "ja": "自身の闇属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "dark",
+    "fruitItemId": "item-1750042"
+  },
+  "533024": {
+    "id": 533024,
+    "name": {
+      "zh": "孤傲·卓越",
+      "zh-tw": "孤傲·卓越",
+      "ja": "孤高・卓越",
+      "en": "[AI]Aloof·Exceptional"
+    },
+    "description": {
+      "zh": "自身造成的暗属性伤害提高20%。",
+      "zh-tw": "自身造成的暗屬性傷害提高20%。",
+      "ja": "自身の闇属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "dark",
+    "fruitItemId": "item-1750076"
+  },
+  "533031": {
+    "id": 533031,
+    "name": {
+      "zh": "洒脱·普通",
+      "zh-tw": "灑脫·普通",
+      "ja": "軽妙・普通",
+      "en": "[AI]Carefree·Normal"
+    },
+    "description": {
+      "zh": "自身造成的风属性伤害提高10%。",
+      "zh-tw": "自身造成的風屬性傷害提高10%。",
+      "ja": "自身の風属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "wind",
+    "fruitItemId": "item-1750011"
+  },
+  "533032": {
+    "id": 533032,
+    "name": {
+      "zh": "洒脱·优良",
+      "zh-tw": "灑脫·優良",
+      "ja": "軽妙・優良",
+      "en": "[AI]Carefree·Superior"
+    },
+    "description": {
+      "zh": "自身造成的风属性伤害提高15%。",
+      "zh-tw": "自身造成的風屬性傷害提高15%。",
+      "ja": "自身の風属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "wind",
+    "fruitItemId": "item-1750045"
+  },
+  "533033": {
+    "id": 533033,
+    "name": {
+      "zh": "洒脱·卓越",
+      "zh-tw": "灑脫·卓越",
+      "ja": "軽妙・卓越",
+      "en": "[AI]Carefree·Exceptional"
+    },
+    "description": {
+      "zh": "自身造成的风属性伤害提高20%。",
+      "zh-tw": "自身造成的風屬性傷害提高20%。",
+      "ja": "自身の風属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "wind",
+    "fruitItemId": "item-1750079"
+  },
+  "533034": {
+    "id": 533034,
+    "name": {
+      "zh": "斗士·普通",
+      "zh-tw": "鬥士·普通",
+      "ja": "猛者・普通",
+      "en": "[AI]Fighter·Normal"
+    },
+    "description": {
+      "zh": "自身攻击力提高7.1%。",
+      "zh-tw": "自身攻擊力提升7.1%。",
+      "ja": "自身の攻撃力が7.1%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750012"
+  },
+  "533035": {
+    "id": 533035,
+    "name": {
+      "zh": "斗士·优良",
+      "zh-tw": "鬥士·優良",
+      "ja": "猛者・優良",
+      "en": "[AI]Fighter·Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高10.7%。",
+      "zh-tw": "自身攻擊力提升10.7%。",
+      "ja": "自身の攻撃力が10.7%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750046"
+  },
+  "533036": {
+    "id": 533036,
+    "name": {
+      "zh": "斗士·卓越",
+      "zh-tw": "鬥士·卓越",
+      "ja": "猛者・卓越",
+      "en": "[AI]Fighter·Exceptional"
+    },
+    "description": {
+      "zh": "自身攻击力提高14.3%。",
+      "zh-tw": "自身攻擊力提升14.3%。",
+      "ja": "自身の攻撃力が14.3%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750080"
+  },
+  "533037": {
+    "id": 533037,
+    "name": {
+      "zh": "爽朗·普通",
+      "zh-tw": "爽朗·普通",
+      "ja": "陽気・普通",
+      "en": "[AI]Hearty·Normal"
+    },
+    "description": {
+      "zh": "自身造成的雷属性伤害提高10%。",
+      "zh-tw": "自身造成的雷屬性傷害提高10%。",
+      "ja": "自身の雷属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "thunder",
+    "fruitItemId": "item-1750013"
+  },
+  "533038": {
+    "id": 533038,
+    "name": {
+      "zh": "爽朗·优良",
+      "zh-tw": "爽朗·優良",
+      "ja": "陽気・優良",
+      "en": "[AI]Hearty·Superior"
+    },
+    "description": {
+      "zh": "自身造成的雷属性伤害提高15%。",
+      "zh-tw": "自身造成的雷屬性傷害提高15%。",
+      "ja": "自身の雷属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "thunder",
+    "fruitItemId": "item-1750047"
+  },
+  "533039": {
+    "id": 533039,
+    "name": {
+      "zh": "爽朗·卓越",
+      "zh-tw": "爽朗·卓越",
+      "ja": "陽気・卓越",
+      "en": "[AI]Hearty·Exceptional"
+    },
+    "description": {
+      "zh": "自身造成的雷属性伤害提高20%。",
+      "zh-tw": "自身造成的雷屬性傷害提高20%。",
+      "ja": "自身の雷属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "thunder",
+    "fruitItemId": "item-1750081"
+  },
+  "533043": {
+    "id": 533043,
+    "name": {
+      "zh": "热情·普通",
+      "zh-tw": "熱情·普通",
+      "ja": "情熱・普通",
+      "en": "[AI]Passionate·Normal"
+    },
+    "description": {
+      "zh": "自身造成的火属性伤害提高10%。",
+      "zh-tw": "自身造成的火屬性傷害提高10%。",
+      "ja": "自身の火属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "fire",
+    "fruitItemId": "item-1750015"
+  },
+  "533044": {
+    "id": 533044,
+    "name": {
+      "zh": "热情·优良",
+      "zh-tw": "熱情·優良",
+      "ja": "情熱・優良",
+      "en": "[AI]Passionate·Superior"
+    },
+    "description": {
+      "zh": "自身造成的火属性伤害提高15%。",
+      "zh-tw": "自身造成的火屬性傷害提高15%。",
+      "ja": "自身の火属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "fire",
+    "fruitItemId": "item-1750049"
+  },
+  "533045": {
+    "id": 533045,
+    "name": {
+      "zh": "热情·卓越",
+      "zh-tw": "熱情·卓越",
+      "ja": "情熱・卓越",
+      "en": "[AI]Passionate · Superior"
+    },
+    "description": {
+      "zh": "自身造成的火属性伤害提高20%。",
+      "zh-tw": "自身造成的火屬性傷害提高20%。",
+      "ja": "自身の火属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "fire",
+    "fruitItemId": "item-1750083"
+  },
+  "533046": {
+    "id": 533046,
+    "name": {
+      "zh": "温和·普通",
+      "zh-tw": "溫和·普通",
+      "ja": "柔和・普通",
+      "en": "[AI]Gentle · Common"
+    },
+    "description": {
+      "zh": "自身造成的水属性伤害提高10%。",
+      "zh-tw": "自身造成的水屬性傷害提高10%。",
+      "ja": "自身の水属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "water",
+    "fruitItemId": "item-1750016"
+  },
+  "533047": {
+    "id": 533047,
+    "name": {
+      "zh": "温和·优良",
+      "zh-tw": "溫和·優良",
+      "ja": "柔和・優良",
+      "en": "[AI]Gentle · Fine"
+    },
+    "description": {
+      "zh": "自身造成的水属性伤害提高15%。",
+      "zh-tw": "自身造成的水屬性傷害提高15%。",
+      "ja": "自身の水属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "water",
+    "fruitItemId": "item-1750050"
+  },
+  "533048": {
+    "id": 533048,
+    "name": {
+      "zh": "温和·卓越",
+      "zh-tw": "溫和·卓越",
+      "ja": "柔和・卓越",
+      "en": "[AI]Gentle · Superior"
+    },
+    "description": {
+      "zh": "自身造成的水属性伤害提高20%。",
+      "zh-tw": "自身造成的水屬性傷害提高20%。",
+      "ja": "自身の水属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "water",
+    "fruitItemId": "item-1750084"
+  },
+  "533049": {
+    "id": 533049,
+    "name": {
+      "zh": "沉稳·普通",
+      "zh-tw": "沉穩·普通",
+      "ja": "泰然・普通",
+      "en": "[AI]Calm · Common"
+    },
+    "description": {
+      "zh": "自身造成的地属性伤害提高10%。",
+      "zh-tw": "自身造成的地屬性傷害提高10%。",
+      "ja": "自身の地属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "earth",
+    "fruitItemId": "item-1750017"
+  },
+  "533050": {
+    "id": 533050,
+    "name": {
+      "zh": "沉稳·优良",
+      "zh-tw": "沉穩·優良",
+      "ja": "泰然・優良",
+      "en": "[AI]Calm · Fine"
+    },
+    "description": {
+      "zh": "自身造成的地属性伤害提高15%。",
+      "zh-tw": "自身造成的地屬性傷害提高15%。",
+      "ja": "自身の地属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "earth",
+    "fruitItemId": "item-1750051"
+  },
+  "533051": {
+    "id": 533051,
+    "name": {
+      "zh": "沉稳·卓越",
+      "zh-tw": "沉穩·卓越",
+      "ja": "泰然・卓越",
+      "en": "[AI]Calm · Superior"
+    },
+    "description": {
+      "zh": "自身造成的地属性伤害提高20%。",
+      "zh-tw": "自身造成的地屬性傷害提高20%。",
+      "ja": "自身の地属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "earth",
+    "fruitItemId": "item-1750085"
+  },
+  "533052": {
+    "id": 533052,
+    "name": {
+      "zh": "骁勇·普通",
+      "zh-tw": "驍勇·普通",
+      "ja": "武勇・普通",
+      "en": "[AI]Valiant · Common"
+    },
+    "description": {
+      "zh": "自身攻击力提高1.2%，暴击率提高1.2%，造成的暴击伤害提高1.2%。",
+      "zh-tw": "自身攻擊力提高1.2%，暴擊率提高1.2%，造成的暴擊傷害提高1.2%。",
+      "ja": "自身の攻撃力と会心率がそれぞれ1.2%上昇し、会心ダメージが1.2%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750018"
+  },
+  "533053": {
+    "id": 533053,
+    "name": {
+      "zh": "骁勇·优良",
+      "zh-tw": "驍勇·優良",
+      "ja": "武勇・優良",
+      "en": "[AI]Valiant · Fine"
+    },
+    "description": {
+      "zh": "自身攻击力提高1.8%，暴击率提高1.8%，造成的暴击伤害提高1.8%。",
+      "zh-tw": "自身攻擊力提高1.8%，暴擊率提高1.8%，造成的暴擊傷害提高1.8%。",
+      "ja": "自身の攻撃力と会心率がそれぞれ1.8%上昇し、会心ダメージが1.8%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750052"
+  },
+  "533054": {
+    "id": 533054,
+    "name": {
+      "zh": "骁勇·卓越",
+      "zh-tw": "驍勇·卓越",
+      "ja": "武勇・卓越",
+      "en": "[AI]Valiant · Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高2.4%，暴击率提高2.4%，造成的暴击伤害提高2.4%。",
+      "zh-tw": "自身攻擊力提高2.4%，暴擊率提高2.4%，造成的暴擊傷害提高2.4%。",
+      "ja": "自身の攻撃力と会心率がそれぞれ2.4%上昇し、会心ダメージが2.4%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750086"
+  },
+  "533055": {
+    "id": 533055,
+    "name": {
+      "zh": "坚毅·普通",
+      "zh-tw": "堅毅·普通",
+      "ja": "不屈・普通",
+      "en": "[AI]Resolute · Common"
+    },
+    "description": {
+      "zh": "自身攻击力提高4%，生命值提高1%。",
+      "zh-tw": "自身攻擊力提高4%，生命值提高1%。",
+      "ja": "自身の攻撃力が4%上昇し、HPが1%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750019"
+  },
+  "533056": {
+    "id": 533056,
+    "name": {
+      "zh": "坚毅·优良",
+      "zh-tw": "堅毅·優良",
+      "ja": "不屈・優良",
+      "en": "[AI]Resolute · Fine"
+    },
+    "description": {
+      "zh": "自身攻击力提高6%，生命值提高1.5%。",
+      "zh-tw": "自身攻擊力提高6%，生命值提高1.5%。",
+      "ja": "自身の攻撃力が6%上昇し、HPが1.5%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750053"
+  },
+  "533057": {
+    "id": 533057,
+    "name": {
+      "zh": "坚毅·卓越",
+      "zh-tw": "堅毅·卓越",
+      "ja": "不屈・卓越",
+      "en": "[AI]Resolute · Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高8%，生命值提高2%。",
+      "zh-tw": "自身攻擊力提高8%，生命值提高2%。",
+      "ja": "自身の攻撃力が8%上昇し、HPが2%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750087"
+  },
+  "533058": {
+    "id": 533058,
+    "name": {
+      "zh": "茁壮·普通",
+      "zh-tw": "茁壯·普通",
+      "ja": "壮健・普通",
+      "en": "[AI]Hardy · Common"
+    },
+    "description": {
+      "zh": "自身造成的木属性伤害提高10%。",
+      "zh-tw": "自身造成的木屬性傷害提高10%。",
+      "ja": "自身の木属性ダメージが10%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "wood",
+    "fruitItemId": "item-1750020"
+  },
+  "533059": {
+    "id": 533059,
+    "name": {
+      "zh": "茁壮·优良",
+      "zh-tw": "茁壯·優良",
+      "ja": "壮健・優良",
+      "en": "[AI]Hardy · Fine"
+    },
+    "description": {
+      "zh": "自身造成的木属性伤害提高15%。",
+      "zh-tw": "自身造成的木屬性傷害提高15%。",
+      "ja": "自身の木属性ダメージが15%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "wood",
+    "fruitItemId": "item-1750054"
+  },
+  "533060": {
+    "id": 533060,
+    "name": {
+      "zh": "茁壮·卓越",
+      "zh-tw": "茁壯·卓越",
+      "ja": "壮健・卓越",
+      "en": "[AI]Hardy · Superior"
+    },
+    "description": {
+      "zh": "自身造成的木属性伤害提高20%。",
+      "zh-tw": "自身造成的木屬性傷害提高20%。",
+      "ja": "自身の木属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "element": "wood",
+    "fruitItemId": "item-1750088"
+  },
+  "533061": {
+    "id": 533061,
+    "name": {
+      "zh": "朴实·普通",
+      "zh-tw": "樸實·普通",
+      "ja": "素朴・普通",
+      "en": "[AI]Humble · Common"
+    },
+    "description": {
+      "zh": "自身生命值提高500点。",
+      "zh-tw": "自身生命值提高500點。",
+      "ja": "自身のHPが500増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750021"
+  },
+  "533062": {
+    "id": 533062,
+    "name": {
+      "zh": "朴实·优良",
+      "zh-tw": "樸實·優良",
+      "ja": "素朴・優良",
+      "en": "[AI]Humble · Fine"
+    },
+    "description": {
+      "zh": "自身生命值提高750点。",
+      "zh-tw": "自身生命值提高750點。",
+      "ja": "自身のHPが750増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750055"
+  },
+  "533063": {
+    "id": 533063,
+    "name": {
+      "zh": "朴实·卓越",
+      "zh-tw": "樸實·卓越",
+      "ja": "素朴・卓越",
+      "en": "[AI]Humble · Superior"
+    },
+    "description": {
+      "zh": "自身生命值提高1000点。",
+      "zh-tw": "自身生命值提高1000點。",
+      "ja": "自身のHPが1000増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750089"
+  },
+  "533064": {
+    "id": 533064,
+    "name": {
+      "zh": "顽强·普通",
+      "zh-tw": "頑強·普通",
+      "ja": "頑強・普通",
+      "en": "[AI]Tenacious · Common"
+    },
+    "description": {
+      "zh": "自身生命值提高2.3%。",
+      "zh-tw": "自身生命值提高2.3%。",
+      "ja": "自身のHPが2.3%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750022"
+  },
+  "533065": {
+    "id": 533065,
+    "name": {
+      "zh": "顽强·优良",
+      "zh-tw": "頑強·優良",
+      "ja": "頑強・優良",
+      "en": "[AI]Tenacious · Fine"
+    },
+    "description": {
+      "zh": "自身生命值提高3.4%。",
+      "zh-tw": "自身生命值提高3.4%。",
+      "ja": "自身のHPが3.4%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750056"
+  },
+  "533066": {
+    "id": 533066,
+    "name": {
+      "zh": "顽强·卓越",
+      "zh-tw": "頑強·卓越",
+      "ja": "頑強・卓越",
+      "en": "[AI]Tenacious · Superior"
+    },
+    "description": {
+      "zh": "自身生命值提高4.5%。",
+      "zh-tw": "自身生命值提高4.5%。",
+      "ja": "自身のHPが4.5%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750090"
+  },
+  "533067": {
+    "id": 533067,
+    "name": {
+      "zh": "执著·普通",
+      "zh-tw": "執著·普通",
+      "ja": "執着・普通",
+      "en": "[AI]Persistent · Common"
+    },
+    "description": {
+      "zh": "自身超限强度提高100点。",
+      "zh-tw": "自身超限強度提高100點。",
+      "ja": "自身のEX強度が100上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750023"
+  },
+  "533068": {
+    "id": 533068,
+    "name": {
+      "zh": "执著·优良",
+      "zh-tw": "執著·優良",
+      "ja": "執着・優良",
+      "en": "[AI]Persistent · Fine"
+    },
+    "description": {
+      "zh": "自身超限强度提高200点。",
+      "zh-tw": "自身超限強度提高200點。",
+      "ja": "自身のEX強度が200上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750057"
+  },
+  "533069": {
+    "id": 533069,
+    "name": {
+      "zh": "执著·卓越",
+      "zh-tw": "執著·卓越",
+      "ja": "執着・卓越",
+      "en": "[AI]Persistent · Superior"
+    },
+    "description": {
+      "zh": "自身超限强度提高300点。",
+      "zh-tw": "自身超限強度提高300點。",
+      "ja": "自身のEX強度が300上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750091"
+  },
+  "533076": {
+    "id": 533076,
+    "name": {
+      "zh": "敏锐·普通",
+      "zh-tw": "敏銳·普通",
+      "ja": "鋭敏・普通",
+      "en": "[AI]Keen · Common"
+    },
+    "description": {
+      "zh": "自身暴击率提高3%，造成的暴击伤害提高8.3%。",
+      "zh-tw": "自身暴擊率提高3%，造成的暴擊傷害提高8.3%。",
+      "ja": "自身の会心率が3%上昇し、会心ダメージが8.3%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750026"
+  },
+  "533077": {
+    "id": 533077,
+    "name": {
+      "zh": "敏锐·优良",
+      "zh-tw": "敏銳·優良",
+      "ja": "鋭敏・優良",
+      "en": "[AI]Keen · Fine"
+    },
+    "description": {
+      "zh": "自身暴击率提高4.5%，造成的暴击伤害提高12.5%。",
+      "zh-tw": "自身暴擊率提高4.5%，造成的暴擊傷害提高12.5%。",
+      "ja": "自身の会心率が4.5%上昇し、会心ダメージが12.5%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750060"
+  },
+  "533078": {
+    "id": 533078,
+    "name": {
+      "zh": "敏锐·卓越",
+      "zh-tw": "敏銳·卓越",
+      "ja": "鋭敏・卓越",
+      "en": "[AI]Keen · Superior"
+    },
+    "description": {
+      "zh": "自身暴击率提高6%，造成的暴击伤害提高16.6%。",
+      "zh-tw": "自身暴擊率提高6%，造成的暴擊傷害提高16.6%。",
+      "ja": "自身の会心率が6%上昇し、会心ダメージが16.6%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750094"
+  },
+  "533082": {
+    "id": 533082,
+    "name": {
+      "zh": "敦厚·普通",
+      "zh-tw": "敦厚·普通",
+      "ja": "温厚・普通",
+      "en": "[AI]Honest · Common"
+    },
+    "description": {
+      "zh": "自身攻击力提高3.6%，防御力提高2.5%。",
+      "zh-tw": "自身攻擊力提高3.6%，防禦力提高2.5%。",
+      "ja": "自身の攻撃力が3.6%、防御力が2.5%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750028"
+  },
+  "533083": {
+    "id": 533083,
+    "name": {
+      "zh": "敦厚·优良",
+      "zh-tw": "敦厚·優良",
+      "ja": "温厚・優良",
+      "en": "[AI]Honest · Fine"
+    },
+    "description": {
+      "zh": "自身攻击力提高5.4%，防御力提高3.8%。",
+      "zh-tw": "自身攻擊力提高5.4%，防禦力提高3.8%。",
+      "ja": "自身の攻撃力が5.4%、防御力が3.8%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750062"
+  },
+  "533084": {
+    "id": 533084,
+    "name": {
+      "zh": "敦厚·卓越",
+      "zh-tw": "敦厚·卓越",
+      "ja": "温厚・卓越",
+      "en": "[AI]Honest · Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高7.2%，防御力提高5%。",
+      "zh-tw": "自身攻擊力提高7.2%，防禦力提高5%。",
+      "ja": "自身の攻撃力が7.2%、防御力が5%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750096"
+  },
+  "533085": {
+    "id": 533085,
+    "name": {
+      "zh": "健壮·普通",
+      "zh-tw": "健壯·普通",
+      "ja": "強壮・普通",
+      "en": "[AI]Robust · Common"
+    },
+    "description": {
+      "zh": "自身攻击力提高75点，生命值提高200点。",
+      "zh-tw": "自身攻擊力提高75點，生命值提高200點。",
+      "ja": "自身の攻撃力が75上昇し、HPが200増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750029"
+  },
+  "533086": {
+    "id": 533086,
+    "name": {
+      "zh": "健壮·优良",
+      "zh-tw": "健壯·優良",
+      "ja": "強壮・優良",
+      "en": "[AI]Robust · Fine"
+    },
+    "description": {
+      "zh": "自身攻击力提高110点，生命值提高300点。",
+      "zh-tw": "自身攻擊力提高110點，生命值提高300點。",
+      "ja": "自身の攻撃力が110上昇し、HPが300増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750063"
+  },
+  "533087": {
+    "id": 533087,
+    "name": {
+      "zh": "健壮·卓越",
+      "zh-tw": "健壯·卓越",
+      "ja": "強壮・卓越",
+      "en": "[AI]Robust · Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高150点，生命值提高400点。",
+      "zh-tw": "自身攻擊力提高150點，生命值提高400點。",
+      "ja": "自身の攻撃力が150上昇し、HPが400増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750097"
+  },
+  "533091": {
+    "id": 533091,
+    "name": {
+      "zh": "倔强·普通",
+      "zh-tw": "倔強·普通",
+      "ja": "頑固・普通",
+      "en": "[AI]Stubborn · Common"
+    },
+    "description": {
+      "zh": "自身攻击力提高75点，防御力提高20点。",
+      "zh-tw": "自身攻擊力提高75點，防禦力提高20點。",
+      "ja": "自身の攻撃力が75上昇し、防御力が20上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750031"
+  },
+  "533092": {
+    "id": 533092,
+    "name": {
+      "zh": "倔强·优良",
+      "zh-tw": "倔強·優良",
+      "ja": "頑固・優良",
+      "en": "[AI]Stubborn · Fine"
+    },
+    "description": {
+      "zh": "自身攻击力提高110点，防御力提高30点。",
+      "zh-tw": "自身攻擊力提高110點，防禦力提高30點。",
+      "ja": "自身の攻撃力が110上昇し、防御力が30上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750065"
+  },
+  "533093": {
+    "id": 533093,
+    "name": {
+      "zh": "倔强·卓越",
+      "zh-tw": "倔強·卓越",
+      "ja": "頑固・卓越",
+      "en": "[AI]Stubborn · Superior"
+    },
+    "description": {
+      "zh": "自身攻击力提高150点，防御力提高40点。",
+      "zh-tw": "自身攻擊力提高150點，防禦力提高40點。",
+      "ja": "自身の攻撃力が150上昇し、防御力が40上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750099"
+  },
+  "533094": {
+    "id": 533094,
+    "name": {
+      "zh": "好战·普通",
+      "zh-tw": "好戰·普通",
+      "ja": "好戦・普通",
+      "en": "[AI]Belligerent · Common"
+    },
+    "description": {
+      "zh": "自身造成的暴击伤害提高8%，生命值提高1.2%。",
+      "zh-tw": "自身造成的暴擊傷害提高8%，生命值提高1.2%。",
+      "ja": "自身の会心ダメージが8%増加し、HPが1.2%増加する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750032"
+  },
+  "533095": {
+    "id": 533095,
+    "name": {
+      "zh": "好战·优良",
+      "zh-tw": "好戰·優良",
+      "ja": "好戦・優良",
+      "en": "[AI]Belligerent · Fine"
+    },
+    "description": {
+      "zh": "自身造成的暴击伤害提高12%，生命值提高1.7%。",
+      "zh-tw": "自身造成的暴擊傷害提高12%，生命值提高1.7%。",
+      "ja": "自身の会心ダメージが12%増加し、HPが1.7%増加する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750066"
+  },
+  "533096": {
+    "id": 533096,
+    "name": {
+      "zh": "好战·卓越",
+      "zh-tw": "好戰·卓越",
+      "ja": "好戦・卓越",
+      "en": "[AI]Belligerent · Superior"
+    },
+    "description": {
+      "zh": "自身造成的暴击伤害提高16%，生命值提高2.3%。",
+      "zh-tw": "自身造成的暴擊傷害提高16%，生命值提高2.3%。",
+      "ja": "自身の会心ダメージが16%増加し、HPが2.3%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750100"
+  },
+  "533097": {
+    "id": 533097,
+    "name": {
+      "zh": "洞察力·普通",
+      "zh-tw": "洞察力·普通",
+      "ja": "洞察・普通",
+      "en": "[AI]Perceptive · Common"
+    },
+    "description": {
+      "zh": "自身超限强度提高100点，暴击率提高3%。",
+      "zh-tw": "自身超限強度提高100點，暴擊率提高3%。",
+      "ja": "自身のEX強度が100、会心率が3%上昇する。"
+    },
+    "rarity": 3,
+    "gradeScore": 257,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750033"
+  },
+  "533098": {
+    "id": 533098,
+    "name": {
+      "zh": "洞察力·优良",
+      "zh-tw": "洞察力·優良",
+      "ja": "洞察・優良",
+      "en": "[AI]Perceptive · Fine"
+    },
+    "description": {
+      "zh": "自身超限强度提高200点，暴击率提高4.5%。",
+      "zh-tw": "自身超限強度提高200點，暴擊率提高4.5%。",
+      "ja": "自身のEX強度が200、会心率が4.5%上昇する。"
+    },
+    "rarity": 4,
+    "gradeScore": 384,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750067"
+  },
+  "533099": {
+    "id": 533099,
+    "name": {
+      "zh": "洞察力·卓越",
+      "zh-tw": "洞察力·卓越",
+      "ja": "洞察・卓越",
+      "en": "[AI]Perceptive · Superior"
+    },
+    "description": {
+      "zh": "自身超限强度提高300点，暴击率提高6%。",
+      "zh-tw": "自身超限強度提高300點，暴擊率提高6%。",
+      "ja": "自身のEX強度が300、会心率が6%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2,
+    "fruitItemId": "item-1750101"
+  },
+  "533803": {
+    "id": 533803,
+    "name": {
+      "zh": "元气满满",
+      "zh-tw": "元氣滿滿",
+      "ja": "元気いっぱい",
+      "en": "[AI]Full of Energy"
+    },
+    "description": {
+      "zh": "每8秒恢复自身与搭档各自生命值上限4%的生命值。",
+      "zh-tw": "每8秒恢復自身與搭檔各自生命值上限4%的生命值。",
+      "ja": "8秒ごとに、自身とパートナーのHPをそれぞれのHP上限の4%回復する。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 2
+  },
+  "533809": {
+    "id": 533809,
+    "name": {
+      "zh": "干脆利落",
+      "zh-tw": "乾脆俐落",
+      "ja": "迅速果断",
+      "en": "[AI]Clean Cut"
+    },
+    "description": {
+      "zh": "自身奇波技能与奇波特技的冷却效率提高10%，能量恢复效率提高11%。能量恢复效率提高效果在奇波对决中不生效。",
+      "zh-tw": "自身奇波技能與奇波特技的冷卻效率提高10%，能量恢復效率提高11%。能量恢復效率提高效果在奇波對決中不生效。",
+      "ja": "自身のキボスキルとキボ特殊スキルのクールタイム効率が10%、エネルギー回復効率が11%上昇する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2
+  },
+  "533810": {
+    "id": 533810,
+    "name": {
+      "zh": "突发奇想",
+      "zh-tw": "突發奇想",
+      "ja": "奇想天外",
+      "en": "[AI]Sudden Inspiration"
+    },
+    "description": {
+      "zh": "自身攻击力提高11%。自身施放奇波特技后，有100%概率使奇波技能冷却时间立即刷新。",
+      "zh-tw": "自身攻擊力提高11%。自身施放奇波特技後，有100%機率使奇波技能冷卻時間立即重置。",
+      "ja": "自身の攻撃力が11%上昇する。キボ特殊スキルを発動した後、100%の確率でキボスキルのクールタイムがただちにリセットされる。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 2
+  },
+  "533815": {
+    "id": 533815,
+    "name": {
+      "zh": "无孔不入",
+      "zh-tw": "無孔不入",
+      "ja": "抜け目ない",
+      "en": "[AI]Everywhere at Once"
+    },
+    "description": {
+      "zh": "自身防御穿透提高21%。",
+      "zh-tw": "自身防禦穿透提高21%。",
+      "ja": "自身の防御貫通が21%上昇する。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "533817": {
+    "id": 533817,
+    "name": {
+      "zh": "灵巧聪慧",
+      "zh-tw": "靈巧聰慧",
+      "ja": "頭脳明晰",
+      "en": "[AI]Nimble and Clever"
+    },
+    "description": {
+      "zh": "自身造成伤害时，使敌方受到的全属性伤害提高15%，持续10秒。",
+      "zh-tw": "自身造成傷害時，使敵方受到的全屬性傷害提高15%，持續10秒。",
+      "ja": "自身が敵にダメージを与えた時、敵が受ける全属性ダメージが15%増加する（10秒間）。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "533818": {
+    "id": 533818,
+    "name": {
+      "zh": "大力士",
+      "zh-tw": "大力士",
+      "ja": "力持ち",
+      "en": "[AI]Herculean"
+    },
+    "description": {
+      "zh": "自身攻击力提高10%，超限强度提高170点。",
+      "zh-tw": "自身攻擊力提高10%，超限強度提高170點。",
+      "ja": "自身の攻撃力が10%、EX強度が170上昇する。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "533821": {
+    "id": 533821,
+    "name": {
+      "zh": "全能",
+      "zh-tw": "全能",
+      "ja": "全能",
+      "en": "[AI]All-Rounder"
+    },
+    "description": {
+      "zh": "自身造成的全属性伤害提高12.5%，受到的全属性伤害降低12.5%。",
+      "zh-tw": "自身造成的全屬性傷害提升12.5%，受到的全屬性傷害降低12.5%。",
+      "ja": "自身の全属性ダメージが12.5%増加し、受ける全属性ダメージが12.5%減少する。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "533823": {
+    "id": 533823,
+    "name": {
+      "zh": "心急如焚",
+      "zh-tw": "心急如焚",
+      "ja": "焦燥",
+      "en": "[AI]Burning with Anxiety"
+    },
+    "description": {
+      "zh": "自身奇波技能与奇波特技的冷却效率提高21%。",
+      "zh-tw": "自身奇波技能與奇波特技的冷卻效率提高21%。",
+      "ja": "自身のキボスキルとキボ特殊スキルのクールタイム効率が21%上昇する。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "533824": {
+    "id": 533824,
+    "name": {
+      "zh": "幸运",
+      "zh-tw": "幸運",
+      "ja": "幸運",
+      "en": "[AI]Lucky"
+    },
+    "description": {
+      "zh": "自身施放奇波特技或奇波技能时，有30%概率使自身的超限强度及暴击伤害提高30%，持续10秒。",
+      "zh-tw": "自身施放奇波特技或奇波技能時，有30%機率使自身的超限強度及爆擊傷害提高30%，持續10秒。",
+      "ja": "自身がキボ特殊スキルまたはキボスキルを発動した時、30%の確率で自身のEX強度が30%上昇し、会心ダメージが30%増加する（効果時間：10秒）。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "533825": {
+    "id": 533825,
+    "name": {
+      "zh": "超凡",
+      "zh-tw": "超凡",
+      "ja": "非凡",
+      "en": "[AI]Transcendent"
+    },
+    "description": {
+      "zh": "自身生命值提高3%，暴击率提高8%，超限强度提高300点。",
+      "zh-tw": "自身生命值提高3%，暴擊率提高8%，超限強度提高300點。",
+      "ja": "自身のHPが3%増加し、会心率が8%、EX強度が300上昇する。"
+    },
+    "rarity": 6,
+    "gradeScore": 639,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 2
+  },
+  "536001": {
+    "id": 536001,
+    "name": {
+      "zh": "星光引力",
+      "zh-tw": "星光引力",
+      "ja": "星灯りの引力",
+      "en": "[AI]Starlight Gravity"
+    },
+    "description": {
+      "zh": "施放奇波特技后，使自身能量恢复速度提高19%，持续16秒。",
+      "zh-tw": "施放奇波特技後，使自身能量恢復速度提高19%，持續16秒。",
+      "ja": "キボ特殊スキルを発動した後、自身のエネルギー回復速度が19%上昇する（効果時間：16秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1
+  },
+  "536002": {
+    "id": 536002,
+    "name": {
+      "zh": "享乐主义",
+      "zh-tw": "享樂主義",
+      "ja": "享楽主義",
+      "en": "[AI]Hedonism"
+    },
+    "description": {
+      "zh": "自身防御力降低4.2%，造成的伤害提高25%。",
+      "zh-tw": "自身防禦力降低4.2%，造成的傷害提高25%。",
+      "ja": "自身の防御力が4.2%低下し、与ダメージが25%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536005": {
+    "id": 536005,
+    "name": {
+      "zh": "萌萌甜心",
+      "zh-tw": "萌萌甜心",
+      "ja": "あざとかわいい",
+      "en": "[AI]Adorable Sweetheart"
+    },
+    "description": {
+      "zh": "自身施放奇波特技时，使暴击率提高3.8%，至多可叠加5层，持续30秒。",
+      "zh-tw": "自身施放奇波特技時，使暴擊率提高3.8%，最多疊加5層，持續30秒。",
+      "ja": "自身がキボ特殊スキルを発動した時、会心率が3.8%上昇する（最大5スタック、効果時間：30秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536010": {
+    "id": 536010,
+    "name": {
+      "zh": "亲近自然",
+      "zh-tw": "親近自然",
+      "ja": "自然の友",
+      "en": "[AI]One with Nature"
+    },
+    "description": {
+      "zh": "自身防御力提高10%。",
+      "zh-tw": "自身防禦力提高10%。",
+      "ja": "自身の防御力が10%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "536012": {
+    "id": 536012,
+    "name": {
+      "zh": "丰穗仁心",
+      "zh-tw": "豐穗仁心",
+      "ja": "大地の慈愛",
+      "en": "[AI]Benevolent Harvest"
+    },
+    "description": {
+      "zh": "友方全体受治疗效果提高20%。该效果不可叠加。",
+      "zh-tw": "友方全體受治療效果提高20%。該效果不可疊加。",
+      "ja": "味方全員の被回復効果が20%上昇する（スタック不可）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  },
+  "536016": {
+    "id": 536016,
+    "name": {
+      "zh": "雷暴使者",
+      "zh-tw": "雷暴使者",
+      "ja": "雷鳴の遣い",
+      "en": "[AI]Storm Herald"
+    },
+    "description": {
+      "zh": "获得雷印记时，自身攻击力提高13.5%，持续16秒。",
+      "zh-tw": "獲得雷印記時，自身攻擊力提高13.5%，持續16秒。",
+      "ja": "雷の刻印を獲得した時、自身の攻撃力が13.5%上昇する（効果時間：16秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536017": {
+    "id": 536017,
+    "name": {
+      "zh": "无拘无束",
+      "zh-tw": "無拘無束",
+      "ja": "自由奔放",
+      "en": "[AI]Free and Unbound"
+    },
+    "description": {
+      "zh": "自身与搭档造成的风属性伤害提高20%。",
+      "zh-tw": "自身與搭檔造成的風屬性傷害提高20%。",
+      "ja": "自身とパートナーの風属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536018": {
+    "id": 536018,
+    "name": {
+      "zh": "澄澈如水",
+      "zh-tw": "澄澈如水",
+      "ja": "純粋無垢",
+      "en": "[AI]Clear as Water"
+    },
+    "description": {
+      "zh": "自身造成的水属性伤害提高20%。",
+      "zh-tw": "自身造成的水屬性傷害提高20%。",
+      "ja": "自身の水属性ダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536019": {
+    "id": 536019,
+    "name": {
+      "zh": "伺机而动",
+      "zh-tw": "伺機而動",
+      "ja": "虎視眈々",
+      "en": "[AI]Biding Time"
+    },
+    "description": {
+      "zh": "自身对已被赋予持续伤害效果的敌方，造成的伤害提高20%。",
+      "zh-tw": "自身對已被賦予持續傷害效果的敵方，造成的傷害提高20%。",
+      "ja": "自身が継続ダメージを受けているエネミーに与えるダメージが20%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536020": {
+    "id": 536020,
+    "name": {
+      "zh": "炽阳",
+      "zh-tw": "熾陽",
+      "ja": "烈日",
+      "en": "[AI]Blazing Sun"
+    },
+    "description": {
+      "zh": "友方全体造成的火属性伤害提高5%，暴击率提高5%，攻击力提高5%。该效果不可叠加。",
+      "zh-tw": "友方全體造成的火屬性傷害提高5%，暴擊率提高5%，攻擊力提高5%。該效果不可疊加。",
+      "ja": "味方全員の火属性ダメージが5%増加し、会心率と攻撃力がそれぞれ5%上昇する（スタック不可）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536024": {
+    "id": 536024,
+    "name": {
+      "zh": "过热",
+      "zh-tw": "過熱",
+      "ja": "オーバーヒート",
+      "en": "[AI]Overheat"
+    },
+    "description": {
+      "zh": "自身造成的火属性伤害提高10%，暴击伤害提高15%。",
+      "zh-tw": "自身造成的火屬性傷害提升10%，暴擊傷害提升15%。",
+      "ja": "自身の火属性ダメージが10%、会心ダメージが15%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536026": {
+    "id": 536026,
+    "name": {
+      "zh": "锐不可当",
+      "zh-tw": "銳不可當",
+      "ja": "破竹の勢い",
+      "en": "[AI]Unstoppable Edge"
+    },
+    "description": {
+      "zh": "自身防御穿透提高17%。",
+      "zh-tw": "自身防禦穿透提高17%。",
+      "ja": "自身の防御貫通が17%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 2,
+    "typeName": {
+      "zh": "特殊效能类",
+      "zh-tw": "特殊效能類",
+      "ja": "特殊効果系",
+      "en": "[AI]Special Effect Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_02.png",
+    "talentDnaType": 1
+  },
+  "536027": {
+    "id": 536027,
+    "name": {
+      "zh": "无坚不摧",
+      "zh-tw": "無堅不摧",
+      "ja": "剛力無双",
+      "en": "[AI]All-Conquering"
+    },
+    "description": {
+      "zh": "自身每造成1次伤害，额外提高3%架势破坏效率，至多可叠加5层，持续10秒。",
+      "zh-tw": "自身每造成1次傷害，額外提高3%架勢破壞效率，至多可疊加5層，持續10秒。",
+      "ja": "自身がダメージを1回与えるごとに、ブレイク効率がさらに3%上昇する（最大5スタック、効果時間：10秒）。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536028": {
+    "id": 536028,
+    "name": {
+      "zh": "顽强斗志",
+      "zh-tw": "頑強鬥志",
+      "ja": "鋼の魂",
+      "en": "[AI]Indomitable Will"
+    },
+    "description": {
+      "zh": "自身生命值低于50%时，攻击力提高28.5%。",
+      "zh-tw": "自身生命值低於50%時，攻擊力提升28.5%。",
+      "ja": "自身のHPが50%未満の時、攻撃力が28.5%上昇する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536029": {
+    "id": 536029,
+    "name": {
+      "zh": "威光",
+      "zh-tw": "威光",
+      "ja": "威光",
+      "en": "[AI]Majestic Light"
+    },
+    "description": {
+      "zh": "自身造成的伤害提高12%，全属性伤害提高12%。",
+      "zh-tw": "自身造成的傷害提高12%，全屬性傷害提高12%。",
+      "ja": "自身の与ダメージが12%増加し、全属性ダメージも12%増加する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 1,
+    "typeName": {
+      "zh": "伤害提升类",
+      "zh-tw": "傷害提升類",
+      "ja": "ダメージ増加系",
+      "en": "[AI]DMG Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_01.png",
+    "talentDnaType": 1
+  },
+  "536031": {
+    "id": 536031,
+    "name": {
+      "zh": "超导体",
+      "zh-tw": "超導體",
+      "ja": "超伝導体",
+      "en": "[AI]Superconductor"
+    },
+    "description": {
+      "zh": "自身超限强度提高110点，受到的木属性伤害与雷属性伤害降低10%。",
+      "zh-tw": "自身超限強度提高110點，受到的木屬性傷害與雷屬性傷害降低10%。",
+      "ja": "自身のEX強度が110上昇し、受ける木属性ダメージと雷属性ダメージが10%減少する。"
+    },
+    "rarity": 5,
+    "gradeScore": 512,
+    "type": 3,
+    "typeName": {
+      "zh": "生存增强类",
+      "zh-tw": "生存強化類",
+      "ja": "生存強化系",
+      "en": "[AI]Survival Boost Type"
+    },
+    "typeIconUrl": "/images/UI/Icon/PetDna/tex_icon_petdna_type_03.png",
+    "talentDnaType": 1
+  }
+}

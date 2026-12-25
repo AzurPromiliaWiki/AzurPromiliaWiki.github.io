@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-dnas.schema.json",
+  "title": "Kibo DNA Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboDnaEntry": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "rarity": { "type": "integer" },
+        "isRarity": { "type": "boolean" },
+        "gradeScore": { "type": "integer" },
+        "type": { "type": "integer" },
+        "typeName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "typeIconUrl": { "type": "string" },
+        "talentDnaType": { "type": "integer" },
+        "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
+        "evoDnaId": { "type": "integer" },
+        "fruitItemId": { "type": "string" }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboDnaEntry" }
+}

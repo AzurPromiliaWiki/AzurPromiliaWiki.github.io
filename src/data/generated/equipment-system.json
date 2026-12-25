@@ -7727,13 +7727,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 40
           }
         },
@@ -7750,13 +7743,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 50
           }
         },
@@ -7773,13 +7759,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 70
           }
         },
@@ -7796,13 +7775,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 100
           }
         },
@@ -7819,13 +7791,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 140
           }
         },
@@ -7842,13 +7807,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 190
           }
         },
@@ -7865,13 +7823,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 240
           }
         },
@@ -7888,13 +7839,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 300
           }
         },
@@ -7911,13 +7855,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 350
           }
         },
@@ -7934,13 +7871,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 390
           }
         },
@@ -7957,13 +7887,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 420
           }
         },
@@ -7980,13 +7903,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 430
           }
         },
@@ -8003,13 +7919,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 440
           }
         },
@@ -8026,13 +7935,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 450
           }
         },
@@ -8049,13 +7951,6 @@
           },
           "statBonus": {
             "attrId": 2001,
-            "attrKey": "EXTRA_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
             "value": 460
           }
         }
@@ -8090,15 +7985,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 350,
-            "isRatio": true
+            "value": 350
           }
         },
         {
@@ -8114,15 +8001,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 450,
-            "isRatio": true
+            "value": 450
           }
         },
         {
@@ -8138,15 +8017,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 580,
-            "isRatio": true
+            "value": 580
           }
         },
         {
@@ -8162,15 +8033,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 800,
-            "isRatio": true
+            "value": 800
           }
         },
         {
@@ -8186,15 +8049,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 1150,
-            "isRatio": true
+            "value": 1150
           }
         },
         {
@@ -8210,15 +8065,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 1500,
-            "isRatio": true
+            "value": 1500
           }
         },
         {
@@ -8234,15 +8081,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 2000,
-            "isRatio": true
+            "value": 2000
           }
         },
         {
@@ -8258,15 +8097,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 2500,
-            "isRatio": true
+            "value": 2500
           }
         },
         {
@@ -8282,15 +8113,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 2900,
-            "isRatio": true
+            "value": 2900
           }
         },
         {
@@ -8306,15 +8129,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 3300,
-            "isRatio": true
+            "value": 3300
           }
         },
         {
@@ -8330,15 +8145,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 3500,
-            "isRatio": true
+            "value": 3500
           }
         },
         {
@@ -8354,15 +8161,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 3700,
-            "isRatio": true
+            "value": 3700
           }
         },
         {
@@ -8378,15 +8177,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 3800,
-            "isRatio": true
+            "value": 3800
           }
         },
         {
@@ -8402,15 +8193,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 3900,
-            "isRatio": true
+            "value": 3900
           }
         },
         {
@@ -8426,15 +8209,7 @@
           },
           "statBonus": {
             "attrId": 1001,
-            "attrKey": "PER_ATK",
-            "name": {
-              "zh": "攻击",
-              "zh-tw": "攻擊",
-              "ja": "攻撃",
-              "en": "[AI]ATK"
-            },
-            "value": 4000,
-            "isRatio": true
+            "value": 4000
           }
         }
       ]
@@ -8468,13 +8243,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 30
           }
         },
@@ -8491,13 +8259,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 40
           }
         },
@@ -8514,13 +8275,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 55
           }
         },
@@ -8537,13 +8291,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 75
           }
         },
@@ -8560,13 +8307,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 105
           }
         },
@@ -8583,13 +8323,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 150
           }
         },
@@ -8606,13 +8339,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 195
           }
         },
@@ -8629,13 +8355,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 235
           }
         },
@@ -8652,13 +8371,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 275
           }
         },
@@ -8675,13 +8387,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 305
           }
         },
@@ -8698,13 +8403,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 330
           }
         },
@@ -8721,13 +8419,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 340
           }
         },
@@ -8744,13 +8435,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 350
           }
         },
@@ -8767,13 +8451,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 360
           }
         },
@@ -8790,13 +8467,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 370
           }
         }
@@ -8831,15 +8501,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 700,
-            "isRatio": true
+            "value": 700
           }
         },
         {
@@ -8855,15 +8517,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 900,
-            "isRatio": true
+            "value": 900
           }
         },
         {
@@ -8879,15 +8533,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 1200,
-            "isRatio": true
+            "value": 1200
           }
         },
         {
@@ -8903,15 +8549,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 1700,
-            "isRatio": true
+            "value": 1700
           }
         },
         {
@@ -8927,15 +8565,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 2400,
-            "isRatio": true
+            "value": 2400
           }
         },
         {
@@ -8951,15 +8581,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 3300,
-            "isRatio": true
+            "value": 3300
           }
         },
         {
@@ -8975,15 +8597,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 4250,
-            "isRatio": true
+            "value": 4250
           }
         },
         {
@@ -8999,15 +8613,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 5250,
-            "isRatio": true
+            "value": 5250
           }
         },
         {
@@ -9023,15 +8629,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 6100,
-            "isRatio": true
+            "value": 6100
           }
         },
         {
@@ -9047,15 +8645,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 6800,
-            "isRatio": true
+            "value": 6800
           }
         },
         {
@@ -9071,15 +8661,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 7300,
-            "isRatio": true
+            "value": 7300
           }
         },
         {
@@ -9095,15 +8677,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 7500,
-            "isRatio": true
+            "value": 7500
           }
         },
         {
@@ -9119,15 +8693,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 7700,
-            "isRatio": true
+            "value": 7700
           }
         },
         {
@@ -9143,15 +8709,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 7850,
-            "isRatio": true
+            "value": 7850
           }
         },
         {
@@ -9167,15 +8725,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": 8000,
-            "isRatio": true
+            "value": 8000
           }
         }
       ]
@@ -9209,13 +8759,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 300
           }
         },
@@ -9232,13 +8775,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 400
           }
         },
@@ -9255,13 +8791,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 550
           }
         },
@@ -9278,13 +8807,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 750
           }
         },
@@ -9301,13 +8823,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 1050
           }
         },
@@ -9324,13 +8839,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 1500
           }
         },
@@ -9347,13 +8855,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 1950
           }
         },
@@ -9370,13 +8871,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 2350
           }
         },
@@ -9393,13 +8887,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 2750
           }
         },
@@ -9416,13 +8903,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 3050
           }
         },
@@ -9439,13 +8919,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 3300
           }
         },
@@ -9462,13 +8935,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 3400
           }
         },
@@ -9485,13 +8951,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 3500
           }
         },
@@ -9508,13 +8967,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 3600
           }
         },
@@ -9531,13 +8983,6 @@
           },
           "statBonus": {
             "attrId": 2005,
-            "attrKey": "EXTRA_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
             "value": 3700
           }
         }
@@ -9572,15 +9017,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 350,
-            "isRatio": true
+            "value": 350
           }
         },
         {
@@ -9596,15 +9033,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 450,
-            "isRatio": true
+            "value": 450
           }
         },
         {
@@ -9620,15 +9049,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 600,
-            "isRatio": true
+            "value": 600
           }
         },
         {
@@ -9644,15 +9065,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 850,
-            "isRatio": true
+            "value": 850
           }
         },
         {
@@ -9668,15 +9081,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 1200,
-            "isRatio": true
+            "value": 1200
           }
         },
         {
@@ -9692,15 +9097,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 1650,
-            "isRatio": true
+            "value": 1650
           }
         },
         {
@@ -9716,15 +9113,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 2150,
-            "isRatio": true
+            "value": 2150
           }
         },
         {
@@ -9740,15 +9129,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 2650,
-            "isRatio": true
+            "value": 2650
           }
         },
         {
@@ -9764,15 +9145,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 3050,
-            "isRatio": true
+            "value": 3050
           }
         },
         {
@@ -9788,15 +9161,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 3400,
-            "isRatio": true
+            "value": 3400
           }
         },
         {
@@ -9812,15 +9177,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 3650,
-            "isRatio": true
+            "value": 3650
           }
         },
         {
@@ -9836,15 +9193,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 3800,
-            "isRatio": true
+            "value": 3800
           }
         },
         {
@@ -9860,15 +9209,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 3900,
-            "isRatio": true
+            "value": 3900
           }
         },
         {
@@ -9884,15 +9225,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 4000,
-            "isRatio": true
+            "value": 4000
           }
         },
         {
@@ -9908,15 +9241,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 4100,
-            "isRatio": true
+            "value": 4100
           }
         }
       ]
@@ -9950,13 +9275,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 30
           }
         },
@@ -9973,13 +9291,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 35
           }
         },
@@ -9996,13 +9307,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 50
           }
         },
@@ -10019,13 +9323,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 70
           }
         },
@@ -10042,13 +9339,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 100
           }
         },
@@ -10065,13 +9355,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 130
           }
         },
@@ -10088,13 +9371,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 170
           }
         },
@@ -10111,13 +9387,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 210
           }
         },
@@ -10134,13 +9403,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 245
           }
         },
@@ -10157,13 +9419,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 270
           }
         },
@@ -10180,13 +9435,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 290
           }
         },
@@ -10203,13 +9451,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 300
           }
         },
@@ -10226,13 +9467,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 310
           }
         },
@@ -10249,13 +9483,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 320
           }
         },
@@ -10272,13 +9499,6 @@
           },
           "statBonus": {
             "attrId": 2229,
-            "attrKey": "EXTRA_MASTERY",
-            "name": {
-              "zh": "超限强度",
-              "zh-tw": "超限強度",
-              "ja": "EX強度",
-              "en": "[AI]Overlimit Intensity"
-            },
             "value": 330
           }
         }
@@ -10313,15 +9533,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 175,
-            "isRatio": true
+            "value": 175
           }
         },
         {
@@ -10337,15 +9549,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 225,
-            "isRatio": true
+            "value": 225
           }
         },
         {
@@ -10361,15 +9565,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 300,
-            "isRatio": true
+            "value": 300
           }
         },
         {
@@ -10385,15 +9581,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 430,
-            "isRatio": true
+            "value": 430
           }
         },
         {
@@ -10409,15 +9597,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 600,
-            "isRatio": true
+            "value": 600
           }
         },
         {
@@ -10433,15 +9613,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 825,
-            "isRatio": true
+            "value": 825
           }
         },
         {
@@ -10457,15 +9629,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 1050,
-            "isRatio": true
+            "value": 1050
           }
         },
         {
@@ -10481,15 +9645,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 1300,
-            "isRatio": true
+            "value": 1300
           }
         },
         {
@@ -10505,15 +9661,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 1500,
-            "isRatio": true
+            "value": 1500
           }
         },
         {
@@ -10529,15 +9677,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 1700,
-            "isRatio": true
+            "value": 1700
           }
         },
         {
@@ -10553,15 +9693,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 1800,
-            "isRatio": true
+            "value": 1800
           }
         },
         {
@@ -10577,15 +9709,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 1900,
-            "isRatio": true
+            "value": 1900
           }
         },
         {
@@ -10601,15 +9725,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 2000,
-            "isRatio": true
+            "value": 2000
           }
         },
         {
@@ -10625,15 +9741,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 2100,
-            "isRatio": true
+            "value": 2100
           }
         },
         {
@@ -10649,15 +9757,7 @@
           },
           "statBonus": {
             "attrId": 231,
-            "attrKey": "MASTERY_INC",
-            "name": {
-              "zh": "超限会心率",
-              "zh-tw": "超限會心率",
-              "ja": "EX会心率",
-              "en": "[AI]Overlimit Crit Rate"
-            },
-            "value": 2200,
-            "isRatio": true
+            "value": 2200
           }
         }
       ]
@@ -10691,15 +9791,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 200,
-            "isRatio": true
+            "value": 200
           }
         },
         {
@@ -10715,15 +9807,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 250,
-            "isRatio": true
+            "value": 250
           }
         },
         {
@@ -10739,15 +9823,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 350,
-            "isRatio": true
+            "value": 350
           }
         },
         {
@@ -10763,15 +9839,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 500,
-            "isRatio": true
+            "value": 500
           }
         },
         {
@@ -10787,15 +9855,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 750,
-            "isRatio": true
+            "value": 750
           }
         },
         {
@@ -10811,15 +9871,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 1000,
-            "isRatio": true
+            "value": 1000
           }
         },
         {
@@ -10835,15 +9887,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 1250,
-            "isRatio": true
+            "value": 1250
           }
         },
         {
@@ -10859,15 +9903,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 1600,
-            "isRatio": true
+            "value": 1600
           }
         },
         {
@@ -10883,15 +9919,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 1850,
-            "isRatio": true
+            "value": 1850
           }
         },
         {
@@ -10907,15 +9935,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 2050,
-            "isRatio": true
+            "value": 2050
           }
         },
         {
@@ -10931,15 +9951,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 2200,
-            "isRatio": true
+            "value": 2200
           }
         },
         {
@@ -10955,15 +9967,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 2300,
-            "isRatio": true
+            "value": 2300
           }
         },
         {
@@ -10979,15 +9983,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 2400,
-            "isRatio": true
+            "value": 2400
           }
         },
         {
@@ -11003,15 +9999,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 2500,
-            "isRatio": true
+            "value": 2500
           }
         },
         {
@@ -11027,15 +10015,7 @@
           },
           "statBonus": {
             "attrId": 7,
-            "attrKey": "CRI",
-            "name": {
-              "zh": "暴击率",
-              "zh-tw": "暴擊率",
-              "ja": "会心率",
-              "en": "[AI]CRIT Rate"
-            },
-            "value": 2600,
-            "isRatio": true
+            "value": 2600
           }
         }
       ]
@@ -11069,15 +10049,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 400,
-            "isRatio": true
+            "value": 400
           }
         },
         {
@@ -11093,15 +10065,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 500,
-            "isRatio": true
+            "value": 500
           }
         },
         {
@@ -11117,15 +10081,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 700,
-            "isRatio": true
+            "value": 700
           }
         },
         {
@@ -11141,15 +10097,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 1000,
-            "isRatio": true
+            "value": 1000
           }
         },
         {
@@ -11165,15 +10113,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 1500,
-            "isRatio": true
+            "value": 1500
           }
         },
         {
@@ -11189,15 +10129,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 2000,
-            "isRatio": true
+            "value": 2000
           }
         },
         {
@@ -11213,15 +10145,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 2500,
-            "isRatio": true
+            "value": 2500
           }
         },
         {
@@ -11237,15 +10161,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 3200,
-            "isRatio": true
+            "value": 3200
           }
         },
         {
@@ -11261,15 +10177,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 3700,
-            "isRatio": true
+            "value": 3700
           }
         },
         {
@@ -11285,15 +10193,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 4100,
-            "isRatio": true
+            "value": 4100
           }
         },
         {
@@ -11309,15 +10209,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 4400,
-            "isRatio": true
+            "value": 4400
           }
         },
         {
@@ -11333,15 +10225,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 4600,
-            "isRatio": true
+            "value": 4600
           }
         },
         {
@@ -11357,15 +10241,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 4800,
-            "isRatio": true
+            "value": 4800
           }
         },
         {
@@ -11381,15 +10257,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 5000,
-            "isRatio": true
+            "value": 5000
           }
         },
         {
@@ -11405,15 +10273,7 @@
           },
           "statBonus": {
             "attrId": 8,
-            "attrKey": "CRI_DMG",
-            "name": {
-              "zh": "暴击伤害",
-              "zh-tw": "暴擊傷害",
-              "ja": "会心ダメージ",
-              "en": "[AI]CRIT DMG"
-            },
-            "value": 5200,
-            "isRatio": true
+            "value": 5200
           }
         }
       ]
@@ -11447,15 +10307,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 150,
-            "isRatio": true
+            "value": 150
           }
         },
         {
@@ -11471,15 +10323,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 200,
-            "isRatio": true
+            "value": 200
           }
         },
         {
@@ -11495,15 +10339,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 250,
-            "isRatio": true
+            "value": 250
           }
         },
         {
@@ -11519,15 +10355,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 350,
-            "isRatio": true
+            "value": 350
           }
         },
         {
@@ -11543,15 +10371,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 450,
-            "isRatio": true
+            "value": 450
           }
         },
         {
@@ -11567,15 +10387,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 600,
-            "isRatio": true
+            "value": 600
           }
         },
         {
@@ -11591,15 +10403,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 750,
-            "isRatio": true
+            "value": 750
           }
         },
         {
@@ -11615,15 +10419,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 850,
-            "isRatio": true
+            "value": 850
           }
         },
         {
@@ -11639,15 +10435,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 950,
-            "isRatio": true
+            "value": 950
           }
         },
         {
@@ -11663,15 +10451,7 @@
           },
           "statBonus": {
             "attrId": 118,
-            "attrKey": "CD_SKILL_3",
-            "name": {
-              "zh": "星鸣技冷却缩减",
-              "zh-tw": "星鳴技冷卻減少",
-              "ja": "星響スキルクールタイム短縮",
-              "en": "[AI]Star Chime Skill Cooldown Cut"
-            },
-            "value": 1000,
-            "isRatio": true
+            "value": 1000
           }
         }
       ]
@@ -11705,15 +10485,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 300,
-            "isRatio": true
+            "value": 300
           }
         },
         {
@@ -11729,15 +10501,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 400,
-            "isRatio": true
+            "value": 400
           }
         },
         {
@@ -11753,15 +10517,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 500,
-            "isRatio": true
+            "value": 500
           }
         },
         {
@@ -11777,15 +10533,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 700,
-            "isRatio": true
+            "value": 700
           }
         },
         {
@@ -11801,15 +10549,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 950,
-            "isRatio": true
+            "value": 950
           }
         },
         {
@@ -11825,15 +10565,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 1200,
-            "isRatio": true
+            "value": 1200
           }
         },
         {
@@ -11849,15 +10581,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 1500,
-            "isRatio": true
+            "value": 1500
           }
         },
         {
@@ -11873,15 +10597,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 1700,
-            "isRatio": true
+            "value": 1700
           }
         },
         {
@@ -11897,15 +10613,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 1900,
-            "isRatio": true
+            "value": 1900
           }
         },
         {
@@ -11921,15 +10629,7 @@
           },
           "statBonus": {
             "attrId": 105,
-            "attrKey": "SPGETUP",
-            "name": {
-              "zh": "能量回复增幅",
-              "zh-tw": "能量回復增幅",
-              "ja": "エネルギー回復増幅",
-              "en": "[AI]Energy Regen Boost"
-            },
-            "value": 2000,
-            "isRatio": true
+            "value": 2000
           }
         }
       ]
@@ -12240,15 +10940,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 200,
-            "isRatio": true
+            "value": 200
           }
         },
         {
@@ -12265,15 +10957,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 300,
-            "isRatio": true
+            "value": 300
           }
         },
         {
@@ -12290,15 +10974,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 400,
-            "isRatio": true
+            "value": 400
           }
         },
         {
@@ -12315,15 +10991,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 550,
-            "isRatio": true
+            "value": 550
           }
         },
         {
@@ -12340,15 +11008,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 700,
-            "isRatio": true
+            "value": 700
           }
         },
         {
@@ -12365,15 +11025,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 900,
-            "isRatio": true
+            "value": 900
           }
         },
         {
@@ -12390,15 +11042,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 1050,
-            "isRatio": true
+            "value": 1050
           }
         },
         {
@@ -12415,15 +11059,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 1250,
-            "isRatio": true
+            "value": 1250
           }
         },
         {
@@ -12440,15 +11076,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 1350,
-            "isRatio": true
+            "value": 1350
           }
         },
         {
@@ -12465,15 +11093,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": 1500,
-            "isRatio": true
+            "value": 1500
           }
         }
       ]
@@ -12508,13 +11128,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 5
           }
         },
@@ -12532,13 +11145,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 7
           }
         },
@@ -12556,13 +11162,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 10
           }
         },
@@ -12580,13 +11179,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 14
           }
         },
@@ -12604,13 +11196,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 19
           }
         },
@@ -12628,13 +11213,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 24
           }
         },
@@ -12652,13 +11230,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 30
           }
         },
@@ -12676,13 +11247,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 35
           }
         },
@@ -12700,13 +11264,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 38
           }
         },
@@ -12724,13 +11281,6 @@
           },
           "statBonus": {
             "attrId": 2003,
-            "attrKey": "EXTRA_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
             "value": 40
           }
         }
@@ -12766,15 +11316,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -100,
-            "isRatio": true
+            "value": -100
           }
         },
         {
@@ -12791,15 +11333,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -150,
-            "isRatio": true
+            "value": -150
           }
         },
         {
@@ -12816,15 +11350,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -200,
-            "isRatio": true
+            "value": -200
           }
         },
         {
@@ -12841,15 +11367,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -250,
-            "isRatio": true
+            "value": -250
           }
         },
         {
@@ -12866,15 +11384,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -300,
-            "isRatio": true
+            "value": -300
           }
         },
         {
@@ -12891,15 +11401,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -350,
-            "isRatio": true
+            "value": -350
           }
         },
         {
@@ -12916,15 +11418,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -400,
-            "isRatio": true
+            "value": -400
           }
         },
         {
@@ -12941,15 +11435,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -450,
-            "isRatio": true
+            "value": -450
           }
         },
         {
@@ -12966,15 +11452,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -500,
-            "isRatio": true
+            "value": -500
           }
         },
         {
@@ -12991,15 +11469,7 @@
           },
           "statBonus": {
             "attrId": 1005,
-            "attrKey": "PER_MAXHP",
-            "name": {
-              "zh": "生命",
-              "zh-tw": "生命",
-              "ja": "HP",
-              "en": "[AI]HP"
-            },
-            "value": -550,
-            "isRatio": true
+            "value": -550
           }
         }
       ]
@@ -13034,15 +11504,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -100,
-            "isRatio": true
+            "value": -100
           }
         },
         {
@@ -13059,15 +11521,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -150,
-            "isRatio": true
+            "value": -150
           }
         },
         {
@@ -13084,15 +11538,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -200,
-            "isRatio": true
+            "value": -200
           }
         },
         {
@@ -13109,15 +11555,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -250,
-            "isRatio": true
+            "value": -250
           }
         },
         {
@@ -13134,15 +11572,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -300,
-            "isRatio": true
+            "value": -300
           }
         },
         {
@@ -13159,15 +11589,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -350,
-            "isRatio": true
+            "value": -350
           }
         },
         {
@@ -13184,15 +11606,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -400,
-            "isRatio": true
+            "value": -400
           }
         },
         {
@@ -13209,15 +11623,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -450,
-            "isRatio": true
+            "value": -450
           }
         },
         {
@@ -13234,15 +11640,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -500,
-            "isRatio": true
+            "value": -500
           }
         },
         {
@@ -13259,15 +11657,7 @@
           },
           "statBonus": {
             "attrId": 1003,
-            "attrKey": "PER_DEF",
-            "name": {
-              "zh": "防御",
-              "zh-tw": "防禦",
-              "ja": "防御",
-              "en": "[AI]DEF"
-            },
-            "value": -550,
-            "isRatio": true
+            "value": -550
           }
         }
       ]

@@ -1,0 +1,466 @@
+{
+  "10001": {
+    "dropId": 10001,
+    "itemId": "item-308009",
+    "dropTimeSec": 1800,
+    "rate": 10000,
+    "minAmount": 3,
+    "maxAmount": 3
+  },
+  "10002": {
+    "dropId": 10002,
+    "itemId": "item-308010",
+    "dropTimeSec": 1800,
+    "rate": 10000,
+    "minAmount": 3,
+    "maxAmount": 3
+  },
+  "10003": {
+    "dropId": 10003,
+    "itemId": "item-360005",
+    "dropTimeSec": 1800,
+    "rate": 10000,
+    "minAmount": 3,
+    "maxAmount": 3
+  },
+  "10004": {
+    "dropId": 10004,
+    "itemId": "item-303014",
+    "dropTimeSec": 7200,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11011": {
+    "dropId": 11011,
+    "itemId": "item-302011",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11012": {
+    "dropId": 11012,
+    "itemId": "item-302011",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11013": {
+    "dropId": 11013,
+    "itemId": "item-302011",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11031": {
+    "dropId": 11031,
+    "itemId": "item-302012",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11032": {
+    "dropId": 11032,
+    "itemId": "item-302012",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11033": {
+    "dropId": 11033,
+    "itemId": "item-302012",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11034": {
+    "dropId": 11034,
+    "itemId": "item-302012",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11041": {
+    "dropId": 11041,
+    "itemId": "item-302013",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11042": {
+    "dropId": 11042,
+    "itemId": "item-302013",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11043": {
+    "dropId": 11043,
+    "itemId": "item-302013",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11051": {
+    "dropId": 11051,
+    "itemId": "item-302014",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11052": {
+    "dropId": 11052,
+    "itemId": "item-302014",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11053": {
+    "dropId": 11053,
+    "itemId": "item-302014",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11054": {
+    "dropId": 11054,
+    "itemId": "item-302014",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11061": {
+    "dropId": 11061,
+    "itemId": "item-302015",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11062": {
+    "dropId": 11062,
+    "itemId": "item-302015",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11063": {
+    "dropId": 11063,
+    "itemId": "item-302015",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11081": {
+    "dropId": 11081,
+    "itemId": "item-302026",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11082": {
+    "dropId": 11082,
+    "itemId": "item-302026",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11083": {
+    "dropId": 11083,
+    "itemId": "item-302026",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11091": {
+    "dropId": 11091,
+    "itemId": "item-302025",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11092": {
+    "dropId": 11092,
+    "itemId": "item-302025",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11093": {
+    "dropId": 11093,
+    "itemId": "item-302025",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11094": {
+    "dropId": 11094,
+    "itemId": "item-302025",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11101": {
+    "dropId": 11101,
+    "itemId": "item-302017",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11103": {
+    "dropId": 11103,
+    "itemId": "item-302017",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "11113": {
+    "dropId": 11113,
+    "itemId": "item-302016",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12011": {
+    "dropId": 12011,
+    "itemId": "item-302018",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12012": {
+    "dropId": 12012,
+    "itemId": "item-302018",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12013": {
+    "dropId": 12013,
+    "itemId": "item-302018",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12031": {
+    "dropId": 12031,
+    "itemId": "item-302019",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12032": {
+    "dropId": 12032,
+    "itemId": "item-302019",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12033": {
+    "dropId": 12033,
+    "itemId": "item-302019",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12034": {
+    "dropId": 12034,
+    "itemId": "item-302019",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12041": {
+    "dropId": 12041,
+    "itemId": "item-302020",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12042": {
+    "dropId": 12042,
+    "itemId": "item-302020",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12043": {
+    "dropId": 12043,
+    "itemId": "item-302020",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12051": {
+    "dropId": 12051,
+    "itemId": "item-302021",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12052": {
+    "dropId": 12052,
+    "itemId": "item-302021",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12053": {
+    "dropId": 12053,
+    "itemId": "item-302021",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12054": {
+    "dropId": 12054,
+    "itemId": "item-302021",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12061": {
+    "dropId": 12061,
+    "itemId": "item-302022",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12062": {
+    "dropId": 12062,
+    "itemId": "item-302022",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12063": {
+    "dropId": 12063,
+    "itemId": "item-302022",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12081": {
+    "dropId": 12081,
+    "itemId": "item-302023",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12082": {
+    "dropId": 12082,
+    "itemId": "item-302023",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12083": {
+    "dropId": 12083,
+    "itemId": "item-302023",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12091": {
+    "dropId": 12091,
+    "itemId": "item-302024",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12092": {
+    "dropId": 12092,
+    "itemId": "item-302024",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12093": {
+    "dropId": 12093,
+    "itemId": "item-302024",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12094": {
+    "dropId": 12094,
+    "itemId": "item-302024",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12101": {
+    "dropId": 12101,
+    "itemId": "item-302028",
+    "dropTimeSec": 1080,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12103": {
+    "dropId": 12103,
+    "itemId": "item-302028",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  },
+  "12113": {
+    "dropId": 12113,
+    "itemId": "item-302027",
+    "dropTimeSec": 720,
+    "rate": 10000,
+    "minAmount": 1,
+    "maxAmount": 1
+  }
+}

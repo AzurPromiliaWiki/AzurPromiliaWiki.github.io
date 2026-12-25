@@ -1,0 +1,1430 @@
+{
+  "100103": {
+    "groupId": 100103,
+    "name": {
+      "zh": "种植先锋",
+      "zh-tw": "種植先鋒",
+      "ja": "畑仕事パイオニア",
+      "en": "[AI]Planting Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_seed.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_seed.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "种植作物时，作物成熟所需时间-3%。",
+          "zh-tw": "種植作物時，作物成熟所需時間-3%。",
+          "ja": "作物を栽培する際、作物が成熟するまでの時間が3%短縮される。",
+          "en": "[AI]When planting crops, crop maturation time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "种植作物时，作物成熟所需时间-5%。",
+          "zh-tw": "種植作物時，作物成熟所需時間-5%。",
+          "ja": "作物を栽培する際、作物が成熟するまでの時間が5%短縮される。",
+          "en": "[AI]When planting crops, crop maturation time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "种植作物时，作物成熟所需时间-10%。",
+          "zh-tw": "種植作物時，作物成熟所需時間-10%。",
+          "ja": "作物を栽培する際、作物が成熟するまでの時間が10%短縮される。",
+          "en": "[AI]When planting crops, crop maturation time -10%."
+        }
+      }
+    ]
+  },
+  "100203": {
+    "groupId": 100203,
+    "name": {
+      "zh": "浇水先锋",
+      "zh-tw": "澆水先鋒",
+      "ja": "水やりパイオニア",
+      "en": "[AI]Watering Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_water.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_water.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "浇灌作物后，作物成熟所需时间-3%。",
+          "zh-tw": "澆灌作物後，作物成熟所需時間-3%。",
+          "ja": "作物に水やりをした後、作物が成熟するまでの時間が3%短縮される。",
+          "en": "[AI]When watering crops, crop maturation time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "浇灌作物后，作物成熟所需时间-5%。",
+          "zh-tw": "澆灌作物後，作物成熟所需時間-5%。",
+          "ja": "作物に水やりをした後、作物が成熟するまでの時間が5%短縮される。",
+          "en": "[AI]When watering crops, crop maturation time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "浇灌作物后，作物成熟所需时间-10%。",
+          "zh-tw": "澆灌作物後，作物成熟所需時間-10%。",
+          "ja": "作物に水やりをした後、作物が成熟するまでの時間が10%短縮される。",
+          "en": "[AI]When watering crops, crop maturation time -10%."
+        }
+      }
+    ]
+  },
+  "200101": {
+    "groupId": 200101,
+    "name": {
+      "zh": "采伐先锋",
+      "zh-tw": "採伐先鋒",
+      "ja": "伐採パイオニア",
+      "en": "[AI]Logging Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_wood.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_wood.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于林果园时，采伐间隔时间-3%。",
+          "zh-tw": "派駐於林果園時，採伐間隔時間-3%。",
+          "ja": "果樹園に派遣時、伐採間隔-3%。",
+          "en": "[AI]When assigned to the Grove Orchard, logging interval -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于林果园时，采伐间隔时间-5%。",
+          "zh-tw": "派駐於林果園時，採伐間隔時間-5%。",
+          "ja": "果樹園に派遣時、伐採間隔-5%。",
+          "en": "[AI]When assigned to the Grove Orchard, logging interval -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于林果园时，采伐间隔时间-10%。",
+          "zh-tw": "派駐於林果園時，採伐間隔時間-10%。",
+          "ja": "果樹園に派遣時、伐採間隔-10%。",
+          "en": "[AI]When assigned to the Grove Orchard, logging interval -10%."
+        }
+      }
+    ]
+  },
+  "200102": {
+    "groupId": 200102,
+    "name": {
+      "zh": "伐木直觉",
+      "zh-tw": "伐木直覺",
+      "ja": "伐採の直感",
+      "en": "[AI]Logging Intuition"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_wood.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_wood.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于林果园时，每次采伐成功，3%概率获得双倍产物。",
+          "zh-tw": "派駐於林果園時，每次採伐成功，有3%機率獲得雙倍產物。",
+          "ja": "果樹園に派遣時、伐採成功時に3%の確率で産出量2倍。",
+          "en": "[AI]When assigned to the Grove Orchard, each successful logging action has a 3% chance to yield double output."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于林果园时，每次采伐成功，5%概率获得双倍产物。",
+          "zh-tw": "派駐於林果園時，每次採伐成功，有5%機率獲得雙倍產物。",
+          "ja": "果樹園に派遣時、伐採成功時に5%の確率で産出量2倍。",
+          "en": "[AI]When assigned to the Grove Orchard, each successful logging action has a 5% chance to yield double output."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于林果园时，每次采伐成功，10%概率获得双倍产物。",
+          "zh-tw": "派駐於林果園時，每次採伐成功，有10%機率獲得雙倍產物。",
+          "ja": "果樹園に派遣時、伐採成功時に10%の確率で産出量2倍。",
+          "en": "[AI]When assigned to the Grove Orchard, each successful logging action has a 10% chance to yield double output."
+        }
+      }
+    ]
+  },
+  "200104": {
+    "groupId": 200104,
+    "name": {
+      "zh": "小胃口的好帮手",
+      "zh-tw": "小胃口的好幫手",
+      "ja": "小食の頼れる味方",
+      "en": "[AI]Small-Appetite Helper"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_wood.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_wood.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于林果园时，饱腹值消耗降低3%。",
+          "zh-tw": "派駐於林果園時，飽食度消耗降低3%。",
+          "ja": "果樹園に派遣時、満腹度の消費-3%。",
+          "en": "[AI]When assigned to the Grove Orchard, Satiety consumption -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于林果园时，饱腹值消耗降低5%。",
+          "zh-tw": "派駐於林果園時，飽食度消耗降低5%。",
+          "ja": "果樹園に派遣時、満腹度の消費-5%。",
+          "en": "[AI]When assigned to the Grove Orchard, Satiety consumption -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于林果园时，饱腹值消耗降低10%。",
+          "zh-tw": "派駐於林果園時，飽食度消耗降低10%。",
+          "ja": "果樹園に派遣時、満腹度の消費-10%。",
+          "en": "[AI]When assigned to the Grove Orchard, Satiety consumption -10%."
+        }
+      }
+    ]
+  },
+  "200301": {
+    "groupId": 200301,
+    "name": {
+      "zh": "采矿先锋",
+      "zh-tw": "採礦先鋒",
+      "ja": "採鉱パイオニア",
+      "en": "[AI]Mining Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于矿场时，开采间隔时间-3%。",
+          "zh-tw": "派駐於礦場時，開採間隔時間-3%。",
+          "ja": "採鉱場に派遣時、採掘間隔-3%。",
+          "en": "[AI]When assigned to the Starglow Mine, mining interval -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于矿场时，开采间隔时间-5%。",
+          "zh-tw": "派駐於礦場時，開採間隔時間-5%。",
+          "ja": "採鉱場に派遣時、採掘間隔-5%。",
+          "en": "[AI]When assigned to the Starglow Mine, mining interval -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于矿场时，开采间隔时间-10%。",
+          "zh-tw": "派駐於礦場時，開採間隔時間-10%。",
+          "ja": "採鉱場に派遣時、採掘間隔-10%。",
+          "en": "[AI]When assigned to the Starglow Mine, mining interval -10%."
+        }
+      }
+    ]
+  },
+  "200302": {
+    "groupId": 200302,
+    "name": {
+      "zh": "采矿直觉",
+      "zh-tw": "採礦直覺",
+      "ja": "採鉱の直感",
+      "en": "[AI]Mining Intuition"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于矿场时，每次开采成功，3%概率获得双倍产物。",
+          "zh-tw": "派駐於礦場時，每次開採成功，有3%機率獲得雙倍產物。",
+          "ja": "採鉱場に派遣時、採掘成功時に3%の確率で産出量2倍。",
+          "en": "[AI]When assigned to the Starglow Mine, each successful mining action has a 3% chance to yield double output."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于矿场时，每次开采成功，5%概率获得双倍产物。",
+          "zh-tw": "派駐於礦場時，每次開採成功，有5%機率獲得雙倍產物。",
+          "ja": "採鉱場に派遣時、採掘成功時に5%の確率で産出量2倍。",
+          "en": "[AI]When assigned to the Starglow Mine, each successful mining action has a 5% chance to yield double output."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于矿场时，每次开采成功，10%概率获得双倍产物。",
+          "zh-tw": "派駐於礦場時，每次開採成功，有10%機率獲得雙倍產物。",
+          "ja": "採鉱場に派遣時、採掘成功時に10%の確率で産出量2倍。",
+          "en": "[AI]When assigned to the Starglow Mine, each successful mining action has a 10% chance to yield double output."
+        }
+      }
+    ]
+  },
+  "200304": {
+    "groupId": 200304,
+    "name": {
+      "zh": "小胃口的好帮手",
+      "zh-tw": "小胃口的好幫手",
+      "ja": "小食の頼れる味方",
+      "en": "[AI]Small-Appetite Helper"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于矿场时，饱腹值消耗降低3%。",
+          "zh-tw": "派駐於礦場時，飽食度消耗降低3%。",
+          "ja": "採鉱場に派遣時、満腹度の消費-3%。",
+          "en": "[AI]When assigned to the Starglow Mine, Satiety consumption -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于矿场时，饱腹值消耗降低5%。",
+          "zh-tw": "派駐於礦場時，飽食度消耗降低5%。",
+          "ja": "採鉱場に派遣時、満腹度の消費-5%。",
+          "en": "[AI]When assigned to the Starglow Mine, Satiety consumption -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于矿场时，饱腹值消耗降低10%。",
+          "zh-tw": "派駐於礦場時，飽食度消耗降低10%。",
+          "ja": "採鉱場に派遣時、満腹度の消費-10%。",
+          "en": "[AI]When assigned to the Starglow Mine, Satiety consumption -10%."
+        }
+      }
+    ]
+  },
+  "200401": {
+    "groupId": 200401,
+    "name": {
+      "zh": "狩猎先锋",
+      "zh-tw": "狩獵先鋒",
+      "ja": "狩猟パイオニア",
+      "en": "[AI]Hunting Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_hunt.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hunt.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于投食点时，产出间隔时间-3%。",
+          "zh-tw": "派駐於投餵點時，生產間隔時間-3%。",
+          "ja": "餌やり場に派遣時、産出間隔-3%。",
+          "en": "[AI]When assigned to a Feeding Point, production interval -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于投食点时，产出间隔时间-5%。",
+          "zh-tw": "派駐於投餵點時，生產間隔時間-5%。",
+          "ja": "餌やり場に派遣時、産出間隔-5%。",
+          "en": "[AI]When assigned to a Feeding Point, production interval -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于投食点时，产出间隔时间-10%。",
+          "zh-tw": "派駐於投餵點時，生產間隔時間-10%。",
+          "ja": "餌やり場に派遣時、産出間隔-10%。",
+          "en": "[AI]When assigned to a Feeding Point, production interval -10%."
+        }
+      }
+    ]
+  },
+  "200402": {
+    "groupId": 200402,
+    "name": {
+      "zh": "狩猎直觉",
+      "zh-tw": "狩獵直覺",
+      "ja": "狩猟の直感",
+      "en": "[AI]Hunting Intuition"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_hunt.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hunt.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于投食点时，每次狩猎成功，3%概率获得双倍产物。",
+          "zh-tw": "派駐於投餵點時，每次狩獵成功，有3%機率獲得雙倍產物。",
+          "ja": "餌やり場に派遣時、狩猟成功時に3%の確率で産出量2倍。",
+          "en": "[AI]When assigned to a Feeding Point, each successful hunt has a 3% chance to yield double output."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于投食点时，每次狩猎成功，5%概率获得双倍产物。",
+          "zh-tw": "派駐於投餵點時，每次狩獵成功，有5%機率獲得雙倍產物。",
+          "ja": "餌やり場に派遣時、狩猟成功時に5%の確率で産出量2倍。",
+          "en": "[AI]When assigned to a Feeding Point, each successful hunt has a 5% chance to yield double output."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于投食点时，每次狩猎成功，10%概率获得双倍产物。",
+          "zh-tw": "派駐於投餵點時，每次狩獵成功，有10%機率獲得雙倍產物。",
+          "ja": "餌やり場に派遣すると、狩猟に成功するたびに10%の確率で産出量が2倍になる。",
+          "en": "[AI]When assigned to a Feeding Point, each successful hunt has a 10% chance to yield double output."
+        }
+      }
+    ]
+  },
+  "200501": {
+    "groupId": 200501,
+    "name": {
+      "zh": "暗元素能手",
+      "zh-tw": "暗元素能手",
+      "ja": "闇元素の達人",
+      "en": "[AI]Dark Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛暗元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的暗元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の闇元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Dark element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛暗元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的暗元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の闇元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Dark element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛暗元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的暗元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の闇元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Dark element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200502": {
+    "groupId": 200502,
+    "name": {
+      "zh": "地元素能手",
+      "zh-tw": "地元素能手",
+      "ja": "地元素の達人",
+      "en": "[AI]Earth Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛地元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的地元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の地元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Earth element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛地元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的地元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の地元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Earth element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛地元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的地元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の地元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Earth element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200503": {
+    "groupId": 200503,
+    "name": {
+      "zh": "水元素能手",
+      "zh-tw": "水元素能手",
+      "ja": "水元素の達人",
+      "en": "[AI]Water Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛水元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的水元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の水元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Water element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛水元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的水元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の水元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Water element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛水元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的水元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の水元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Water element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200504": {
+    "groupId": 200504,
+    "name": {
+      "zh": "火元素能手",
+      "zh-tw": "火元素能手",
+      "ja": "火元素の達人",
+      "en": "[AI]Fire Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛火元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的火元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の火元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Fire element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛火元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的火元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の火元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Fire element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛火元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的火元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の火元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Fire element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200505": {
+    "groupId": 200505,
+    "name": {
+      "zh": "风元素能手",
+      "zh-tw": "風元素能手",
+      "ja": "風元素の達人",
+      "en": "[AI]Wind Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛风元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的風元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の風元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Wind element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛风元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的風元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の風元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Wind element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛风元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的風元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の風元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Wind element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200506": {
+    "groupId": 200506,
+    "name": {
+      "zh": "冰元素能手",
+      "zh-tw": "冰元素能手",
+      "ja": "氷元素の達人",
+      "en": "[AI]Ice Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛冰元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的冰元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の氷元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Ice element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛冰元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的冰元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の氷元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Ice element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛冰元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的冰元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の氷元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Ice element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200507": {
+    "groupId": 200507,
+    "name": {
+      "zh": "雷元素能手",
+      "zh-tw": "雷元素能手",
+      "ja": "雷元素の達人",
+      "en": "[AI]Thunder Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛雷元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的雷元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の雷元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Thunder element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛雷元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的雷元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の雷元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Thunder element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛雷元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的雷元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の雷元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Thunder element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200508": {
+    "groupId": 200508,
+    "name": {
+      "zh": "木元素能手",
+      "zh-tw": "木元素能手",
+      "ja": "木元素の達人",
+      "en": "[AI]Wood Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛木元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的木元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の木元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Wood element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛木元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的木元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の木元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Wood element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛木元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的木元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の木元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Wood element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "200509": {
+    "groupId": 200509,
+    "name": {
+      "zh": "光元素能手",
+      "zh-tw": "光元素能手",
+      "ja": "光元素の達人",
+      "en": "[AI]Light Element Adept"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mine.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mine.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "元素祭坛光元素产物3%概率翻倍。",
+          "zh-tw": "元素祭壇的光元素產物，有3%機率獲得雙倍產量。",
+          "ja": "元素祭壇の光元素産出量が3%の確率で2倍になる。",
+          "en": "[AI]Light element output from the Elemental Altar has a 3% chance to double."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "元素祭坛光元素产物5%概率翻倍。",
+          "zh-tw": "元素祭壇的光元素產物，有5%機率獲得雙倍產量。",
+          "ja": "元素祭壇の光元素産出量が5%の確率で2倍になる。",
+          "en": "[AI]Light element output from the Elemental Altar has a 5% chance to double."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "元素祭坛光元素产物10%概率翻倍。",
+          "zh-tw": "元素祭壇的光元素產物，有10%機率獲得雙倍產量。",
+          "ja": "元素祭壇の光元素産出量が10%の確率で2倍になる。",
+          "en": "[AI]Light element output from the Elemental Altar has a 10% chance to double."
+        }
+      }
+    ]
+  },
+  "300301": {
+    "groupId": 300301,
+    "name": {
+      "zh": "熔炼先锋",
+      "zh-tw": "熔煉先鋒",
+      "ja": "精錬パイオニア",
+      "en": "[AI]Smelting Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_ronglu.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_ronglu.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，加工所需时间-3%。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，加工所需時間-3%。",
+          "ja": "溶鉱炉、精錬所に派遣時、加工の所要時間-3%。",
+          "en": "[AI]When assigned to a Smelting-type building, processing time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，加工所需时间-5%。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，加工所需時間-5%。",
+          "ja": "溶鉱炉、精錬所に派遣時、加工の所要時間-5%。",
+          "en": "[AI]When assigned to a Smelting-type building, processing time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，加工所需时间-10%。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，加工所需時間-10%。",
+          "ja": "溶鉱炉、精錬所に派遣時、加工の所要時間-10%。",
+          "en": "[AI]When assigned to a Smelting-type building, processing time -10%."
+        }
+      }
+    ]
+  },
+  "300302": {
+    "groupId": 300302,
+    "name": {
+      "zh": "熔炼天性",
+      "zh-tw": "熔煉天性",
+      "ja": "精錬の天性",
+      "en": "[AI]Smelting Instinct"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_ronglu.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_ronglu.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，加工完成后，1%概率返还一个基础材料。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，加工完成後，有1%機率退還一個基礎材料。",
+          "ja": "溶鉱炉、精錬所に派遣時、加工完了後に1%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Smelting-type building, after processing completes, there is a 1% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，加工完成后，1.5%概率返还一个基础材料。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，加工完成後，有1.5%機率退還一個基礎材料。",
+          "ja": "溶鉱炉、精錬所に派遣時、加工完了後に1.5%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Smelting-type building, after processing completes, there is a 1.5% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，加工完成后，2%概率返还一个基础材料。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，加工完成後，有2%機率退還一個基礎材料。",
+          "ja": "溶鉱炉、精錬所に派遣時、加工完了後に2%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Smelting-type building, after processing completes, there is a 2% chance to refund one raw material."
+        }
+      }
+    ]
+  },
+  "300303": {
+    "groupId": 300303,
+    "name": {
+      "zh": "小胃口的好帮手",
+      "zh-tw": "小胃口的好幫手",
+      "ja": "小食の頼れる味方",
+      "en": "[AI]Small-Appetite Helper"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_ronglu.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_ronglu.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，饱腹值消耗降低3%。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，飽食度消耗降低3%。",
+          "ja": "溶鉱炉、精錬所に派遣時、満腹度の消費-3%。",
+          "en": "[AI]When assigned to a Smelting-type building, Satiety consumption -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，饱腹值消耗降低5%。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，飽食度消耗降低5%。",
+          "ja": "溶鉱炉、精錬所に派遣時、満腹度の消費-5%。",
+          "en": "[AI]When assigned to a Smelting-type building, Satiety consumption -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于熔炉、熔炼铺时，饱腹值消耗降低10%。",
+          "zh-tw": "派駐於熔爐、熔煉鋪時，飽食度消耗降低10%。",
+          "ja": "溶鉱炉、精錬所に派遣時、満腹度の消費-10%。",
+          "en": "[AI]When assigned to a Smelting-type building, Satiety consumption -10%."
+        }
+      }
+    ]
+  },
+  "300401": {
+    "groupId": 300401,
+    "name": {
+      "zh": "制革天性",
+      "zh-tw": "製革天性",
+      "ja": "製革の天性",
+      "en": "[AI]Tanning Instinct"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_zhige.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_zhige.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于制革台、制革铺时时，加工完成后，1%概率返还一个基础材料。",
+          "zh-tw": "派駐於製革台、製革鋪時，加工完成後，有1%機率退還一個基礎材料。",
+          "ja": "製革台、製革所に派遣時、加工完了後に1%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Tanning-type building, after processing completes, there is a 1% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于制革台、制革铺时时，加工完成后，1.5%概率返还一个基础材料。",
+          "zh-tw": "派駐於製革台、製革鋪時，加工完成後，有1.5%機率退還一個基礎材料。",
+          "ja": "製革台、製革所に派遣時、加工完了後に1.5%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Tanning-type building, after processing completes, there is a 1.5% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于制革台、制革铺时时，加工完成后，2%概率返还一个基础材料。",
+          "zh-tw": "派駐於製革台、製革鋪時，加工完成後，有2%機率退還一個基礎材料。",
+          "ja": "製革台、製革所に派遣時、加工完了後に2%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Tanning-type building, after processing completes, there is a 2% chance to refund one raw material."
+        }
+      }
+    ]
+  },
+  "300402": {
+    "groupId": 300402,
+    "name": {
+      "zh": "制革先锋",
+      "zh-tw": "製革先鋒",
+      "ja": "製革パイオニア",
+      "en": "[AI]Tanning Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_zhige.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_zhige.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于制革台、制革铺时，加工所需时间-3%。",
+          "zh-tw": "派駐於製革台、製革鋪時，加工所需時間-3%。",
+          "ja": "製革台、製革所に派遣時、加工の所要時間-3%。",
+          "en": "[AI]When assigned to a Tanning-type building, processing time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于制革台、制革铺时，加工所需时间-5%。",
+          "zh-tw": "派駐於製革台、製革鋪時，加工所需時間-5%。",
+          "ja": "製革台、製革所に派遣時、加工の所要時間-5%。",
+          "en": "[AI]When assigned to a Tanning-type building, processing time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于制革台、制革铺时，加工所需时间-10%。",
+          "zh-tw": "派駐於製革台、製革鋪時，加工所需時間-10%。",
+          "ja": "製革台、製革所に派遣時、加工の所要時間-10%。",
+          "en": "[AI]When assigned to a Tanning-type building, processing time -10%."
+        }
+      }
+    ]
+  },
+  "300501": {
+    "groupId": 300501,
+    "name": {
+      "zh": "元素先锋",
+      "zh-tw": "元素先鋒",
+      "ja": "元素パイオニア",
+      "en": "[AI]Elemental Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_yuansushilu.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_yuansushilu.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻元素石炉时，加工所需时间-3%。",
+          "zh-tw": "派駐元素石爐時，加工所需時間-3%。",
+          "ja": "元素石炉に派遣時、加工の所要時間-3%。",
+          "en": "[AI]When assigned to an Elemental Stone Furnace, processing time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻元素石炉时，加工所需时间-5%。",
+          "zh-tw": "派駐元素石爐時，加工所需時間-5%。",
+          "ja": "元素石炉に派遣時、加工の所要時間-5%。",
+          "en": "[AI]When assigned to an Elemental Stone Furnace, processing time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻元素石炉时，加工所需时间-10%。",
+          "zh-tw": "派駐元素石爐時，加工所需時間-10%。",
+          "ja": "元素石炉に派遣時、加工の所要時間-10%。",
+          "en": "[AI]When assigned to an Elemental Stone Furnace, processing time -10%."
+        }
+      }
+    ]
+  },
+  "300502": {
+    "groupId": 300502,
+    "name": {
+      "zh": "提炼天性",
+      "zh-tw": "提煉天性",
+      "ja": "精製の天性",
+      "en": "[AI]Refining Instinct"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_yuansushilu.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_yuansushilu.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于元素石炉时，加工完成后，1%概率返还一个基础材料。",
+          "zh-tw": "派駐於元素石爐時，加工完成後，有1%機率退還一個基礎材料。",
+          "ja": "元素石炉に派遣時、加工完了後に1%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to an Elemental Stone Furnace, after processing completes, there is a 1% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于元素石炉时，加工完成后，1.5%概率返还一个基础材料。",
+          "zh-tw": "派駐於元素石爐時，加工完成後，有1.5%機率退還一個基礎材料。",
+          "ja": "元素石炉に派遣時、加工完了後に1.5%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to an Elemental Stone Furnace, after processing completes, there is a 1.5% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于元素石炉时，加工完成后，2%概率返还一个基础材料。",
+          "zh-tw": "派駐於元素石爐時，加工完成後，有2%機率退還一個基礎材料。",
+          "ja": "元素石炉に派遣時、加工完了後に2%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to an Elemental Stone Furnace, after processing completes, there is a 2% chance to refund one raw material."
+        }
+      }
+    ]
+  },
+  "300601": {
+    "groupId": 300601,
+    "name": {
+      "zh": "磨制天性",
+      "zh-tw": "磨製天性",
+      "ja": "製粉の天性",
+      "en": "[AI]Milling Instinct"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mill.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mill.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于磨坊时，加工完成后，1%概率返还一个基础材料。",
+          "zh-tw": "派駐於磨坊時，加工完成後，有1%機率退還一個基礎材料。",
+          "ja": "製粉所に派遣時、加工完了後に1%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to the Mill, after processing completes, there is a 1% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于磨坊时，加工完成后，1.5%概率返还一个基础材料。",
+          "zh-tw": "派駐於磨坊時，加工完成後，有1.5%機率退還一個基礎材料。",
+          "ja": "製粉所に派遣時、加工完了後に1.5%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to the Mill, after processing completes, there is a 1.5% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于磨坊时，加工完成后，2%概率返还一个基础材料。",
+          "zh-tw": "派駐於磨坊時，加工完成後，有2%機率退還一個基礎材料。",
+          "ja": "製粉所に派遣時、加工完了後に2%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to the Mill, after processing completes, there is a 2% chance to refund one raw material."
+        }
+      }
+    ]
+  },
+  "300602": {
+    "groupId": 300602,
+    "name": {
+      "zh": "磨制先锋",
+      "zh-tw": "磨製先鋒",
+      "ja": "製粉パイオニア",
+      "en": "[AI]Milling Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_mill.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_mill.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于磨坊时，加工所需时间-3%。",
+          "zh-tw": "派駐於磨坊時，加工所需時間-3%。",
+          "ja": "製粉所に派遣時、加工の所要時間-3%。",
+          "en": "[AI]When assigned to the Mill, processing time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于磨坊时，加工所需时间-5%。",
+          "zh-tw": "派駐於磨坊時，加工所需時間-5%。",
+          "ja": "製粉所に派遣時、加工の所要時間-5%。",
+          "en": "[AI]When assigned to the Mill, processing time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于磨坊时，加工所需时间-10%。",
+          "zh-tw": "派駐於磨坊時，加工所需時間-10%。",
+          "ja": "製粉所に派遣時、加工の所要時間-10%。",
+          "en": "[AI]When assigned to the Mill, processing time -10%."
+        }
+      }
+    ]
+  },
+  "300701": {
+    "groupId": 300701,
+    "name": {
+      "zh": "纺织天性",
+      "zh-tw": "紡織天性",
+      "ja": "紡績の天性",
+      "en": "[AI]Weaving Instinct"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_fangche.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_fangche.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于纺车、纺织铺时，加工完成后，1%概率返还一个基础材料。",
+          "zh-tw": "派駐於紡車、紡織鋪時，加工完成後，有1%機率退還一個基礎材料。",
+          "ja": "紡ぎ車、織物工房に派遣時、加工完了後に1%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Weaving-type building, after processing completes, there is a 1% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于纺车、纺织铺时，加工完成后，1.5%概率返还一个基础材料。",
+          "zh-tw": "派駐於紡車、紡織鋪時，加工完成後，有1.5%機率退還一個基礎材料。",
+          "ja": "紡ぎ車、織物工房に派遣時、加工完了後に1.5%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Weaving-type building, after processing completes, there is a 1.5% chance to refund one raw material."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于纺车、纺织铺时，加工完成后，2%概率返还一个基础材料。",
+          "zh-tw": "派駐於紡車、紡織鋪時，加工完成後，有2%機率退還一個基礎材料。",
+          "ja": "紡ぎ車、織物工房に派遣時、加工完了後に2%の確率で基本素材を1つ返還。",
+          "en": "[AI]When assigned to a Weaving-type building, after processing completes, there is a 2% chance to refund one raw material."
+        }
+      }
+    ]
+  },
+  "300702": {
+    "groupId": 300702,
+    "name": {
+      "zh": "纺织先锋",
+      "zh-tw": "紡織先鋒",
+      "ja": "紡績パイオニア",
+      "en": "[AI]Weaving Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_fangche.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_fangche.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于纺车、纺织铺时，加工所需时间-3%。",
+          "zh-tw": "派駐於紡車、紡織鋪時，加工所需時間-3%。",
+          "ja": "紡ぎ車、織物工房に派遣時、加工の所要時間-3%。",
+          "en": "[AI]When assigned to a Weaving-type building, processing time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于纺车、纺织铺时，加工所需时间-5%。",
+          "zh-tw": "派駐於紡車、紡織鋪時，加工所需時間-5%。",
+          "ja": "紡ぎ車、織物工房に派遣時、加工の所要時間-5%。",
+          "en": "[AI]When assigned to a Weaving-type building, processing time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于纺车、纺织铺时，加工所需时间-10%。",
+          "zh-tw": "派駐於紡車、紡織鋪時，加工所需時間-10%。",
+          "ja": "紡ぎ車、織物工房に派遣時、加工の所要時間-10%。",
+          "en": "[AI]When assigned to a Weaving-type building, processing time -10%."
+        }
+      }
+    ]
+  },
+  "500102": {
+    "groupId": 500102,
+    "name": {
+      "zh": "促进孵化",
+      "zh-tw": "促進孵化",
+      "ja": "孵化促進",
+      "en": "[AI]Hatching Boost"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_hatch.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hatch.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "所有奇波蛋孵化时间-900秒。",
+          "zh-tw": "所有奇波蛋孵化時間-900秒。",
+          "ja": "すべてのキボのタマゴの孵化時間-900秒。",
+          "en": "[AI]All Chipo Egg hatching time -900 sec."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "所有奇波蛋孵化时间-1350秒。",
+          "zh-tw": "所有奇波蛋孵化時間-1350秒。",
+          "ja": "すべてのキボのタマゴの孵化時間-1350秒。",
+          "en": "[AI]All Chipo Egg hatching time -1350 sec."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "所有奇波蛋孵化时间-1800秒。",
+          "zh-tw": "所有奇波蛋孵化時間-1800秒。",
+          "ja": "すべてのキボのタマゴの孵化時間-1800秒。",
+          "en": "[AI]All Chipo Egg hatching time -1800 sec."
+        }
+      }
+    ]
+  },
+  "800801": {
+    "groupId": 800801,
+    "name": {
+      "zh": "锻造先锋",
+      "zh-tw": "鍛造先鋒",
+      "ja": "鍛造パイオニア",
+      "en": "[AI]Forging Vanguard"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_zhuangbeitai.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_zhuangbeitai.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻锻造铺时，加工所需时间-3%。",
+          "zh-tw": "派駐鍛造鋪時，加工所需時間-3%。",
+          "ja": "武器工房に派遣時、加工の所要時間-3%。",
+          "en": "[AI]When assigned to the Smithy, processing time -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻锻造铺时，加工所需时间-5%。",
+          "zh-tw": "派駐鍛造鋪時，加工所需時間-5%。",
+          "ja": "武器工房に派遣時、加工の所要時間-5%。",
+          "en": "[AI]When assigned to the Smithy, processing time -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻锻造铺时，加工所需时间-10%。",
+          "zh-tw": "派駐鍛造鋪時，加工所需時間-10%。",
+          "ja": "武器工房に派遣時、加工の所要時間-10%。",
+          "en": "[AI]When assigned to the Smithy, processing time -10%."
+        }
+      }
+    ]
+  },
+  "800802": {
+    "groupId": 800802,
+    "name": {
+      "zh": "锻造天性",
+      "zh-tw": "鍛造天性",
+      "ja": "鍛造の天性",
+      "en": "[AI]Forging Instinct"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_zhuangbeitai.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_zhuangbeitai.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻于锻造铺时，加工完成后，3%概率返还基础材料。",
+          "zh-tw": "派駐於鍛造鋪時，加工完成後，有3%機率退還基礎材料。",
+          "ja": "武器工房に派遣時、加工完了後に3%の確率で基本素材を返還。",
+          "en": "[AI]When assigned to the Smithy, after processing completes, there is a 3% chance to refund raw materials."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻于锻造铺时，加工完成后，5%概率返还基础材料。",
+          "zh-tw": "派駐於鍛造鋪時，加工完成後，有5%機率退還基礎材料。",
+          "ja": "武器工房に派遣時、加工完了後に5%の確率で基本素材を返還。",
+          "en": "[AI]When assigned to the Smithy, after processing completes, there is a 5% chance to refund raw materials."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻于锻造铺时，加工完成后，10%概率返还基础材料。",
+          "zh-tw": "派駐於鍛造鋪時，加工完成後，有10%機率退還基礎材料。",
+          "ja": "武器工房に派遣時、加工完了後に10%の確率で基本素材を返還。",
+          "en": "[AI]When assigned to the Smithy, after processing completes, there is a 10% chance to refund raw materials."
+        }
+      }
+    ]
+  },
+  "800803": {
+    "groupId": 800803,
+    "name": {
+      "zh": "小胃口的好帮手",
+      "zh-tw": "小胃口的好幫手",
+      "ja": "小食の頼れる味方",
+      "en": "[AI]Small-Appetite Helper"
+    },
+    "iconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_hire_zhuangbeitai.png",
+    "tagIconUrl": "/images/UI/Icon/HomeTalentItem/tex_icon_hometalentitem_zhuangbeitai.png",
+    "minLevel": 1,
+    "maxLevel": 3,
+    "levels": [
+      {
+        "level": 1,
+        "description": {
+          "zh": "派驻锻造铺时，饱腹值消耗降低3%。",
+          "zh-tw": "派駐鍛造鋪時，飽食度消耗降低3%。",
+          "ja": "武器工房に派遣時、満腹度の消費-3%。",
+          "en": "[AI]When assigned to the Smithy, Satiety consumption -3%."
+        }
+      },
+      {
+        "level": 2,
+        "description": {
+          "zh": "派驻锻造铺时，饱腹值消耗降低5%。",
+          "zh-tw": "派駐鍛造鋪時，飽食度消耗降低5%。",
+          "ja": "武器工房に派遣時、満腹度の消費-5%。",
+          "en": "[AI]When assigned to the Smithy, Satiety consumption -5%."
+        }
+      },
+      {
+        "level": 3,
+        "description": {
+          "zh": "派驻锻造铺时，饱腹值消耗降低10%。",
+          "zh-tw": "派駐鍛造鋪時，飽食度消耗降低10%。",
+          "ja": "武器工房に派遣時、満腹度の消費-10%。",
+          "en": "[AI]When assigned to the Smithy, Satiety consumption -10%."
+        }
+      }
+    ]
+  }
+}

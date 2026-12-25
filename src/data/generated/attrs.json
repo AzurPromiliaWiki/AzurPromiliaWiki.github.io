@@ -1,0 +1,355 @@
+{
+  "1": {
+    "attrId": 1,
+    "attrKey": "ATK",
+    "name": {
+      "zh": "攻击",
+      "zh-tw": "攻擊",
+      "ja": "攻撃",
+      "en": "[AI]ATK"
+    }
+  },
+  "3": {
+    "attrId": 3,
+    "attrKey": "DEF",
+    "name": {
+      "zh": "防御",
+      "zh-tw": "防禦",
+      "ja": "防御",
+      "en": "[AI]DEF"
+    }
+  },
+  "5": {
+    "attrId": 5,
+    "attrKey": "MAXHP",
+    "name": {
+      "zh": "生命",
+      "zh-tw": "生命",
+      "ja": "HP",
+      "en": "[AI]HP"
+    }
+  },
+  "7": {
+    "attrId": 7,
+    "attrKey": "CRI",
+    "name": {
+      "zh": "暴击率",
+      "zh-tw": "暴擊率",
+      "ja": "会心率",
+      "en": "[AI]CRIT Rate"
+    },
+    "isRatio": true
+  },
+  "8": {
+    "attrId": 8,
+    "attrKey": "CRI_DMG",
+    "name": {
+      "zh": "暴击伤害",
+      "zh-tw": "暴擊傷害",
+      "ja": "会心ダメージ",
+      "en": "[AI]CRIT DMG"
+    },
+    "isRatio": true
+  },
+  "21": {
+    "attrId": 21,
+    "attrKey": "SHOOT_DMGUP",
+    "name": {
+      "zh": "伤害增幅",
+      "zh-tw": "傷害增幅",
+      "ja": "ダメージ増幅",
+      "en": "[AI]DMG Boost"
+    },
+    "isRatio": true
+  },
+  "22": {
+    "attrId": 22,
+    "attrKey": "SUFFER_DMGDOWN",
+    "name": {
+      "zh": "伤害减免",
+      "zh-tw": "傷害減免",
+      "ja": "ダメージ軽減",
+      "en": "[AI]DMG Reduction"
+    },
+    "isRatio": true
+  },
+  "23": {
+    "attrId": 23,
+    "attrKey": "SHOOT_HEALUP",
+    "name": {
+      "zh": "治疗加成",
+      "zh-tw": "治療加成",
+      "ja": "回復効果増加",
+      "en": "[AI]Healing Bonus"
+    },
+    "isRatio": true
+  },
+  "29": {
+    "attrId": 29,
+    "attrKey": "PERPIERCING",
+    "name": {
+      "zh": "防御百分比穿透",
+      "zh-tw": "防禦力百分比穿透",
+      "ja": "防御力貫通%",
+      "en": "[AI]DEF% Penetration"
+    },
+    "isRatio": true
+  },
+  "37": {
+    "attrId": 37,
+    "attrKey": "WALK_SPEED",
+    "name": {
+      "zh": "走路速度",
+      "zh-tw": "走路速度",
+      "ja": "歩行速度",
+      "en": "[AI]Walk Speed"
+    },
+    "isRatio": true
+  },
+  "38": {
+    "attrId": 38,
+    "attrKey": "ENGAGE_SPEED",
+    "name": {
+      "zh": "engage速度",
+      "zh-tw": "engage速度",
+      "ja": "エンゲージ速度",
+      "en": "[AI]Engage Speed"
+    },
+    "isRatio": true
+  },
+  "52": {
+    "attrId": 52,
+    "attrKey": "FIRE_SHOOTDMGUP",
+    "name": {
+      "zh": "火属性伤害增幅",
+      "zh-tw": "火屬性傷害增幅",
+      "ja": "火属性ダメージ増幅",
+      "en": "[AI]Fire DMG Boost"
+    },
+    "isRatio": true
+  },
+  "53": {
+    "attrId": 53,
+    "attrKey": "WIND_SHOOTDMGUP",
+    "name": {
+      "zh": "风属性伤害增幅",
+      "zh-tw": "風屬性傷害增幅",
+      "ja": "風属性ダメージ増幅",
+      "en": "[AI]Wind DMG Boost"
+    },
+    "isRatio": true
+  },
+  "54": {
+    "attrId": 54,
+    "attrKey": "EARTH_SHOOTDMGUP",
+    "name": {
+      "zh": "地属性伤害增幅",
+      "zh-tw": "地屬性傷害增幅",
+      "ja": "地属性ダメージ増幅",
+      "en": "[AI]Earth DMG Boost"
+    },
+    "isRatio": true
+  },
+  "56": {
+    "attrId": 56,
+    "attrKey": "ICE_SHOOTDMGUP",
+    "name": {
+      "zh": "冰属性伤害增幅",
+      "zh-tw": "冰屬性傷害增幅",
+      "ja": "氷属性ダメージ増幅",
+      "en": "[AI]Ice DMG Boost"
+    },
+    "isRatio": true
+  },
+  "57": {
+    "attrId": 57,
+    "attrKey": "WATER_SHOOTDMGUP",
+    "name": {
+      "zh": "水属性伤害增幅",
+      "zh-tw": "水屬性傷害增幅",
+      "ja": "水属性ダメージ増幅",
+      "en": "[AI]Water DMG Boost"
+    },
+    "isRatio": true
+  },
+  "58": {
+    "attrId": 58,
+    "attrKey": "ELEC_SHOOTDMGUP",
+    "name": {
+      "zh": "雷属性伤害增幅",
+      "zh-tw": "雷屬性傷害增幅",
+      "ja": "雷属性ダメージ増幅",
+      "en": "[AI]Lightning DMG Boost"
+    },
+    "isRatio": true
+  },
+  "59": {
+    "attrId": 59,
+    "attrKey": "LIGHT_SHOOTDMGUP",
+    "name": {
+      "zh": "光属性伤害增幅",
+      "zh-tw": "光屬性傷害增幅",
+      "ja": "光属性ダメージ増幅",
+      "en": "[AI]Light DMG Boost"
+    },
+    "isRatio": true
+  },
+  "60": {
+    "attrId": 60,
+    "attrKey": "DARK_SHOOTDMGUP",
+    "name": {
+      "zh": "暗属性伤害增幅",
+      "zh-tw": "暗屬性傷害增幅",
+      "ja": "闇属性ダメージ増幅",
+      "en": "[AI]Dark DMG Boost"
+    },
+    "isRatio": true
+  },
+  "105": {
+    "attrId": 105,
+    "attrKey": "SPGETUP",
+    "name": {
+      "zh": "能量回复增幅",
+      "zh-tw": "能量回復增幅",
+      "ja": "エネルギー回復増幅",
+      "en": "[AI]Energy Regen Boost"
+    },
+    "isRatio": true
+  },
+  "113": {
+    "attrId": 113,
+    "attrKey": "SKILLPRIORITY",
+    "name": {
+      "zh": "基础打断优先级",
+      "zh-tw": "基礎打斷優先級",
+      "ja": "基本中断優先度",
+      "en": "[AI]Base Interrupt Priority"
+    }
+  },
+  "118": {
+    "attrId": 118,
+    "attrKey": "CD_SKILL_3",
+    "name": {
+      "zh": "星鸣技冷却缩减",
+      "zh-tw": "星鳴技冷卻減少",
+      "ja": "星響スキルクールタイム短縮",
+      "en": "[AI]Star Chime Skill Cooldown Cut"
+    },
+    "isRatio": true
+  },
+  "222": {
+    "attrId": 222,
+    "attrKey": "WDM_TAG_HEAVYATTACK",
+    "name": {
+      "zh": "架势条破坏效率",
+      "zh-tw": "架勢條破壞效率",
+      "ja": "ブレイク効率",
+      "en": "[AI]Stance Bar Break Efficiency"
+    },
+    "isRatio": true
+  },
+  "229": {
+    "attrId": 229,
+    "attrKey": "MASTERY",
+    "name": {
+      "zh": "超限强度",
+      "zh-tw": "超限強度",
+      "ja": "EX強度",
+      "en": "[AI]Overlimit Intensity"
+    }
+  },
+  "230": {
+    "attrId": 230,
+    "attrKey": "BREAK_VALUE",
+    "name": {
+      "zh": "破韧值",
+      "zh-tw": "破韌值",
+      "ja": "ブレイク値",
+      "en": "[AI]Toughness Break Value"
+    }
+  },
+  "231": {
+    "attrId": 231,
+    "attrKey": "MASTERY_INC",
+    "name": {
+      "zh": "超限会心率",
+      "zh-tw": "超限會心率",
+      "ja": "EX会心率",
+      "en": "[AI]Overlimit Crit Rate"
+    },
+    "isRatio": true
+  },
+  "1001": {
+    "attrId": 1001,
+    "attrKey": "PER_ATK",
+    "name": {
+      "zh": "攻击",
+      "zh-tw": "攻擊",
+      "ja": "攻撃",
+      "en": "[AI]ATK"
+    },
+    "isRatio": true
+  },
+  "1003": {
+    "attrId": 1003,
+    "attrKey": "PER_DEF",
+    "name": {
+      "zh": "防御",
+      "zh-tw": "防禦",
+      "ja": "防御",
+      "en": "[AI]DEF"
+    },
+    "isRatio": true
+  },
+  "1005": {
+    "attrId": 1005,
+    "attrKey": "PER_MAXHP",
+    "name": {
+      "zh": "生命",
+      "zh-tw": "生命",
+      "ja": "HP",
+      "en": "[AI]HP"
+    },
+    "isRatio": true
+  },
+  "2001": {
+    "attrId": 2001,
+    "attrKey": "EXTRA_ATK",
+    "name": {
+      "zh": "攻击",
+      "zh-tw": "攻擊",
+      "ja": "攻撃",
+      "en": "[AI]ATK"
+    }
+  },
+  "2003": {
+    "attrId": 2003,
+    "attrKey": "EXTRA_DEF",
+    "name": {
+      "zh": "防御",
+      "zh-tw": "防禦",
+      "ja": "防御",
+      "en": "[AI]DEF"
+    }
+  },
+  "2005": {
+    "attrId": 2005,
+    "attrKey": "EXTRA_MAXHP",
+    "name": {
+      "zh": "生命",
+      "zh-tw": "生命",
+      "ja": "HP",
+      "en": "[AI]HP"
+    }
+  },
+  "2229": {
+    "attrId": 2229,
+    "attrKey": "EXTRA_MASTERY",
+    "name": {
+      "zh": "超限强度",
+      "zh-tw": "超限強度",
+      "ja": "EX強度",
+      "en": "[AI]Overlimit Intensity"
+    }
+  }
+}

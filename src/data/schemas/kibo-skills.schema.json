@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-skills.schema.json",
+  "title": "Kibo Skills Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboSkillLevel": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "petLevel": { "type": "integer", "minimum": 1 },
+        "values": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["level"],
+      "additionalProperties": false
+    },
+    "KiboSkillShared": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
+        "iconUrl": { "type": "string" },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "levels": { "type": "array", "items": { "$ref": "#/$defs/KiboSkillLevel" } }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboSkillShared" }
+}

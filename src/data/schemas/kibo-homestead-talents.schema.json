@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-homestead-talents.schema.json",
+  "title": "Kibo Homestead Talents Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboHomesteadTalentLevel": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+      },
+      "required": ["level", "description"],
+      "additionalProperties": false
+    },
+    "KiboHomesteadTalent": {
+      "type": "object",
+      "properties": {
+        "groupId": { "type": "integer", "minimum": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "iconUrl": { "type": "string" },
+        "tagIconUrl": { "type": "string" },
+        "minLevel": { "type": "integer", "minimum": 1 },
+        "maxLevel": { "type": "integer", "minimum": 1 },
+        "levels": { "type": "array", "items": { "$ref": "#/$defs/KiboHomesteadTalentLevel" } }
+      },
+      "required": ["groupId", "name", "minLevel", "maxLevel", "levels"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboHomesteadTalent" }
+}

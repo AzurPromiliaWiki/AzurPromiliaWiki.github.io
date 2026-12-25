@@ -1,16 +1,35 @@
+import attrsData from './generated/attrs.json'
 import charactersData from './generated/characters.json'
+import characterTalentRunesData from './generated/character-talent-runes.json'
 import dungeonsData from './generated/dungeons.json'
 import eggsData from './generated/eggs.json'
 import eventsData from './generated/events.json'
 import equipmentData from './generated/equipment.json'
+import equipmentSetsData from './generated/equipment-sets.json'
 import equipmentSystemData from './generated/equipment-system.json'
 import gachaData from './generated/gacha.json'
 import homesteadData from './generated/homestead.json'
 import itemsData from './generated/items.json'
 import kiboData from './generated/kibo.json'
+import kiboDnasData from './generated/kibo-dnas.json'
+import kiboDuelBaseStatsData from './generated/kibo-duel-base-stats.json'
+import kiboDuelSkillsData from './generated/kibo-duel-skills.json'
+import kiboDuelTagsData from './generated/kibo-duel-tags.json'
+import kiboFarmProductsData from './generated/kibo-farm-products.json'
+import kiboHomesteadTalentsData from './generated/kibo-homestead-talents.json'
+import kiboResearchLevelsData from './generated/kibo-research-levels.json'
+import kiboSkillsData from './generated/kibo-skills.json'
+import kiboStarsoulNodesData from './generated/kibo-starsoul-nodes.json'
 import kiboSystemData from './generated/kibo-system.json'
 import shopData from './generated/shop.json'
 import soulessencesData from './generated/soulessences.json'
+import {
+  hydrateAttrs,
+  hydrateCharacterEntries,
+  hydrateEquipmentEntries,
+  hydrateHomesteadEntries,
+  hydrateKiboEntries,
+} from './hydrate'
 import type {
   AnyWikiEntry,
   CharacterEntry,
@@ -33,17 +52,64 @@ import type {
 /**
  * Generated game data registries.
  */
-export const CHARACTERS: CharacterEntry[] = charactersData as CharacterEntry[]
-export const KIBO_LIST: KiboEntry[] = kiboData as KiboEntry[]
+const ATTRS_DICT = attrsData as unknown as Record<string, Record<string, unknown>>
+
+export const CHARACTERS: CharacterEntry[] = hydrateAttrs(
+  hydrateCharacterEntries(
+    charactersData as unknown as Record<string, unknown>[],
+    {
+      'character-talent-runes': characterTalentRunesData as unknown as Record<string, Record<string, unknown>>,
+    },
+  ),
+  ATTRS_DICT,
+) as unknown as CharacterEntry[]
+export const KIBO_LIST: KiboEntry[] = hydrateAttrs(
+  hydrateKiboEntries(
+    kiboData as unknown as Record<string, unknown>[],
+    {
+      'kibo-starsoul-nodes': kiboStarsoulNodesData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-dnas': kiboDnasData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-skills': kiboSkillsData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-duel-skills': kiboDuelSkillsData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-duel-tags': kiboDuelTagsData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-duel-base-stats': kiboDuelBaseStatsData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-research-levels': kiboResearchLevelsData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-homestead-talents': kiboHomesteadTalentsData as unknown as Record<string, Record<string, unknown>>,
+      'kibo-farm-products': kiboFarmProductsData as unknown as Record<string, Record<string, unknown>>,
+    },
+  ),
+  ATTRS_DICT,
+) as unknown as KiboEntry[]
 export const EGGS_LIST: EggEntry[] = eggsData as EggEntry[]
-export const KIBO_SYSTEM: KiboSystemReference = kiboSystemData as KiboSystemReference
-export const SOULESSENCES_LIST: SoulessenceEntry[] = soulessencesData as SoulessenceEntry[]
-export const EQUIPMENT_LIST: EquipmentEntry[] = equipmentData as EquipmentEntry[]
-export const EQUIPMENT_SYSTEM: EquipmentSystemReference = equipmentSystemData as EquipmentSystemReference
-export const ITEMS_LIST: ItemEntry[] = itemsData as ItemEntry[]
+export const KIBO_SYSTEM: KiboSystemReference = hydrateAttrs(
+  kiboSystemData as unknown as KiboSystemReference,
+  ATTRS_DICT,
+)
+export const SOULESSENCES_LIST: SoulessenceEntry[] = hydrateAttrs(
+  soulessencesData as unknown as SoulessenceEntry[],
+  ATTRS_DICT,
+)
+export const EQUIPMENT_LIST: EquipmentEntry[] = hydrateAttrs(
+  hydrateEquipmentEntries(
+    equipmentData as unknown as Record<string, unknown>[],
+    equipmentSetsData as unknown as Record<string, Record<string, unknown>>,
+  ) as unknown as EquipmentEntry[],
+  ATTRS_DICT,
+)
+export const EQUIPMENT_SYSTEM: EquipmentSystemReference = hydrateAttrs(
+  equipmentSystemData as unknown as EquipmentSystemReference,
+  ATTRS_DICT,
+)
+export const ITEMS_LIST: ItemEntry[] = hydrateAttrs(
+  itemsData as unknown as ItemEntry[],
+  ATTRS_DICT,
+)
 export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
 export const GACHA_LIST: GachaEntry[] = gachaData as GachaEntry[]
-export const HOMESTEAD_LIST: HomesteadEntry[] = homesteadData as HomesteadEntry[]
+export const HOMESTEAD_LIST: HomesteadEntry[] = hydrateHomesteadEntries(
+  homesteadData as unknown as Record<string, unknown>[],
+  kiboHomesteadTalentsData as unknown as Record<string, Record<string, unknown>>,
+) as unknown as HomesteadEntry[]
 export const EVENTS_LIST: EventEntry[] = eventsData as EventEntry[]
 export const SHOP_DATA: ShopData = shopData as ShopData
 

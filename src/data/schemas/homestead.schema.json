@@ -199,9 +199,9 @@
       "type": "array",
       "items": { "$ref": "#/$defs/HomesteadProductionRecipe" }
     },
-    "talents": {
+    "talentIds": {
       "type": "array",
-      "items": { "$ref": "./common.schema.json#/$defs/KiboHomesteadTalent" }
+      "items": { "type": ["integer", "string"] }
     },
     "gatheringLocation": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
     "gatheringSiteType": { "$ref": "./common.schema.json#/$defs/LocalizedText" },

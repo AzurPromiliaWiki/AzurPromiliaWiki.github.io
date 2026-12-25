@@ -19,7 +19,7 @@
         "value": { "type": "number" },
         "isRatio": { "type": "boolean" }
       },
-      "required": ["attrId", "attrKey", "name", "value"],
+      "required": ["attrId", "value"],
       "additionalProperties": false
     },
     "CharacterSkillLevel": {
@@ -132,34 +132,14 @@
       "required": ["rank", "levelLimit"],
       "additionalProperties": false
     },
-    "CharacterTalentNode": {
-      "type": "object",
-      "properties": {
-        "runeId": { "type": "integer", "minimum": 1 },
-        "runeItemId": { "type": "string", "minLength": 1 },
-        "coinCost": { "type": "integer", "minimum": 0 },
-        "particleCosts": {
-          "type": "array",
-          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
-        },
-        "statBonuses": {
-          "type": "array",
-          "items": { "$ref": "#/$defs/CharacterStatBonus" }
-        },
-        "skillSlot": { "type": "integer", "minimum": 0 },
-        "skillLevelBonus": { "type": "integer", "minimum": 1 }
-      },
-      "required": ["runeId", "runeItemId"],
-      "additionalProperties": false
-    },
     "CharacterTalentRank": {
       "type": "object",
       "properties": {
         "rank": { "type": "integer", "minimum": 1 },
         "levelLimit": { "type": "integer", "minimum": 1 },
-        "nodes": {
+        "nodeIds": {
           "type": "array",
-          "items": { "$ref": "#/$defs/CharacterTalentNode" },
+          "items": { "type": ["integer", "string"] },
           "minItems": 1
         },
         "breakthroughCosts": {
@@ -171,7 +151,7 @@
           "items": { "$ref": "#/$defs/CharacterStatBonus" }
         }
       },
-      "required": ["rank", "levelLimit", "nodes"],
+      "required": ["rank", "levelLimit", "nodeIds"],
       "additionalProperties": false
     },
     "CharacterProfile": {

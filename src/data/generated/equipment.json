@@ -8490,32 +8490,6 @@
     "quality": "epic",
     "slot": "top",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -9206,32 +9180,6 @@
     "quality": "epic",
     "slot": "bottom",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -9922,32 +9870,6 @@
     "quality": "epic",
     "slot": "headwear",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -10704,32 +10626,6 @@
     "quality": "epic",
     "slot": "handwear",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -11486,32 +11382,6 @@
     "quality": "epic",
     "slot": "top",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -12202,32 +12072,6 @@
     "quality": "epic",
     "slot": "bottom",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -12918,32 +12762,6 @@
     "quality": "epic",
     "slot": "headwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -13700,32 +13518,6 @@
     "quality": "epic",
     "slot": "handwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -14482,32 +14274,6 @@
     "quality": "epic",
     "slot": "top",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -15198,32 +14964,6 @@
     "quality": "epic",
     "slot": "bottom",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -15914,32 +15654,6 @@
     "quality": "epic",
     "slot": "headwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -16696,32 +16410,6 @@
     "quality": "epic",
     "slot": "handwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -17478,32 +17166,6 @@
     "quality": "epic",
     "slot": "top",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -18194,32 +17856,6 @@
     "quality": "epic",
     "slot": "bottom",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -18910,32 +18546,6 @@
     "quality": "epic",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -19692,32 +19302,6 @@
     "quality": "epic",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -20474,32 +20058,6 @@
     "quality": "epic",
     "slot": "top",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -21190,32 +20748,6 @@
     "quality": "epic",
     "slot": "bottom",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -21906,32 +21438,6 @@
     "quality": "epic",
     "slot": "headwear",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -22688,32 +22194,6 @@
     "quality": "epic",
     "slot": "handwear",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 12,
     "smeltReturn": [
       {
@@ -28000,32 +27480,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -28921,32 +28375,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -29848,32 +29276,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -30781,32 +30183,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -31708,32 +31084,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -32641,32 +31991,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -33568,32 +32892,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -34501,32 +33799,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 7,
-    "setName": {
-      "zh": "长空协奏",
-      "zh-tw": "長空協奏",
-      "ja": "大空の調べ",
-      "en": "[AI]Vast Sky Concerto"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998200,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998201,
-        "description": {
-          "zh": "携带者消耗印记时，自身超限伤害提高8%，持续15秒，可叠加3层。",
-          "zh-tw": "攜帶者消耗印記時，自身超限傷害提高8%，持續15秒，可疊加3層。",
-          "ja": "装着者が刻印を消費した時、自身のEXダメージが8%増加する（最大3スタック、効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -35428,32 +34700,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -36355,32 +35601,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -37282,32 +36502,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -38209,32 +37403,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -39142,32 +38310,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -40069,32 +39211,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -41002,32 +40118,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -41935,32 +41025,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 8,
-    "setName": {
-      "zh": "星月齐音",
-      "zh-tw": "星月齊音",
-      "ja": "星月の和音",
-      "en": "[AI]Stars and Moon in Unison"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998202,
-        "description": {
-          "zh": "超限会心率提高8%",
-          "zh-tw": "超限會心率提高8%",
-          "ja": "EX会心率が8%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998203,
-        "description": {
-          "zh": "携带者入场时，自身超限强度提高16%，持续30秒。携带者造成超限伤害时，自身防御穿透提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身超限強度提高16%，持續30秒。攜帶者造成超限傷害時，自身防禦穿透提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身のEX強度が16%上昇する（効果時間：30秒）。装着者がEXダメージを与えた時、自身の防御貫通が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -42868,32 +41932,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -43795,32 +42833,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -44722,32 +43734,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -45649,32 +44635,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -46582,32 +45542,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -47509,32 +46443,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -48436,32 +47344,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -49369,32 +48251,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 9,
-    "setName": {
-      "zh": "藏锋破势",
-      "zh-tw": "藏鋒破勢",
-      "ja": "秘刃の破勢",
-      "en": "[AI]Sheathed Blade, Broken Stance"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998204,
-        "description": {
-          "zh": "暴击率提高8%",
-          "zh-tw": "暴擊率提高8%",
-          "ja": "会心率が8%上昇"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998205,
-        "description": {
-          "zh": "携带者造成暴击伤害时，自身暴击伤害提高3.5%，持续15秒，可叠加10层。",
-          "zh-tw": "攜帶者觸發暴擊傷害時，自身暴擊傷害提高3.5%，持續15秒，最多可疊加10層。",
-          "ja": "装着者が会心ダメージを与えた時、自身の会心ダメージが3.5%上昇する（15秒間：最大10スタック）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -50296,32 +49152,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -51223,32 +50053,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -52150,32 +50954,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -53077,32 +51855,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -54004,32 +52756,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -54931,32 +53657,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -55858,32 +54558,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -56791,32 +55465,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 10,
-    "setName": {
-      "zh": "昂扬巡礼",
-      "zh-tw": "昂揚巡禮",
-      "ja": "反復の楽章",
-      "en": "[AI]Exalted Pilgrimage"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998206,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998207,
-        "description": {
-          "zh": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。",
-          "zh-tw": "攜帶者入場時，自身攻擊力提高12%，持續30秒。攜帶者命中架勢被破壞的敵方時，自身攻擊力提高8%，持續15秒。",
-          "ja": "装着者が登場した時、自身の攻撃力が12%上昇する（効果時間：30秒）。装着者がブレイク中のエネミーに命中した時、自身の攻撃力が8%上昇する（効果時間：15秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -57718,32 +56366,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -58645,32 +57267,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -59572,32 +58168,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -60505,32 +59075,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -61438,32 +59982,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -62365,32 +60883,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -63286,32 +61778,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -64213,32 +62679,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 13,
-    "setName": {
-      "zh": "摧锋",
-      "zh-tw": "摧鋒",
-      "ja": "鋒砕き",
-      "en": "[AI]Sundering Edge"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998212,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998213,
-        "description": {
-          "zh": "携带者每次进行普攻或重击时，全队造成的伤害提高2.5%，持续30秒，可叠加6层。",
-          "zh-tw": "攜帶者每次進行普攻或重擊時，全隊造成的傷害提高2.5%，持續30秒，可疊加6層。",
-          "ja": "装着者が通常攻撃またはチャージ攻撃を行った時は毎回、チーム全体の与ダメージが2.5%増加する（最大6スタック、効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -65140,32 +63580,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -66067,32 +64481,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -66994,32 +65382,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -67921,32 +66283,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -68848,32 +67184,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -69775,32 +68085,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -70702,32 +68986,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -71629,32 +69887,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 14,
-    "setName": {
-      "zh": "隙间锐影",
-      "zh-tw": "隙間銳影",
-      "ja": "隙をつく影",
-      "en": "[AI]Keen Shade in the Gap"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998214,
-        "description": {
-          "zh": "架势破坏效率提高15%",
-          "zh-tw": "架勢破壞效率提升15%",
-          "ja": "ブレイク効率が15%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998215,
-        "description": {
-          "zh": "携带者星鸣技和重击命中时，使敌方架势被破坏效率提高35%，持续30秒。",
-          "zh-tw": "攜帶者星鳴技和重擊命中時，使敵方架勢被破壞效率提高35%，持續30秒。",
-          "ja": "装着者の星響スキルまたはチャージ攻撃が敵に命中すると、その敵の体勢破壊効率が35%上昇する（30秒間）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -72556,32 +70788,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -73489,32 +71695,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -74428,32 +72608,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -75361,32 +73515,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -76294,32 +74422,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -77227,32 +75329,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -78160,32 +76236,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -79093,32 +77143,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -80020,32 +78044,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -80947,32 +78945,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -81874,32 +79846,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -82801,32 +80747,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -83740,32 +81660,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -84673,32 +82567,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -85612,32 +83480,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -86539,32 +84381,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -87472,32 +85288,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -88405,32 +86195,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 15,
-    "setName": {
-      "zh": "愈伤的慈悲",
-      "zh-tw": "癒傷的慈悲",
-      "ja": "慈悲の光",
-      "en": "[AI]Healing Mercy"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998220,
-        "description": {
-          "zh": "治疗加成提高20%",
-          "zh-tw": "治療加成提高20%",
-          "ja": "回復効果が20%上昇する"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998221,
-        "description": {
-          "zh": "携带者进行治疗后，受治疗角色攻击力提高15%，持续30秒。",
-          "zh-tw": "攜帶者進行治療後，受治療角色攻擊力提高15%，持續30秒。",
-          "ja": "装着者がHP回復を行った後、回復を受けたキャラクターの攻撃力が15%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -89332,32 +87096,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 16,
-    "setName": {
-      "zh": "复奏之章",
-      "zh-tw": "復奏之章",
-      "ja": "反復の奏で",
-      "en": "[AI]Chapter of Reprise"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998224,
-        "description": {
-          "zh": "能量回复增幅提高10%",
-          "zh-tw": "能量回復增幅提高10%",
-          "ja": "エネルギー回復増幅が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998225,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队星决蓄能恢复速度提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊星決蓄能恢復速度提高20%，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の星極チャージ回復速度が20%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -90265,32 +88003,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 16,
-    "setName": {
-      "zh": "复奏之章",
-      "zh-tw": "復奏之章",
-      "ja": "反復の奏で",
-      "en": "[AI]Chapter of Reprise"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998224,
-        "description": {
-          "zh": "能量回复增幅提高10%",
-          "zh-tw": "能量回復增幅提高10%",
-          "ja": "エネルギー回復増幅が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998225,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队星决蓄能恢复速度提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊星決蓄能恢復速度提高20%，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の星極チャージ回復速度が20%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -91198,32 +88910,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 16,
-    "setName": {
-      "zh": "复奏之章",
-      "zh-tw": "復奏之章",
-      "ja": "反復の奏で",
-      "en": "[AI]Chapter of Reprise"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998224,
-        "description": {
-          "zh": "能量回复增幅提高10%",
-          "zh-tw": "能量回復增幅提高10%",
-          "ja": "エネルギー回復増幅が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998225,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队星决蓄能恢复速度提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊星決蓄能恢復速度提高20%，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の星極チャージ回復速度が20%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -92131,32 +89817,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 16,
-    "setName": {
-      "zh": "复奏之章",
-      "zh-tw": "復奏之章",
-      "ja": "反復の奏で",
-      "en": "[AI]Chapter of Reprise"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998224,
-        "description": {
-          "zh": "能量回复增幅提高10%",
-          "zh-tw": "能量回復增幅提高10%",
-          "ja": "エネルギー回復増幅が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998225,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队星决蓄能恢复速度提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊星決蓄能恢復速度提高20%，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の星極チャージ回復速度が20%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -93070,32 +90730,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 16,
-    "setName": {
-      "zh": "复奏之章",
-      "zh-tw": "復奏之章",
-      "ja": "反復の奏で",
-      "en": "[AI]Chapter of Reprise"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998224,
-        "description": {
-          "zh": "能量回复增幅提高10%",
-          "zh-tw": "能量回復增幅提高10%",
-          "ja": "エネルギー回復増幅が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998225,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队星决蓄能恢复速度提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊星決蓄能恢復速度提高20%，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の星極チャージ回復速度が20%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -93997,32 +91631,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 16,
-    "setName": {
-      "zh": "复奏之章",
-      "zh-tw": "復奏之章",
-      "ja": "反復の奏で",
-      "en": "[AI]Chapter of Reprise"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998224,
-        "description": {
-          "zh": "能量回复增幅提高10%",
-          "zh-tw": "能量回復增幅提高10%",
-          "ja": "エネルギー回復増幅が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998225,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队星决蓄能恢复速度提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊星決蓄能恢復速度提高20%，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の星極チャージ回復速度が20%上昇する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -94924,32 +92532,6 @@
     "quality": "legendary",
     "slot": "top",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -95851,32 +93433,6 @@
     "quality": "legendary",
     "slot": "bottom",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -96784,32 +94340,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -97717,32 +95247,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -98650,32 +96154,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -99577,32 +97055,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 11,
-    "setName": {
-      "zh": "行旅磨锋",
-      "zh-tw": "行旅磨鋒",
-      "ja": "旅路の錬磨",
-      "en": "[AI]Honed by the Road"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998208,
-        "description": {
-          "zh": "攻击力提高10%",
-          "zh-tw": "攻擊力提高10%",
-          "ja": "攻撃力が10%上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998209,
-        "description": {
-          "zh": "携带者施放星鸣技后，全队全属性伤害提高25% ，持续30秒。",
-          "zh-tw": "攜帶者施放星鳴技後，全隊全屬性傷害提高25% ，持續30秒。",
-          "ja": "装着者が星響スキルを発動した後、チーム全体の与える全属性ダメージが25%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -114054,32 +111506,6 @@
     "quality": "legendary",
     "slot": "headwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {
@@ -114985,32 +112411,6 @@
     "quality": "legendary",
     "slot": "handwear",
     "setId": 12,
-    "setName": {
-      "zh": "陷阵勇志",
-      "zh-tw": "陷陣勇志",
-      "ja": "破陣の勇志",
-      "en": "[AI]Valor of the Charging Line"
-    },
-    "setBonuses": [
-      {
-        "pieces": 2,
-        "skillId": 19998210,
-        "description": {
-          "zh": "超限强度提高120点",
-          "zh-tw": "超限強度提高120點",
-          "ja": "EX強度が120上昇する。"
-        }
-      },
-      {
-        "pieces": 4,
-        "skillId": 19998211,
-        "description": {
-          "zh": "携带者施放星决技后，全队超限伤害提高20%，持续30秒。",
-          "zh-tw": "攜帶者施放星決技後，全隊超限傷害提高20%，持續30秒。",
-          "ja": "装着者が星極スキルを発動した後、チーム全体のEXダメージが20%増加する（効果時間：30秒）。"
-        }
-      }
-    ],
     "maxLevel": 15,
     "smeltReturn": [
       {

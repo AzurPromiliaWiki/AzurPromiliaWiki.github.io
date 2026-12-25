@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://game-client",
-      "syncedAt": "2026-12-25T21:00:32.700Z",
+      "syncedAt": "2026-12-25T22:18:48.749Z",
       "tableVersion": "36073714",
       "assetVersion": "36073714"
     }
@@ -19,18 +19,18 @@
     "characters": {
       "count": 24,
       "added": 0,
-      "updated": 0,
+      "updated": 24,
       "removed": 0,
-      "unchanged": 24,
-      "sha256": "ce76bd3f594c7ff05bca2cfcee0830f86453c48129ab4248176e5d0994fb3557"
+      "unchanged": 0,
+      "sha256": "494586b7fcc962170937f901b366bb3ec30528f17a1aeaaba7d8bc12fa7b362b"
     },
     "soulessences": {
       "count": 80,
       "added": 0,
-      "updated": 0,
+      "updated": 80,
       "removed": 0,
-      "unchanged": 80,
-      "sha256": "021d2746f55c46bb0e4e4362cf21f5c13c1d204b30c641d4ede69bd4e4cc574c"
+      "unchanged": 0,
+      "sha256": "047fd59b8bc6689b6b48d61921b9c5d88897b5b09f065b1d835093e0c1544e7b"
     },
     "gacha": {
       "count": 7,
@@ -46,7 +46,7 @@
       "updated": 0,
       "removed": 0,
       "unchanged": 216,
-      "sha256": "6ee08f29f5a533a0929375137390b656daebea7e8d28fe1c965685db36a4cb84"
+      "sha256": "24c018f0934835964425db9913045719ee61589d2dc28655e51fa0dcbfd8c605"
     },
     "dungeons": {
       "count": 76,
@@ -59,10 +59,10 @@
     "items": {
       "count": 1124,
       "added": 0,
-      "updated": 0,
+      "updated": 76,
       "removed": 0,
-      "unchanged": 1124,
-      "sha256": "7c2172d26a5788e38a72a2296210b59207e5bf4c0e624be12a69c30ec436f6e4"
+      "unchanged": 1048,
+      "sha256": "d47841e10239fceb85f4151243f9f48bc058df28b43adc31c6cb8bc6ca96e3d8"
     },
     "equipment": {
       "count": 147,
@@ -70,7 +70,7 @@
       "updated": 0,
       "removed": 0,
       "unchanged": 147,
-      "sha256": "3d3f43d9aae1ddec99888d5a2f36934c0f5a806f5713511a84d503798dcf7a57"
+      "sha256": "da2b4079407e461159c551383a0e5a58156583fd72ab28c54c246ba7b954d808"
     },
     "eggs": {
       "count": 94,
@@ -83,10 +83,10 @@
     "homestead": {
       "count": 63,
       "added": 0,
-      "updated": 0,
+      "updated": 19,
       "removed": 0,
-      "unchanged": 63,
-      "sha256": "b5eb134ff08d82f2ee7ab567e7a704b0a2f1d352a68b8247e9a8f855ea3ff93a"
+      "unchanged": 44,
+      "sha256": "b286892f7b5ce4c6ffa42b39dd1f1ef85697c133519651d5e481b9da55bfd311"
     },
     "events": {
       "count": 23,
@@ -99,10 +99,106 @@
     "enemies": {
       "count": 390,
       "added": 0,
-      "updated": 46,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 344,
+      "unchanged": 390,
       "sha256": "eaa9b69c89bcc5caa4c50ed28ac65cfebb4c787d882dfcbe720ee981f0781e40"
+    },
+    "character-talent-runes": {
+      "count": 76,
+      "added": 0,
+      "updated": 76,
+      "removed": 0,
+      "unchanged": 0,
+      "sha256": "80afca08e4bbf58672d7cb975c585ea90d45c6c1dbecff2bcf96a2d55d2e5b5a"
+    },
+    "kibo-starsoul-nodes": {
+      "count": 126,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 126,
+      "sha256": "1a3564563413be4dc6faf52879cdb2b85a439a079aaa591d1127690d0810e045"
+    },
+    "kibo-dnas": {
+      "count": 164,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 164,
+      "sha256": "a2e3577e45ee5b11a942fda7a1c2e89395feeb083c4b76285d434e5da981b3b9"
+    },
+    "kibo-skills": {
+      "count": 713,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 713,
+      "sha256": "052088cfb5215af3a203cfed7b5fd8b8fd84626e2e8d087aaba3f97c4c396650"
+    },
+    "kibo-duel-skills": {
+      "count": 332,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 332,
+      "sha256": "c868c80ff4948cc71fa73fd66c5552063a83f6d768864b19ec7fda4f3bb7ce89"
+    },
+    "kibo-duel-tags": {
+      "count": 14,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 14,
+      "sha256": "25cc430bacf0f91247372e1f5d2f2c839611bc6186c9308984377368d8f86c74"
+    },
+    "kibo-duel-base-stats": {
+      "count": 18,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 18,
+      "sha256": "16633e8f75766d784b5aa28a088da218fa7cbb0413c48cf37ceb8c5df9a54f01"
+    },
+    "kibo-research-levels": {
+      "count": 331,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 331,
+      "sha256": "e1cf7b0c4e7449352ef46ab4309a1c74dae54c1ef2419a198cf357f615156ac1"
+    },
+    "kibo-homestead-talents": {
+      "count": 33,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 33,
+      "sha256": "fdbfdfcbda1c0a6b225e8548c045fca2b1718bf33a7df728c959a5a68ceb2c65"
+    },
+    "attrs": {
+      "count": 33,
+      "added": 1,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 32,
+      "sha256": "19bfcf67d7977b37199625ac80df7b25a49e4c7e8e831f0ea4cbeaa40be27985"
+    },
+    "kibo-farm-products": {
+      "count": 58,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 58,
+      "sha256": "4e27e6683f003177b61cfecba6163b7a5a8fe3e2bd06be2460977a8cbf85a9db"
+    },
+    "equipment-sets": {
+      "count": 10,
+      "added": 0,
+      "updated": 0,
+      "removed": 0,
+      "unchanged": 10,
+      "sha256": "dd807421d789718ea4785640a98762eeabfcefb181ee0bcd0c578ddc622fce84"
     }
   }
 }

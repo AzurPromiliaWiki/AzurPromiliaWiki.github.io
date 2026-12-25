@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-duel-base-stats.schema.json",
+  "title": "Kibo Duel Base Stats Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboStatBonus": {
+      "type": "object",
+      "properties": {
+        "attrId": { "type": "integer" },
+        "attrKey": { "type": "string" },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "value": { "type": "number" },
+        "isRatio": { "type": "boolean" }
+      },
+      "required": ["attrId", "value"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboStatBonus" }
+}

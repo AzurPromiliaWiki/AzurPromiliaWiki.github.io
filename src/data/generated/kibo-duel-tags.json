@@ -1,0 +1,240 @@
+{
+  "101": {
+    "id": 101,
+    "key": "TAG_ZS",
+    "name": {
+      "zh": "近攻",
+      "zh-tw": "近攻",
+      "ja": "近接",
+      "en": "[AI]Melee"
+    },
+    "description": {
+      "zh": "擅长近战攻击的奇波。",
+      "zh-tw": "擅長近戰攻擊的奇波。",
+      "ja": "近接攻撃が得意なキボ。",
+      "en": "[AI]A Kibo skilled in melee attacks."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_a1.png"
+  },
+  "102": {
+    "id": 102,
+    "key": "TAG_SS",
+    "name": {
+      "zh": "远程",
+      "zh-tw": "遠程",
+      "ja": "遠隔",
+      "en": "[AI]Ranged"
+    },
+    "description": {
+      "zh": "擅长远程攻击的奇波。",
+      "zh-tw": "擅長遠程攻擊的奇波。",
+      "ja": "遠隔攻撃が得意なキボ。",
+      "en": "[AI]A Kibo skilled in ranged attacks."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_a2.png"
+  },
+  "103": {
+    "id": 103,
+    "key": "TAG_TK",
+    "name": {
+      "zh": "生存",
+      "zh-tw": "生存",
+      "ja": "生存",
+      "en": "[AI]Survival"
+    },
+    "description": {
+      "zh": "生存能力强的奇波。",
+      "zh-tw": "生存能力強的奇波。",
+      "ja": "生存能力が高いキボ。",
+      "en": "[AI]A Kibo with strong survivability."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_a3.png"
+  },
+  "104": {
+    "id": 104,
+    "key": "TAG_ZL",
+    "name": {
+      "zh": "治疗",
+      "zh-tw": "治療",
+      "ja": "回復",
+      "en": "[AI]Healer"
+    },
+    "description": {
+      "zh": "可治疗友方的奇波。",
+      "zh-tw": "可治療友方的奇波。",
+      "ja": "味方を回復できるキボ。",
+      "en": "[AI]A Kibo that can heal allies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_a4.png"
+  },
+  "105": {
+    "id": 105,
+    "key": "TAG_FZ",
+    "name": {
+      "zh": "辅助",
+      "zh-tw": "輔助",
+      "ja": "支援",
+      "en": "[AI]Support"
+    },
+    "description": {
+      "zh": "可为友方提供各类增益的奇波。",
+      "zh-tw": "可為友方提供各類增益的奇波。",
+      "ja": "味方にさまざまなバフを付与できるキボ。",
+      "en": "[AI]A Kibo that can provide various buffs to allies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_a5.png"
+  },
+  "201": {
+    "id": 201,
+    "key": "TAG_CX",
+    "name": {
+      "zh": "持续",
+      "zh-tw": "持續",
+      "ja": "持続",
+      "en": "[AI]Sustain"
+    },
+    "description": {
+      "zh": "在场上持续输出或治疗的奇波。",
+      "zh-tw": "在場上持續輸出或治療的奇波。",
+      "ja": "フィールド上で継続的にダメージを与えたり、回復できるキボ。",
+      "en": "[AI]A Kibo that continuously deals damage or heals on the field."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b1.png"
+  },
+  "202": {
+    "id": 202,
+    "key": "TAG_BF",
+    "name": {
+      "zh": "爆发",
+      "zh-tw": "爆發",
+      "ja": "爆発",
+      "en": "[AI]Burst"
+    },
+    "description": {
+      "zh": "在场上爆发输出或治疗的奇波。",
+      "zh-tw": "在場上瞬間爆發輸出或治療的奇波。",
+      "ja": "フィールド上で瞬間的に大ダメージを与えたり、回復できるキボ。",
+      "en": "[AI]A Kibo that bursts out damage or healing on the field."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b2.png"
+  },
+  "203": {
+    "id": 203,
+    "key": "TAG_CZ",
+    "name": {
+      "zh": "成长",
+      "zh-tw": "成長",
+      "ja": "成長",
+      "en": "[AI]Growth"
+    },
+    "description": {
+      "zh": "在场上不断成长的奇波。",
+      "zh-tw": "在場上不斷成長的奇波。",
+      "ja": "フィールド上で成長し続けるキボ。",
+      "en": "[AI]A Kibo that keeps growing while on the field."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b3.png"
+  },
+  "204": {
+    "id": 204,
+    "key": "TAG_KZ",
+    "name": {
+      "zh": "控制",
+      "zh-tw": "控制",
+      "ja": "行動妨害",
+      "en": "[AI]Control"
+    },
+    "description": {
+      "zh": "可赋予敌方控制类效果的奇波。",
+      "zh-tw": "可賦予敵方控制類效果的奇波。",
+      "ja": "敵に行動妨害効果を付与できるキボ。",
+      "en": "[AI]A Kibo that can inflict control effects on enemies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b4.png"
+  },
+  "205": {
+    "id": 205,
+    "key": "TAG_QH",
+    "name": {
+      "zh": "强化",
+      "zh-tw": "強化",
+      "ja": "強化",
+      "en": "[AI]Buff"
+    },
+    "description": {
+      "zh": "可强化友方的奇波。",
+      "zh-tw": "可強化友方的奇波。",
+      "ja": "味方を強化できるキボ。",
+      "en": "[AI]A Kibo that can strengthen allies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b5.png"
+  },
+  "206": {
+    "id": 206,
+    "key": "TAG_XR",
+    "name": {
+      "zh": "削弱",
+      "zh-tw": "削弱",
+      "ja": "弱体化",
+      "en": "[AI]Debuff"
+    },
+    "description": {
+      "zh": "可削弱敌方的奇波。",
+      "zh-tw": "可削弱敵方的奇波。",
+      "ja": "敵を弱体化できるキボ。",
+      "en": "[AI]A Kibo that can weaken enemies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b6.png"
+  },
+  "207": {
+    "id": 207,
+    "key": "TAG_CN",
+    "name": {
+      "zh": "充能",
+      "zh-tw": "蓄能",
+      "ja": "チャージ",
+      "en": "[AI]Charge"
+    },
+    "description": {
+      "zh": "可为友方恢复能量的奇波。",
+      "zh-tw": "可為友方恢復能量的奇波。",
+      "ja": "味方のエネルギーを回復できるキボ。",
+      "en": "[AI]A Kibo that can restore energy for allies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b7.png"
+  },
+  "208": {
+    "id": 208,
+    "key": "TAG_HF",
+    "name": {
+      "zh": "部署",
+      "zh-tw": "部署",
+      "ja": "配置",
+      "en": "[AI]Deploy"
+    },
+    "description": {
+      "zh": "可为友方提供部署点数的奇波。",
+      "zh-tw": "可為友方提供部署點數的奇波。",
+      "ja": "味方に配置コストを供給できるキボ。",
+      "en": "[AI]A Kibo that can provide deployment points for allies."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b8.png"
+  },
+  "209": {
+    "id": 209,
+    "key": "TAG_TQ",
+    "name": {
+      "zh": "天气",
+      "zh-tw": "天氣",
+      "ja": "天候",
+      "en": "[AI]Weather"
+    },
+    "description": {
+      "zh": "可改变场上天气的奇波。",
+      "zh-tw": "可改變場上天氣的奇波。",
+      "ja": "フィールド上の天候を変えられるキボ。",
+      "en": "[AI]A Kibo that can change the weather on the field."
+    },
+    "iconUrl": "/images/UI/Icon/PetKiboDuelTagIcon/tex_icon_kiboduel_tag_b9.png"
+  }
+}
