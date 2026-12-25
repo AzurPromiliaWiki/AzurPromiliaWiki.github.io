@@ -5,10 +5,12 @@ import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
 import { EVENT_SUB_PAGES, getEventSubPagePath } from '@/data/eventSections'
+import { EXPLORE_NAV_GROUPS, EXPLORE_NAV_ITEMS } from '@/data/exploreSections'
 import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
 import { SHOP_SUB_PAGES } from '@/data/shopSections'
 import { WIKI_MODULE_METAS } from '@/data/modulesMeta'
+import { resolveLocalizedText } from '@/i18n'
 
 const EXPAND_SVG =
   '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><polyline points="14 9 17 12 14 15"/></svg>'
@@ -26,7 +28,7 @@ export function Sidebar({
   mobileOpen,
   onCloseMobile,
 }: SidebarProps) {
-  const { t, localePath } = useI18n()
+  const { locale, t, localePath } = useI18n()
   const { pathname } = useLocation()
   const navigate = useNavigate()
 
@@ -47,6 +49,10 @@ export function Sidebar({
       pathname.includes(`/events/${getEventSubPagePath(s.key)}`),
     )
     if (eventSub) return `events/${getEventSubPagePath(eventSub.key)}`
+    const exploreSub = EXPLORE_NAV_ITEMS.find(
+      (s) => pathname.includes(`/explore/${s.slug}/`) || pathname.endsWith(`/explore/${s.slug}`),
+    )
+    if (exploreSub) return `explore/${exploreSub.slug}`
     if (pathname.includes('/kibo/eggs')) return 'kibo/eggs'
     if (pathname.includes('/kibo/system')) return 'kibo/system'
     if (pathname.includes('/equipment/perks')) return 'equipment/perks'
@@ -248,6 +254,65 @@ export function Sidebar({
                   </div>
                 )
               }
+              if (mod.key === 'explore') {
+                return (
+                  <div key={mod.key} className="stack-sm" style={{ gap: 2 }}>
+                    {renderLink(localePath(mod.path), t.nav[mod.key], mod.key, true)}
+                    {!collapsed && (
+                      <div className="stack-sm" style={{ gap: 1, paddingLeft: 26 }}>
+                        {EXPLORE_NAV_GROUPS.map((group) => {
+                          const groupLabel = resolveLocalizedText(group.label, locale) ?? group.slug
+                          const isGroupActive =
+                            pathname.includes(`/explore/${group.slug}/`) ||
+                            pathname.endsWith(`/explore/${group.slug}`)
+                          return (
+                            <div key={group.slug} className="stack-sm" style={{ gap: 1 }}>
+                              <NavLink
+                                to={localePath(`explore/${group.slug}`)}
+                                className={() => `nav-item${isGroupActive ? ' active' : ''}`}
+                                style={{ fontSize: 13, minHeight: 32, padding: '4px 10px' }}
+                              >
+                                <span className="truncate" style={{ flex: 1 }}>
+                                  {groupLabel}
+                                </span>
+                              </NavLink>
+                              {group.children && group.children.length > 0 && (
+                                <div
+                                  className="stack-sm"
+                                  style={{
+                                    gap: 1,
+                                    paddingLeft: 14,
+                                    marginLeft: 10,
+                                    borderLeft: '1px solid var(--mtrl-sys-color-outline-variant)',
+                                  }}
+                                >
+                                  {group.children.map((child) => {
+                                    const isChildActive =
+                                      pathname.includes(`/explore/${child.slug}/`) ||
+                                      pathname.endsWith(`/explore/${child.slug}`)
+                                    return (
+                                      <NavLink
+                                        key={child.slug}
+                                        to={localePath(`explore/${child.slug}`)}
+                                        className={() => `nav-item${isChildActive ? ' active' : ''}`}
+                                        style={{ fontSize: 12.5, minHeight: 28, padding: '3px 10px' }}
+                                      >
+                                        <span className="truncate" style={{ flex: 1 }}>
+                                          {resolveLocalizedText(child.label, locale) ?? child.slug}
+                                        </span>
+                                      </NavLink>
+                                    )
+                                  })}
+                                </div>
+                              )}
+                            </div>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
+              }
               return renderLink(localePath(mod.path), t.nav[mod.key], mod.key)
             })}
           </div>
@@ -407,6 +472,30 @@ export function Sidebar({
                   label={`  ${t.shopSubPages[section.key].title}`}
                 />
               )),
+            ]
+          }
+          if (mod.key === 'explore') {
+            return [
+              <NavigationDrawerItem
+                key={mod.key}
+                value={mod.path}
+                label={t.nav[mod.key]}
+                icon={getModuleIconSvg(mod.key)}
+              />,
+              ...EXPLORE_NAV_GROUPS.flatMap((group) => [
+                <NavigationDrawerItem
+                  key={`${mod.key}-${group.slug}`}
+                  value={`explore/${group.slug}`}
+                  label={`  ${resolveLocalizedText(group.label, locale) ?? group.slug}`}
+                />,
+                ...(group.children ?? []).map((child) => (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${child.slug}`}
+                    value={`explore/${child.slug}`}
+                    label={`    ${resolveLocalizedText(child.label, locale) ?? child.slug}`}
+                  />
+                )),
+              ]),
             ]
           }
           return (

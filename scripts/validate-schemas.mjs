@@ -23,7 +23,15 @@ const DATA_TARGETS = [
   { file: 'shop.json', schema: 'shop.schema.json', isArray: false },
 ]
 
-const IGNORED_DATA_FILES = new Set(['manifest.json'])
+const IGNORED_DATA_FILES = new Set([
+  'manifest.json',
+  'explore-maps.json',
+  'explore-map-100.json',
+  'explore-map-101.json',
+  'explore-map-200.json',
+  'explore-map-701.json',
+  'enemies.json',
+])
 
 const schemaCache = new Map()
 const regexCache = new Map()

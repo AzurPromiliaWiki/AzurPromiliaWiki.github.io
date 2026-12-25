@@ -282,6 +282,8 @@ export type WikiModuleKey =
   | 'homestead'
   | 'shop'
   | 'events'
+  | 'explore'
+  | 'enemies'
 
 export type WikiNavGroup = 'overview' | 'database'
 
