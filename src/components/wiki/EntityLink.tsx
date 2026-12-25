@@ -2,6 +2,7 @@ import { Map as MapIcon } from 'lucide-react'
 import type { CSSProperties, ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/contexts/I18nContext'
+import { getEnemyById, normalizeEnemySlug } from '@/data/enemies'
 import {
   CHARACTER_BY_ID,
   DUNGEON_BY_ID,
@@ -37,6 +38,7 @@ export type EntityLinkKind =
   | 'gacha'
   | 'homestead'
   | 'homesteadTalent'
+  | 'enemy'
   | 'map'
 
 const MODULE_BY_KIND: Partial<Record<EntityLinkKind, WikiModuleKey>> = {
@@ -51,6 +53,7 @@ const MODULE_BY_KIND: Partial<Record<EntityLinkKind, WikiModuleKey>> = {
   gacha: 'gacha',
   homestead: 'homestead',
   homesteadTalent: 'homestead',
+  enemy: 'enemies',
 }
 
 function renderFallbackIcon(kind: EntityLinkKind, size: number) {
@@ -235,6 +238,26 @@ function resolveEntity(
         alignTop: false,
       }
     }
+    case 'enemy': {
+      const entry = getEnemyById(id)
+      if (entry) {
+        return {
+          route: `enemies/${entry.slug}`,
+          label: resolveLocalizedText(entry.name, locale) ?? `#${entry.enemyId}`,
+          iconUrl: entry.iconUrl,
+          cover: false,
+          alignTop: false,
+        }
+      }
+      const slug = normalizeEnemySlug(id)
+      if (!slug) return undefined
+      return {
+        route: `enemies/${slug}`,
+        label: id,
+        cover: false,
+        alignTop: false,
+      }
+    }
     case 'map': {
       return {
         route: undefined,
@@ -302,7 +325,7 @@ export function EntityLink({
 }: EntityLinkProps) {
   const { locale, localePath } = useI18n()
   const resolved = resolveEntity(kind, id, locale, dungeonId)
-  const displayLabel = label ?? resolved?.label ?? fallbackLabel ?? id
+  const displayLabel = label ?? (kind === 'enemy' && !getEnemyById(id) ? fallbackLabel : resolved?.label) ?? fallbackLabel ?? id
   const displayIcon = iconUrl ?? resolved?.iconUrl
   const effectiveRarity = rarity ?? resolved?.rarity
   const rarityClass = getRarityClass(effectiveRarity)

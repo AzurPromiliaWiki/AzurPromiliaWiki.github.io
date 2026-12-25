@@ -56,6 +56,18 @@ const EventsListPage = lazy(() =>
 const EventDetailPage = lazy(() =>
   import('@/pages/EventDetailPage').then((m) => ({ default: m.EventDetailPage })),
 )
+const ExploreHubPage = lazy(() =>
+  import('@/pages/ExploreHubPage').then((m) => ({ default: m.ExploreHubPage })),
+)
+const ExploreAreaPage = lazy(() =>
+  import('@/pages/ExploreAreaPage').then((m) => ({ default: m.ExploreAreaPage })),
+)
+const EnemiesListPage = lazy(() =>
+  import('@/pages/EnemiesListPage').then((m) => ({ default: m.EnemiesListPage })),
+)
+const EnemyDetailPage = lazy(() =>
+  import('@/pages/EnemyDetailPage').then((m) => ({ default: m.EnemyDetailPage })),
+)
 
 function withDataGate(node: ReactNode) {
   return <DataReadyGate>{node}</DataReadyGate>
@@ -169,6 +181,17 @@ export function App() {
                     <Route path="world" element={withDataGate(<ShopCatalogPage section="world" />)} />
                     <Route path="battle-pass" element={<Navigate to={`../events/${CURRENT_EVENT_VERSION}?tab=battle-pass`} replace />} />
                   </>
+                ) : mod.key === 'explore' ? (
+                  <>
+                    <Route index element={withDataGate(<ExploreHubPage />)} />
+                    <Route path=":areaSlug" element={withDataGate(<ExploreAreaPage />)} />
+                    <Route path=":areaSlug/:tab" element={withDataGate(<ExploreAreaPage />)} />
+                  </>
+                ) : mod.key === 'enemies' ? (
+                  <>
+                    <Route index element={<EnemiesListPage />} />
+                    <Route path=":slug" element={<EnemyDetailPage />} />
+                  </>
                 ) : mod.key === 'events' ? (
                   <>
                     <Route index element={withDataGate(<EventsHubPage />)} />
@@ -182,7 +205,7 @@ export function App() {
                 ) : (
                   <Route index element={withDataGate(<ModuleListPage module={mod.key} />)} />
                 )}
-                {mod.supportsDetail && mod.key !== 'events' && (
+                {mod.supportsDetail && mod.key !== 'events' && mod.key !== 'enemies' && (
                   <>
                     <Route path=":slug" element={withDataGate(<ModuleDetailPage module={mod.key} />)} />
                     <Route path=":slug/:tab" element={withDataGate(<ModuleDetailPage module={mod.key} />)} />

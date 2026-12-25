@@ -19,6 +19,8 @@ export const WIKI_MODULE_METAS: readonly WikiModuleMeta[] = [
   { key: 'homestead', group: 'database', path: 'homestead', supportsDetail: true },
   { key: 'events', group: 'database', path: 'events', supportsDetail: true },
   { key: 'shop', group: 'database', path: 'shop', supportsDetail: false },
+  { key: 'explore', group: 'database', path: 'explore', supportsDetail: false },
+  { key: 'enemies', group: 'database', path: 'enemies', supportsDetail: true },
 ] as const
 
 export function getModulePath(key: WikiModuleKey): string {
