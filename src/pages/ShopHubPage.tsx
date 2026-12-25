@@ -4,7 +4,7 @@ import { PageHeader } from '@/components/wiki/PageHeader'
 import { useI18n } from '@/contexts/I18nContext'
 import { STARLIGHT_SHOP_GROUP_ID } from '@/data/eventSections'
 import { SHOP_DATA } from '@/data'
-import { SHOP_SUB_PAGES } from '@/data/shopSections'
+import { ALL_EXPLORE_SHOP_GROUP_IDS, SHOP_SUB_PAGES } from '@/data/shopSections'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { formatMessage } from '@/i18n'
 
@@ -39,9 +39,9 @@ export function ShopHubPage() {
           {formatMessage(t.shop.goodsCountUnit, { count })}
         </span>
       )
-    } else if (section.key === 'exchange') {
+    } else {
       const count = SHOP_DATA.exchangeGroups
-        .filter((g) => g.groupId !== STARLIGHT_SHOP_GROUP_ID)
+        .filter((g) => g.groupId !== STARLIGHT_SHOP_GROUP_ID && !ALL_EXPLORE_SHOP_GROUP_IDS.has(g.groupId))
         .reduce(
           (sum, g) => sum + g.shops.reduce((s, sh) => s + sh.goods.length, 0),
           0,
@@ -50,22 +50,6 @@ export function ShopHubPage() {
         <span className="md-pill num">
           {formatMessage(t.shop.goodsCountUnit, { count })}
         </span>
-      )
-    } else {
-      const shopCount = SHOP_DATA.worldGroups.reduce((sum, g) => sum + g.shops.length, 0)
-      const count = SHOP_DATA.worldGroups.reduce(
-        (sum, g) => sum + g.shops.reduce((s, sh) => s + sh.goods.length, 0),
-        0,
-      )
-      meta = (
-        <>
-          <span className="md-pill num">
-            {formatMessage(t.shop.shopCountUnit, { count: shopCount })}
-          </span>
-          <span className="md-pill num">
-            {formatMessage(t.shop.goodsCountUnit, { count })}
-          </span>
-        </>
       )
     }
 

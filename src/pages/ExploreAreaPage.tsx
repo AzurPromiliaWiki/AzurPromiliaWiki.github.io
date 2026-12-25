@@ -7,10 +7,12 @@ import { DetailHeader } from '@/components/wiki/DetailHeader'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { KeyValueGrid } from '@/components/wiki/KeyValueGrid'
 import { SectionCard } from '@/components/wiki/SectionCard'
+import { ShopGroupBrowser } from '@/components/wiki/ShopShared'
 import { InlineEmpty, StatePanel } from '@/components/wiki/StatePanel'
 import { SubPageNavChips, type SubPageNavChipItem } from '@/components/wiki/SubPageNavChips'
 import { WikiSection } from '@/components/wiki/WikiSection'
 import { useI18n } from '@/contexts/I18nContext'
+import { SHOP_DATA } from '@/data'
 import {
   buildExploreAreaSlug,
   filterMarkersByRegion,
@@ -19,6 +21,7 @@ import {
   parseExploreAreaSlug,
   pointInPolygon,
 } from '@/data/explore'
+import { EXPLORE_SHOP_GROUP_IDS_BY_SLUG } from '@/data/shopSections'
 import { usePageSeo } from '@/hooks/usePageSeo'
 import { formatMessage, resolveLocalizedText } from '@/i18n'
 import {
@@ -32,7 +35,7 @@ import {
   type ExploreRewardStack,
 } from '@/types/explore'
 
-type TopTabKey = 'info' | 'objectives' | 'pois'
+type TopTabKey = 'info' | 'objectives' | 'pois' | 'stores'
 type PoiCategoryKey = ExploreMarkerCategory | 'collectible'
 
 interface CollectibleRow {
@@ -224,6 +227,16 @@ export function ExploreAreaPage() {
     return items
   }, [counts, scopedCollectibles.length, t, totalCollectiblePoints])
 
+  const regionShopGroups = useMemo(() => {
+    if (!areaSlug) return []
+    const ids = EXPLORE_SHOP_GROUP_IDS_BY_SLUG[areaSlug]
+    if (!ids || ids.length === 0) return []
+    const idSet = new Set(ids)
+    return [...SHOP_DATA.worldGroups, ...SHOP_DATA.exchangeGroups].filter((g) =>
+      idSet.has(g.groupId),
+    )
+  }, [areaSlug])
+
   const topTabs = useMemo<Array<{ key: TopTabKey; label: string }>>(() => {
     const items: Array<{ key: TopTabKey; label: string }> = []
     if (hasInfoSection) {
@@ -235,8 +248,11 @@ export function ExploreAreaPage() {
     if (poiCategories.length > 0) {
       items.push({ key: 'pois', label: t.explore.tabPois })
     }
+    if (regionShopGroups.length > 0) {
+      items.push({ key: 'stores', label: t.explore.tabStores })
+    }
     return items
-  }, [hasInfoSection, poiCategories.length, scopedObjectives.length, t])
+  }, [hasInfoSection, poiCategories.length, regionShopGroups.length, scopedObjectives.length, t])
 
   const isPoiRoute = useMemo(
     () => Boolean(tab && (tab === 'pois' || poiCategories.some((c) => c.key === tab))),
@@ -247,9 +263,10 @@ export function ExploreAreaPage() {
     if (topTabs.length === 0) return null
     if (tab === 'info' && hasInfoSection) return 'info'
     if (tab === 'objectives' && scopedObjectives.length > 0) return 'objectives'
+    if (tab === 'stores' && regionShopGroups.length > 0) return 'stores'
     if (isPoiRoute && poiCategories.length > 0) return 'pois'
     return topTabs[0].key
-  }, [hasInfoSection, isPoiRoute, poiCategories.length, scopedObjectives.length, tab, topTabs])
+  }, [hasInfoSection, isPoiRoute, poiCategories.length, regionShopGroups.length, scopedObjectives.length, tab, topTabs])
 
   const activePoiCategory: PoiCategoryKey | null = useMemo(() => {
     if (poiCategories.length === 0) return null
@@ -710,6 +727,8 @@ export function ExploreAreaPage() {
                 </tbody>
               </DataTable>
             )
+          ) : activeTopTab === 'stores' ? (
+            <ShopGroupBrowser groups={regionShopGroups} superscripts={SHOP_DATA.superscripts} />
           ) : activePoiCategory === 'collectible' ? (
             filteredCollectibles.length === 0 ? (
               <InlineEmpty message={t.explore.emptySearch} />

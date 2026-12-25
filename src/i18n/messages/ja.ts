@@ -888,10 +888,6 @@ export const ja: TranslationSchema = {
       title: '交換所',
       description: '星軌交換、リソース交換、星光ショップ（PT）、特殊交換の商品一覧。',
     },
-    world: {
-      title: 'フィールド・農園ショップ',
-      description: '町・果物・行商・書店・種・食材・農園ショップの商品一覧。',
-    },
     'battle-pass': {
       title: 'バトルパス / 旅行記',
       description: '今期の旅行記ティア報酬（Lv.1〜70）、選択可能霊子、デイリー/ウィークリー/シーズン任務。',
@@ -1059,6 +1055,10 @@ export const ja: TranslationSchema = {
     difficultyLabel: '難易度 {level}',
     kiboIdListLabel: 'キボ ID',
   },
+  homesteadShop: {
+    title: '農園ショップ',
+    description: 'クリバナ雑貨店、ゲコゲコ商店、農園ショップの全商品一覧。',
+  },
   explore: {
     searchPlaceholder: 'ポイント・キボ・ボス・エリア名で検索…',
     visibleCount: '表示中：{count} 件',
@@ -1102,6 +1102,7 @@ export const ja: TranslationSchema = {
     chipInfo: 'エリア情報',
     chipObjectives: '探索目標',
     tabPois: '探索ポイント',
+    tabStores: 'ショップ',
     colFirstClearRewards: '初回報酬',
     colObjectiveType: '種別',
     colObjectiveExp: '探索経験',

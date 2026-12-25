@@ -11,7 +11,7 @@ import {
   SOULESSENCE_BY_ID,
 } from '@/data/indexes'
 import { STARLIGHT_SHOP_GROUP_ID } from '@/data/eventSections'
-import { SHOP_SUB_PAGES } from '@/data/shopSections'
+import { ALL_EXPLORE_SHOP_GROUP_IDS, SHOP_SUB_PAGES } from '@/data/shopSections'
 import { formatMessage, resolveLocalizedText, type Locale, type TranslationSchema } from '@/i18n'
 import type { ShopGood, ShopGroupData, ShopItemRef, ShopSuperscript, ShopTab } from '@/types/wiki'
 import { DataTable } from './DataTable'
@@ -31,20 +31,14 @@ export function useShopSubPageNavItems(): SubPageNavChipItem[] {
       0,
     )
     const exchangeCount = SHOP_DATA.exchangeGroups
-      .filter((g) => g.groupId !== STARLIGHT_SHOP_GROUP_ID)
+      .filter((g) => g.groupId !== STARLIGHT_SHOP_GROUP_ID && !ALL_EXPLORE_SHOP_GROUP_IDS.has(g.groupId))
       .reduce(
         (sum, g) => sum + g.shops.reduce((s, sh) => s + sh.goods.length, 0),
         0,
       )
-    const worldCount = SHOP_DATA.worldGroups.reduce(
-      (sum, g) => sum + g.shops.reduce((s, sh) => s + sh.goods.length, 0),
-      0,
-    )
-
     const countByKey = {
       mall: mallCount + SHOP_DATA.monthlyCards.length + SHOP_DATA.rechargeTiers.length,
       exchange: exchangeCount,
-      world: worldCount,
     } as const
 
     return SHOP_SUB_PAGES.map((sec) => ({
