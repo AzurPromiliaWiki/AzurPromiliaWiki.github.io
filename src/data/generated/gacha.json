@@ -571,7 +571,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_101010.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_101010.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "gacha-1002",
@@ -1144,7 +1144,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_104001.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_104001.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "gacha-2001",
@@ -1589,7 +1589,7 @@
     ],
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_101010_122.png",
     "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_101010_122.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "gacha-2002",
@@ -2033,7 +2033,7 @@
     ],
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_104001_164.png",
     "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_104001_164.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "gacha-8001",
@@ -2486,7 +2486,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "gacha-9001",
@@ -3024,7 +3024,7 @@
     ],
     "iconUrl": "/images/UI/Icon/HeroM/tex_icon_hero_m_107002.png",
     "coverUrl": "/images/UI/Texture/HeroGet/tex_icon_hero_get_107002.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   },
   {
     "id": "gacha-10001",
@@ -3545,6 +3545,6 @@
     ],
     "iconUrl": "/images/UI/Icon/SoulEssenceS/tex_icon_soulessences_107002_146.png",
     "coverUrl": "/images/UI/Texture/SoulessenceBg/tex_icon_soulessence_bg_107002_146.png",
-    "updatedAt": "game-client-r35620693"
+    "updatedAt": "game-client-r36073714"
   }
 ]

@@ -1,7 +1,10 @@
+import { ButtonGroup, ButtonGroupItem } from 'material/react'
 import { useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { EmptyContentState } from '@/components/wiki/EmptyContentState'
 import { EntryCard } from '@/components/wiki/EntryCard'
 import { FilterBar, type FilterControl } from '@/components/wiki/FilterBar'
+import { KiboAcquisitionTable } from '@/components/wiki/KiboAcquisitionTable'
 import { PageHeader } from '@/components/wiki/PageHeader'
 import { clampRarity } from '@/components/wiki/rarity'
 import { SubPageNavChips, type SubPageNavChipItem } from '@/components/wiki/SubPageNavChips'
@@ -33,10 +36,13 @@ import type {
   HomesteadBuildingTypeKey,
   HomesteadRoleKey,
   ItemCategoryKey,
+  KiboEntry,
   KiboStageKey,
   ProfessionKey,
   WikiModuleKey,
 } from '@/types/wiki'
+
+type KiboViewMode = 'info' | 'acquisition'
 
 interface ModuleListPageProps {
   module: WikiModuleKey
@@ -47,6 +53,20 @@ interface ModuleListPageProps {
 
 function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPage }: ModuleListPageProps) {
   const { locale, t, localePath } = useI18n()
+  const [searchParams, setSearchParams] = useSearchParams()
+
+  const kiboViewMode: KiboViewMode =
+    module === 'kibo' && searchParams.get('view') === 'acquisition' ? 'acquisition' : 'info'
+
+  const handleKiboViewChange = (next: KiboViewMode) => {
+    const updated = new URLSearchParams(searchParams)
+    if (next === 'acquisition') {
+      updated.set('view', 'acquisition')
+    } else {
+      updated.delete('view')
+    }
+    setSearchParams(updated, { replace: true })
+  }
 
   // Module-specific filter states
   const [elementFilter, setElementFilter] = useState('')
@@ -529,6 +549,25 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
         title={headerTitle}
         description={headerDescription}
         breadcrumbs={headerBreadcrumbs}
+        trailing={
+          module === 'kibo' ? (
+            <ButtonGroup
+              variant="outlined"
+              selection="single"
+              required
+              aria-label={t.filters.viewModeLabel}
+              value={kiboViewMode}
+              onChange={(e) => {
+                if (e.detail.value === 'info' || e.detail.value === 'acquisition') {
+                  handleKiboViewChange(e.detail.value)
+                }
+              }}
+            >
+              <ButtonGroupItem value="info" label={t.filters.kiboViewInfo} />
+              <ButtonGroupItem value="acquisition" label={t.filters.kiboViewAcquisition} />
+            </ButtonGroup>
+          ) : undefined
+        }
       />
 
       <SubPageNavChips ariaLabel={copy.title} items={subPageNavItems} />
@@ -542,6 +581,8 @@ function ModuleListContent({ module, dungeonSubPage, itemSubPage, homesteadSubPa
 
       {filteredEntries.length === 0 ? (
         <EmptyContentState dataFile={definition.dataFile} />
+      ) : module === 'kibo' && kiboViewMode === 'acquisition' ? (
+        <KiboAcquisitionTable entries={filteredEntries as KiboEntry[]} />
       ) : (
         <div className="list-surface">
           {filteredEntries.map((entry) => (

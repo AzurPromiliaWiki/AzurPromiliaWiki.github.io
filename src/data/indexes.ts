@@ -7,9 +7,18 @@ import {
   HOMESTEAD_LIST,
   ITEMS_LIST,
   KIBO_LIST,
+  SHOP_DATA,
   SOULESSENCES_LIST,
 } from '@/data'
-import type { DungeonEntry, DungeonStage, KiboHomesteadTalent } from '@/types/wiki'
+import { CURRENT_EVENT_VERSION, STARLIGHT_SHOP_GROUP_ID } from '@/data/eventSections'
+import type { LocalizedText } from '@/i18n'
+import type {
+  DungeonEntry,
+  DungeonStage,
+  KiboHomesteadTalent,
+  ShopGroupData,
+  ShopItemRef,
+} from '@/types/wiki'
 
 export interface DungeonStageRef {
   dungeon: DungeonEntry
@@ -33,6 +42,50 @@ export const DUNGEON_STAGE_BY_ID: Map<string, DungeonStageRef> = (() => {
       map.set(stage.id, { dungeon, stage })
     }
   }
+  return map
+})()
+
+export interface KiboShopSource {
+  route: string
+  groupName: LocalizedText
+  shopName: LocalizedText
+  goodsId: number
+  costs: ShopItemRef[]
+  limitCount?: number
+  unlockDesc?: LocalizedText
+}
+
+export const KIBO_SHOP_SOURCES_BY_ID: Map<string, KiboShopSource[]> = (() => {
+  const map = new Map<string, KiboShopSource[]>()
+  const scanGroups = (groups: ShopGroupData[], defaultRoute: string) => {
+    for (const group of groups) {
+      const route =
+        group.groupId === STARLIGHT_SHOP_GROUP_ID
+          ? `events/${CURRENT_EVENT_VERSION}?tab=shop`
+          : defaultRoute
+      for (const shop of group.shops) {
+        for (const good of shop.goods) {
+          for (const item of good.items) {
+            if (!item.itemId?.startsWith('kibo-')) continue
+            const list = map.get(item.itemId) ?? []
+            list.push({
+              route,
+              groupName: group.name,
+              shopName: shop.name,
+              goodsId: good.goodsId,
+              costs: good.costs,
+              limitCount: good.limitCount,
+              unlockDesc: good.unlockDesc,
+            })
+            map.set(item.itemId, list)
+          }
+        }
+      }
+    }
+  }
+  scanGroups(SHOP_DATA.mallGroups, 'shop/mall')
+  scanGroups(SHOP_DATA.exchangeGroups, 'shop/exchange')
+  scanGroups(SHOP_DATA.worldGroups, 'shop/exchange')
   return map
 })()
 

@@ -294,6 +294,7 @@
       "en": "[AI]A Gift from the Sea of Stars"
     },
     "summary": {
+      "ja": "星海の贈りもの",
       "en": "(감탄사)"
     },
     "description": {
@@ -376,7 +377,8 @@
               "ja": "ぴょこぴょこ冒険者",
               "en": "[AI]Bouncy Adventurer"
             },
-            "rarity": 3
+            "rarity": 3,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500930.png"
           }
         ]
       },
@@ -687,7 +689,8 @@
               "ja": "ぴょこぴょこ冒険者",
               "en": "[AI]Bouncy Adventurer"
             },
-            "rarity": 3
+            "rarity": 3,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500930.png"
           }
         ]
       },
@@ -1077,6 +1080,7 @@
       "en": "[AI]Raising a Little Hero"
     },
     "summary": {
+      "ja": "小さな侠客育成",
       "en": "(감탄사)"
     },
     "description": {
@@ -6861,6 +6865,7 @@
       "en": "[AI]First Starlight"
     },
     "summary": {
+      "ja": "原初の星灯り",
       "en": "(감탄사)"
     },
     "description": {
@@ -8767,6 +8772,7 @@
       "en": "[AI]Starbeam Rehearsal"
     },
     "summary": {
+      "ja": "星影の予兆",
       "en": "(감탄사)"
     },
     "description": {
@@ -9038,6 +9044,7 @@
       "en": "[AI]Starbeam Rehearsal"
     },
     "summary": {
+      "ja": "星影の予兆",
       "en": "(감탄사)"
     },
     "description": {
@@ -11099,7 +11106,8 @@
               "ja": "ウミィカー",
               "en": "[AI]Common Umikart"
             },
-            "rarity": 3
+            "rarity": 3,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500945.png"
           }
         ],
         "finishCondition": "33001|10",
@@ -11128,7 +11136,8 @@
               "ja": "特殊なウミィカー",
               "en": "[AI]Odd Umikart"
             },
-            "rarity": 3
+            "rarity": 3,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500946.png"
           }
         ],
         "finishCondition": "33001|40",
@@ -11157,7 +11166,8 @@
               "ja": "希少なウミィカー",
               "en": "[AI]Precious Umikart"
             },
-            "rarity": 3
+            "rarity": 3,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500947.png"
           }
         ],
         "finishCondition": "33001|70",
@@ -11186,7 +11196,8 @@
               "ja": "閃耀のウミィカー",
               "en": "[AI]Shining Umikart"
             },
-            "rarity": 3
+            "rarity": 3,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500948.png"
           }
         ],
         "finishCondition": "33001|100",
@@ -11215,7 +11226,8 @@
               "ja": "究極のウミィカー",
               "en": "[AI]Ultimate Umikart"
             },
-            "rarity": 4
+            "rarity": 4,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500949.png"
           }
         ],
         "finishCondition": "33001|150",
@@ -11244,7 +11256,8 @@
               "ja": "星彩のウミィカー",
               "en": "[AI]Prismatic Umikart"
             },
-            "rarity": 4
+            "rarity": 4,
+            "iconUrl": "/images/UI/Icon/VehicleDynamic/tex_icon_vehicle_item_500954.png"
           }
         ],
         "finishCondition": "33001|200",
@@ -11272,6 +11285,7 @@
       "en": "[AI]Sweet Dreams and Treasures"
     },
     "summary": {
+      "ja": "美しき秘宝",
       "en": "(감탄사)"
     },
     "description": {
@@ -11383,6 +11397,7 @@
       "en": "[AI]A Thousand Threads Bind Peach-Fate"
     },
     "summary": {
+      "ja": "千糸で繋ぐ桃縁",
       "en": "(감탄사)"
     },
     "description": {
@@ -11494,6 +11509,7 @@
       "en": "[AI]The Hazy-Night Blade Huntress"
     },
     "summary": {
+      "ja": "朧月夜の刀狩り",
       "en": "(감탄사)"
     },
     "description": {
