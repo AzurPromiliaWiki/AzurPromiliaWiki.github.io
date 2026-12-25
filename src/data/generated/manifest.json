@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://../AzurPromiliaGameData",
-      "syncedAt": "2026-12-24T21:15:37.722Z",
+      "syncedAt": "2026-12-25T20:28:07.431Z",
       "tableVersion": "36073714",
       "assetVersion": "36073714"
     }
@@ -67,10 +67,10 @@
     "equipment": {
       "count": 147,
       "added": 0,
-      "updated": 147,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
-      "sha256": "f56e9f10eba95117e386ff2798ca194e6512d5ddbdd56dc7012a7453b1256307"
+      "unchanged": 147,
+      "sha256": "3d3f43d9aae1ddec99888d5a2f36934c0f5a806f5713511a84d503798dcf7a57"
     },
     "eggs": {
       "count": 94,

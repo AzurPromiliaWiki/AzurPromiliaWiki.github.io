@@ -235,7 +235,6 @@ export function buildDetailConfig(
     if (entry.element) infoboxRows.push({ label: t.detail.elements, value: <ElementBadge element={entry.element} /> })
     if (entry.setName) infoboxRows.push({ label: t.detail.set, value: resolveLocalizedText(entry.setName, locale) })
     if (entry.maxLevel !== undefined) infoboxRows.push({ label: t.detail.maxLevel, value: <span className="mono">+{entry.maxLevel}</span> })
-    if (entry.smeltPoint !== undefined) infoboxRows.push({ label: t.detail.smeltPoint, value: <span className="mono">{entry.smeltPoint}</span> })
     tabs.push({ key: 'progression', label: t.detail.equipmentUpgradeTab, content: <EquipmentProgressionTab entry={entry} /> })
     if (
       (STAGE_DROP_SOURCES_BY_REF.get(entry.id)?.length ?? 0) > 0 ||

@@ -18,15 +18,6 @@
           "type": "integer",
           "minimum": 0
         },
-        "entries": {
-          "type": "integer",
-          "minimum": 0,
-          "description": "Number of unlocked substat entries at this level."
-        },
-        "smeltPoint": {
-          "type": "integer",
-          "minimum": 0
-        },
         "cost": {
           "type": "array",
           "items": {
@@ -40,7 +31,7 @@
           }
         }
       },
-      "required": ["level", "entries", "smeltPoint"],
+      "required": ["level"],
       "additionalProperties": false
     },
     "EquipmentSetBonus": {
@@ -141,11 +132,6 @@
       "type": "integer",
       "minimum": 0,
       "description": "Client accessory.headRank value."
-    },
-    "smeltPoint": {
-      "type": "integer",
-      "minimum": 0,
-      "description": "Base smelt value from accessory.smelt_point."
     },
     "smeltReturn": {
       "type": "array",

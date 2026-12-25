@@ -797,8 +797,6 @@ export interface KiboSystemReference {
 
 export interface EquipmentUpgradeLevel {
   level: number
-  entries: number
-  smeltPoint: number
   cost?: ItemStack[]
   returnItems?: ItemStack[]
 }
@@ -922,7 +920,6 @@ export interface EquipmentEntry extends BaseWikiEntry {
   setBonuses?: EquipmentSetBonus[]
   maxLevel?: number
   headRank?: number
-  smeltPoint?: number
   smeltReturn?: ItemStack[]
   obtainWay?: LocalizedText
   uiIconUrl?: string
