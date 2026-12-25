@@ -8,6 +8,7 @@ const DATA_DIR = path.join(ROOT, 'src', 'data', 'generated')
 const MAX_ERRORS_PER_FILE = 20
 
 const DATA_TARGETS = [
+  { file: 'attrs.json', schema: 'attrs.schema.json', isArray: false },
   { file: 'characters.json', schema: 'character.schema.json', isArray: true },
   { file: 'kibo.json', schema: 'kibo.schema.json', isArray: true },
   { file: 'eggs.json', schema: 'egg.schema.json', isArray: true },
@@ -19,6 +20,17 @@ const DATA_TARGETS = [
   { file: 'homestead.json', schema: 'homestead.schema.json', isArray: true },
   { file: 'events.json', schema: 'event.schema.json', isArray: true },
   { file: 'kibo-system.json', schema: 'kibo-system.schema.json', isArray: false },
+  { file: 'kibo-starsoul-nodes.json', schema: 'kibo-starsoul-nodes.schema.json', isArray: false },
+  { file: 'kibo-dnas.json', schema: 'kibo-dnas.schema.json', isArray: false },
+  { file: 'kibo-skills.json', schema: 'kibo-skills.schema.json', isArray: false },
+  { file: 'kibo-duel-skills.json', schema: 'kibo-duel-skills.schema.json', isArray: false },
+  { file: 'kibo-duel-tags.json', schema: 'kibo-duel-tags.schema.json', isArray: false },
+  { file: 'kibo-duel-base-stats.json', schema: 'kibo-duel-base-stats.schema.json', isArray: false },
+  { file: 'kibo-research-levels.json', schema: 'kibo-research-levels.schema.json', isArray: false },
+  { file: 'kibo-homestead-talents.json', schema: 'kibo-homestead-talents.schema.json', isArray: false },
+  { file: 'kibo-farm-products.json', schema: 'kibo-farm-products.schema.json', isArray: false },
+  { file: 'character-talent-runes.json', schema: 'character-talent-runes.schema.json', isArray: false },
+  { file: 'equipment-sets.json', schema: 'equipment-sets.schema.json', isArray: false },
   { file: 'equipment-system.json', schema: 'equipment-system.schema.json', isArray: false },
   { file: 'shop.json', schema: 'shop.schema.json', isArray: false },
 ]
@@ -323,10 +335,12 @@ function main() {
   }
 
   let totalRecords = 0
+  const loadedData = new Map()
 
   for (const target of DATA_TARGETS) {
     const filePath = path.join(DATA_DIR, target.file)
     const data = JSON.parse(readFileSync(filePath, 'utf8'))
+    loadedData.set(target.file, data)
     const schema = loadSchema(target.schema)
     const errors = []
 
@@ -360,6 +374,63 @@ function main() {
       const countLabel = target.isArray ? `${data.length} entries` : '1 object'
       console.log(`[OK]   ${target.file.padEnd(22)} (${countLabel})`)
     }
+  }
+
+  // Validate normalized foreign-key relations across dictionaries
+  const fkErrors = []
+  let checkedRefs = 0
+  const checkDictRef = (sourceLabel, targetFile, refVal) => {
+    checkedRefs++
+    const dict = loadedData.get(targetFile)
+    if (!dict || typeof dict !== 'object' || !(String(refVal) in dict)) {
+      if (fkErrors.length < MAX_ERRORS_PER_FILE) {
+        fkErrors.push(`${sourceLabel}: missing key "${String(refVal)}" in ${targetFile}`)
+      }
+    }
+  }
+
+  for (const k of loadedData.get('kibo.json') ?? []) {
+    const label = k.id ?? k.slug ?? '?'
+    for (const id of k.starsoulNodeIds ?? []) checkDictRef(`kibo[${label}].starsoulNodeIds`, 'kibo-starsoul-nodes.json', id)
+    for (const id of k.recommendedDnaIds ?? []) checkDictRef(`kibo[${label}].recommendedDnaIds`, 'kibo-dnas.json', id)
+    for (const id of k.specialDnaIds ?? []) checkDictRef(`kibo[${label}].specialDnaIds`, 'kibo-dnas.json', id)
+    for (const id of k.innateDnaIds ?? []) checkDictRef(`kibo[${label}].innateDnaIds`, 'kibo-dnas.json', id)
+    for (const sk of k.skills ?? []) checkDictRef(`kibo[${label}].skills`, 'kibo-skills.json', sk.id)
+    for (const sk of k.duel?.skills ?? []) checkDictRef(`kibo[${label}].duel.skills`, 'kibo-duel-skills.json', sk.id)
+    for (const id of k.duel?.tagIds ?? []) checkDictRef(`kibo[${label}].duel.tagIds`, 'kibo-duel-tags.json', id)
+    for (const id of k.duel?.baseStatKeys ?? []) checkDictRef(`kibo[${label}].duel.baseStatKeys`, 'kibo-duel-base-stats.json', id)
+    for (const id of k.codexResearch?.levelKeys ?? []) checkDictRef(`kibo[${label}].codexResearch.levelKeys`, 'kibo-research-levels.json', id)
+    for (const ld of k.homestead?.laborDetails ?? []) {
+      for (const id of ld.talentIds ?? []) checkDictRef(`kibo[${label}].homestead.laborDetails.talentIds`, 'kibo-homestead-talents.json', id)
+    }
+    for (const id of k.homestead?.farmProductIds ?? []) {
+      checkDictRef(`kibo[${label}].homestead.farmProductIds`, 'kibo-farm-products.json', id)
+    }
+  }
+  for (const ch of loadedData.get('characters.json') ?? []) {
+    const label = ch.id ?? ch.slug ?? '?'
+    for (const tr of ch.talentRanks ?? []) {
+      for (const id of tr.nodeIds ?? []) checkDictRef(`characters[${label}].talentRanks.nodeIds`, 'character-talent-runes.json', id)
+    }
+  }
+
+  for (const eq of loadedData.get('equipment.json') ?? []) {
+    if (eq.setId !== undefined && eq.setId !== null) {
+      checkDictRef(`equipment[${eq.id ?? '?'}].setId`, 'equipment-sets.json', eq.setId)
+    }
+  }
+  for (const hs of loadedData.get('homestead.json') ?? []) {
+    for (const id of hs.talentIds ?? []) {
+      checkDictRef(`homestead[${hs.id ?? '?'}].talentIds`, 'kibo-homestead-talents.json', id)
+    }
+  }
+
+  if (fkErrors.length > 0) {
+    hasFailure = true
+    console.error('\n[FAIL] Foreign-key relation checks:')
+    for (const err of fkErrors) console.error(`  - ${err}`)
+  } else {
+    console.log(`[OK]   relations              (${checkedRefs} foreign-key refs)`)
   }
 
   const elapsedMs = Math.round(performance.now() - startTime)

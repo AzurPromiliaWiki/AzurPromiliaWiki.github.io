@@ -7,46 +7,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 10
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 2
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 40
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 5
         }
       ],
@@ -64,46 +36,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 20
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 4
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 80
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 10
         }
       ],
@@ -121,46 +65,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 30
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 6
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 120
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 15
         }
       ],
@@ -178,46 +94,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 40
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 8
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 160
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 20
         }
       ],
@@ -235,46 +123,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 50
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 10
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 200
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 25
         }
       ],
@@ -292,46 +152,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 60
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 12
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 240
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 30
         }
       ],
@@ -349,46 +181,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 70
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 14
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 280
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 35
         }
       ],
@@ -406,46 +210,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 80
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 16
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 320
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 40
         }
       ],
@@ -463,46 +239,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 90
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 18
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 360
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 45
         }
       ],
@@ -520,46 +268,18 @@
       "heroBonuses": [
         {
           "attrId": 2001,
-          "attrKey": "EXTRA_ATK",
-          "name": {
-            "zh": "攻击",
-            "zh-tw": "攻擊",
-            "ja": "攻撃",
-            "en": "[AI]ATK"
-          },
           "value": 100
         },
         {
           "attrId": 2003,
-          "attrKey": "EXTRA_DEF",
-          "name": {
-            "zh": "防御",
-            "zh-tw": "防禦",
-            "ja": "防御",
-            "en": "[AI]DEF"
-          },
           "value": 20
         },
         {
           "attrId": 2005,
-          "attrKey": "EXTRA_MAXHP",
-          "name": {
-            "zh": "生命",
-            "zh-tw": "生命",
-            "ja": "HP",
-            "en": "[AI]HP"
-          },
           "value": 400
         },
         {
           "attrId": 2229,
-          "attrKey": "EXTRA_MASTERY",
-          "name": {
-            "zh": "超限强度",
-            "zh-tw": "超限強度",
-            "ja": "EX強度",
-            "en": "[AI]Overlimit Intensity"
-          },
           "value": 50
         }
       ],

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "attrs.schema.json",
+  "title": "Battle Attribute Dictionary",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "attrId": { "type": "integer" },
+      "attrKey": { "type": "string", "minLength": 1 },
+      "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+      "isRatio": { "type": "boolean" }
+    },
+    "required": ["attrId", "attrKey", "name"],
+    "additionalProperties": false
+  }
+}

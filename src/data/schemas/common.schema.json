@@ -260,7 +260,7 @@
         "value": { "type": "number" },
         "isRatio": { "type": "boolean" }
       },
-      "required": ["attrId", "attrKey", "name", "value"],
+      "required": ["attrId", "value"],
       "additionalProperties": false
     },
     "HomesteadMaterialOption": {

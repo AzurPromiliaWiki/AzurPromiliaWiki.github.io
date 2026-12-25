@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-research-levels.schema.json",
+  "title": "Kibo Research Levels Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboCodexLevel": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1 },
+        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "exp": { "type": "integer", "minimum": 0 },
+        "rewards": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "./kibo-duel-base-stats.schema.json#/$defs/KiboStatBonus" }
+        }
+      },
+      "required": ["level", "exp"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboCodexLevel" }
+}

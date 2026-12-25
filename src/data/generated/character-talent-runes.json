@@ -1,0 +1,1892 @@
+{
+  "1": {
+    "runeId": 1,
+    "runeItemId": "item-1530001",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ]
+  },
+  "2": {
+    "runeId": 2,
+    "runeItemId": "item-1530002",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ]
+  },
+  "3": {
+    "runeId": 3,
+    "runeItemId": "item-1530003",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ]
+  },
+  "4": {
+    "runeId": 4,
+    "runeItemId": "item-1530004",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 1
+  },
+  "5": {
+    "runeId": 5,
+    "runeItemId": "item-1530005",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 1
+  },
+  "6": {
+    "runeId": 6,
+    "runeItemId": "item-1530006",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 4
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "7": {
+    "runeId": 7,
+    "runeItemId": "item-1530007",
+    "coinCost": 1000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 20
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "8": {
+    "runeId": 8,
+    "runeItemId": "item-1531001",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 1
+  },
+  "9": {
+    "runeId": 9,
+    "runeItemId": "item-1531002",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 1
+  },
+  "10": {
+    "runeId": 10,
+    "runeItemId": "item-1531003",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 1
+  },
+  "11": {
+    "runeId": 11,
+    "runeItemId": "item-1531004",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 1
+  },
+  "12": {
+    "runeId": 12,
+    "runeItemId": "item-1531005",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 1
+  },
+  "13": {
+    "runeId": 13,
+    "runeItemId": "item-1531006",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 229,
+        "value": 6
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 1
+  },
+  "14": {
+    "runeId": 14,
+    "runeItemId": "item-1531007",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "15": {
+    "runeId": 15,
+    "runeItemId": "item-1531008",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ]
+  },
+  "16": {
+    "runeId": 16,
+    "runeItemId": "item-1531009",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ]
+  },
+  "17": {
+    "runeId": 17,
+    "runeItemId": "item-1531010",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 20
+      },
+      {
+        "itemId": "currency-707",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "18": {
+    "runeId": 18,
+    "runeItemId": "item-1531011",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 20
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "19": {
+    "runeId": 19,
+    "runeItemId": "item-1531012",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 229,
+        "value": 6
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "20": {
+    "runeId": 20,
+    "runeItemId": "item-1531013",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "21": {
+    "runeId": 21,
+    "runeItemId": "item-1531014",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-708",
+        "amount": 20
+      },
+      {
+        "itemId": "currency-703",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "22": {
+    "runeId": 22,
+    "runeItemId": "item-1531015",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 20
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "23": {
+    "runeId": 23,
+    "runeItemId": "item-1531016",
+    "coinCost": 2000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 20
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 20
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 20
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "24": {
+    "runeId": 24,
+    "runeItemId": "item-1532001",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-708",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 1
+  },
+  "25": {
+    "runeId": 25,
+    "runeItemId": "item-1532002",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 1
+  },
+  "26": {
+    "runeId": 26,
+    "runeItemId": "item-1532003",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 1
+  },
+  "27": {
+    "runeId": 27,
+    "runeItemId": "item-1532004",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 1
+  },
+  "28": {
+    "runeId": 28,
+    "runeItemId": "item-1532005",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 1
+  },
+  "29": {
+    "runeId": 29,
+    "runeItemId": "item-1532006",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 229,
+        "value": 13
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 1
+  },
+  "30": {
+    "runeId": 30,
+    "runeItemId": "item-1532007",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ]
+  },
+  "31": {
+    "runeId": 31,
+    "runeItemId": "item-1532008",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "32": {
+    "runeId": 32,
+    "runeItemId": "item-1532009",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-708",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ]
+  },
+  "33": {
+    "runeId": 33,
+    "runeItemId": "item-1532010",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      }
+    ]
+  },
+  "34": {
+    "runeId": 34,
+    "runeItemId": "item-1532011",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "35": {
+    "runeId": 35,
+    "runeItemId": "item-1532012",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ]
+  },
+  "36": {
+    "runeId": 36,
+    "runeItemId": "item-1532013",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 3,
+        "value": 3
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ]
+  },
+  "37": {
+    "runeId": 37,
+    "runeItemId": "item-1532014",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 40
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 60
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ]
+  },
+  "38": {
+    "runeId": 38,
+    "runeItemId": "item-1532015",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 40
+      },
+      {
+        "itemId": "currency-707",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "39": {
+    "runeId": 39,
+    "runeItemId": "item-1532016",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 40
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "40": {
+    "runeId": 40,
+    "runeItemId": "item-1532017",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 229,
+        "value": 6
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "41": {
+    "runeId": 41,
+    "runeItemId": "item-1532018",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 80
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "42": {
+    "runeId": 42,
+    "runeItemId": "item-1532019",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-708",
+        "amount": 40
+      },
+      {
+        "itemId": "currency-703",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "43": {
+    "runeId": 43,
+    "runeItemId": "item-1532020",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 40
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "44": {
+    "runeId": 44,
+    "runeItemId": "item-1532021",
+    "coinCost": 3000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 40
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 40
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "45": {
+    "runeId": 45,
+    "runeItemId": "item-1533001",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 2
+  },
+  "46": {
+    "runeId": 46,
+    "runeItemId": "item-1533002",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-708",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 2
+  },
+  "47": {
+    "runeId": 47,
+    "runeItemId": "item-1533003",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 2
+  },
+  "48": {
+    "runeId": 48,
+    "runeItemId": "item-1533004",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 13
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 2
+  },
+  "49": {
+    "runeId": 49,
+    "runeItemId": "item-1533005",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 2
+  },
+  "50": {
+    "runeId": 50,
+    "runeItemId": "item-1533006",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 229,
+        "value": 13
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 2
+  },
+  "51": {
+    "runeId": 51,
+    "runeItemId": "item-1533007",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-701",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "52": {
+    "runeId": 52,
+    "runeItemId": "item-1533008",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ]
+  },
+  "53": {
+    "runeId": 53,
+    "runeItemId": "item-1533009",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-706",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 229,
+        "value": 13
+      }
+    ]
+  },
+  "54": {
+    "runeId": 54,
+    "runeItemId": "item-1533010",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-707",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "55": {
+    "runeId": 55,
+    "runeItemId": "item-1533011",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "56": {
+    "runeId": 56,
+    "runeItemId": "item-1533012",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-700",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "57": {
+    "runeId": 57,
+    "runeItemId": "item-1533013",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "58": {
+    "runeId": 58,
+    "runeItemId": "item-1533014",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-708",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-703",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "59": {
+    "runeId": 59,
+    "runeItemId": "item-1533015",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "60": {
+    "runeId": 60,
+    "runeItemId": "item-1533016",
+    "coinCost": 5000,
+    "particleCosts": [
+      {
+        "itemId": "currency-705",
+        "amount": 100
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 100
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 60
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 1
+  },
+  "61": {
+    "runeId": 61,
+    "runeItemId": "item-1534001",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-706",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 60
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 2
+  },
+  "62": {
+    "runeId": 62,
+    "runeItemId": "item-1534002",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 3,
+        "value": 3
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 2
+  },
+  "63": {
+    "runeId": 63,
+    "runeItemId": "item-1534003",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 2
+  },
+  "64": {
+    "runeId": 64,
+    "runeItemId": "item-1534004",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ]
+  },
+  "65": {
+    "runeId": 65,
+    "runeItemId": "item-1534005",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 5,
+        "value": 40
+      }
+    ]
+  },
+  "66": {
+    "runeId": 66,
+    "runeItemId": "item-1534006",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-701",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-700",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 3,
+        "value": 4
+      },
+      {
+        "attrId": 5,
+        "value": 60
+      }
+    ]
+  },
+  "67": {
+    "runeId": 67,
+    "runeItemId": "item-1534007",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-702",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 60
+      },
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ]
+  },
+  "68": {
+    "runeId": 68,
+    "runeItemId": "item-1534008",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-701",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 60
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      },
+      {
+        "attrId": 229,
+        "value": 13
+      }
+    ]
+  },
+  "69": {
+    "runeId": 69,
+    "runeItemId": "item-1534009",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-703",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 2
+  },
+  "70": {
+    "runeId": 70,
+    "runeItemId": "item-1534010",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 400
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 2
+  },
+  "71": {
+    "runeId": 71,
+    "runeItemId": "item-1534011",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-704",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-702",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 16
+      },
+      {
+        "attrId": 229,
+        "value": 6
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 2
+  },
+  "72": {
+    "runeId": 72,
+    "runeItemId": "item-1534012",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-702",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 5,
+        "value": 20
+      },
+      {
+        "attrId": 3,
+        "value": 1
+      }
+    ],
+    "skillSlot": 0,
+    "skillLevelBonus": 2
+  },
+  "73": {
+    "runeId": 73,
+    "runeItemId": "item-1534013",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-705",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      }
+    ],
+    "skillSlot": 1,
+    "skillLevelBonus": 2
+  },
+  "74": {
+    "runeId": 74,
+    "runeItemId": "item-1534014",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-707",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-702",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 229,
+        "value": 19
+      },
+      {
+        "attrId": 1,
+        "value": 8
+      }
+    ],
+    "skillSlot": 3,
+    "skillLevelBonus": 2
+  },
+  "75": {
+    "runeId": 75,
+    "runeItemId": "item-1534015",
+    "coinCost": 8000,
+    "particleCosts": [
+      {
+        "itemId": "currency-706",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-705",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 5,
+        "value": 40
+      },
+      {
+        "attrId": 3,
+        "value": 2
+      },
+      {
+        "attrId": 1,
+        "value": 4
+      }
+    ],
+    "skillSlot": 2,
+    "skillLevelBonus": 2
+  },
+  "76": {
+    "runeId": 76,
+    "runeItemId": "item-1534000",
+    "coinCost": 10000,
+    "particleCosts": [
+      {
+        "itemId": "currency-707",
+        "amount": 200
+      },
+      {
+        "itemId": "currency-708",
+        "amount": 200
+      }
+    ],
+    "statBonuses": [
+      {
+        "attrId": 1,
+        "value": 12
+      },
+      {
+        "attrId": 3,
+        "value": 3
+      },
+      {
+        "attrId": 5,
+        "value": 60
+      }
+    ]
+  }
+}

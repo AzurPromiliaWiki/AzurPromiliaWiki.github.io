@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-starsoul-nodes.schema.json",
+  "title": "Kibo Starsoul Nodes Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboStarsoulNode": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "group": { "type": "integer" },
+        "node": { "type": "integer" },
+        "type": { "type": "integer" },
+        "unlockLevel": { "type": "integer", "minimum": 0 },
+        "costs": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
+        "echoCost": { "type": "integer", "minimum": 0 },
+        "statBonuses": {
+          "type": "array",
+          "items": { "$ref": "./kibo-duel-base-stats.schema.json#/$defs/KiboStatBonus" }
+        },
+        "skillGain": { "type": "integer", "minimum": 0 },
+        "returnItems": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
+        "returnEcho": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["id", "group", "node", "type", "unlockLevel"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboStarsoulNode" }
+}

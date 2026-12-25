@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azurpromiliawiki.local/schemas/kibo-farm-products.schema.json",
+  "title": "Kibo Farm Products Dictionary",
+  "type": "object",
+  "$defs": {
+    "KiboFarmProduct": {
+      "type": "object",
+      "properties": {
+        "dropId": { "type": "integer" },
+        "itemId": { "type": "string" },
+        "dropTimeSec": { "type": "integer", "minimum": 0 },
+        "rate": { "type": "number", "minimum": 0 },
+        "minAmount": { "type": "integer", "minimum": 0 },
+        "maxAmount": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["dropId", "itemId"],
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": { "$ref": "#/$defs/KiboFarmProduct" }
+}

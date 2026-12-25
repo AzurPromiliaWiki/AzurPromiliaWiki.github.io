@@ -10,68 +10,24 @@
     }
   ],
   "$defs": {
-    "KiboStatBonus": {
-      "type": "object",
-      "properties": {
-        "attrId": { "type": "integer" },
-        "attrKey": { "type": "string" },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "value": { "type": "number" },
-        "isRatio": { "type": "boolean" }
-      },
-      "required": ["attrId", "attrKey", "name", "value"],
-      "additionalProperties": false
-    },
-    "KiboSkillLevel": {
-      "type": "object",
-      "properties": {
-        "level": { "type": "integer", "minimum": 1 },
-        "petLevel": { "type": "integer", "minimum": 1 },
-        "values": { "type": "array", "items": { "type": "string" } }
-      },
-      "required": ["level"],
-      "additionalProperties": false
-    },
-    "KiboSkill": {
+    "KiboSkillRef": {
       "type": "object",
       "properties": {
         "id": { "type": "string", "minLength": 1 },
         "role": { "enum": ["signature", "active", "passive", "break", "mount"] },
-        "slot": { "type": "integer" },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
-        "iconUrl": { "type": "string" },
-        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "levels": { "type": "array", "items": { "$ref": "#/$defs/KiboSkillLevel" } }
+        "slot": { "type": "integer" }
       },
-      "required": ["id", "role", "name"],
+      "required": ["id", "role"],
       "additionalProperties": false
     },
-    "KiboDuelTag": {
-      "type": "object",
-      "properties": {
-        "id": { "type": "integer" },
-        "key": { "type": "string" },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "iconUrl": { "type": "string" }
-      },
-      "required": ["id", "key", "name"],
-      "additionalProperties": false
-    },
-    "KiboDuelSkill": {
+    "KiboDuelSkillRef": {
       "type": "object",
       "properties": {
         "id": { "type": "string", "minLength": 1 },
         "role": { "enum": ["active", "ultimate", "passive"] },
-        "slot": { "type": "integer" },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
-        "iconUrl": { "type": "string" },
-        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "values": { "type": "array", "items": { "type": "string" } }
+        "slot": { "type": "integer" }
       },
-      "required": ["id", "role", "name"],
+      "required": ["id", "role"],
       "additionalProperties": false
     },
     "KiboDuelInfo": {
@@ -79,9 +35,9 @@
       "properties": {
         "kiboType": { "type": "integer" },
         "deployTimeMs": { "type": "integer", "minimum": 0 },
-        "tags": { "type": "array", "items": { "$ref": "#/$defs/KiboDuelTag" } },
-        "skills": { "type": "array", "items": { "$ref": "#/$defs/KiboDuelSkill" } },
-        "baseStats": { "type": "array", "items": { "$ref": "#/$defs/KiboStatBonus" } }
+        "tagIds": { "type": "array", "items": { "type": ["integer", "string"] } },
+        "skills": { "type": "array", "items": { "$ref": "#/$defs/KiboDuelSkillRef" } },
+        "baseStatKeys": { "type": "array", "items": { "type": "string", "minLength": 1 } }
       },
       "additionalProperties": false
     },
@@ -93,80 +49,6 @@
         "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
       },
       "required": ["id", "attrId", "name"],
-      "additionalProperties": false
-    },
-    "KiboDnaEntry": {
-      "type": "object",
-      "properties": {
-        "id": { "type": "integer", "minimum": 1 },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "rarity": { "type": "integer" },
-        "isRarity": { "type": "boolean" },
-        "gradeScore": { "type": "integer" },
-        "type": { "type": "integer" },
-        "typeName": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "typeIconUrl": { "type": "string" },
-        "talentDnaType": { "type": "integer" },
-        "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
-        "evoDnaId": { "type": "integer" },
-        "fruitItemId": { "type": "string" }
-      },
-      "required": ["id", "name"],
-      "additionalProperties": false
-    },
-    "KiboStarsoulNode": {
-      "type": "object",
-      "properties": {
-        "id": { "type": "integer" },
-        "group": { "type": "integer" },
-        "node": { "type": "integer" },
-        "type": { "type": "integer" },
-        "unlockLevel": { "type": "integer", "minimum": 0 },
-        "costs": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
-        "echoCost": { "type": "integer", "minimum": 0 },
-        "statBonuses": { "type": "array", "items": { "$ref": "#/$defs/KiboStatBonus" } },
-        "skillGain": { "type": "integer", "minimum": 0 },
-        "returnItems": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
-        "returnEcho": { "type": "integer", "minimum": 0 }
-      },
-      "required": ["id", "group", "node", "type", "unlockLevel"],
-      "additionalProperties": false
-    },
-    "KiboFarmProduct": {
-      "type": "object",
-      "properties": {
-        "dropId": { "type": "integer" },
-        "itemId": { "type": "string" },
-        "dropTimeSec": { "type": "integer", "minimum": 0 },
-        "rate": { "type": "number", "minimum": 0 },
-        "minAmount": { "type": "integer", "minimum": 0 },
-        "maxAmount": { "type": "integer", "minimum": 0 }
-      },
-      "required": ["dropId", "itemId"],
-      "additionalProperties": false
-    },
-    "KiboHomesteadTalentLevel": {
-      "type": "object",
-      "properties": {
-        "level": { "type": "integer", "minimum": 1 },
-        "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
-      },
-      "required": ["level", "description"],
-      "additionalProperties": false
-    },
-    "KiboHomesteadTalent": {
-      "type": "object",
-      "properties": {
-        "groupId": { "type": "integer", "minimum": 1 },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "iconUrl": { "type": "string" },
-        "tagIconUrl": { "type": "string" },
-        "minLevel": { "type": "integer", "minimum": 1 },
-        "maxLevel": { "type": "integer", "minimum": 1 },
-        "levels": { "type": "array", "items": { "$ref": "#/$defs/KiboHomesteadTalentLevel" } }
-      },
-      "required": ["groupId", "name", "minLevel", "maxLevel", "levels"],
       "additionalProperties": false
     },
     "KiboLaborDetail": {
@@ -186,9 +68,9 @@
           "minItems": 2,
           "maxItems": 2
         },
-        "talents": {
+        "talentIds": {
           "type": "array",
-          "items": { "$ref": "#/$defs/KiboHomesteadTalent" }
+          "items": { "type": ["integer", "string"] }
         }
       },
       "required": ["role", "scoreRange"],
@@ -206,7 +88,7 @@
         "farmExp": { "type": "integer", "minimum": 0 },
         "recommended": { "type": "boolean" },
         "laborDetails": { "type": "array", "items": { "$ref": "#/$defs/KiboLaborDetail" } },
-        "farmProducts": { "type": "array", "items": { "$ref": "#/$defs/KiboFarmProduct" } }
+        "farmProductIds": { "type": "array", "items": { "type": ["integer", "string"] } }
       },
       "additionalProperties": false
     },
@@ -257,18 +139,6 @@
       "required": ["id", "gameId", "name"],
       "additionalProperties": false
     },
-    "KiboCodexLevel": {
-      "type": "object",
-      "properties": {
-        "level": { "type": "integer", "minimum": 1 },
-        "name": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
-        "exp": { "type": "integer", "minimum": 0 },
-        "rewards": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
-        "statBonuses": { "type": "array", "items": { "$ref": "#/$defs/KiboStatBonus" } }
-      },
-      "required": ["level", "exp"],
-      "additionalProperties": false
-    },
     "KiboCodexTask": {
       "type": "object",
       "properties": {
@@ -291,7 +161,7 @@
     "KiboCodexResearch": {
       "type": "object",
       "properties": {
-        "levels": { "type": "array", "items": { "$ref": "#/$defs/KiboCodexLevel" } },
+        "levelKeys": { "type": "array", "items": { "type": "string", "minLength": 1 } },
         "taskChains": { "type": "array", "items": { "type": "array", "items": { "$ref": "#/$defs/KiboCodexTask" } } },
         "reportTimes": { "type": "integer", "minimum": 0 },
         "reportRewards": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/ItemStack" } },
@@ -380,19 +250,19 @@
     "obtainedFromCharacters": { "type": "array", "items": { "$ref": "#/$defs/KiboCharacterRewardLink" } },
     "eggIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
     "skins": { "type": "array", "items": { "$ref": "#/$defs/KiboSkin" } },
-    "growthStats": { "type": "array", "items": { "$ref": "#/$defs/KiboStatBonus" } },
+    "growthStats": { "type": "array", "items": { "$ref": "./kibo-duel-base-stats.schema.json#/$defs/KiboStatBonus" } },
     "recommendedStats": { "type": "array", "items": { "$ref": "#/$defs/KiboRecommendedStat" } },
-    "skills": { "type": "array", "items": { "$ref": "#/$defs/KiboSkill" } },
+    "skills": { "type": "array", "items": { "$ref": "#/$defs/KiboSkillRef" } },
     "duel": { "$ref": "#/$defs/KiboDuelInfo" },
     "homesteadRoles": { "type": "array", "items": { "$ref": "./common.schema.json#/$defs/HomesteadRoleKey" }, "uniqueItems": true },
     "homestead": { "$ref": "#/$defs/KiboHomesteadInfo" },
     "evolution": { "$ref": "#/$defs/KiboEvolutionInfo" },
     "starsoulId": { "type": "integer", "minimum": 0 },
     "starsoulItemId": { "type": "string", "minLength": 1 },
-    "starsoulNodes": { "type": "array", "items": { "$ref": "#/$defs/KiboStarsoulNode" } },
-    "innateDnas": { "type": "array", "items": { "$ref": "#/$defs/KiboDnaEntry" } },
-    "specialDnas": { "type": "array", "items": { "$ref": "#/$defs/KiboDnaEntry" } },
-    "recommendedDnas": { "type": "array", "items": { "$ref": "#/$defs/KiboDnaEntry" } }
+    "starsoulNodeIds": { "type": "array", "items": { "type": ["integer", "string"] } },
+    "innateDnaIds": { "type": "array", "items": { "type": ["integer", "string"] } },
+    "specialDnaIds": { "type": "array", "items": { "type": ["integer", "string"] } },
+    "recommendedDnaIds": { "type": "array", "items": { "type": ["integer", "string"] } }
   },
   "unevaluatedProperties": false
 }
