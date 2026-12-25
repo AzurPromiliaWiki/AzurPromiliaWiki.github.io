@@ -317,8 +317,6 @@ export function EquipmentProgressionTab({ entry }: EquipmentProgressionTabProps)
                     </span>
                   </th>
                 ))}
-                <th>{t.detail.substats}</th>
-                <th>{t.detail.smeltPoint}</th>
                 <th>{t.detail.cost}</th>
                 {hasReturnItems && <th>{t.detail.equipmentReturnItems}</th>}
               </tr>
@@ -339,8 +337,6 @@ export function EquipmentProgressionTab({ entry }: EquipmentProgressionTabProps)
                       </td>
                     )
                   })}
-                  <td className="mono num">{lvl.entries}</td>
-                  <td className="mono num">{lvl.smeltPoint}</td>
                   <td>
                     {lvl.cost && lvl.cost.length > 0 ? <ItemStackList items={lvl.cost} /> : '—'}
                   </td>
