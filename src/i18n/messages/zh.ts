@@ -1107,6 +1107,7 @@ export const zh = {
     colSampleCoords: '示例坐标 (X, Z)',
     chipInfo: '区域资料',
     chipObjectives: '探索目标',
+    tabRegions: '区域',
     tabPois: '探索点位',
     tabStores: '商店',
     colFirstClearRewards: '首通掉落',

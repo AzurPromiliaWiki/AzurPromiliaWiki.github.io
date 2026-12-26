@@ -1,4 +1,4 @@
-import { Compass } from 'lucide-react'
+import { ArrowRight, Compass } from 'lucide-react'
 import { Button, Tab, Tabs } from 'material/react'
 import { useEffect, useMemo, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
@@ -6,7 +6,7 @@ import { DataTable } from '@/components/wiki/DataTable'
 import { DetailHeader } from '@/components/wiki/DetailHeader'
 import { EntityLink } from '@/components/wiki/EntityLink'
 import { KeyValueGrid } from '@/components/wiki/KeyValueGrid'
-import { SectionCard } from '@/components/wiki/SectionCard'
+import { InteractiveCard, SectionCard } from '@/components/wiki/SectionCard'
 import { ShopGroupBrowser } from '@/components/wiki/ShopShared'
 import { InlineEmpty, StatePanel } from '@/components/wiki/StatePanel'
 import { SubPageNavChips, type SubPageNavChipItem } from '@/components/wiki/SubPageNavChips'
@@ -35,8 +35,18 @@ import {
   type ExploreRewardStack,
 } from '@/types/explore'
 
-type TopTabKey = 'info' | 'objectives' | 'pois' | 'stores'
+type TopTabKey = 'info' | 'regions' | 'objectives' | 'pois' | 'stores'
 type PoiCategoryKey = ExploreMarkerCategory | 'collectible'
+
+const KEY_COUNT_CATEGORIES: readonly ExploreMarkerCategory[] = [
+  'boss',
+  'elite',
+  'kibo',
+  'chest',
+  'teleport',
+  'building',
+  'puzzle',
+] as const
 
 interface CollectibleRow {
   spawnerId: number
@@ -237,10 +247,18 @@ export function ExploreAreaPage() {
     )
   }, [areaSlug])
 
+  const hasRegionsTab = Boolean(mapMeta && !region && mapMeta.regions.length > 0)
+
   const topTabs = useMemo<Array<{ key: TopTabKey; label: string }>>(() => {
     const items: Array<{ key: TopTabKey; label: string }> = []
     if (hasInfoSection) {
       items.push({ key: 'info', label: t.explore.chipInfo })
+    }
+    if (hasRegionsTab && mapMeta) {
+      items.push({
+        key: 'regions',
+        label: t.explore.tabRegions,
+      })
     }
     if (scopedObjectives.length > 0) {
       items.push({ key: 'objectives', label: t.explore.chipObjectives })
@@ -252,7 +270,7 @@ export function ExploreAreaPage() {
       items.push({ key: 'stores', label: t.explore.tabStores })
     }
     return items
-  }, [hasInfoSection, poiCategories.length, regionShopGroups.length, scopedObjectives.length, t])
+  }, [hasInfoSection, hasRegionsTab, mapMeta, poiCategories.length, regionShopGroups.length, scopedObjectives.length, t])
 
   const isPoiRoute = useMemo(
     () => Boolean(tab && (tab === 'pois' || poiCategories.some((c) => c.key === tab))),
@@ -262,11 +280,12 @@ export function ExploreAreaPage() {
   const activeTopTab: TopTabKey | null = useMemo(() => {
     if (topTabs.length === 0) return null
     if (tab === 'info' && hasInfoSection) return 'info'
+    if (tab === 'regions' && hasRegionsTab) return 'regions'
     if (tab === 'objectives' && scopedObjectives.length > 0) return 'objectives'
     if (tab === 'stores' && regionShopGroups.length > 0) return 'stores'
     if (isPoiRoute && poiCategories.length > 0) return 'pois'
     return topTabs[0].key
-  }, [hasInfoSection, isPoiRoute, poiCategories.length, regionShopGroups.length, scopedObjectives.length, tab, topTabs])
+  }, [hasInfoSection, hasRegionsTab, isPoiRoute, poiCategories.length, regionShopGroups.length, scopedObjectives.length, tab, topTabs])
 
   const activePoiCategory: PoiCategoryKey | null = useMemo(() => {
     if (poiCategories.length === 0) return null
@@ -296,6 +315,44 @@ export function ExploreAreaPage() {
       })),
     [areaSlug, localePath, poiCategories],
   )
+
+  const regionCardItems = useMemo(() => {
+    if (!hasRegionsTab || !mapMeta || !mapData) return []
+    return mapMeta.regions.map((rg) => {
+      const rgSlug = buildExploreAreaSlug(mapMeta.sceneId, rg.areaId)
+      const rgName = resolveLocalizedText(rg.name, locale) ?? String(rg.areaId)
+      const rgMarkers = filterMarkersByRegion(mapMeta, mapData.markers, rg.areaId)
+      const rgCounts: Partial<Record<ExploreMarkerCategory, number>> = {}
+      for (const m of rgMarkers) {
+        rgCounts[m.category] = (rgCounts[m.category] ?? 0) + 1
+      }
+      const childSubAreas = mapMeta.subAreas
+        .filter((sa) => sa.mainAreaId === rg.areaId)
+        .map((sa) => resolveLocalizedText(sa.name, locale))
+        .filter((name): name is string => Boolean(name))
+      const objectiveCount = (mapMeta.objectives ?? []).filter((o) => o.areaId === rg.areaId).length
+      let collectibleCount = 0
+      if (rg.vertices.length >= 3) {
+        for (const grp of mapData.collectibles as ExploreCollectibleGroup[]) {
+          for (const [x, z] of grp.points) {
+            if (pointInPolygon(x, z, rg.vertices)) collectibleCount += 1
+          }
+        }
+      }
+      return {
+        areaId: rg.areaId,
+        slug: rgSlug,
+        name: rgName,
+        iconUrl: rg.iconUrl,
+        exp: rg.exp,
+        totalMarkers: rgMarkers.length,
+        counts: rgCounts,
+        subAreaNames: childSubAreas,
+        objectiveCount,
+        collectibleCount,
+      }
+    })
+  }, [hasRegionsTab, locale, mapData, mapMeta])
 
   const formatMarkerArea = (m: ExploreMarker): string => {
     const subName = m.subAreaId !== undefined ? areaNameMap.get(m.subAreaId) : undefined
@@ -466,9 +523,17 @@ export function ExploreAreaPage() {
       <DetailHeader
         breadcrumbs={breadcrumbs}
         leading={
-          <span className="icon-box" style={{ width: 52, height: 52 }}>
-            <Compass size={26} />
-          </span>
+          region?.iconUrl || mapMeta?.iconUrl ? (
+            <img
+              src={region?.iconUrl ?? mapMeta?.iconUrl}
+              alt={pageTitle}
+              style={{ width: 64, height: 64, objectFit: 'contain', flexShrink: 0 }}
+            />
+          ) : (
+            <span className="icon-box" style={{ width: 52, height: 52 }}>
+              <Compass size={26} />
+            </span>
+          )
         }
         eyebrow={t.modules.explore.category}
         title={pageTitle}
@@ -528,18 +593,21 @@ export function ExploreAreaPage() {
             <InlineEmpty message={t.explore.emptySearch} />
           ) : activeTopTab === 'info' ? (
             <div className="stack-lg">
+              {mapMeta.coverUrl && (
+                <div className="wiki-card-cover">
+                  <img src={mapMeta.coverUrl} alt={mapName} />
+                </div>
+              )}
               {mapMeta.cityInfo && (
                 <WikiSection title={t.explore.cityInfoTitle}>
                   {mapMeta.cityInfo.domainDesc && (
-                    <SectionCard tone="subtle">
-                      <p className="t-body-md">
-                        {resolveLocalizedText(mapMeta.cityInfo.domainDesc, locale)}
-                      </p>
-                    </SectionCard>
+                    <p className="muted t-body-md pre-line">
+                      {resolveLocalizedText(mapMeta.cityInfo.domainDesc, locale)}
+                    </p>
                   )}
                   <KeyValueGrid
-                    variant="tiles"
-                    columns={4}
+                    variant="rows"
+                    columns={2}
                     items={[
                       {
                         label: t.explore.mountLabel,
@@ -671,6 +739,63 @@ export function ExploreAreaPage() {
                   </DataTable>
                 </WikiSection>
               )}
+            </div>
+          ) : activeTopTab === 'regions' ? (
+            <div className="grid-2">
+              {regionCardItems.map((rg) => (
+                <InteractiveCard key={rg.areaId} to={localePath(`explore/${rg.slug}`)}>
+                  <div className="row-between" style={{ gap: 12 }}>
+                    <div className="row-nowrap" style={{ gap: 12, minWidth: 0, flex: 1 }}>
+                      {rg.iconUrl && (
+                        <img
+                          src={rg.iconUrl}
+                          alt={rg.name}
+                          style={{ width: 44, height: 44, objectFit: 'contain', flexShrink: 0 }}
+                        />
+                      )}
+                      <div className="stack" style={{ gap: 2, minWidth: 0 }}>
+                        <span className="primary-text t-label-md">{mapName}</span>
+                        <h3 className="t-title-md">{rg.name}</h3>
+                      </div>
+                    </div>
+                    <ArrowRight size={18} className="muted" style={{ flexShrink: 0 }} />
+                  </div>
+
+                  {rg.subAreaNames.length > 0 && (
+                    <p className="muted t-body-sm">{rg.subAreaNames.join(' · ')}</p>
+                  )}
+
+                  <div className="row" style={{ gap: 6, flexWrap: 'wrap', marginTop: 4 }}>
+                    <span className="md-pill accent num">
+                      {formatMessage(t.explore.poiTotalBadge, { count: rg.totalMarkers })}
+                    </span>
+                    {rg.exp !== undefined && rg.exp > 0 && (
+                      <span className="md-pill num">
+                        {formatMessage(t.explore.regionExpBadge, { exp: rg.exp })}
+                      </span>
+                    )}
+                    {rg.objectiveCount > 0 && (
+                      <span className="md-pill num">
+                        {formatMessage(t.explore.objectiveCountBadge, { count: rg.objectiveCount })}
+                      </span>
+                    )}
+                    {rg.collectibleCount > 0 && (
+                      <span className="md-pill num">
+                        {t.explore.collectiblesLayer} {rg.collectibleCount}
+                      </span>
+                    )}
+                    {KEY_COUNT_CATEGORIES.map((cat) => {
+                      const cnt = rg.counts[cat]
+                      if (!cnt) return null
+                      return (
+                        <span key={cat} className="md-pill num">
+                          {t.explore.categories[cat]} {cnt}
+                        </span>
+                      )
+                    })}
+                  </div>
+                </InteractiveCard>
+              ))}
             </div>
           ) : activeTopTab === 'objectives' ? (
             filteredObjectives.length === 0 ? (

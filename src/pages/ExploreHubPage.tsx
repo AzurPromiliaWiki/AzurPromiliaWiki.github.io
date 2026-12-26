@@ -148,14 +148,23 @@ export function ExploreHubPage() {
               <div className="grid-2">
                 {/* Full Map Card */}
                 <InteractiveCard to={localePath(`explore/${fullSlug}`)}>
-                  <div className="row-between" style={{ gap: 8 }}>
-                    <div className="stack" style={{ gap: 2 }}>
-                      <span className="primary-text t-label-md">
-                        {hasRegions ? t.explore.fullMapBadge : t.explore.standaloneAreaBadge}
-                      </span>
-                      <h3 className="t-title-md">{mapName}</h3>
+                  <div className="row-between" style={{ gap: 12 }}>
+                    <div className="row-nowrap" style={{ gap: 12, minWidth: 0, flex: 1 }}>
+                      {mapMeta.iconUrl && (
+                        <img
+                          src={mapMeta.iconUrl}
+                          alt={mapName}
+                          style={{ width: 48, height: 48, objectFit: 'contain', flexShrink: 0 }}
+                        />
+                      )}
+                      <div className="stack" style={{ gap: 2, minWidth: 0 }}>
+                        <span className="primary-text t-label-md">
+                          {hasRegions ? t.explore.fullMapBadge : t.explore.standaloneAreaBadge}
+                        </span>
+                        <h3 className="t-title-md">{mapName}</h3>
+                      </div>
                     </div>
-                    <ArrowRight size={18} className="muted" />
+                    <ArrowRight size={18} className="muted" style={{ flexShrink: 0 }} />
                   </div>
                   {mapMeta.cityInfo?.domainDesc && (
                     <p className="muted t-body-sm">
@@ -209,12 +218,21 @@ export function ExploreHubPage() {
 
                   return (
                     <InteractiveCard key={rg.areaId} to={localePath(`explore/${rgSlug}`)}>
-                      <div className="row-between" style={{ gap: 8 }}>
-                        <div className="stack" style={{ gap: 2 }}>
-                          <span className="primary-text t-label-md">{mapName}</span>
-                          <h3 className="t-title-md">{`${mapName} - ${rgName}`}</h3>
+                      <div className="row-between" style={{ gap: 12 }}>
+                        <div className="row-nowrap" style={{ gap: 12, minWidth: 0, flex: 1 }}>
+                          {rg.iconUrl && (
+                            <img
+                              src={rg.iconUrl}
+                              alt={rgName}
+                              style={{ width: 44, height: 44, objectFit: 'contain', flexShrink: 0 }}
+                            />
+                          )}
+                          <div className="stack" style={{ gap: 2, minWidth: 0 }}>
+                            <span className="primary-text t-label-md">{mapName}</span>
+                            <h3 className="t-title-md">{`${mapName} - ${rgName}`}</h3>
+                          </div>
                         </div>
-                        <ArrowRight size={18} className="muted" />
+                        <ArrowRight size={18} className="muted" style={{ flexShrink: 0 }} />
                       </div>
 
                       {childSubAreas.length > 0 && (
