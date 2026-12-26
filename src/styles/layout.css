@@ -581,6 +581,7 @@ a {
   flex-direction: column;
   gap: 2px;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* State Panel (empty / 404 / not found) */
@@ -901,6 +902,7 @@ details.md-accordion > .md-accordion-body {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
+  min-width: 0;
   padding: 10px 0;
   border-bottom: 1px solid var(--mtrl-sys-color-outline-variant);
   font-size: var(--mtrl-sys-typescale-body-medium-font-size);

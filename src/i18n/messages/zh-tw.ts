@@ -1109,6 +1109,7 @@ export const zhTw: TranslationSchema = {
     colSampleCoords: '範例座標 (X, Z)',
     chipInfo: '區域資料',
     chipObjectives: '探索目標',
+    tabRegions: '區域',
     tabPois: '探索點位',
     tabStores: '商店',
     colFirstClearRewards: '首通掉落',

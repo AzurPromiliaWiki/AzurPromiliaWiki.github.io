@@ -8,6 +8,8 @@
       "ja": "芽吹の谷",
       "en": "[AI]Newbud Valley"
     },
+    "iconUrl": "/images/UI/Icon/PointArea/tex_icon_pointarea_xysg.png",
+    "coverUrl": "/images/UI/Texture/MapExploration/tex_explore_mainmain_bg002__z81.png",
     "sceneSize": [
       2100,
       2100
@@ -26,6 +28,7 @@
           "ja": "風導の森",
           "en": "[AI]Windrest Woods"
         },
+        "iconUrl": "/images/UI/Icon/PointDomain/tex_icon_pointdomain_xysg2.png",
         "center": [
           184,
           -420.93
@@ -188,6 +191,7 @@
           "ja": "霧隠れの森",
           "en": "[AI]Mistleaf Thicket"
         },
+        "iconUrl": "/images/UI/Icon/PointDomain/tex_icon_pointdomain_xysg3.png",
         "center": [
           -423,
           -13
@@ -322,6 +326,7 @@
           "ja": "鷹の連峰",
           "en": "[AI]Fatecrag Highlands"
         },
+        "iconUrl": "/images/UI/Icon/PointDomain/tex_icon_pointdomain_xysg4.png",
         "center": [
           536,
           -29
@@ -10877,6 +10882,8 @@
       "ja": "都市国家フリス",
       "en": "[AI]City-State of Felis"
     },
+    "iconUrl": "/images/UI/Icon/PointArea/tex_icon_pointarea_zlcb.png",
+    "coverUrl": "/images/UI/Texture/MapExploration/tex_explore_mainmain_bg001__z81.png",
     "sceneSize": [
       2500,
       2500
@@ -18859,6 +18866,7 @@
       "ja": "シャルル村",
       "en": "[AI]Charlulu Village"
     },
+    "iconUrl": "/images/UI/Icon/PointArea/tex_icon_pointarea_xllc.png",
     "sceneSize": [
       350,
       350

@@ -5,7 +5,7 @@ import { getModuleIconSvg, ModuleIcon } from '@/components/wiki/ModuleIcon'
 import { useI18n } from '@/contexts/I18nContext'
 import { DUNGEON_SUB_PAGES } from '@/data/dungeonSections'
 import { EVENT_SUB_PAGES, getEventSubPagePath } from '@/data/eventSections'
-import { EXPLORE_NAV_GROUPS, EXPLORE_NAV_ITEMS } from '@/data/exploreSections'
+import { EXPLORE_NAV_GROUPS } from '@/data/exploreSections'
 import { HOMESTEAD_SUB_PAGES } from '@/data/homesteadSections'
 import { ITEM_SUB_PAGES } from '@/data/itemSections'
 import { SHOP_SUB_PAGES } from '@/data/shopSections'
@@ -50,10 +50,15 @@ export function Sidebar({
       pathname.includes(`/events/${getEventSubPagePath(s.key)}`),
     )
     if (eventSub) return `events/${getEventSubPagePath(eventSub.key)}`
-    const exploreSub = EXPLORE_NAV_ITEMS.find(
-      (s) => pathname.includes(`/explore/${s.slug}/`) || pathname.endsWith(`/explore/${s.slug}`),
+    const exploreGroup = EXPLORE_NAV_GROUPS.find(
+      (g) =>
+        pathname.includes(`/explore/${g.slug}/`) ||
+        pathname.endsWith(`/explore/${g.slug}`) ||
+        (g.children ?? []).some(
+          (c) => pathname.includes(`/explore/${c.slug}/`) || pathname.endsWith(`/explore/${c.slug}`),
+        ),
     )
-    if (exploreSub) return `explore/${exploreSub.slug}`
+    if (exploreGroup) return `explore/${exploreGroup.slug}`
     if (pathname.includes('/kibo/eggs')) return 'kibo/eggs'
     if (pathname.includes('/kibo/system')) return 'kibo/system'
     if (pathname.includes('/equipment/perks')) return 'equipment/perks'
@@ -365,153 +370,149 @@ export function Sidebar({
         <NavigationDrawerItem type="divider" />
         {databaseModules.map((mod) => {
           if (mod.key === 'kibo') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              <NavigationDrawerItem
-                key="kibo-eggs"
-                value="kibo/eggs"
-                label={`  ${t.nav.eggs}`}
-              />,
-              <NavigationDrawerItem
-                key="kibo-system"
-                value="kibo/system"
-                label={`  ${t.detail.kiboSystemRefTitle}`}
-              />,
-            ]
+                selectable
+              >
+                <NavigationDrawerItem value="kibo/eggs" label={t.nav.eggs} />
+                <NavigationDrawerItem value="kibo/system" label={t.detail.kiboSystemRefTitle} />
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'equipment') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              <NavigationDrawerItem
-                key="equipment-perks"
-                value="equipment/perks"
-                label={`  ${t.detail.equipmentPerksTitle}`}
-              />,
-            ]
+                selectable
+              >
+                <NavigationDrawerItem
+                  value="equipment/perks"
+                  label={t.detail.equipmentPerksTitle}
+                />
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'dungeons') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              ...DUNGEON_SUB_PAGES.map((section) => (
-                <NavigationDrawerItem
-                  key={`${mod.key}-${section.key}`}
-                  value={`dungeons/${section.path}`}
-                  label={`  ${t.dungeonSubPages[section.key].title}`}
-                />
-              )),
-            ]
+                selectable
+              >
+                {DUNGEON_SUB_PAGES.map((section) => (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`dungeons/${section.path}`}
+                    label={t.dungeonSubPages[section.key].title}
+                  />
+                ))}
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'items') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              ...ITEM_SUB_PAGES.map((section) => (
-                <NavigationDrawerItem
-                  key={`${mod.key}-${section.key}`}
-                  value={`items/${section.path}`}
-                  label={`  ${t.itemSubPages[section.key].title}`}
-                />
-              )),
-            ]
+                selectable
+              >
+                {ITEM_SUB_PAGES.map((section) => (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`items/${section.path}`}
+                    label={t.itemSubPages[section.key].title}
+                  />
+                ))}
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'homestead') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              ...HOMESTEAD_SUB_PAGES.map((section) => (
-                <NavigationDrawerItem
-                  key={`${mod.key}-${section.key}`}
-                  value={`homestead/${section.path}`}
-                  label={`  ${t.homesteadSubPages[section.key].title}`}
-                />
-              )),
-              <NavigationDrawerItem
-                key="homestead-shop"
-                value="homestead/shop"
-                label={`  ${t.homesteadShop.title}`}
-              />,
-            ]
+                selectable
+              >
+                {HOMESTEAD_SUB_PAGES.map((section) => (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`homestead/${section.path}`}
+                    label={t.homesteadSubPages[section.key].title}
+                  />
+                ))}
+                <NavigationDrawerItem value="homestead/shop" label={t.homesteadShop.title} />
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'events') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              ...EVENT_SUB_PAGES.map((section) => (
-                <NavigationDrawerItem
-                  key={`${mod.key}-${section.key}`}
-                  value={`events/${getEventSubPagePath(section.key)}`}
-                  label={`  ${t.events.subPages[section.key].title}`}
-                />
-              )),
-            ]
+                selectable
+              >
+                {EVENT_SUB_PAGES.map((section) => (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`events/${getEventSubPagePath(section.key)}`}
+                    label={t.events.subPages[section.key].title}
+                  />
+                ))}
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'shop') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              ...SHOP_SUB_PAGES.map((section) => (
-                <NavigationDrawerItem
-                  key={`${mod.key}-${section.key}`}
-                  value={`shop/${section.path}`}
-                  label={`  ${t.shopSubPages[section.key].title}`}
-                />
-              )),
-            ]
+                selectable
+              >
+                {SHOP_SUB_PAGES.map((section) => (
+                  <NavigationDrawerItem
+                    key={`${mod.key}-${section.key}`}
+                    value={`shop/${section.path}`}
+                    label={t.shopSubPages[section.key].title}
+                  />
+                ))}
+              </NavigationDrawerItem>
+            )
           }
           if (mod.key === 'explore') {
-            return [
+            return (
               <NavigationDrawerItem
                 key={mod.key}
                 value={mod.path}
                 label={t.nav[mod.key]}
                 icon={getModuleIconSvg(mod.key)}
-              />,
-              ...EXPLORE_NAV_GROUPS.flatMap((group) => [
-                <NavigationDrawerItem
-                  key={`${mod.key}-${group.slug}`}
-                  value={`explore/${group.slug}`}
-                  label={`  ${resolveLocalizedText(group.label, locale) ?? group.slug}`}
-                />,
-                ...(group.children ?? []).map((child) => (
+                selectable
+              >
+                {EXPLORE_NAV_GROUPS.map((group) => (
                   <NavigationDrawerItem
-                    key={`${mod.key}-${child.slug}`}
-                    value={`explore/${child.slug}`}
-                    label={`    ${resolveLocalizedText(child.label, locale) ?? child.slug}`}
+                    key={`${mod.key}-${group.slug}`}
+                    value={`explore/${group.slug}`}
+                    label={resolveLocalizedText(group.label, locale) ?? group.slug}
                   />
-                )),
-              ]),
-            ]
+                ))}
+              </NavigationDrawerItem>
+            )
           }
           return (
             <NavigationDrawerItem

@@ -10,7 +10,7 @@
     },
     "game-client": {
       "baseUrl": "local://game-client",
-      "syncedAt": "2026-12-25T22:18:48.749Z",
+      "syncedAt": "2026-12-25T23:42:48.079Z",
       "tableVersion": "36073714",
       "assetVersion": "36073714"
     }
@@ -19,17 +19,17 @@
     "characters": {
       "count": 24,
       "added": 0,
-      "updated": 24,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
+      "unchanged": 24,
       "sha256": "494586b7fcc962170937f901b366bb3ec30528f17a1aeaaba7d8bc12fa7b362b"
     },
     "soulessences": {
       "count": 80,
       "added": 0,
-      "updated": 80,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
+      "unchanged": 80,
       "sha256": "047fd59b8bc6689b6b48d61921b9c5d88897b5b09f065b1d835093e0c1544e7b"
     },
     "gacha": {
@@ -59,9 +59,9 @@
     "items": {
       "count": 1124,
       "added": 0,
-      "updated": 76,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 1048,
+      "unchanged": 1124,
       "sha256": "d47841e10239fceb85f4151243f9f48bc058df28b43adc31c6cb8bc6ca96e3d8"
     },
     "equipment": {
@@ -83,9 +83,9 @@
     "homestead": {
       "count": 63,
       "added": 0,
-      "updated": 19,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 44,
+      "unchanged": 63,
       "sha256": "b286892f7b5ce4c6ffa42b39dd1f1ef85697c133519651d5e481b9da55bfd311"
     },
     "events": {
@@ -107,9 +107,9 @@
     "character-talent-runes": {
       "count": 76,
       "added": 0,
-      "updated": 76,
+      "updated": 0,
       "removed": 0,
-      "unchanged": 0,
+      "unchanged": 76,
       "sha256": "80afca08e4bbf58672d7cb975c585ea90d45c6c1dbecff2bcf96a2d55d2e5b5a"
     },
     "kibo-starsoul-nodes": {
@@ -172,16 +172,16 @@
       "count": 33,
       "added": 0,
       "updated": 0,
-      "removed": 0,
+      "removed": 1,
       "unchanged": 33,
       "sha256": "fdbfdfcbda1c0a6b225e8548c045fca2b1718bf33a7df728c959a5a68ceb2c65"
     },
     "attrs": {
       "count": 33,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "removed": 0,
-      "unchanged": 32,
+      "unchanged": 33,
       "sha256": "19bfcf67d7977b37199625ac80df7b25a49e4c7e8e831f0ea4cbeaa40be27985"
     },
     "kibo-farm-products": {

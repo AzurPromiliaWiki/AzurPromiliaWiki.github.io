@@ -1109,6 +1109,7 @@ export const en: TranslationSchema = {
     colSampleCoords: 'Sample Coords (X, Z)',
     chipInfo: 'Area Info',
     chipObjectives: 'Objectives',
+    tabRegions: 'Regions',
     tabPois: 'POIs',
     tabStores: 'Shops',
     colFirstClearRewards: 'First Clear Drops',

@@ -48,6 +48,7 @@ export interface ExploreRegionFacility {
 export interface ExploreRegion {
   areaId: number
   name: LocalizedText
+  iconUrl?: string
   center: [number, number]
   vertices: Array<[number, number]>
   exp?: number
@@ -146,6 +147,8 @@ export interface ExploreMapMeta {
   sceneId: number
   areaId: number
   name: LocalizedText
+  iconUrl?: string
+  coverUrl?: string
   sceneSize: [number, number]
   mapOffset: [number, number]
   mapRotation: number

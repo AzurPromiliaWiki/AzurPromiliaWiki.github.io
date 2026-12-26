@@ -32,7 +32,7 @@ export function KeyValueGrid({
         {items.map((item) => (
           <div key={item.label} className="wiki-kv-tile">
             <dt className="muted t-label-md">{item.label}</dt>
-            <dd className="t-title-sm" style={{ margin: 0 }}>
+            <dd className="t-title-sm" style={{ margin: 0, minWidth: 0, overflowWrap: 'anywhere' }}>
               {item.value}
             </dd>
           </div>
@@ -48,7 +48,10 @@ export function KeyValueGrid({
           <dt className="muted t-body-md" style={{ flexShrink: 0 }}>
             {item.label}
           </dt>
-          <dd className="t-body-md" style={{ margin: 0, textAlign: 'right', fontWeight: 500 }}>
+          <dd
+            className="t-body-md"
+            style={{ margin: 0, minWidth: 0, textAlign: 'right', fontWeight: 500, overflowWrap: 'anywhere' }}
+          >
             {item.value}
           </dd>
         </div>

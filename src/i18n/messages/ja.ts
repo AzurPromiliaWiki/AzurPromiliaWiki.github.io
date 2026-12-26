@@ -1109,6 +1109,7 @@ export const ja: TranslationSchema = {
     colSampleCoords: '座標例 (X, Z)',
     chipInfo: 'エリア情報',
     chipObjectives: '探索目標',
+    tabRegions: 'エリア',
     tabPois: '探索ポイント',
     tabStores: 'ショップ',
     colFirstClearRewards: '初回報酬',
