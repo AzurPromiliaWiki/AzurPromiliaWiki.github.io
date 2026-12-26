@@ -1,8 +1,7 @@
 import { useEffect } from 'react'
+import { PRIMARY_SITE_ORIGIN } from '@/config/site'
 import { useI18n } from '@/contexts/I18nContext'
 import { DEFAULT_LOCALE, LOCALE_META, SUPPORTED_LOCALES, type Locale } from '@/i18n'
-
-export const SITE_ORIGIN = 'https://azurpromiliawiki.github.io'
 
 const OG_LOCALE_MAP: Record<Locale, string> = {
   zh: 'zh_CN',
@@ -36,12 +35,12 @@ export interface PageSeoOptions {
 function toAbsoluteUrl(value: string): string {
   if (/^https?:\/\//i.test(value)) return value
   const normalized = value.startsWith('/') ? value : `/${value}`
-  return `${SITE_ORIGIN}${normalized}`
+  return `${PRIMARY_SITE_ORIGIN}${normalized}`
 }
 
 function buildLocalizedUrl(locale: Locale, path = ''): string {
   const normalized = path.replace(/^\/+|\/+$/g, '')
-  return normalized ? `${SITE_ORIGIN}/${locale}/${normalized}/` : `${SITE_ORIGIN}/${locale}/`
+  return normalized ? `${PRIMARY_SITE_ORIGIN}/${locale}/${normalized}/` : `${PRIMARY_SITE_ORIGIN}/${locale}/`
 }
 
 function upsertMeta(selector: string, attrs: Record<string, string>, content: string) {
