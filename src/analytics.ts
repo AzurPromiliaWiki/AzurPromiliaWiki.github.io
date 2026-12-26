@@ -1,4 +1,5 @@
-const PROD_HOSTNAME = 'azurpromiliawiki.github.io'
+import { PROD_HOSTNAMES } from '@/config/site'
+
 const CLARITY_PROJECT_ID = 'zw1japi2r6'
 const GA_MEASUREMENT_ID = 'G-59BWHZRKMZ'
 
@@ -48,7 +49,7 @@ function initGoogleAnalytics(measurementId: string): void {
 export function initAnalytics(): void {
   if (initialized) return
   if (!import.meta.env.PROD) return
-  if (window.location.hostname !== PROD_HOSTNAME) return
+  if (!PROD_HOSTNAMES.has(window.location.hostname)) return
   initialized = true
   initClarity(CLARITY_PROJECT_ID)
   initGoogleAnalytics(GA_MEASUREMENT_ID)

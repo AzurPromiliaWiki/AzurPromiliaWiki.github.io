@@ -1,7 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 
-const SITE_ORIGIN = 'https://azurpromiliawiki.github.io'
+const ROOT = path.resolve(import.meta.dirname, '..')
+const SITE_CONFIG = JSON.parse(readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'))
+const SITE_ORIGIN = String(SITE_CONFIG.primaryOrigin).replace(/\/+$/, '')
 const LOCALES = [
   { code: 'zh', hreflang: 'zh-CN', ogLocale: 'zh_CN', file: 'zh.ts' },
   { code: 'zh-tw', hreflang: 'zh-TW', ogLocale: 'zh_TW', file: 'zh-tw.ts' },
@@ -11,7 +13,6 @@ const LOCALES = [
 const DEFAULT_LOCALE = 'zh'
 const MODULES = ['characters', 'kibo', 'eggs', 'soulessences', 'equipment', 'items', 'dungeons', 'gacha', 'homestead']
 
-const ROOT = path.resolve(import.meta.dirname, '..')
 const DIST_DIR = path.join(ROOT, 'dist')
 const DATA_DIR = path.join(ROOT, 'src', 'data', 'generated')
 const MESSAGES_DIR = path.join(ROOT, 'src', 'i18n', 'messages')
