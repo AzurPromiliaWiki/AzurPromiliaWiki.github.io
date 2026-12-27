@@ -3,5 +3,9 @@
   "allowedOrigins": [
     "https://azurpromiliawiki.kghost.info",
     "https://azurpromiliawiki.github.io"
+  ],
+  "aliasOrigins": [
+    "https://ap.kghost.info",
+    "https://lsxy.kghost.info"
   ]
 }

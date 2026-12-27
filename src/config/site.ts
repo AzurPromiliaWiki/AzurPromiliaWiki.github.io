@@ -8,7 +8,17 @@ export const ALLOWED_SITE_ORIGINS: readonly string[] = siteConfig.allowedOrigins
   origin.replace(/\/+$/, ''),
 )
 
+/** Short-domain alias origins that redirect immediately to the primary site origin. */
+export const ALIAS_SITE_ORIGINS: readonly string[] = siteConfig.aliasOrigins.map((origin) =>
+  origin.replace(/\/+$/, ''),
+)
+
 /** Production hostnames derived from the configured origins. */
 export const PROD_HOSTNAMES: ReadonlySet<string> = new Set(
   ALLOWED_SITE_ORIGINS.map((origin) => new URL(origin).hostname),
+)
+
+/** Alias hostnames derived from the configured alias origins. */
+export const ALIAS_HOSTNAMES: ReadonlySet<string> = new Set(
+  ALIAS_SITE_ORIGINS.map((origin) => new URL(origin).hostname.toLowerCase()),
 )
