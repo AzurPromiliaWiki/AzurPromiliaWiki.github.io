@@ -505,6 +505,53 @@ function main() {
   ].join('\n')
   writeFileSync(path.join(DIST_DIR, 'robots.txt'), robotsTxt, 'utf8')
 
+  // 2b. Write llms.txt (https://llmstxt.org/)
+  const enStrings = localeStrings.en
+  const llmsLines = [
+    `# ${enStrings.siteName}`,
+    '',
+    `> ${enStrings.homeDescription}`,
+    '',
+    `Read-only fan-made database for Azur Promilia (蓝色星原：旅谣). Available in Simplified Chinese (\`/zh/\`), Traditional Chinese (\`/zh-tw/\`), Japanese (\`/ja/\`), and English (\`/en/\`).${lastMod ? ` Last data sync: ${lastMod}.` : ''}`,
+    '',
+    '## Languages',
+    `- [简体中文 (Simplified Chinese)](${buildUrl('zh', '')}): ${localeStrings.zh.siteName} — ${localeStrings.zh.homeDescription}`,
+    `- [繁體中文 (Traditional Chinese)](${buildUrl('zh-tw', '')}): ${localeStrings['zh-tw'].siteName} — ${localeStrings['zh-tw'].homeDescription}`,
+    `- [日本語 (Japanese)](${buildUrl('ja', '')}): ${localeStrings.ja.siteName} — ${localeStrings.ja.homeDescription}`,
+    `- [English](${buildUrl('en', '')}): ${enStrings.siteName} — ${enStrings.homeDescription}`,
+    '',
+    '## Database',
+  ]
+  for (const mod of MODULES) {
+    const modPath = mod === 'eggs' ? 'kibo/eggs' : mod
+    const modInfo = enStrings.modules[mod]
+    llmsLines.push(`- [${modInfo.title}](${buildUrl('en', modPath)}): ${modInfo.description}`)
+  }
+  llmsLines.push(
+    '',
+    '## Reference',
+    `- [${enStrings.kiboSystemRefTitle}](${buildUrl('en', 'kibo/system')}): ${enStrings.kiboSystemRefDescription}`,
+    `- [${enStrings.equipmentPerksTitle}](${buildUrl('en', 'equipment/perks')}): ${enStrings.equipmentPerksDescription}`,
+    '',
+    '## Optional',
+    `- [Sitemap](${SITE_ORIGIN}/sitemap.xml): Full XML sitemap covering all localized routes and detail pages.`,
+    `- [Robots](${SITE_ORIGIN}/robots.txt): Crawler directives and sitemap reference.`,
+    '',
+  )
+  writeFileSync(path.join(DIST_DIR, 'llms.txt'), llmsLines.join('\n'), 'utf8')
+
+  // 2c. Write /.well-known/ard.json (valid empty manifest; read-only site exposes no agent tools/MCP endpoints)
+  const wellKnownDir = path.join(DIST_DIR, '.well-known')
+  mkdirSync(wellKnownDir, { recursive: true })
+  const ardManifest = {
+    specVersion: '1.0',
+    host: {
+      displayName: enStrings.siteName,
+    },
+    entries: [],
+  }
+  writeFileSync(path.join(wellKnownDir, 'ard.json'), `${JSON.stringify(ardManifest, null, 2)}\n`, 'utf8')
+
   // 3. Pre-render compact HTML for every localized route (+ minify dist/index.html)
   const indexPath = path.join(DIST_DIR, 'index.html')
   const rawIndexHtml = readFileSync(indexPath, 'utf8')
@@ -535,7 +582,7 @@ function main() {
   const avgKb = (totalHtmlBytes / htmlCount / 1024).toFixed(2)
   const elapsed = Date.now() - startedAt
   console.log(
-    `Generated sitemap.xml (${htmlCount} URLs across ${routeEntries.length} routes${lastMod ? `, lastmod ${lastMod}` : ''}), robots.txt, and ${htmlCount} HTML files (${totalMb} MB total, avg ${avgKb} KB/file) in ${elapsed}ms`,
+    `Generated sitemap.xml (${htmlCount} URLs across ${routeEntries.length} routes${lastMod ? `, lastmod ${lastMod}` : ''}), robots.txt, llms.txt, .well-known/ard.json, and ${htmlCount} HTML files (${totalMb} MB total, avg ${avgKb} KB/file) in ${elapsed}ms`,
   )
 }
 
