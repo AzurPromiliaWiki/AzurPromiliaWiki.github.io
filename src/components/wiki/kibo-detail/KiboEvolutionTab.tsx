@@ -152,17 +152,20 @@ export function KiboEvolutionTab({ entry }: KiboSectionProps) {
             <div className="row" style={{ gap: 6 }}>
               {entry.eggIds.map((eggId) => {
                 const egg = EGG_BY_ID.get(eggId)
-                const isDedicated = egg?.hatchPool.length === 1
+                const totalWeight = egg
+                  ? egg.hatchPool.reduce((sum, item) => sum + item.weight, 0)
+                  : 0
+                const poolItem = egg?.hatchPool.find((item) => item.kiboId === entry.id)
+                const pct =
+                  poolItem && totalWeight > 0
+                    ? Number(((poolItem.weight / totalWeight) * 100).toFixed(2))
+                    : undefined
                 return (
                   <EntityLink
                     key={eggId}
                     kind="kiboEgg"
                     id={eggId}
-                    suffix={
-                      egg && !isDedicated
-                        ? formatMessage(t.detail.eggHatchCount, { count: egg.hatchPool.length })
-                        : undefined
-                    }
+                    suffix={pct !== undefined ? <span className="mono num">{pct}%</span> : undefined}
                   />
                 )
               })}
