@@ -129,6 +129,7 @@ export const zhTw: TranslationSchema = {
     viewModeLabel: '列表檢視',
     kiboViewInfo: '奇波資訊',
     kiboViewAcquisition: '獲取管道',
+    kiboViewHomestead: '家園勞作',
     kiboColEntity: '奇波',
     kiboColHabitats: '野外棲息',
     kiboColEggs: '奇波蛋孵化',

@@ -127,6 +127,7 @@ export const zh = {
     viewModeLabel: '列表视图',
     kiboViewInfo: '奇波信息',
     kiboViewAcquisition: '获取渠道',
+    kiboViewHomestead: '家园劳作',
     kiboColEntity: '奇波',
     kiboColHabitats: '野外栖息',
     kiboColEggs: '奇波蛋孵化',

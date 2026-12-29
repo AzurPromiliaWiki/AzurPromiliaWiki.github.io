@@ -129,6 +129,7 @@ export const en: TranslationSchema = {
     viewModeLabel: 'List view',
     kiboViewInfo: 'Kibo Info',
     kiboViewAcquisition: 'Acquisition',
+    kiboViewHomestead: 'Homestead Labor',
     kiboColEntity: 'Kibo',
     kiboColHabitats: 'Wild Habitats',
     kiboColEggs: 'Egg Hatching',

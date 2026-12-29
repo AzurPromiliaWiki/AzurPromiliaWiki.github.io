@@ -129,6 +129,7 @@ export const ja: TranslationSchema = {
     viewModeLabel: '表示切替',
     kiboViewInfo: 'キボ情報',
     kiboViewAcquisition: '入手方法',
+    kiboViewHomestead: '拠点労働',
     kiboColEntity: 'キボ',
     kiboColHabitats: '生息地',
     kiboColEggs: 'タマゴ孵化',
