@@ -505,7 +505,6 @@ export const en: TranslationSchema = {
     itemUsageSources: 'Used In / Sources',
     itemUsageSourcesHint: 'Referenced by character progression, gear upgrades, banners, and dungeons',
     itemUsageCharacterAscension: 'Ascension',
-    itemUsageCharacterSkill: 'Skill Upgrade',
     itemUsageCharacterTalent: 'Star Talent',
     itemUsageStarGiftCompose: 'Star Gift Synthesis',
     itemUsageEquipmentUpgrade: 'Gear Upgrade',
@@ -640,6 +639,7 @@ export const en: TranslationSchema = {
     limit_evade: 'Perfect Dodge',
     counter: 'Counter',
     extreme_counter: 'Extreme Counter',
+    passive: 'Passive',
   },
   talentSkillSlots: {
     0: 'Normal Attack',

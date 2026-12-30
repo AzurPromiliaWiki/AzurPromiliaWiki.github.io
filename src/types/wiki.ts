@@ -311,10 +311,6 @@ export interface CharacterStatBonus {
 export interface CharacterSkillLevel {
   level: number
   values?: string[]
-  goldCost?: number
-  items?: ItemStack[]
-  heroLevel?: number
-  heroRank?: number
 }
 
 export interface CharacterSkill {
@@ -325,6 +321,8 @@ export interface CharacterSkill {
   element?: ElementKey
   iconUrl?: string
   description?: LocalizedText
+  specialDescription?: LocalizedText
+  valueLabels?: LocalizedText[]
   cooldownMs?: number
   spCost?: number
   maxLevel?: number

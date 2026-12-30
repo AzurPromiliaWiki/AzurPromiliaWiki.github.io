@@ -505,7 +505,6 @@ export const zhTw: TranslationSchema = {
     itemUsageSources: '相關用途',
     itemUsageSourcesHint: '以下角色養成、裝備強化、抽卡或玩法會消耗或產出該物品',
     itemUsageCharacterAscension: '角色突破',
-    itemUsageCharacterSkill: '技能升級',
     itemUsageCharacterTalent: '星賜天賦',
     itemUsageStarGiftCompose: '星賜合成材料',
     itemUsageEquipmentUpgrade: '裝備強化',
@@ -640,6 +639,7 @@ export const zhTw: TranslationSchema = {
     limit_evade: '極限閃避',
     counter: '反制',
     extreme_counter: '極限反制',
+    passive: '被動',
   },
   talentSkillSlots: {
     0: '普攻',

@@ -241,7 +241,6 @@ export const STAGE_DROP_SOURCES_BY_REF: Map<string, StageDropSource[]> = (() => 
 
 export type ItemUsageKind =
   | 'characterAscension'
-  | 'characterSkill'
   | 'characterTalent'
   | 'starGiftCompose'
   | 'equipmentUpgrade'
@@ -282,12 +281,6 @@ export const ITEM_USAGES_BY_ID: Map<string, ItemUsageSource[]> = (() => {
     for (const asc of char.ascensions ?? []) {
       if (asc.coinCost && asc.coinCost > 0) add('currency-2', { ...base, kind: 'characterAscension' })
       for (const item of asc.items ?? []) add(item.itemId, { ...base, kind: 'characterAscension' })
-    }
-    for (const skill of char.skills ?? []) {
-      for (const lvl of skill.levels ?? []) {
-        if (lvl.goldCost && lvl.goldCost > 0) add('currency-2', { ...base, kind: 'characterSkill' })
-        for (const item of lvl.items ?? []) add(item.itemId, { ...base, kind: 'characterSkill' })
-      }
     }
     for (const tr of char.talentRanks ?? []) {
       for (const cost of tr.breakthroughCosts ?? []) {

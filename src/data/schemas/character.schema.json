@@ -26,14 +26,7 @@
       "type": "object",
       "properties": {
         "level": { "type": "integer", "minimum": 1 },
-        "values": { "type": "array", "items": { "type": "string" } },
-        "goldCost": { "type": "integer", "minimum": 0 },
-        "items": {
-          "type": "array",
-          "items": { "$ref": "./common.schema.json#/$defs/ItemStack" }
-        },
-        "heroLevel": { "type": "integer", "minimum": 0 },
-        "heroRank": { "type": "integer", "minimum": 0 }
+        "values": { "type": "array", "items": { "type": "string" } }
       },
       "required": ["level"],
       "additionalProperties": false
@@ -49,6 +42,11 @@
         "element": { "$ref": "./common.schema.json#/$defs/ElementKey" },
         "iconUrl": { "$ref": "./common.schema.json#/$defs/AssetUrl" },
         "description": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "specialDescription": { "$ref": "./common.schema.json#/$defs/LocalizedText" },
+        "valueLabels": {
+          "type": "array",
+          "items": { "$ref": "./common.schema.json#/$defs/LocalizedText" }
+        },
         "cooldownMs": { "type": "integer", "minimum": 0 },
         "spCost": { "type": "number", "minimum": 0 },
         "maxLevel": { "type": "integer", "minimum": 1 },

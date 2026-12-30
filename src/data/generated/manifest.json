@@ -10,19 +10,19 @@
     },
     "game-client": {
       "baseUrl": "local://game-client",
-      "syncedAt": "2026-12-25T23:42:48.079Z",
-      "tableVersion": "36073714",
-      "assetVersion": "36073714"
+      "syncedAt": "2026-12-30T20:51:14.599Z",
+      "tableVersion": "36345835",
+      "assetVersion": "36345835"
     }
   },
   "modules": {
     "characters": {
       "count": 24,
       "added": 0,
-      "updated": 0,
+      "updated": 24,
       "removed": 0,
-      "unchanged": 24,
-      "sha256": "494586b7fcc962170937f901b366bb3ec30528f17a1aeaaba7d8bc12fa7b362b"
+      "unchanged": 0,
+      "sha256": "a50e0fa4798a39a3aa839ad6850de44f7248e8031dac647a080c33e8047f473a"
     },
     "soulessences": {
       "count": 80,

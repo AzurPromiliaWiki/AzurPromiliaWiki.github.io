@@ -299,8 +299,6 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
     switch (kind) {
       case 'characterAscension':
         return t.detail.itemUsageCharacterAscension
-      case 'characterSkill':
-        return t.detail.itemUsageCharacterSkill
       case 'characterTalent':
         return t.detail.itemUsageCharacterTalent
       case 'starGiftCompose':
@@ -318,7 +316,6 @@ export function ItemUsageSourcesBlock({ itemId }: ItemUsageSourcesBlockProps) {
 
   const order: ItemUsageKind[] = [
     'characterAscension',
-    'characterSkill',
     'characterTalent',
     'starGiftCompose',
     'equipmentUpgrade',

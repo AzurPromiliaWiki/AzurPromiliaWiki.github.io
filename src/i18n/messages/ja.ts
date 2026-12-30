@@ -505,7 +505,6 @@ export const ja: TranslationSchema = {
     itemUsageSources: '主な用途・関連',
     itemUsageSourcesHint: '以下の育成・強化・ガチャ・コンテンツで使用または獲得されます',
     itemUsageCharacterAscension: 'キャラ突破',
-    itemUsageCharacterSkill: 'スキル強化',
     itemUsageCharacterTalent: '星賜タレント',
     itemUsageStarGiftCompose: '星賜合成素材',
     itemUsageEquipmentUpgrade: '装備強化',
@@ -640,6 +639,7 @@ export const ja: TranslationSchema = {
     limit_evade: '極限回避',
     counter: 'カウンター',
     extreme_counter: '極限カウンター',
+    passive: 'パッシブ',
   },
   talentSkillSlots: {
     0: '通常攻撃',

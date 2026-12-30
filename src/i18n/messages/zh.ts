@@ -503,7 +503,6 @@ export const zh = {
     itemUsageSources: '相关用途',
     itemUsageSourcesHint: '以下角色养成、装备强化、抽卡或玩法会消耗或产出该物品',
     itemUsageCharacterAscension: '角色突破',
-    itemUsageCharacterSkill: '技能升级',
     itemUsageCharacterTalent: '星赐天赋',
     itemUsageStarGiftCompose: '星赐合成材料',
     itemUsageEquipmentUpgrade: '装备强化',
@@ -638,6 +637,7 @@ export const zh = {
     limit_evade: '极限闪避',
     counter: '反制',
     extreme_counter: '极限反制',
+    passive: '被动',
   },
   talentSkillSlots: {
     0: '普攻',
