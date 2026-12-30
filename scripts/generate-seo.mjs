@@ -12,6 +12,8 @@ const LOCALES = [
 ]
 const DEFAULT_LOCALE = 'zh'
 const MODULES = ['characters', 'kibo', 'eggs', 'soulessences', 'equipment', 'items', 'dungeons', 'gacha', 'homestead']
+// Keep individual sitemap files compact (~1 MB or less, including hreflang alternates) for fast crawler fetches.
+const MAX_ROUTES_PER_SITEMAP = 500
 
 const DIST_DIR = path.join(ROOT, 'dist')
 const DATA_DIR = path.join(ROOT, 'src', 'data', 'generated')
@@ -333,6 +335,84 @@ function renderRouteHtml(shell, localeMeta, route, strings) {
   ].join('')
 }
 
+function writeSitemaps(routeEntries, lastMod) {
+  mkdirSync(DIST_DIR, { recursive: true })
+
+  // Group routes by logical section so Search Console reports index coverage per module.
+  const grouped = new Map()
+  for (const route of routeEntries) {
+    const group = route.sitemapGroup || 'pages'
+    let list = grouped.get(group)
+    if (!list) {
+      list = []
+      grouped.set(group, list)
+    }
+    list.push(route)
+  }
+
+  const sitemapFiles = []
+
+  for (const [group, routes] of grouped) {
+    const partCount = Math.ceil(routes.length / MAX_ROUTES_PER_SITEMAP)
+    for (let part = 0; part < partCount; part += 1) {
+      const chunk = routes.slice(part * MAX_ROUTES_PER_SITEMAP, (part + 1) * MAX_ROUTES_PER_SITEMAP)
+      const fileName = partCount === 1 ? `sitemap-${group}.xml` : `sitemap-${group}-${part + 1}.xml`
+      const lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+      ]
+
+      for (const route of chunk) {
+        const alternates = LOCALES.map(
+          ({ code, hreflang }) =>
+            `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${escapeXml(buildUrl(code, route.path))}"/>`,
+        )
+        alternates.push(
+          `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(buildUrl(DEFAULT_LOCALE, route.path))}"/>`,
+        )
+
+        for (const { code } of LOCALES) {
+          lines.push('  <url>')
+          lines.push(`    <loc>${escapeXml(buildUrl(code, route.path))}</loc>`)
+          if (lastMod) {
+            lines.push(`    <lastmod>${lastMod}</lastmod>`)
+          }
+          lines.push(...alternates)
+          lines.push(`    <priority>${route.priority}</priority>`)
+          lines.push('  </url>')
+        }
+      }
+
+      lines.push('</urlset>')
+      lines.push('')
+
+      writeFileSync(path.join(DIST_DIR, fileName), lines.join('\n'), 'utf8')
+      sitemapFiles.push({
+        fileName,
+        urlCount: chunk.length * LOCALES.length,
+      })
+    }
+  }
+
+  const indexLines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ]
+  for (const { fileName } of sitemapFiles) {
+    indexLines.push('  <sitemap>')
+    indexLines.push(`    <loc>${escapeXml(`${SITE_ORIGIN}/${fileName}`)}</loc>`)
+    if (lastMod) {
+      indexLines.push(`    <lastmod>${lastMod}</lastmod>`)
+    }
+    indexLines.push('  </sitemap>')
+  }
+  indexLines.push('</sitemapindex>')
+  indexLines.push('')
+  writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), indexLines.join('\n'), 'utf8')
+
+  return sitemapFiles
+}
+
 function main() {
   const startedAt = Date.now()
   const lastMod = resolveLastMod()
@@ -344,6 +424,7 @@ function main() {
   const routeEntries = [
     {
       path: '',
+      sitemapGroup: 'pages',
       priority: '1.0',
       isHome: true,
       getTitle: () => '',
@@ -356,6 +437,7 @@ function main() {
     const modPath = mod === 'eggs' ? 'kibo/eggs' : mod
     routeEntries.push({
       path: modPath,
+      sitemapGroup: 'pages',
       priority: '0.8',
       getTitle: (s) => (mod === 'eggs' ? `${s.modules.eggs.title} · ${s.modules.kibo.title}` : s.modules[mod].title),
       getDescription: (s) => s.modules[mod].description,
@@ -372,6 +454,7 @@ function main() {
       const fullPath = `${mod}/${subPath}`
       routeEntries.push({
         path: fullPath,
+        sitemapGroup: 'pages',
         priority: '0.8',
         getTitle: (s) => `${s[mapKey][subPath]?.title || subPath} · ${s.modules[mod].title}`,
         getDescription: (s) => s[mapKey][subPath]?.description || s.modules[mod].description,
@@ -390,6 +473,7 @@ function main() {
 
   routeEntries.push({
     path: 'kibo/system',
+    sitemapGroup: 'pages',
     priority: '0.8',
     getTitle: (s) => `${s.kiboSystemRefTitle} · ${s.modules.kibo.title}`,
     getDescription: (s) => s.kiboSystemRefDescription,
@@ -402,6 +486,7 @@ function main() {
 
   routeEntries.push({
     path: 'equipment/perks',
+    sitemapGroup: 'pages',
     priority: '0.8',
     getTitle: (s) => s.equipmentPerksTitle,
     getDescription: (s) => s.equipmentPerksDescription,
@@ -419,6 +504,7 @@ function main() {
       const fullPath = `equipment/perks/${def.skillEntryId}`
       routeEntries.push({
         path: fullPath,
+        sitemapGroup: 'equipment',
         priority: '0.6',
         image: def?.iconUrl,
         getTitle: (s, loc) => `${resolveLocalizedText(def.name, loc)} · ${s.equipmentPerksTitle}`,
@@ -448,6 +534,7 @@ function main() {
       const fullPath = `${modPath}/${slug}`
       routeEntries.push({
         path: fullPath,
+        sitemapGroup: mod,
         priority: '0.6',
         image: entry?.coverUrl || entry?.iconUrl,
         getTitle: (s, loc) => `${resolveLocalizedText(entry.name, loc)} · ${s.modules[mod].title}`,
@@ -462,38 +549,8 @@ function main() {
     }
   }
 
-  // 1. Write sitemap.xml
-  const lines = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
-  ]
-
-  for (const route of routeEntries) {
-    const alternates = LOCALES.map(
-      ({ code, hreflang }) =>
-        `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${escapeXml(buildUrl(code, route.path))}"/>`,
-    )
-    alternates.push(
-      `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(buildUrl(DEFAULT_LOCALE, route.path))}"/>`,
-    )
-
-    for (const { code } of LOCALES) {
-      lines.push('  <url>')
-      lines.push(`    <loc>${escapeXml(buildUrl(code, route.path))}</loc>`)
-      if (lastMod) {
-        lines.push(`    <lastmod>${lastMod}</lastmod>`)
-      }
-      lines.push(...alternates)
-      lines.push(`    <priority>${route.priority}</priority>`)
-      lines.push('  </url>')
-    }
-  }
-
-  lines.push('</urlset>')
-  lines.push('')
-
-  mkdirSync(DIST_DIR, { recursive: true })
-  writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), lines.join('\n'), 'utf8')
+  // 1. Write sitemap.xml index and split child sitemaps
+  const sitemapFiles = writeSitemaps(routeEntries, lastMod)
 
   // 2. Write robots.txt
   const robotsTxt = [
@@ -534,7 +591,7 @@ function main() {
     `- [${enStrings.equipmentPerksTitle}](${buildUrl('en', 'equipment/perks')}): ${enStrings.equipmentPerksDescription}`,
     '',
     '## Optional',
-    `- [Sitemap](${SITE_ORIGIN}/sitemap.xml): Full XML sitemap covering all localized routes and detail pages.`,
+    `- [Sitemap](${SITE_ORIGIN}/sitemap.xml): XML sitemap index covering all localized routes and detail pages.`,
     `- [Robots](${SITE_ORIGIN}/robots.txt): Crawler directives and sitemap reference.`,
     '',
   )
@@ -582,7 +639,7 @@ function main() {
   const avgKb = (totalHtmlBytes / htmlCount / 1024).toFixed(2)
   const elapsed = Date.now() - startedAt
   console.log(
-    `Generated sitemap.xml (${htmlCount} URLs across ${routeEntries.length} routes${lastMod ? `, lastmod ${lastMod}` : ''}), robots.txt, llms.txt, .well-known/ard.json, and ${htmlCount} HTML files (${totalMb} MB total, avg ${avgKb} KB/file) in ${elapsed}ms`,
+    `Generated sitemap.xml index (${sitemapFiles.length} child sitemaps, ${htmlCount} URLs across ${routeEntries.length} routes${lastMod ? `, lastmod ${lastMod}` : ''}), robots.txt, llms.txt, .well-known/ard.json, and ${htmlCount} HTML files (${totalMb} MB total, avg ${avgKb} KB/file) in ${elapsed}ms`,
   )
 }
 
