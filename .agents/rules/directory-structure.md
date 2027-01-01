@@ -7,7 +7,7 @@ description: Directory structure, file placement conventions, and module extensi
 
 ```text
 AzurPromiliaWiki/
-├── public/                        # Static assets served as-is (favicon, images)
+├── public/                        # Site-level static files (favicon.svg, icons.svg; game images live in AzurPromiliaWikiAssets)
 ├── src/
 │   ├── components/
 │   │   ├── layout/                # App shell: WikiLayout, Header, Sidebar, SearchModal, LanguageSwitcher, ThemeToggle
