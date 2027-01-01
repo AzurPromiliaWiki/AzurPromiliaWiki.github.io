@@ -1,3 +1,4 @@
+import { resolveAssetUrlsDeep } from '@/config/site'
 import type { EnemyEntry } from '@/types/enemy'
 
 let enemiesCache: EnemyEntry[] | null = null
@@ -20,7 +21,7 @@ export async function loadEnemies(): Promise<EnemyEntry[]> {
   if (enemiesCache) return enemiesCache
   if (loadingPromise) return loadingPromise
   loadingPromise = import('./generated/enemies.json').then((mod) => {
-    const list = mod.default as EnemyEntry[]
+    const list = resolveAssetUrlsDeep(mod.default as EnemyEntry[])
     enemiesCache = list
     populateIndexes(list)
     return list

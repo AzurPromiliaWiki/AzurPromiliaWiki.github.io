@@ -4,6 +4,7 @@ import path from 'node:path'
 const ROOT = path.resolve(import.meta.dirname, '..')
 const SITE_CONFIG = JSON.parse(readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'))
 const SITE_ORIGIN = String(SITE_CONFIG.primaryOrigin).replace(/\/+$/, '')
+const PRIMARY_ASSET_ORIGIN = String(SITE_CONFIG.primaryAssetOrigin || SITE_CONFIG.primaryOrigin).replace(/\/+$/, '')
 const LOCALES = [
   { code: 'zh', hreflang: 'zh-CN', ogLocale: 'zh_CN', file: 'zh.ts' },
   { code: 'zh-tw', hreflang: 'zh-TW', ogLocale: 'zh_TW', file: 'zh-tw.ts' },
@@ -181,6 +182,9 @@ function toAbsoluteUrl(value) {
   if (!value || typeof value !== 'string') return ''
   if (/^https?:\/\//i.test(value)) return value
   const normalized = value.startsWith('/') ? value : `/${value}`
+  if (normalized.startsWith('/images/')) {
+    return `${PRIMARY_ASSET_ORIGIN}${normalized}`
+  }
   return `${SITE_ORIGIN}${normalized}`
 }
 

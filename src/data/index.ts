@@ -23,6 +23,7 @@ import kiboStarsoulNodesData from './generated/kibo-starsoul-nodes.json'
 import kiboSystemData from './generated/kibo-system.json'
 import shopData from './generated/shop.json'
 import soulessencesData from './generated/soulessences.json'
+import { resolveAssetUrlsDeep } from '@/config/site'
 import {
   hydrateAttrs,
   hydrateCharacterEntries,
@@ -54,64 +55,80 @@ import type {
  */
 const ATTRS_DICT = attrsData as unknown as Record<string, Record<string, unknown>>
 
-export const CHARACTERS: CharacterEntry[] = hydrateAttrs(
-  hydrateCharacterEntries(
-    charactersData as unknown as Record<string, unknown>[],
-    {
-      'character-talent-runes': characterTalentRunesData as unknown as Record<string, Record<string, unknown>>,
-    },
+export const CHARACTERS: CharacterEntry[] = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    hydrateCharacterEntries(
+      charactersData as unknown as Record<string, unknown>[],
+      {
+        'character-talent-runes': characterTalentRunesData as unknown as Record<string, Record<string, unknown>>,
+      },
+    ),
+    ATTRS_DICT,
+  ) as unknown as CharacterEntry[],
+)
+export const KIBO_LIST: KiboEntry[] = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    hydrateKiboEntries(
+      kiboData as unknown as Record<string, unknown>[],
+      {
+        'kibo-starsoul-nodes': kiboStarsoulNodesData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-dnas': kiboDnasData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-skills': kiboSkillsData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-duel-skills': kiboDuelSkillsData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-duel-tags': kiboDuelTagsData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-duel-base-stats': kiboDuelBaseStatsData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-research-levels': kiboResearchLevelsData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-homestead-talents': kiboHomesteadTalentsData as unknown as Record<string, Record<string, unknown>>,
+        'kibo-farm-products': kiboFarmProductsData as unknown as Record<string, Record<string, unknown>>,
+      },
+    ),
+    ATTRS_DICT,
+  ) as unknown as KiboEntry[],
+)
+export const EGGS_LIST: EggEntry[] = resolveAssetUrlsDeep(eggsData as EggEntry[])
+export const KIBO_SYSTEM: KiboSystemReference = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    kiboSystemData as unknown as KiboSystemReference,
+    ATTRS_DICT,
   ),
-  ATTRS_DICT,
-) as unknown as CharacterEntry[]
-export const KIBO_LIST: KiboEntry[] = hydrateAttrs(
-  hydrateKiboEntries(
-    kiboData as unknown as Record<string, unknown>[],
-    {
-      'kibo-starsoul-nodes': kiboStarsoulNodesData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-dnas': kiboDnasData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-skills': kiboSkillsData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-duel-skills': kiboDuelSkillsData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-duel-tags': kiboDuelTagsData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-duel-base-stats': kiboDuelBaseStatsData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-research-levels': kiboResearchLevelsData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-homestead-talents': kiboHomesteadTalentsData as unknown as Record<string, Record<string, unknown>>,
-      'kibo-farm-products': kiboFarmProductsData as unknown as Record<string, Record<string, unknown>>,
-    },
+)
+export const SOULESSENCES_LIST: SoulessenceEntry[] = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    soulessencesData as unknown as SoulessenceEntry[],
+    ATTRS_DICT,
   ),
-  ATTRS_DICT,
-) as unknown as KiboEntry[]
-export const EGGS_LIST: EggEntry[] = eggsData as EggEntry[]
-export const KIBO_SYSTEM: KiboSystemReference = hydrateAttrs(
-  kiboSystemData as unknown as KiboSystemReference,
-  ATTRS_DICT,
 )
-export const SOULESSENCES_LIST: SoulessenceEntry[] = hydrateAttrs(
-  soulessencesData as unknown as SoulessenceEntry[],
-  ATTRS_DICT,
+export const EQUIPMENT_LIST: EquipmentEntry[] = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    hydrateEquipmentEntries(
+      equipmentData as unknown as Record<string, unknown>[],
+      equipmentSetsData as unknown as Record<string, Record<string, unknown>>,
+    ) as unknown as EquipmentEntry[],
+    ATTRS_DICT,
+  ),
 )
-export const EQUIPMENT_LIST: EquipmentEntry[] = hydrateAttrs(
-  hydrateEquipmentEntries(
-    equipmentData as unknown as Record<string, unknown>[],
-    equipmentSetsData as unknown as Record<string, Record<string, unknown>>,
-  ) as unknown as EquipmentEntry[],
-  ATTRS_DICT,
+export const EQUIPMENT_SYSTEM: EquipmentSystemReference = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    equipmentSystemData as unknown as EquipmentSystemReference,
+    ATTRS_DICT,
+  ),
 )
-export const EQUIPMENT_SYSTEM: EquipmentSystemReference = hydrateAttrs(
-  equipmentSystemData as unknown as EquipmentSystemReference,
-  ATTRS_DICT,
+export const ITEMS_LIST: ItemEntry[] = resolveAssetUrlsDeep(
+  hydrateAttrs(
+    itemsData as unknown as ItemEntry[],
+    ATTRS_DICT,
+  ),
 )
-export const ITEMS_LIST: ItemEntry[] = hydrateAttrs(
-  itemsData as unknown as ItemEntry[],
-  ATTRS_DICT,
+export const DUNGEONS_LIST: DungeonEntry[] = resolveAssetUrlsDeep(dungeonsData as DungeonEntry[])
+export const GACHA_LIST: GachaEntry[] = resolveAssetUrlsDeep(gachaData as GachaEntry[])
+export const HOMESTEAD_LIST: HomesteadEntry[] = resolveAssetUrlsDeep(
+  hydrateHomesteadEntries(
+    homesteadData as unknown as Record<string, unknown>[],
+    kiboHomesteadTalentsData as unknown as Record<string, Record<string, unknown>>,
+  ) as unknown as HomesteadEntry[],
 )
-export const DUNGEONS_LIST: DungeonEntry[] = dungeonsData as DungeonEntry[]
-export const GACHA_LIST: GachaEntry[] = gachaData as GachaEntry[]
-export const HOMESTEAD_LIST: HomesteadEntry[] = hydrateHomesteadEntries(
-  homesteadData as unknown as Record<string, unknown>[],
-  kiboHomesteadTalentsData as unknown as Record<string, Record<string, unknown>>,
-) as unknown as HomesteadEntry[]
-export const EVENTS_LIST: EventEntry[] = eventsData as EventEntry[]
-export const SHOP_DATA: ShopData = shopData as ShopData
+export const EVENTS_LIST: EventEntry[] = resolveAssetUrlsDeep(eventsData as EventEntry[])
+export const SHOP_DATA: ShopData = resolveAssetUrlsDeep(shopData as ShopData)
 
 export interface WikiModuleDefinition {
   key: WikiModuleKey

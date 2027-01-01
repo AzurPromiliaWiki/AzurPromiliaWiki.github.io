@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { resolveAssetUrl } from '@/config/site'
 import { useI18n } from '@/contexts/I18nContext'
 import { resolveLocalizedText } from '@/i18n'
 import type { AnyWikiEntry, ElementKey, ItemStack } from '@/types/wiki'
@@ -27,7 +28,7 @@ export function ElementBadge({ element }: ElementBadgeProps) {
   const label = t.elements[element]
   return (
     <img
-      src={ELEMENT_ICON_URLS[element]}
+      src={resolveAssetUrl(ELEMENT_ICON_URLS[element])}
       alt={label}
       title={label}
       loading="lazy"
@@ -91,7 +92,7 @@ interface StatIconProps {
 }
 
 export function StatIcon({ attrId, size = 14, label }: StatIconProps) {
-  const url = getStatIconUrl(attrId)
+  const url = resolveAssetUrl(getStatIconUrl(attrId))
   return (
     <span
       className="stat-icon"

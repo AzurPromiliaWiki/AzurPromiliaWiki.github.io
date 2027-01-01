@@ -7,5 +7,10 @@
   "aliasOrigins": [
     "https://ap.kghost.info",
     "https://lsxy.kghost.info"
-  ]
+  ],
+  "primaryAssetOrigin": "https://assets.azurpromiliawiki.kghost.info",
+  "assetOrigins": {
+    "azurpromiliawiki.kghost.info": "https://assets.azurpromiliawiki.kghost.info",
+    "azurpromiliawiki.github.io": "https://azurpromiliawiki.github.io/AzurPromiliaWikiAssets"
+  }
 }

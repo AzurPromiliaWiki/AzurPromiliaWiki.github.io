@@ -1,8 +1,9 @@
+import { resolveAssetUrlsDeep } from '@/config/site'
 import type { ExploreMapData, ExploreMapMeta, ExploreMarker } from '@/types/explore'
 
 export async function loadExploreMapsIndex(): Promise<ExploreMapMeta[]> {
   const mod = await import('./generated/explore-maps.json')
-  return mod.default as ExploreMapMeta[]
+  return resolveAssetUrlsDeep(mod.default as ExploreMapMeta[])
 }
 
 const mapDataCache = new Map<number, ExploreMapData>()
@@ -29,7 +30,7 @@ export async function loadExploreMapData(sceneId: number): Promise<ExploreMapDat
       throw new Error(`Unknown explore map sceneId: ${sceneId}`)
   }
 
-  const data = mod.default as ExploreMapData
+  const data = resolveAssetUrlsDeep(mod.default as ExploreMapData)
   mapDataCache.set(sceneId, data)
   return data
 }
